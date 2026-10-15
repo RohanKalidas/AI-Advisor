@@ -1,23 +1,41 @@
 """
-UMD AI Advisor: v0 CONTRACT (draft until frozen at kickoff)
+UMD AI Advisor: v0.2 CONTRACT (draft until frozen at kickoff)
 
-This file is the one thing every track agrees on. Rules:
+This file is the one thing every pod agrees on. Rules:
   * Everyone builds against these shapes. Stubs return them; real code returns them.
   * Changes go through the EDGE Lead and get announced to everyone.
   * Raw umd.io text is never edited. Parsed fields sit beside it.
+  * Code decides whether a plan or an eligibility check passes. The LLM only explains.
 
-Requires: pip install pydantic>=2
+Requires: pip install "pydantic>=2"
+
+Conventions
+  * Course IDs are upper case with no space: "CMSC351", "MATH141H".
+  * Term codes are YYYYMM, e.g. 202701 = Spring 2027 (01 = spring, 08 = fall;
+    verify against umd.io).
+  * Prerequisite trees: prereq_tree None  = "not parsed yet" (NOT "no prerequisites").
+                        all_of with no children = "no prerequisites".
+  * "Unknown" is never "satisfied". Anything unverified must say so.
 """
 from __future__ import annotations
 
 from enum import Enum
-from typing import Literal, Optional, Protocol
+from typing import Annotated, Literal, Optional, Protocol
 
-from pydantic import BaseModel, Field
+from pydantic import (
+    BaseModel,
+    Field,
+    StringConstraints,
+    computed_field,
+    model_validator,
+)
+
+CourseId = Annotated[str, StringConstraints(pattern=r"^[A-Z]{4}\d{3}[A-Z]{0,2}$")]
+TermCode = Annotated[int, Field(ge=200001, le=209912)]
 
 
 # --------------------------------------------------------------------------
-# 1. COURSES  (owner: Data & Graph pod)
+# 1. COURSES  (owner: Pod 1, Data & Graph)
 # --------------------------------------------------------------------------
 
 class RawRelationships(BaseModel):
@@ -40,14 +58,28 @@ class PrereqNode(BaseModel):
     kind="other" with the original wording in `text`. Never silently drop it.
     """
     kind: Literal["course", "all_of", "any_of", "other"]
-    course_id: Optional[str] = None   # when kind == "course"
-    min_grade: Optional[str] = None   # e.g. "C-"
+    course_id: Optional[CourseId] = None   # when kind == "course"
+    min_grade: Optional[str] = None        # e.g. "C-"
     children: list[PrereqNode] = Field(default_factory=list)  # all_of / any_of
-    text: Optional[str] = None        # when kind == "other"
+    text: Optional[str] = None             # when kind == "other"
+
+    @model_validator(mode="after")
+    def _check(self) -> "PrereqNode":
+        if self.kind == "course" and not self.course_id:
+            raise ValueError("kind='course' needs a course_id")
+        if self.kind == "other" and not self.text:
+            raise ValueError("kind='other' needs the original text")
+        if self.kind == "any_of" and not self.children:
+            raise ValueError("any_of needs at least one child")
+        return self
+
+    @classmethod
+    def no_prerequisites(cls) -> "PrereqNode":
+        return cls(kind="all_of")
 
 
 class Course(BaseModel):
-    course_id: str                    # "CMSC351"
+    course_id: CourseId               # "CMSC351"
     name: str
     dept_id: str                      # "CMSC"
     credits_min: float                # umd.io sends credits as a string; normalize
@@ -55,14 +87,22 @@ class Course(BaseModel):
     description: str = ""
     gen_ed: list[list[str]] = Field(default_factory=list)  # as umd.io gives it; inner-list meaning is an OPEN QUESTION
     core: list[str] = Field(default_factory=list)
-    semesters_offered: list[int] = Field(default_factory=list)  # e.g. 202601
+    # Only terms CONFIRMED from the Schedule of Classes. Missing = unknown, not "not offered".
+    semesters_offered: list[TermCode] = Field(default_factory=list)
 
     raw: RawRelationships = Field(default_factory=RawRelationships)
 
-    # Filled in by the graph step. None means "not parsed yet", not "no prereqs".
-    prereq_tree: Optional[PrereqNode] = None
-    coreq_ids: list[str] = Field(default_factory=list)
-    cross_listed_ids: list[str] = Field(default_factory=list)
+    prereq_tree: Optional[PrereqNode] = None     # None = not parsed yet
+    coreq_ids: list[CourseId] = Field(default_factory=list)
+    cross_listed_ids: list[CourseId] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def _check(self) -> "Course":
+        if self.credits_min > self.credits_max:
+            raise ValueError("credits_min is greater than credits_max")
+        if self.course_id[:4] != self.dept_id:
+            raise ValueError("dept_id must match the first four letters of course_id")
+        return self
 
 
 class EdgeType(str, Enum):
@@ -80,17 +120,33 @@ class Edge(BaseModel):
 
 
 # --------------------------------------------------------------------------
-# 2. REQUIREMENTS  (owner: Requirements pod)
+# 2. REQUIREMENTS  (owner: Pod 2)
 # --------------------------------------------------------------------------
 
 class RuleNode(BaseModel):
     """What it takes to satisfy a requirement."""
     kind: Literal["course", "all_of", "any_of", "n_of", "credits_of", "text"]
-    course_id: Optional[str] = None
+    course_id: Optional[CourseId] = None
+    min_grade: Optional[str] = None
     n: Optional[int] = None           # n_of: complete n of the children
     credits: Optional[float] = None   # credits_of: this many credits from children
     children: list[RuleNode] = Field(default_factory=list)
     text: Optional[str] = None        # kind == "text": rules we can't encode yet
+
+    @model_validator(mode="after")
+    def _check(self) -> "RuleNode":
+        k = self.kind
+        if k == "course" and not self.course_id:
+            raise ValueError("kind='course' needs a course_id")
+        if k in ("all_of", "any_of", "n_of", "credits_of") and not self.children:
+            raise ValueError(f"{k} needs children")
+        if k == "n_of" and (self.n is None or not 1 <= self.n <= len(self.children)):
+            raise ValueError("n_of needs 1 <= n <= number of children")
+        if k == "credits_of" and not self.credits:
+            raise ValueError("credits_of needs credits")
+        if k == "text" and not self.text:
+            raise ValueError("kind='text' needs the original wording")
+        return self
 
 
 class Requirement(BaseModel):
@@ -98,12 +154,93 @@ class Requirement(BaseModel):
     name: str
     category: Literal["major", "minor", "gen_ed", "program", "university"]
     program: Optional[str] = None     # "UH", "FIRE", "Scholars", "ACES"
+    catalog_year: Optional[int] = None
     rule: RuleNode
     source_url: str                   # required: every rule traces to a page
+    verified: bool = False            # True only after a second person checks it against the source
 
 
 # --------------------------------------------------------------------------
-# 3. ANSWERS  (owner: RAG/ML pod)
+# 3. STUDENT PROFILE  (owner: Pod 4; everyone reads it)
+# --------------------------------------------------------------------------
+
+class TakenCourse(BaseModel):
+    course_id: CourseId
+    status: Literal["completed", "in_progress", "transfer"] = "completed"
+    grade: Optional[str] = None       # "A", "C-", "P"; None if unknown
+    credits: Optional[float] = None
+    term: Optional[TermCode] = None
+
+
+class StudentProfile(BaseModel):
+    courses: list[TakenCourse] = Field(default_factory=list)
+    programs: list[str] = Field(default_factory=list)   # "CS-major", "STAT-minor", "UH"
+    catalog_year: Optional[int] = None
+    # Parts of the audit the parser could not read. Show these to the student.
+    unreadable: list[str] = Field(default_factory=list)
+
+
+# --------------------------------------------------------------------------
+# 4. ELIGIBILITY AND PLANS  (owners: Pod 1 for eligibility, Pod 4 for plans)
+# --------------------------------------------------------------------------
+
+class EligibilityResult(BaseModel):
+    course_id: CourseId
+    status: Literal["eligible", "not_eligible", "unknown"]  # unknown: permission rules, unparsed tree
+    missing: list[CourseId] = Field(default_factory=list)
+    reasons: list[str] = Field(default_factory=list)
+
+
+class Issue(BaseModel):
+    severity: Literal["error", "warning"]
+    code: Literal[
+        "PREREQ_UNMET", "NOT_OFFERED", "OFFERING_UNCONFIRMED",
+        "CREDIT_LIMIT", "REQUIREMENT_UNMET", "RULE_UNVERIFIED",
+    ]
+    message: str
+    course_id: Optional[CourseId] = None
+    requirement_id: Optional[str] = None
+
+
+class PlannedCourse(BaseModel):
+    course_id: CourseId
+    credits: float
+    counts_toward: list[str] = Field(default_factory=list)   # requirement_ids
+    offering_confirmed: bool = False  # True only if the term is in Course.semesters_offered
+
+
+class PlannedSemester(BaseModel):
+    term: TermCode
+    label: str                        # "Fall 2026"
+    courses: list[PlannedCourse] = Field(default_factory=list)
+
+    @computed_field
+    @property
+    def total_credits(self) -> float:
+        return sum(c.credits for c in self.courses)
+
+
+class Plan(BaseModel):
+    semesters: list[PlannedSemester] = Field(default_factory=list)
+    requirement_status: dict[str, Literal["satisfied", "unsatisfied", "unverified"]] = Field(default_factory=dict)
+    issues: list[Issue] = Field(default_factory=list)
+
+    @computed_field
+    @property
+    def status(self) -> Literal["verified", "plausible", "invalid"]:
+        """verified: no issues and every checked requirement satisfied.
+        plausible: no errors, but something is a warning or unverified.
+        invalid: at least one error. The UI shows this; the LLM never overrides it."""
+        if any(i.severity == "error" for i in self.issues):
+            return "invalid"
+        if (self.issues or not self.requirement_status
+                or any(v != "satisfied" for v in self.requirement_status.values())):
+            return "plausible"
+        return "verified"
+
+
+# --------------------------------------------------------------------------
+# 5. ANSWERS  (owner: Pod 3)
 # --------------------------------------------------------------------------
 
 class Citation(BaseModel):
@@ -120,40 +257,90 @@ class RetrievalResult(BaseModel):
 
 class Answer(BaseModel):
     text: str
+    status: Literal["answered", "insufficient_evidence", "off_topic"] = "answered"
     citations: list[Citation] = Field(default_factory=list)
 
+    @model_validator(mode="after")
+    def _check(self) -> "Answer":
+        if self.status == "answered" and not self.citations:
+            raise ValueError("an 'answered' response needs at least one citation")
+        return self
+
 
 # --------------------------------------------------------------------------
-# 4. INTERFACES  (what each component promises; stubs must obey these too)
+# 6. INTERFACES  (what each component promises; stubs must obey these too)
 # --------------------------------------------------------------------------
 
-class CourseGraph(Protocol):            # Data & Graph pod
+class CourseGraph(Protocol):            # Pod 1
     def get_course(self, course_id: str) -> Optional[Course]: ...
     def prereq_edges(self, course_id: str) -> list[Edge]: ...
     def unlocks(self, course_id: str) -> list[str]: ...   # courses that need this one
 
 
-class RequirementStore(Protocol):       # Requirements pod
+class PrereqEvaluator(Protocol):        # Pod 1 owns the ONE implementation; Pods 3 and 4 call it
+    def check(self, course_id: str, profile: StudentProfile) -> EligibilityResult: ...
+
+
+class RequirementStore(Protocol):       # Pod 2
     def get(self, requirement_id: str) -> Optional[Requirement]: ...
     def for_program(self, program: str) -> list[Requirement]: ...
     def satisfied_by(self, course_id: str) -> list[Requirement]: ...
 
 
-class Retriever(Protocol):              # RAG/ML pod
+class Retriever(Protocol):              # Pod 3
     def retrieve(self, question: str, k: int = 5) -> RetrievalResult: ...
 
 
-class Advisor(Protocol):                # RAG/ML pod
-    def answer(self, question: str) -> Answer: ...
+class Advisor(Protocol):                # Pod 3
+    def answer(self, question: str, profile: Optional[StudentProfile] = None) -> Answer: ...
+
+
+class AuditParser(Protocol):            # Pod 4
+    def parse(self, audit_text: str) -> StudentProfile: ...
+
+
+class Planner(Protocol):                # Pod 4
+    def generate(self, req: PlanRequest) -> Plan: ...
+    def validate(self, profile: StudentProfile, plan: Plan) -> Plan: ...  # recomputes issues
 
 
 # --------------------------------------------------------------------------
-# 5. HTTP API  (owner: Interface pod calls it; RAG/ML pod serves it)
+# 7. HTTP API  (the frontend calls these; each owner serves its own)
 # --------------------------------------------------------------------------
-#   POST /ask    body: AskRequest   ->  200: Answer
+#   POST /ask            AskRequest          -> Answer          (Pod 3)
+#   POST /audit/parse    AuditParseRequest   -> StudentProfile  (Pod 4; the API layer turns
+#                                                                the uploaded file into text)
+#   POST /plan/generate  PlanRequest         -> Plan            (Pod 4)
+#   POST /plan/validate  ValidatePlanRequest -> Plan            (Pod 4; used after the student edits)
+#   GET  /courses/{course_id}                -> Course          (Pod 1)
+#   GET  /requirements?program=UH            -> list[Requirement] (Pod 2)
 
 class AskRequest(BaseModel):
     question: str
+    profile: Optional[StudentProfile] = None   # present when the student uploaded an audit
+
+
+class AuditParseRequest(BaseModel):
+    audit_text: str
+
+
+class PlanRequest(BaseModel):
+    profile: StudentProfile
+    programs: list[str]
+    start_term: TermCode
+    graduation_term: TermCode
+    max_credits_per_term: float = 18
+
+    @model_validator(mode="after")
+    def _check(self) -> "PlanRequest":
+        if self.graduation_term < self.start_term:
+            raise ValueError("graduation_term is before start_term")
+        return self
+
+
+class ValidatePlanRequest(BaseModel):
+    profile: StudentProfile
+    plan: Plan
 
 
 PrereqNode.model_rebuild()
