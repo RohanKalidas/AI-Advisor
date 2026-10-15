@@ -1,0 +1,129 @@
+{
+  "ready": {
+    "courses": [
+      {
+        "course_id": "DEMO101",
+        "status": "completed",
+        "grade": "A"
+      },
+      {
+        "course_id": "DEMO102",
+        "status": "completed",
+        "grade": "A-"
+      },
+      {
+        "course_id": "DEMO201",
+        "status": "completed",
+        "grade": "B"
+      },
+      {
+        "course_id": "DEMO250",
+        "status": "completed",
+        "grade": "B+"
+      }
+    ],
+    "programs": [
+      "DEMO-major"
+    ],
+    "unreadable": []
+  },
+  "midway": {
+    "courses": [
+      {
+        "course_id": "DEMO101",
+        "status": "completed",
+        "grade": "A",
+        "credits": 4.0,
+        "term": 202508
+      },
+      {
+        "course_id": "DEMO102",
+        "status": "completed",
+        "grade": "B+",
+        "credits": 4.0,
+        "term": 202601
+      },
+      {
+        "course_id": "DEMO250",
+        "status": "completed",
+        "grade": "C",
+        "credits": 4.0,
+        "term": 202601
+      },
+      {
+        "course_id": "DEMO201",
+        "status": "in_progress",
+        "credits": 3.0,
+        "term": 202608
+      }
+    ],
+    "programs": [
+      "DEMO-major"
+    ],
+    "catalog_year": 2025,
+    "unreadable": [
+      "Transfer credit table (page 3)"
+    ]
+  },
+  "low_grade": {
+    "courses": [
+      {
+        "course_id": "DEMO101",
+        "status": "completed",
+        "grade": "A"
+      },
+      {
+        "course_id": "DEMO102",
+        "status": "completed",
+        "grade": "B"
+      },
+      {
+        "course_id": "DEMO201",
+        "status": "completed",
+        "grade": "B"
+      },
+      {
+        "course_id": "DEMO250",
+        "status": "completed",
+        "grade": "D"
+      }
+    ],
+    "programs": [
+      "DEMO-major"
+    ],
+    "unreadable": []
+  },
+  "senior": {
+    "courses": [
+      {
+        "course_id": "DEMO101",
+        "status": "completed",
+        "grade": "A"
+      },
+      {
+        "course_id": "DEMO102",
+        "status": "completed",
+        "grade": "A"
+      },
+      {
+        "course_id": "DEMO201",
+        "status": "completed",
+        "grade": "A-"
+      },
+      {
+        "course_id": "DEMO250",
+        "status": "completed",
+        "grade": "B"
+      },
+      {
+        "course_id": "DEMO351",
+        "status": "completed",
+        "grade": "B"
+      }
+    ],
+    "programs": [
+      "DEMO-major"
+    ],
+    "unreadable": []
+  }
+}

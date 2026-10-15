@@ -1,0 +1,187 @@
+[
+  {
+    "course_id": "DEMO101",
+    "name": "Intro Programming",
+    "dept_id": "DEMO",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608,
+      202701,
+      202708
+    ],
+    "raw": {},
+    "prereq_tree": {
+      "kind": "all_of",
+      "children": []
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": []
+  },
+  {
+    "course_id": "DEMO102",
+    "name": "Programming II",
+    "dept_id": "DEMO",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in DEMO101."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "DEMO101",
+      "min_grade": "C-",
+      "children": []
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": []
+  },
+  {
+    "course_id": "DEMO201",
+    "name": "Systems",
+    "dept_id": "DEMO",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608,
+      202708
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in DEMO102."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "DEMO102",
+      "min_grade": "C-",
+      "children": []
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": []
+  },
+  {
+    "course_id": "DEMO250",
+    "name": "Discrete Structures",
+    "dept_id": "DEMO",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608,
+      202701,
+      202708
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in DEMO101."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "DEMO101",
+      "min_grade": "C-",
+      "children": []
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": []
+  },
+  {
+    "course_id": "DEMO351",
+    "name": "Algorithms",
+    "dept_id": "DEMO",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in DEMO250 and DEMO201."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "DEMO250",
+          "min_grade": "C-",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "DEMO201",
+          "min_grade": "C-",
+          "children": []
+        }
+      ]
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": []
+  },
+  {
+    "course_id": "DEMO420",
+    "name": "Applied Topics",
+    "dept_id": "DEMO",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [],
+    "raw": {
+      "prereqs": "Minimum grade of C- in DEMO351; and permission from the DEMO department."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "DEMO351",
+          "min_grade": "C-",
+          "children": []
+        },
+        {
+          "kind": "other",
+          "children": [],
+          "text": "Permission from the DEMO department"
+        }
+      ]
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": []
+  },
+  {
+    "course_id": "DEMO499",
+    "name": "Capstone",
+    "dept_id": "DEMO",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202708
+    ],
+    "raw": {
+      "prereqs": "Senior standing and approval of the capstone coordinator."
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": []
+  }
+]

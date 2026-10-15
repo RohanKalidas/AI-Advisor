@@ -1,0 +1,81 @@
+[
+  {
+    "requirement_id": "demo-major-core",
+    "name": "DEMO major core",
+    "category": "major",
+    "program": "DEMO-major",
+    "catalog_year": 2025,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "DEMO101",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "DEMO102",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "DEMO201",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "DEMO250",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "DEMO351",
+          "children": []
+        }
+      ]
+    },
+    "source_url": "https://example.invalid/demo-major",
+    "verified": true,
+    "verified_on": "2026-10-14"
+  },
+  {
+    "requirement_id": "demo-major-electives",
+    "name": "DEMO major electives (1 of 2)",
+    "category": "major",
+    "program": "DEMO-major",
+    "catalog_year": 2025,
+    "rule": {
+      "kind": "n_of",
+      "n": 1,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "DEMO420",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "DEMO499",
+          "children": []
+        }
+      ]
+    },
+    "source_url": "https://example.invalid/demo-major",
+    "verified": false
+  },
+  {
+    "requirement_id": "demo-honors-colloquia",
+    "name": "Honors colloquia",
+    "category": "program",
+    "program": "DEMO-honors",
+    "catalog_year": 2025,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Complete two colloquia (not encoded yet)"
+    },
+    "source_url": "https://example.invalid/demo-honors",
+    "verified": false
+  }
+]

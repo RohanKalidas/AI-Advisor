@@ -1,5 +1,5 @@
 """
-UMD AI Advisor: v0.3 CONTRACT (draft until frozen at kickoff)
+UMD AI Advisor: v0.4 CONTRACT (draft until frozen at kickoff)
 
 This file is the one thing every pod agrees on. Rules:
   * Everyone builds against these shapes. Stubs return them; real code returns them.
@@ -116,8 +116,8 @@ class Course(BaseModel):
     course_id: CourseId               # "CMSC351"
     name: str
     dept_id: str                      # "CMSC"
-    credits_min: float                # umd.io sends credits as a string; normalize
-    credits_max: float                # same as min unless variable-credit
+    credits_min: float = Field(ge=0)  # umd.io sends credits as a string; normalize. 0 is allowed
+    credits_max: float = Field(ge=0)  # same as min unless variable-credit
     description: str = ""
     gen_ed: list[list[str]] = Field(default_factory=list)  # as umd.io gives it; inner-list meaning is an OPEN QUESTION
     core: list[str] = Field(default_factory=list)
@@ -214,7 +214,7 @@ class TakenCourse(BaseModel):
     course_id: CourseId
     status: Literal["completed", "in_progress", "transfer"] = "completed"
     grade: Optional[str] = None       # "A", "C-", "P"; None if unknown
-    credits: Optional[float] = None
+    credits: Optional[float] = Field(default=None, ge=0)
     term: Optional[TermCode] = None
 
 
@@ -268,7 +268,7 @@ class Issue(BaseModel):
 
 class PlannedCourse(BaseModel):
     course_id: CourseId
-    credits: float
+    credits: float = Field(ge=0)
     counts_toward: list[str] = Field(default_factory=list)   # requirement_ids
     offering_confirmed: bool = False  # True only if the term is in Course.semesters_offered
 
@@ -288,7 +288,8 @@ class Plan(BaseModel):
     semesters: list[PlannedSemester] = Field(default_factory=list)
     requirement_status: dict[str, Literal["satisfied", "unsatisfied", "unverified"]] = Field(default_factory=dict)
     issues: list[Issue] = Field(default_factory=list)
-    # Which checks Planner.validate actually ran. "verified" needs all of REQUIRED_CHECKS.
+    # Set ONLY by Planner.validate, after it recomputes issues from the data. Callers never set it.
+    # "verified" needs all of REQUIRED_CHECKS. The list is evidence the checks ran, not proof they passed.
     checks_run: list[Literal["prerequisites", "offerings", "credits", "requirements"]] = Field(default_factory=list)
 
     @computed_field
@@ -313,6 +314,9 @@ class Citation(BaseModel):
     source_type: Literal["course", "requirement"]
     source_id: str
     detail: str = ""                  # the fact used, e.g. "prereq: CMSC250, CMSC216"
+    # Filled in by the backend from the retrieved record, never written by the LLM.
+    source_url: Optional[str] = None
+    as_of: Optional[date] = None      # fetched_on / verified_on of that record
 
 
 class RetrievalResult(BaseModel):
@@ -394,7 +398,7 @@ class PlanRequest(BaseModel):
     profile: StudentProfile           # profile.programs says which programs to plan for
     start_term: TermCode
     graduation_term: TermCode
-    max_credits_per_term: float = 18
+    max_credits_per_term: float = Field(default=18, gt=0)
 
     @model_validator(mode="after")
     def _check(self) -> "PlanRequest":

@@ -1,0 +1,54 @@
+[
+  {
+    "student": "ready",
+    "course": "DEMO351",
+    "status": "eligible",
+    "blockers_include": [],
+    "why": "has DEMO250 and DEMO201 at C- or better"
+  },
+  {
+    "student": "midway",
+    "course": "DEMO351",
+    "status": "not_eligible",
+    "blockers_include": [
+      "missing_course"
+    ],
+    "why": "DEMO201 is only in progress, so it does not count yet"
+  },
+  {
+    "student": "low_grade",
+    "course": "DEMO351",
+    "status": "not_eligible",
+    "blockers_include": [
+      "grade_too_low"
+    ],
+    "why": "D in DEMO250 is below C-"
+  },
+  {
+    "student": "senior",
+    "course": "DEMO420",
+    "status": "unknown",
+    "blockers_include": [
+      "permission_required"
+    ],
+    "why": "prerequisite met, but permission cannot be checked by code"
+  },
+  {
+    "student": "midway",
+    "course": "DEMO499",
+    "status": "unknown",
+    "blockers_include": [
+      "unparsed"
+    ],
+    "why": "prereq_tree is None, so never eligible by default"
+  },
+  {
+    "student": "midway",
+    "course": "DEMO420",
+    "status": "not_eligible",
+    "blockers_include": [
+      "missing_course"
+    ],
+    "why": "a definite blocker beats an unknown one"
+  }
+]
