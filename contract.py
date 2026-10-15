@@ -1,5 +1,5 @@
 """
-UMD AI Advisor: v0.2 CONTRACT (draft until frozen at kickoff)
+UMD AI Advisor: v0.3 CONTRACT (draft until frozen at kickoff)
 
 This file is the one thing every pod agrees on. Rules:
   * Everyone builds against these shapes. Stubs return them; real code returns them.
@@ -16,13 +16,21 @@ Conventions
   * Prerequisite trees: prereq_tree None  = "not parsed yet" (NOT "no prerequisites").
                         all_of with no children = "no prerequisites".
   * "Unknown" is never "satisfied". Anything unverified must say so.
+
+Known limitations (v1): repeated courses, transfer equivalencies, residency rules and
+  upper-level credit rules are not modelled. Pod 2 decides how double-counting is handled;
+  any rule it cannot encode becomes a "text" rule, which counts as unverified.
+Privacy: raw audits are never logged or committed. Develop with synthetic or redacted
+  audits. Retention and third-party LLM use are undecided until the club approves them.
 """
 from __future__ import annotations
 
+from datetime import date
 from enum import Enum
 from typing import Annotated, Literal, Optional, Protocol
 
 from pydantic import (
+    AfterValidator,
     BaseModel,
     Field,
     StringConstraints,
@@ -31,7 +39,20 @@ from pydantic import (
 )
 
 CourseId = Annotated[str, StringConstraints(pattern=r"^[A-Z]{4}\d{3}[A-Z]{0,2}$")]
-TermCode = Annotated[int, Field(ge=200001, le=209912)]
+# UMD term months (ASSUMED, verify against umd.io before freezing): 01 spring, 05 summer, 08 fall, 12 winter.
+TERM_MONTHS = (1, 5, 8, 12)
+
+
+def _check_term(v: int) -> int:
+    if v % 100 not in TERM_MONTHS:
+        raise ValueError(f"term code {v} has an unknown month; expected one of {TERM_MONTHS}")
+    return v
+
+
+TermCode = Annotated[int, Field(ge=200001, le=209912), AfterValidator(_check_term)]
+
+# A plan can only be "verified" if Planner.validate actually ran all of these.
+REQUIRED_CHECKS = ("prerequisites", "offerings", "credits", "requirements")
 
 
 # --------------------------------------------------------------------------
@@ -65,12 +86,25 @@ class PrereqNode(BaseModel):
 
     @model_validator(mode="after")
     def _check(self) -> "PrereqNode":
-        if self.kind == "course" and not self.course_id:
-            raise ValueError("kind='course' needs a course_id")
-        if self.kind == "other" and not self.text:
-            raise ValueError("kind='other' needs the original text")
-        if self.kind == "any_of" and not self.children:
-            raise ValueError("any_of needs at least one child")
+        k = self.kind
+        if k == "course":
+            if not self.course_id:
+                raise ValueError("kind='course' needs a course_id")
+            if self.children or self.text:
+                raise ValueError("a course node has no children or text")
+        else:
+            if self.course_id or self.min_grade:
+                raise ValueError(f"kind='{k}' cannot carry course_id or min_grade")
+            if k == "other":
+                if not self.text:
+                    raise ValueError("kind='other' needs the original text")
+                if self.children:
+                    raise ValueError("an 'other' node has no children")
+            else:
+                if self.text:
+                    raise ValueError(f"kind='{k}' cannot carry text")
+                if k == "any_of" and not self.children:
+                    raise ValueError("any_of needs at least one child")
         return self
 
     @classmethod
@@ -95,6 +129,7 @@ class Course(BaseModel):
     prereq_tree: Optional[PrereqNode] = None     # None = not parsed yet
     coreq_ids: list[CourseId] = Field(default_factory=list)
     cross_listed_ids: list[CourseId] = Field(default_factory=list)
+    fetched_on: Optional[date] = None   # when this record was pulled from umd.io
 
     @model_validator(mode="after")
     def _check(self) -> "Course":
@@ -142,8 +177,12 @@ class RuleNode(BaseModel):
             raise ValueError(f"{k} needs children")
         if k == "n_of" and (self.n is None or not 1 <= self.n <= len(self.children)):
             raise ValueError("n_of needs 1 <= n <= number of children")
-        if k == "credits_of" and not self.credits:
-            raise ValueError("credits_of needs credits")
+        if k == "credits_of" and (self.credits is None or self.credits <= 0):
+            raise ValueError("credits_of needs a positive credits value")
+        if k in ("course", "text") and self.children:
+            raise ValueError(f"kind='{k}' has no children")
+        if k != "course" and (self.course_id or self.min_grade):
+            raise ValueError(f"kind='{k}' cannot carry course_id or min_grade")
         if k == "text" and not self.text:
             raise ValueError("kind='text' needs the original wording")
         return self
@@ -158,6 +197,13 @@ class Requirement(BaseModel):
     rule: RuleNode
     source_url: str                   # required: every rule traces to a page
     verified: bool = False            # True only after a second person checks it against the source
+    verified_on: Optional[date] = None  # date of that check
+
+    @model_validator(mode="after")
+    def _check(self) -> "Requirement":
+        if self.verified and not self.verified_on:
+            raise ValueError("a verified requirement needs verified_on")
+        return self
 
 
 # --------------------------------------------------------------------------
@@ -184,11 +230,29 @@ class StudentProfile(BaseModel):
 # 4. ELIGIBILITY AND PLANS  (owners: Pod 1 for eligibility, Pod 4 for plans)
 # --------------------------------------------------------------------------
 
+class Blocker(BaseModel):
+    """One reason a student is not (or may not be) eligible."""
+    kind: Literal["missing_course", "grade_too_low", "permission_required", "restriction", "unparsed"]
+    course_id: Optional[CourseId] = None
+    required_grade: Optional[str] = None
+    actual_grade: Optional[str] = None
+    text: str = ""                    # original wording for permission / restriction / unparsed
+
+
 class EligibilityResult(BaseModel):
+    """status is 'unknown' whenever the evaluator cannot be sure: the tree is None (not parsed)
+    or contains an 'other' node (permission, restriction). Unknown is never treated as eligible."""
     course_id: CourseId
-    status: Literal["eligible", "not_eligible", "unknown"]  # unknown: permission rules, unparsed tree
-    missing: list[CourseId] = Field(default_factory=list)
-    reasons: list[str] = Field(default_factory=list)
+    status: Literal["eligible", "not_eligible", "unknown"]
+    blockers: list[Blocker] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def _check(self) -> "EligibilityResult":
+        if self.status == "eligible" and self.blockers:
+            raise ValueError("an eligible result cannot have blockers")
+        if self.status != "eligible" and not self.blockers:
+            raise ValueError(f"a '{self.status}' result must say why")
+        return self
 
 
 class Issue(BaseModel):
@@ -224,16 +288,18 @@ class Plan(BaseModel):
     semesters: list[PlannedSemester] = Field(default_factory=list)
     requirement_status: dict[str, Literal["satisfied", "unsatisfied", "unverified"]] = Field(default_factory=dict)
     issues: list[Issue] = Field(default_factory=list)
+    # Which checks Planner.validate actually ran. "verified" needs all of REQUIRED_CHECKS.
+    checks_run: list[Literal["prerequisites", "offerings", "credits", "requirements"]] = Field(default_factory=list)
 
     @computed_field
     @property
     def status(self) -> Literal["verified", "plausible", "invalid"]:
-        """verified: no issues and every checked requirement satisfied.
+        """verified: every required check ran, no issues, every checked requirement satisfied.
         plausible: no errors, but something is a warning or unverified.
         invalid: at least one error. The UI shows this; the LLM never overrides it."""
         if any(i.severity == "error" for i in self.issues):
             return "invalid"
-        if (self.issues or not self.requirement_status
+        if (self.issues or not set(REQUIRED_CHECKS) <= set(self.checks_run) or not self.requirement_status
                 or any(v != "satisfied" for v in self.requirement_status.values())):
             return "plausible"
         return "verified"
@@ -301,11 +367,11 @@ class AuditParser(Protocol):            # Pod 4
 
 class Planner(Protocol):                # Pod 4
     def generate(self, req: PlanRequest) -> Plan: ...
-    def validate(self, profile: StudentProfile, plan: Plan) -> Plan: ...  # recomputes issues
+    def validate(self, profile: StudentProfile, plan: Plan) -> Plan: ...  # recomputes issues, sets checks_run
 
 
 # --------------------------------------------------------------------------
-# 7. HTTP API  (the frontend calls these; each owner serves its own)
+# 7. HTTP API  (one FastAPI app, one module per pod; the frontend calls these)
 # --------------------------------------------------------------------------
 #   POST /ask            AskRequest          -> Answer          (Pod 3)
 #   POST /audit/parse    AuditParseRequest   -> StudentProfile  (Pod 4; the API layer turns
@@ -321,12 +387,11 @@ class AskRequest(BaseModel):
 
 
 class AuditParseRequest(BaseModel):
-    audit_text: str
+    audit_text: str = Field(repr=False)   # never log this; it is a student record
 
 
 class PlanRequest(BaseModel):
-    profile: StudentProfile
-    programs: list[str]
+    profile: StudentProfile           # profile.programs says which programs to plan for
     start_term: TermCode
     graduation_term: TermCode
     max_credits_per_term: float = 18
