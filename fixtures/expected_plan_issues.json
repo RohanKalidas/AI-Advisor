@@ -1,0 +1,36 @@
+[
+  {
+    "student": "low_grade",
+    "plan": "plan_invalid.json",
+    "max_credits": 5,
+    "status": "invalid",
+    "issues_include": [
+      {
+        "code": "PREREQ_UNMET",
+        "course_id": "DEMO351"
+      },
+      {
+        "code": "PREREQ_UNMET",
+        "course_id": "DEMO420"
+      },
+      {
+        "code": "OFFERING_UNCONFIRMED",
+        "course_id": "DEMO420"
+      },
+      {
+        "code": "CREDIT_LIMIT"
+      },
+      {
+        "code": "RULE_UNVERIFIED",
+        "requirement_id": "demo-major-electives"
+      }
+    ]
+  },
+  {
+    "student": "minor_student",
+    "plan": "plan_valid.json",
+    "max_credits": 18,
+    "status": "verified",
+    "issues_include": []
+  }
+]

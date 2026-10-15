@@ -1,5 +1,5 @@
 """
-UMD AI Advisor: v0.4 CONTRACT (draft until frozen at kickoff)
+UMD AI Advisor: v0.5 CONTRACT (draft until frozen at kickoff)
 
 This file is the one thing every pod agrees on. Rules:
   * Everyone builds against these shapes. Stubs return them; real code returns them.
@@ -171,6 +171,20 @@ class RuleNode(BaseModel):
     @model_validator(mode="after")
     def _check(self) -> "RuleNode":
         k = self.kind
+        allowed = {
+            "course": {"course_id", "min_grade"},
+            "all_of": {"children"},
+            "any_of": {"children"},
+            "n_of": {"children", "n"},
+            "credits_of": {"children", "credits"},
+            "text": {"text"},
+        }[k]
+        present = {f for f in ("course_id", "min_grade", "n", "credits", "text") if getattr(self, f) is not None}
+        if self.children:
+            present.add("children")
+        extra = present - allowed
+        if extra:
+            raise ValueError(f"kind='{k}' cannot carry {sorted(extra)}")
         if k == "course" and not self.course_id:
             raise ValueError("kind='course' needs a course_id")
         if k in ("all_of", "any_of", "n_of", "credits_of") and not self.children:
@@ -179,10 +193,6 @@ class RuleNode(BaseModel):
             raise ValueError("n_of needs 1 <= n <= number of children")
         if k == "credits_of" and (self.credits is None or self.credits <= 0):
             raise ValueError("credits_of needs a positive credits value")
-        if k in ("course", "text") and self.children:
-            raise ValueError(f"kind='{k}' has no children")
-        if k != "course" and (self.course_id or self.min_grade):
-            raise ValueError(f"kind='{k}' cannot carry course_id or min_grade")
         if k == "text" and not self.text:
             raise ValueError("kind='text' needs the original wording")
         return self
