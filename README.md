@@ -3,7 +3,26 @@ Welcome to the ultimate scheduling cheat code for UMD students.
 
 A standard AI chatbot guesses and hallucinates, which can cost a student a full semester. We are building a Retrieval-Augmented Generation (RAG) system that looks up real UMD facts first, reads a student's actual degree audit, and generates a mathematically valid 4-year schedule backed by official citations.
 
-The Scaffolding (How This Repo Works)
+🛠️ Getting Started (Local Setup)
+To get the code running on your machine, open your terminal and run the following commands:
+
+Clone the repo
+
+Create a virtual environment: python -m venv venv
+
+Activate it:
+
+Mac/Linux: source venv/bin/activate
+
+Windows: venv\Scripts\activate
+
+Install requirements: pip install -r requirements.txt
+
+API Keys & Security
+Pod 3 will need an API key for the LLM. NEVER paste your API key directly into your code.
+Create a file called .env in the root folder, put your key there (e.g., OPENAI_API_KEY=sk-...), and use the python-dotenv package to load it. The .env file is already in our .gitignore, which means Git will safely ignore it.
+
+The Scaffolding (How This Repo Works):
 This repository is not finished code—it is the framing of the house. We have structured this so all 8 team members can build their pieces at the exact same time without breaking each other's work.
 
 contract.py: The Holy Grail. This defines the exact Python data classes and schemas for a Course, a Requirement, an Audit, and a Plan. Do not change this file without team approval. If one pod changes how data is formatted here, everyone else's code breaks.
@@ -18,14 +37,14 @@ How Each Pod Uses the Repo:
 Pod 1: Data & Graph
 The Goal: Turn the messy umd.io catalog into a clean graph.
 
-Repo Usage: You must format every course you scrape to perfectly match the Course schema in contract.py. Run tests/test_rule_nodes.py to prove your script correctly parses messy prerequisite sentences into clean AND/OR logic trees. Run tests/test_fixtures.py to prove your output perfectly matches the blueprint.
+Repo Usage: You must format every course you scrape to perfectly match the Course schema in contract.py. Run pytest tests/test_rule_nodes.py to prove your script correctly parses messy prerequisite sentences into clean AND/OR logic trees. Run pytest tests/test_fixtures.py to prove your output perfectly matches the blueprint.
 
 Output: You will eventually replace the dummy fixtures/courses.json with a file containing all real UMD courses.
 
 Pod 2: Requirements
 The Goal: Turn CS and Honors program web pages into encoded machine-readable rules.
 
-Repo Usage: You must format every graduation rule to match the Requirement schema in contract.py. Run tests/test_fixtures.py to ensure your manually encoded rules don't contain any typos or schema errors.
+Repo Usage: You must format every graduation rule to match the Requirement schema in contract.py. Run pytest tests/test_fixtures.py to ensure your manually encoded rules don't contain any typos or schema errors.
 
 Output: You will eventually replace the dummy fixtures/requirements.json with real UMD major/minor rules.
 
@@ -57,7 +76,7 @@ Pairing: If you and your partner are coding together live, share one branch. One
 
 Dividing: If you are coding asynchronously, split the ticket. Partner A makes pod1-api, Partner B makes pod1-json.
 
-Code: Write your logic and run the tests/ locally to ensure everything works.
+Code & Test: Write your logic and run pytest tests/ locally to ensure everything works. Do not submit a Pull Request unless all tests pass!
 
 Pull Request (PR): Submit a PR to main when your feature is done.
 
