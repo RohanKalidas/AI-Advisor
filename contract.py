@@ -1,5 +1,5 @@
 """
-UMD AI Advisor: v0.5 CONTRACT (draft until frozen at kickoff)
+UMD AI Advisor: v0.7 CONTRACT (draft until frozen at kickoff)
 
 This file is the one thing every pod agrees on. Rules:
   * Everyone builds against these shapes. Stubs return them; real code returns them.
@@ -17,10 +17,14 @@ Conventions
                         all_of with no children = "no prerequisites".
   * "Unknown" is never "satisfied". Anything unverified must say so.
 
+v0.6: AskRequest gains a bounded `history`; Advisor.answer gains `history`.
+v0.7: history cap raised to 10 messages; StudentProfile gains target_graduation_term and interests;
+      PlanRequest.graduation_term is optional and falls back to the profile's target.
+
 Known limitations (v1): repeated courses, transfer equivalencies, residency rules and
   upper-level credit rules are not modelled. Pod 2 decides how double-counting is handled;
   any rule it cannot encode becomes a "text" rule, which counts as unverified.
-Privacy: raw audits are never logged or committed. Develop with synthetic or redacted
+Privacy: raw audits and chat history are never logged, and audits are never committed. Develop with synthetic or redacted
   audits. Retention and third-party LLM use are undecided until the club approves them.
 """
 from __future__ import annotations
@@ -232,6 +236,10 @@ class StudentProfile(BaseModel):
     courses: list[TakenCourse] = Field(default_factory=list)
     programs: list[str] = Field(default_factory=list)   # "CS-major", "STAT-minor", "UH"
     catalog_year: Optional[int] = None
+    # Goals the student sets once, so they never depend on the chat window.
+    target_graduation_term: Optional[TermCode] = None
+    interests: list[Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=60)]] = Field(
+        default_factory=list, max_length=10)
     # Parts of the audit the parser could not read. Show these to the student.
     unreadable: list[str] = Field(default_factory=list)
 
@@ -347,6 +355,18 @@ class Answer(BaseModel):
         return self
 
 
+# Chat history limits. The schema REJECTS oversized requests; it does not silently trim.
+# So the frontend must send only the most recent messages and shorten very long ones.
+MAX_HISTORY_MESSAGES = 10     # 5 exchanges, oldest first, not including the new question
+MAX_QUESTION_CHARS = 2000
+MAX_HISTORY_CHARS = 4000      # per message. Assistant replies come back in history, so keep answers shorter
+
+
+class Message(BaseModel):
+    role: Literal["user", "assistant"]
+    text: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=MAX_HISTORY_CHARS)]
+
+
 # --------------------------------------------------------------------------
 # 6. INTERFACES  (what each component promises; stubs must obey these too)
 # --------------------------------------------------------------------------
@@ -372,7 +392,8 @@ class Retriever(Protocol):              # Pod 3
 
 
 class Advisor(Protocol):                # Pod 3
-    def answer(self, question: str, profile: Optional[StudentProfile] = None) -> Answer: ...
+    def answer(self, question: str, profile: Optional[StudentProfile] = None,
+               history: Optional[list[Message]] = None) -> Answer: ...
 
 
 class AuditParser(Protocol):            # Pod 4
@@ -396,7 +417,8 @@ class Planner(Protocol):                # Pod 4
 #   GET  /requirements?program=UH            -> list[Requirement] (Pod 2)
 
 class AskRequest(BaseModel):
-    question: str
+    question: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=MAX_QUESTION_CHARS)]
+    history: list[Message] = Field(default_factory=list, max_length=MAX_HISTORY_MESSAGES)  # earlier turns only
     profile: Optional[StudentProfile] = None   # present when the student uploaded an audit
 
 
@@ -407,13 +429,20 @@ class AuditParseRequest(BaseModel):
 class PlanRequest(BaseModel):
     profile: StudentProfile           # profile.programs says which programs to plan for
     start_term: TermCode
-    graduation_term: TermCode
+    graduation_term: Optional[TermCode] = None   # if omitted, profile.target_graduation_term is used
     max_credits_per_term: float = Field(default=18, gt=0)
+
+    @property
+    def effective_graduation_term(self) -> int:
+        """Planners use this, never graduation_term directly."""
+        return self.graduation_term or self.profile.target_graduation_term
 
     @model_validator(mode="after")
     def _check(self) -> "PlanRequest":
-        if self.graduation_term < self.start_term:
-            raise ValueError("graduation_term is before start_term")
+        if self.graduation_term is None and self.profile.target_graduation_term is None:
+            raise ValueError("no graduation term: set graduation_term or profile.target_graduation_term")
+        if self.effective_graduation_term < self.start_term:
+            raise ValueError("graduation term is before start_term")
         return self
 
 
