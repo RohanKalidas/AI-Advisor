@@ -1,0 +1,1483 @@
+[
+  {
+    "requirement_id": "scholars-arts-curriculum",
+    "name": "Arts: curriculum",
+    "category": "program",
+    "program": "Scholars-ARTS",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CPSA100",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPSA101",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPSA200",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPSA201",
+              "children": []
+            },
+            {
+              "kind": "any_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CPSA240",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSA250",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSA260",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Three supporting courses, 7-9 credits, spanning at least two subject prefixes; at least one DVCC/DVUP course. Approved prefixes: ARTH ARCH ARTT CMLT DANC ENGL CINE LARC MUET MUSC MUSP THET. Additional options: AAAS202 AAAS234 AAST351 AAST355 AAST440 AASP211 AMST204 AMST203 AMST320 ARHU275 ARHU158 BMGT289B BMGT289E ENES100 FREN242 HISP200 JOUR175 JOUR370 JOUR452 LARC160 PHYS102 PHYS103 PHYS106 PHYS107 URSP372 URSP250 WGSS275 WMST275 CMLT275 WGSS250 WMST250 CPSP210 CPSP300 CPSP110; alternate dialogue courses WEID138 EDDI110 ENES138; all Arts Leadership Minor courses. ARHU158 eligibility depends on topic; PHYS lab/lecture pairing affects Gen Ed. Director-approved petitions and Registrar-awarded AP/transfer/exam credit may qualify."
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Practicum is 2 credits. Use distinct supporting courses; cross-listed names represent one course, not extra selections."
+        }
+      ]
+    },
+    "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsArts2026.pdf",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-arts-citation-policy",
+    "name": "Arts: citation conditions",
+    "category": "program",
+    "program": "Scholars-ARTS",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Semester-4 completion; curriculum GPA >=3.0; no XF anywhere; active contribution; nondestructive conduct."
+    },
+    "source_url": "https://scholars.umd.edu/about/curriculum/citation-requirements",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-bse-curriculum",
+    "name": "Business, Society and Entrepreneurship: curriculum",
+    "category": "program",
+    "program": "Scholars-BSE",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CPBE100",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPBE101",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPBE200",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "BMGT161",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "BMGT461S",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPBE225",
+              "children": []
+            },
+            {
+              "kind": "any_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CPBE230",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPBE240",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPBE250",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "One 1-3 credit DVCC or DVUP course that deepens the BSE theme."
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Practicum is 1 credit. Preserve the required Scholars version BMGT461S; coordinate section-versus-course ID normalization with Pod 1."
+        }
+      ]
+    },
+    "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsBSE2026_0.pdf",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-bse-citation-policy",
+    "name": "Business, Society and Entrepreneurship: citation conditions",
+    "category": "program",
+    "program": "Scholars-BSE",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Semester-4 completion; curriculum GPA >=3.0; no XF anywhere; active contribution; nondestructive conduct."
+    },
+    "source_url": "https://scholars.umd.edu/about/curriculum/citation-requirements",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-cesg-curriculum",
+    "name": "Civic Engagement for Social Good: curriculum",
+    "category": "program",
+    "program": "Scholars-CESG",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CPCV100",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPCV225",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPCV101",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPCV200",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CHSE228C",
+              "children": []
+            },
+            {
+              "kind": "any_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CPCV230",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPCV240",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPCV250",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "n_of",
+              "n": 1,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "AAAS320",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "AGNR301",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "AMST310",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "AMST328T",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "AMST328Y",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "AREC200",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ARTH260",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "COMM382",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSP220",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSS340",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "EDSP311",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "FMSC190S",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "HESI423",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "JOUR175",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "LARC151",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "LARC162",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "LEAD217",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "LGBT200",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PEER312",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PEER318",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PEER319",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHIL344",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PLCY213",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PLCY302",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PSYC354",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "SOCY241",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "URSP250",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "kind": "text",
+              "children": [],
+              "text": "One approved 3-credit supporting course: AAAS320 AGNR301 AMST310 AMST328T AMST328Y AREC200 ARTH260 COMM382 CPSP220 CPSS340 EDSP311 FMSC190S HESI423 JOUR175 LARC151 LARC162 LEAD217 LGBT200 PEER312 PEER318 PEER319 PHIL344 PLCY213 PLCY302 PSYC354 SOCY241 URSP250."
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Practicum is 3 credits. Theme courses and experiential work are separate curriculum components."
+        }
+      ]
+    },
+    "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsCESG2026_0.pdf",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-cesg-citation-policy",
+    "name": "Civic Engagement for Social Good: citation conditions",
+    "category": "program",
+    "program": "Scholars-CESG",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Semester-4 completion; curriculum GPA >=3.0; no XF anywhere; active contribution; nondestructive conduct."
+    },
+    "source_url": "https://scholars.umd.edu/about/curriculum/citation-requirements",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-dj-curriculum",
+    "name": "Data Justice: curriculum",
+    "category": "program",
+    "program": "Scholars-DJ",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CPDJ100",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "INST204S",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPDJ101",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPDJ200",
+              "children": []
+            },
+            {
+              "kind": "any_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CPDJ240",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPDJ230",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPDJ250",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "n_of",
+              "n": 1,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "AASP187",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "AMST205",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "AMST260",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ARCH170",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CHSE205",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CMSC116",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "COMM200",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "DATA200",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ENES200",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ENEE200",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ENES240",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ENGL255",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ENGL290",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ENGL293",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ENGL294",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ENGL295",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ENMA201",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "GEOG140",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "GEOG201",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "IMDM150",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "JOUR130",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "JOUR175",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "JOUR282",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "JOUR289",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "LARC162",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHIL100",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHIL140",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHIL202",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHIL203",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHIL211",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHIL220",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHIL245",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHIL271",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHYS137",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PLCY215",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PLCY240",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "SOCY200",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "SOCY241",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "WGSS115",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "kind": "text",
+              "children": [],
+              "text": "One 3-credit supporting course: AASP187 AMST205 AMST260 ARCH170 CHSE205 CMSC116 COMM200 DATA200 ENES200 ENEE200 ENES240 ENGL255 ENGL290 ENGL293 ENGL294 ENGL295 ENMA201 GEOG140 GEOG201 IMDM150 JOUR130 JOUR175 JOUR282 JOUR289 LARC162 PHIL100 PHIL140 PHIL202 PHIL203 PHIL211 PHIL220 PHIL245 PHIL271 PHYS137 PLCY215 PLCY240 SOCY200 SOCY241 WGSS115. ENES200/ENEE200 are cross-listed alternatives. Confirm the topic/section for JOUR289 rather than accepting unrelated topics."
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Total curriculum is 12 credits, including a 3-credit practicum. INST204S is the specified Scholars version."
+        }
+      ]
+    },
+    "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsDJ2026_1.pdf",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-dj-citation-policy",
+    "name": "Data Justice: citation conditions",
+    "category": "program",
+    "program": "Scholars-DJ",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Semester-4 completion; curriculum GPA >=3.0; no XF anywhere; active contribution; nondestructive conduct."
+    },
+    "source_url": "https://scholars.umd.edu/about/curriculum/citation-requirements",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-ete-curriculum",
+    "name": "Environment, Technology and Economy: curriculum",
+    "category": "program",
+    "program": "Scholars-ETE",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CPET100",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPET101",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPET200",
+              "children": []
+            },
+            {
+              "kind": "any_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CPET230",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPET240",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPET250",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Two supporting courses, 6 credits, from the checklist pool: AAAS230 AGNR301 AMST250 ANSC227 ANSC252 ANTH222 ANTH242 ANTH266 ANTH298E ANTH322 AOSC123 AOSC200 AOSC375 ARCH170 ARCH271 ARCH272 AREC200 AREC210 AREC240 AREC241 AREC254 AREC306 AREC345 AREC365 AREC280 ARTH260 ARTH265 ARTH488G BIOE120 BMGT207 BMGT289A BMGT289B BMGT289E BMGT370 BMGT372 BSCI124 BSCI126 BSCI135 BSCI145 BSCI151 BSCI160 BSCI361 BSCI363 BSOS240 BSOS388T CCJS325 CHBE102 CMLT270 CPSP110 CPSP210 CPSP220 CPSS220 CPSS240 CPSS340 DATA200 ECON181 ECON185 EDDI300 EDHI488E ENCE215 ENEE200 ENES200 ENGL133 ENGL293 ENGL378 ENGL398V ENMA150 ENMA201 ENSP101 ENSP102 ENSP250 ENSP330 ENSP340 ENST100 ENST140 ENST200 ENST214 ENST233 ENST281 FMSC190S GBHL200 GEOG110 GEOG130 GEOG140 GEOG170 GEOG201 GEOG202 GEOG330 GEOG332 GEOG372 GEOG373 GEOL100 GEOL104 GEOL120 GEOL123 GEOL124 GEOL200 GEOL204 GVPT200 GVPT205S GVPT206 GVPT221 GVPT282 GVPT306 HESI217 HISP200 HIST131 HIST205 HIST206 HIST289R HIST338L HIST338R HNUH218V IMMR200 INAG100 INAG102 INAG103 INAG110 INAG123 INST152 JOUR175 LARC151 LARC160 LARC162 LARC263 MIEH300 MIEH331 NFSC112 PHIL261 PHYS105 PLCY215 PLCY380 PHYS235 PLSC110 PLSC112 PLSC115 PLSC120 PLSC125 PLSC203 PLSC226 PLSC303 URSP250 WEID139 WGSS250 WGSS330."
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Practicum: 1-3 credits. INAG110 presentations concern sustainability. Check topics/lab pairings. Director-approved substitutions, AP Environmental Science >=4, and individually reviewed IB credit may qualify."
+        }
+      ]
+    },
+    "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsETE2026_0.pdf",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-ete-citation-policy",
+    "name": "Environment, Technology and Economy: citation conditions",
+    "category": "program",
+    "program": "Scholars-ETE",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Semester-4 completion; curriculum GPA >=3.0; no XF anywhere; active contribution; nondestructive conduct."
+    },
+    "source_url": "https://scholars.umd.edu/about/curriculum/citation-requirements",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-gph-curriculum",
+    "name": "Global Public Health: curriculum",
+    "category": "program",
+    "program": "Scholars-GPH",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CPGH100",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "FMSC110S",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPGH101",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPGH200",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPGH210",
+              "children": []
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Two supporting courses totaling 6 credits require a proposal in the first colloquium explaining their GPH relevance. Listed examples, not a closed automatic-approval pool: ANTH210 ANTH222 ANTH265 ECON175 FMSC190 GEOG202 GVPT200 HLTH140 HLTH230 HLTH234 HLTH292 NFSC100 PSYC100 SPHL100 SPHL291. Relevant Big Questions courses may be proposed."
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "CPGH210 is a 1-credit practicum capstone. FMSC110S is the specified Scholars version; do not turn example supporting courses into mandatory selections."
+        }
+      ]
+    },
+    "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsGPH2026.pdf",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-gph-citation-policy",
+    "name": "Global Public Health: citation conditions",
+    "category": "program",
+    "program": "Scholars-GPH",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Semester-4 completion; curriculum GPA >=3.0; no XF anywhere; active contribution; nondestructive conduct."
+    },
+    "source_url": "https://scholars.umd.edu/about/curriculum/citation-requirements",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-is-curriculum",
+    "name": "International Studies: curriculum",
+    "category": "program",
+    "program": "Scholars-IS",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CPSN100",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPSN101",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPSN200",
+              "children": []
+            },
+            {
+              "kind": "any_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "GVPT200",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "GVPT241",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "One 3-credit supporting course: BMGT207 BSST230 ANTH264 ANTH266 ARCH271 AREC260 AREC365 ARTH260 ENEE200 ENCE215 GVPT200 GVPT241 GVPT282 GVPT306 GVPT309 GVPT354 GVPT356 IMMR200 INST204 PHIL341 PHIL344 PLCY201 PLCY203 PLCY213 PLCY310 PLCY380 SOCY343 URSP250 WGSS275. Director-approved theme/region/Indigenous-studies alternatives and any Global Classroom Signature course (not Global Connections) may qualify; RIT-Kosovo summer courses are pre-approved as described by the checklist."
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Practicum in semester 3 or 4: 2-3 credits via CPSN230/CPSN240/CPSN250/CPSP359S/CPSP300 or study abroad. Also complete a 1-credit dialogue course: CPSP110 or an approved alternate such as EDDI110/ENES138. Use director review for substitutions and any reuse of GVPT200/GVPT241."
+        }
+      ]
+    },
+    "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsIS2026.pdf",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-is-citation-policy",
+    "name": "International Studies: citation conditions",
+    "category": "program",
+    "program": "Scholars-IS",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Semester-4 completion; curriculum GPA >=3.0; no XF anywhere; active contribution; nondestructive conduct."
+    },
+    "source_url": "https://scholars.umd.edu/about/curriculum/citation-requirements",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-jlt-curriculum",
+    "name": "Justice and Legal Thought: curriculum",
+    "category": "program",
+    "program": "Scholars-JLT",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CPJT100",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "MLAW100",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPJT101",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "MLAW150",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPJT200",
+              "children": []
+            },
+            {
+              "kind": "any_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CPJT230",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPJT240",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPJT250",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "any_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CPSP220",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "FMSC190S",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "HIST134S",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHIL140",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHIL170",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHIL245",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "MLAW378R",
+                  "children": []
+                },
+                {
+                  "kind": "all_of",
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "MLAW315",
+                      "children": []
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "MLAW325",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "text",
+              "children": [],
+              "text": "One approved 3-credit supporting selection: CPSP220 FMSC190S HIST134S PHIL140 PHIL170 PHIL245 MLAW378R, or the two-part MLAW315 AND MLAW325 sequence for sophomores. The pair must not be reduced to either course alone."
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Practicum credits: CPJT230 is 2-3; CPJT240/CPJT250 are 2. Preserve special Scholars versions where printed."
+        }
+      ]
+    },
+    "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsJLT2026.pdf",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-jlt-citation-policy",
+    "name": "Justice and Legal Thought: citation conditions",
+    "category": "program",
+    "program": "Scholars-JLT",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Semester-4 completion; curriculum GPA >=3.0; no XF anywhere; active contribution; nondestructive conduct."
+    },
+    "source_url": "https://scholars.umd.edu/about/curriculum/citation-requirements",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-ls-curriculum",
+    "name": "Life Sciences: curriculum",
+    "category": "program",
+    "program": "Scholars-LS",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CPSF100",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPSF101",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPSF200",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPSF230",
+              "children": []
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Science/seminar curriculum: BSCI160 BSCI170 BSCI180S CHEM131 CHEM132S and CMNS100 (UNIV100 alternative permitted by advising guide). Approved equivalents, including CHEM135/CHEM136, may substitute. Non-Life-Sciences majors may replace specified science labs with director-approved Life-Sciences-related coursework. Registrar-recognized AP placement can satisfy relevant requirements. BSCI180S registration requires the stated prior biology credit/prerequisites."
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "All citation coursework uses regular grading, not Pass/Fail or Audit. CPSF230 is a 1-credit internship practicum; exceptions require director approval."
+        }
+      ]
+    },
+    "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsLS2026.pdf",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-ls-citation-policy",
+    "name": "Life Sciences: citation conditions",
+    "category": "program",
+    "program": "Scholars-LS",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Semester-4 completion; curriculum GPA >=3.0; no XF anywhere; active contribution; nondestructive conduct."
+    },
+    "source_url": "https://scholars.umd.edu/about/curriculum/citation-requirements",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-mss-curriculum",
+    "name": "Media, Self and Society: curriculum",
+    "category": "program",
+    "program": "Scholars-MSS",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CPMS100",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPMS225",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPMS101",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPMS200",
+              "children": []
+            },
+            {
+              "kind": "any_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CPMS230",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPMS240",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSP359S",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Two supporting courses, 6-8 credits. Options: ANTH260; CMSC122 or higher; CPSP220; ECON200/ECON201; ENGL240/ENGL241/ENGL243/ENGL244; FMSC190S; GVPT105/GVPT170; HESP120; HIST200/HIST201; LING200; SOCY100/SOCY105; PHIL140; PSYC100. Approved petitions, including relevant I-Series courses, and Registrar-awarded AP/transfer/exam credit may qualify."
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Practicum in semester 3 or 4 carries 1-3 credits. Supporting course alternatives are choices, not requirements to take every listed course."
+        }
+      ]
+    },
+    "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsMedia2026.pdf",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-mss-citation-policy",
+    "name": "Media, Self and Society: citation conditions",
+    "category": "program",
+    "program": "Scholars-MSS",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Semester-4 completion; curriculum GPA >=3.0; no XF anywhere; active contribution; nondestructive conduct."
+    },
+    "source_url": "https://scholars.umd.edu/about/curriculum/citation-requirements",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-pl-curriculum",
+    "name": "Public Leadership: curriculum",
+    "category": "program",
+    "program": "Scholars-PL",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CPPL100",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "PLCY201S",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPPL101",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPPL200",
+              "children": []
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Complete a 3-credit FSOC oral communication course."
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Complete a 3-credit sophomore practicum approved with the program: internship, research, approved experiential course, or UMD study abroad. Internship requires >=135 hours during fall, spring, or summer and concurrent CPSP339P or another 3-credit UMD internship course. Approved leadership experiences may qualify; finalize selection with the program."
+        }
+      ]
+    },
+    "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsPL2026_0.pdf",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-pl-citation-policy",
+    "name": "Public Leadership: citation conditions",
+    "category": "program",
+    "program": "Scholars-PL",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Semester-4 completion; curriculum GPA >=3.0; no XF anywhere; active contribution; nondestructive conduct."
+    },
+    "source_url": "https://scholars.umd.edu/about/curriculum/citation-requirements",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-sgc-curriculum",
+    "name": "Science and Global Change: curriculum",
+    "category": "program",
+    "program": "Scholars-SGC",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CPSG100",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPSG101",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "CPSG200",
+              "children": []
+            },
+            {
+              "kind": "any_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CPSG230",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSG240",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSG250",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSP359G",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSP359S",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Supporting allocations: A from GEOL100 GEOL102 GEOL104 GEOL120 AOSC123 GEOL123 GEOL200 GEOL204 GEOL212 AOSC200 AGNR301 PUAF301 ARCH272 AREC200 ENSP101 ENSP102 ENST140 ENST200 ENST214 GEOG201+GEOG211 ASTR220 ASTR230. B: another A course or any 3-4 credit DSNS/DSNL course. C: A/B or ANSC277 ANTH210 ANTH222 ANTH240 ANTH241 ANTH265 ANTH266 AREC240 AREC241 AREC365 BSCI151 CMSC>=106 INST126 INST326 INST327 ECON181 ECON185 ENEE131 ENEE200 ENES200 ENGL255 ENMA150 ENMA289A ENSP250 PLSC250 ENST233 ENST282 FMSC110 GEOG140 GEOG330 GEOL288 GEOL388 GVPT273 GVPT306 HIST141 HIST204 HIST205 HIST206 PHIL209B PHIL250 PLSC101 PLSC115 PLSC125 PLSC289I TLPL285 URSP250. Separate A/B/C selections; BSCI151 cannot also fill B. Accepted prior-learning equivalencies and approved petitions may qualify."
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Practicum: 1-3 credits. CDP: >=3 DVCC/DVUP credits (1-2 credit combinations allowed), or FMSC190S/GVPT170/GVPT202. CDP may overlap a supporting course. Checklist also says four courses/12 credits, while listing A/B/C plus CDP; confirm allocation interpretation with director before certifying."
+        }
+      ]
+    },
+    "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsSGC2026_0.pdf",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-sgc-citation-policy",
+    "name": "Science and Global Change: citation conditions",
+    "category": "program",
+    "program": "Scholars-SGC",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Semester-4 completion; curriculum GPA >=3.0; no XF anywhere; active contribution; nondestructive conduct."
+    },
+    "source_url": "https://scholars.umd.edu/about/curriculum/citation-requirements",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-sts-curriculum",
+    "name": "Science, Technology and Society: curriculum",
+    "category": "program",
+    "program": "Scholars-STS",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CPSS100",
+              "children": []
+            },
+            {
+              "kind": "any_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CPSS101",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSP110",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "IDEA311",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "kind": "any_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CPSS220",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSS240",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSS340",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSP210",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSS270",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSP279T",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "kind": "any_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CPSS225",
+                  "children": []
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CPSS220",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "One 3-credit supporting course approaching science/technology through humanities/social sciences. Listed options: AASP211 AAST394 AMST324 AGST130 AMST205 AMST210 AMST260 ANSC227 ANTH210 ANTH222 ANTH242 ANTH265 ANTH266 AOSC123 AOSC200 ARCH170 ARCH271 ARCH272 AREC200 AREC210 AREC240 AREC254 ARHU230 ENGL254 HIST219N WGSS230 ARTH262 ASTR220 ASTR230 BMGT190H ENED290 BMGT207 BMGT289A BSCI135 BSCI144 CCJS225 CHSE205 CINE280 CPSP220 DATA200 ECON185 EDHD201 EDHD221 EDSP220 ENCE215 ENES192 ENES197 ENES200 ENEE200 ENES250 ENGL245 CINE245 ENGL255 ENGL290 ENGL293 ENGL294 ENGL295 ENMA201 ENST233 FMSC110 FMSC190S FMSC260 FMSC270 FMSC286 GEOG140 GEOL200 GVPT273 HESP214 HIST205 HLTH234 HLTH264 INAG123 INST104 INST152 INST154 INST155 INST201 INST204 JOUR175 JOUR281 JOUR282 JOUR289I KNES226 KNES285 KNES286 KNES287 LARC151 LARC263 LING260 MATH274 MUSC210 NFSC112 NFSC220 PHIL211 PHIL220 PHYS105 PHYS235 PLCY288Q PSYC336 WGSS336 SOCY224 SOCY241 SOCY340 URSP250 WGSS115 WGSS200 WGSS205 WGSS290 WGSS291. Advising examples additionally name AREC260 BSCI150 ENMA150 HIST224 PHIL250 HIST204. Director-approved petitions allowed."
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Colloquium: 3 credits; practicum/capstone: 3 each. No automatic CPSS220 reuse. ASTR220: non-Astronomy; BMGT190H/ENED290: QUEST; FMSC260: <60 credits. Review cross-list/topic/biology-number ambiguities."
+        }
+      ]
+    },
+    "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsSTS2026.pdf",
+    "verified": false
+  },
+  {
+    "requirement_id": "scholars-sts-citation-policy",
+    "name": "Science, Technology and Society: citation conditions",
+    "category": "program",
+    "program": "Scholars-STS",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Semester-4 completion; curriculum GPA >=3.0; no XF anywhere; active contribution; nondestructive conduct."
+    },
+    "source_url": "https://scholars.umd.edu/about/curriculum/citation-requirements",
+    "verified": false
+  }
+]
