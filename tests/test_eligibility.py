@@ -5,13 +5,14 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 import contract as c
 from reference.prereq import ReferenceEvaluator, grade_meets
+from pod1_data_graph.evaluator import PrereqEvaluatorImpl
 
 F = ROOT / "fixtures"
 load = lambda n: json.loads((F / n).read_text())
 courses = [c.Course.model_validate(x) for x in load("courses.json")]
 students = {k: c.StudentProfile.model_validate(v) for k, v in load("students.json").items()}
 expected = load("expected_eligibility.json")
-ev = ReferenceEvaluator(courses)          # <- swap in the real evaluator here
+ev = PrereqEvaluatorImpl(courses)          # <- swapped in
 
 
 def _has_other(n):
