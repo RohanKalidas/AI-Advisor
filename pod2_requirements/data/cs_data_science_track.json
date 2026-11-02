@@ -1,0 +1,96 @@
+[
+    {
+        "requirement_id": "cs-data-science-stat-math",
+        "name": "CS Data Science additional required STAT and MATH courses",
+        "category": "major",
+        "program": "CS-data-science",
+        "catalog_year": 2026,
+        "rule": {
+            "kind": "all_of",
+            "children": [
+                { "kind": "course", "course_id": "STAT400", "min_grade": "C-" },
+                { "kind": "course", "course_id": "MATH240", "min_grade": "C-" }
+            ]
+        },
+        "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
+        "verified": false
+    },
+    {
+        "requirement_id": "cs-data-science-required",
+        "name": "CS Data Science required courses",
+        "category": "major",
+        "program": "CS-data-science",
+        "catalog_year": 2026,
+        "rule": {
+            "kind": "all_of",
+            "children": [
+                { "kind": "course", "course_id": "CMSC320", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC422", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC424", "min_grade": "C-" }
+            ]
+        },
+        "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
+        "verified": false
+    },
+    {
+        "requirement_id": "cs-data-science-choose-one-first",
+        "name": "CS Data Science first choose 1 group",
+        "category": "major",
+        "program": "CS-data-science",
+        "catalog_year": 2026,
+        "rule": {
+            "kind": "any_of",
+            "children": [
+                { "kind": "course", "course_id": "CMSC420", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC421", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC423", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC425", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC426", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC427", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC470", "min_grade": "C-" }
+            ]
+        },
+        "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
+        "verified": false
+    },
+    {
+        "requirement_id": "cs-data-science-choose-one-second",
+        "name": "CS Data Science second choose 1 group",
+        "category": "major",
+        "program": "CS-data-science",
+        "catalog_year": 2026,
+        "rule": {
+            "kind": "any_of",
+            "children": [
+                { "kind": "course", "course_id": "CMSC451", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC454", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC460", "min_grade": "C-" }
+            ]
+        },
+        "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
+        "verified": false
+    },
+    {
+        "requirement_id": "cs-data-science-choose-two",
+        "name": "CS Data Science choose 2 upper level classes",
+        "category": "major",
+        "program": "CS-data-science",
+        "catalog_year": 2026,
+        "rule": {
+            "kind": "n_of",
+            "n": 2,
+            "children": [
+                { "kind": "course", "course_id": "CMSC411", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC412", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC414", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC417", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC430", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC433", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC434", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC435", "min_grade": "C-" }
+            ]
+        },
+        "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
+        "verified": false
+    }
+]
