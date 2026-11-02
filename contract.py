@@ -164,13 +164,19 @@ class Edge(BaseModel):
 
 class RuleNode(BaseModel):
     """What it takes to satisfy a requirement."""
-    kind: Literal["course", "all_of", "any_of", "n_of", "credits_of", "text"]
+    kind: Literal["course", "all_of", "any_of", "n_of", "credits_of", "text", "dynamic_ulc"]
     course_id: Optional[CourseId] = None
     min_grade: Optional[str] = None
     n: Optional[int] = None           # n_of: complete n of the children
     credits: Optional[float] = None   # credits_of: this many credits from children
     children: list[RuleNode] = Field(default_factory=list)
     text: Optional[str] = None        # kind == "text": rules we can't encode yet
+    
+    # --- New fields for dynamic_ulc ---
+    min_credits: Optional[int] = None
+    min_level: Optional[int] = None
+    exclude_depts: Optional[list[str]] = None
+    equivalent_depts: Optional[list[list[str]]] = None
 
     @model_validator(mode="after")
     def _check(self) -> "RuleNode":
@@ -182,13 +188,17 @@ class RuleNode(BaseModel):
             "n_of": {"children", "n"},
             "credits_of": {"children", "credits"},
             "text": {"text"},
+            "dynamic_ulc": {"min_credits", "min_level", "exclude_depts", "equivalent_depts"}
         }[k]
-        present = {f for f in ("course_id", "min_grade", "n", "credits", "text") if getattr(self, f) is not None}
+        
+        present = {f for f in ("course_id", "min_grade", "n", "credits", "text", "min_credits", "min_level", "exclude_depts", "equivalent_depts") if getattr(self, f) is not None}
+        
         if self.children:
             present.add("children")
         extra = present - allowed
         if extra:
             raise ValueError(f"kind='{k}' cannot carry {sorted(extra)}")
+            
         if k == "course" and not self.course_id:
             raise ValueError("kind='course' needs a course_id")
         if k in ("all_of", "any_of", "n_of", "credits_of") and not self.children:
@@ -199,6 +209,9 @@ class RuleNode(BaseModel):
             raise ValueError("credits_of needs a positive credits value")
         if k == "text" and not self.text:
             raise ValueError("kind='text' needs the original wording")
+        if k == "dynamic_ulc" and not self.min_credits:
+            raise ValueError("kind='dynamic_ulc' needs min_credits")
+            
         return self
 
 
@@ -212,6 +225,7 @@ class Requirement(BaseModel):
     source_url: str                   # required: every rule traces to a page
     verified: bool = False            # True only after a second person checks it against the source
     verified_on: Optional[date] = None  # date of that check
+    allow_overlap: bool = True        # True = can count for multiple requirements
 
     @model_validator(mode="after")
     def _check(self) -> "Requirement":
