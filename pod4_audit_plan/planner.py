@@ -12,7 +12,7 @@ from reference.prereq import ReferenceEvaluator
 
 def _rule_state(rule, have, credits):
     k = rule.kind
-    if k == "text":
+    if k in ("text", "dynamic_ulc"):
         return "unverified"
     if k == "course":
         return "satisfied" if rule.course_id in have else "unsatisfied"
@@ -24,6 +24,8 @@ def _rule_state(rule, have, credits):
     if k == "n_of":
         got = kids.count("satisfied")
         return "satisfied" if got >= rule.n else "unverified" if got + kids.count("unverified") >= rule.n else "unsatisfied"
+    if k != "credits_of":
+        return "unverified"
     # credits_of: sum the credits of satisfied course children
     got = sum(credits.get(ch.course_id, 0) for ch, st in zip(rule.children, kids) if st == "satisfied" and ch.kind == "course")
     maybe = sum(credits.get(ch.course_id, 0) for ch, st in zip(rule.children, kids) if st != "unsatisfied" and ch.kind == "course")
