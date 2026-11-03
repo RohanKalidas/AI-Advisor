@@ -3,7 +3,7 @@ import json, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 import contract as c
-from reference.planner import ReferencePlanner
+from pod4_audit_plan.planner import Planner
 
 F = ROOT / "fixtures"
 load = lambda n: json.loads((F / n).read_text())
@@ -11,7 +11,7 @@ courses = [c.Course.model_validate(x) for x in load("courses.json")]
 reqs = [c.Requirement.model_validate(x) for x in load("requirements.json")]
 students = {k: c.StudentProfile.model_validate(v) for k, v in load("students.json").items()}
 cases = load("expected_plan_issues.json")
-planner = ReferencePlanner(courses, reqs)   # <- swap in the real planner here
+planner = Planner(courses, reqs)   # <- swap in the real planner here
 
 
 def _run(case, plan=None):
