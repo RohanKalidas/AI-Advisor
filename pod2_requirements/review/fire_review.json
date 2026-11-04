@@ -1,0 +1,58 @@
+{
+  "artifact_type": "review_notes_not_requirement_data",
+  "reviewed_on": "2026-11-02",
+  "review_type": "AI-assisted source review; independent teammate review pending",
+  "file": "pod2_requirements/data/fire_requirements.json",
+  "status": "Ready for teammate review as an unverified draft; incomplete policy details remain explicit.",
+  "scope": "Shared three-course FIRE sequence only. No research-stream-specific qualification, historical-cohort certification or automatic citation award.",
+  "record_checks": [
+    {
+      "requirement_id": "fire-core-sequence",
+      "result": "Course IDs and per-course credits match public overview and catalog. The three nested credit rules preserve 3/2/3 separately; minimum grades are deliberately unspecified.",
+      "source_urls": [
+        "https://www.fire.umd.edu/about",
+        "https://academiccatalog.umd.edu/undergraduate/approved-courses/fire/"
+      ]
+    },
+    {
+      "requirement_id": "fire-sequence-and-citation-policy",
+      "result": "Sequence timing, stream introduction, optional leadership and lack of housing requirement match the overview. Unsupported grading, exception and cohort details remain unresolved.",
+      "source_urls": [
+        "https://www.fire.umd.edu/about"
+      ]
+    },
+    {
+      "requirement_id": "fire-course-registration-policy",
+      "result": "Program-semester restrictions, recommended versus required prior coursework, and FIRE298 repeat-credit cap match catalog. Timing and section review remain text conditions.",
+      "source_urls": [
+        "https://academiccatalog.umd.edu/undergraduate/approved-courses/fire/"
+      ]
+    }
+  ],
+  "additional_evidence": [
+    {
+      "source_url": "https://www.fire.umd.edu/benefits",
+      "finding": "Program completion earns a transcript citation. This page does not supply the missing award-grade or exception policy."
+    },
+    {
+      "source_url": "https://www.fire.umd.edu/streams",
+      "finding": "Streams change over time; no static stream roster is encoded as a permanent requirement."
+    }
+  ],
+  "questions_for_program_staff": [
+    "What minimum course grades, cumulative/program GPA and grading basis are required for the FIRE citation? Does a failed or withdrawn attempt require a repeat?",
+    "Can any substitutions, transferred equivalents, alternate stream sections, interruptions or delayed completions satisfy the sequence, and who approves exceptions?",
+    "For which entering cohorts does the FIRE120/FIRE198/FIRE298 3/2/3-credit sequence apply, and is any additional presentation, project or administrative approval required for the citation?"
+  ],
+  "reviewer_checklist": [
+    "Check each record against its source URL, including restrictions and recommended-versus-prerequisite wording.",
+    "Confirm course IDs, individual credits and all-of grouping; do not approve only the 8-credit sum.",
+    "Keep all three records unverified until independently checked; records with unresolved conditions remain unverified under the agreed workflow.",
+    "Confirm program ID FIRE and catalog-year handling with consumers. Null means applicability unknown, not universally applicable.",
+    "Do not certify an award based only on the core sequence; the text conditions must be considered.",
+    "Record reviewer, actual review date, source sections and per-record findings in the PR. Text rules remain manual even after source review."
+  ],
+  "suggested_message_to_ayden": "FIRE draft is ready for your review once I push it. Its 3 records cover the 3-course/8-credit sequence and timing/registration conditions. I left grades/GPA, substitutions and cohort applicability unresolved because I could not find a public policy for those. Please check the source URLs and leave findings by requirement ID.",
+  "suggested_question_to_fire_staff": "Hi! We are documenting the FIRE citation requirements for a UMD student-advising project. Could you point us to the applicable policy for minimum course grades/GPA and grading basis, substitutions or interrupted sequences, and cohort applicability? We found the FIRE120/FIRE198/FIRE298 3/2/3-credit sequence in the public overview and catalog. Are any additional project/presentation or administrative requirements needed for the citation?",
+  "publication_note": "Review notes only; this JSON must not be loaded as Requirement records. Nothing was sent to staff or a teammate."
+}
