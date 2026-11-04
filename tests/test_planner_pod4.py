@@ -27,3 +27,19 @@ def test_dynamic_ulc_rule_is_unverified_not_a_crash():
     assert result.requirement_status["demo-ulc"] == "unverified"
     assert any(i.code == "RULE_UNVERIFIED" and i.requirement_id == "demo-ulc" for i in result.issues)
     assert result.status == "plausible"
+
+def test_unknown_course_means_checks_did_not_all_run():
+    course = c.Course(
+        course_id="DEMO101", name="Intro", dept_id="DEMO",
+        credits_min=3, credits_max=3,
+        prereq_tree=c.PrereqNode.no_prerequisites(),
+        semesters_offered=[202608],
+    )
+    plan = c.Plan(semesters=[c.PlannedSemester(
+        term=202608, label="Fall 2026",
+        courses=[c.PlannedCourse(course_id="DEMO999", credits=3)])])  # not in the catalog
+
+    result = Planner([course], []).validate(c.StudentProfile(), plan)
+
+    assert "prerequisites" not in result.checks_run
+    assert result.status != "verified"

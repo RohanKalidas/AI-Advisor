@@ -40,6 +40,7 @@ class Planner:
 
     def validate(self, profile: StudentProfile, plan: Plan, max_credits: float = 18) -> Plan:
         issues, out = [], []
+        all_in_catalog = True
         assumed = [t.model_copy(update={"status": "completed", "grade": "A+" if t.status == "in_progress" else t.grade})
                    for t in profile.courses]
         for sem in sorted(plan.semesters, key=lambda s: s.term):
@@ -52,6 +53,7 @@ class Planner:
                 if course is None:
                     issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
                                         message=f"{pc.course_id} is not in the catalog data"))
+                    all_in_catalog = False
                 else:
                     if not confirmed:
                         issues.append(Issue(severity="warning", code="OFFERING_UNCONFIRMED", course_id=pc.course_id,
@@ -86,4 +88,9 @@ class Planner:
             elif st == "unsatisfied":
                 issues.append(Issue(severity="error", code="REQUIREMENT_UNMET", requirement_id=req.requirement_id,
                                     message=f"{req.name} is not satisfied by this plan"))
-        return Plan(semesters=out, requirement_status=status, issues=issues, checks_run=list(REQUIRED_CHECKS))
+        checks_run = []
+        if all_in_catalog:
+            checks_run += ["prerequisites", "offerings", "credits"]
+        if status:
+            checks_run.append("requirements")
+        return Plan(semesters=out, requirement_status=status, issues=issues, checks_run=checks_run)
