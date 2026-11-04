@@ -1,5 +1,5 @@
 """
-UMD AI Advisor: v0.7 CONTRACT (draft until frozen at kickoff)
+UMD AI Advisor: v0.8.1 CONTRACT (draft until frozen at kickoff)
 
 This file is the one thing every pod agrees on. Rules:
   * Everyone builds against these shapes. Stubs return them; real code returns them.
@@ -11,6 +11,7 @@ Requires: pip install "pydantic>=2"
 
 Conventions
   * Course IDs are upper case with no space: "CMSC351", "MATH141H".
+  * Department IDs are 4 uppercase letters: "CMSC", "MATH", "STAT".
   * Term codes are YYYYMM, e.g. 202701 = Spring 2027 (01 = spring, 08 = fall;
     verify against umd.io).
   * Prerequisite trees: prereq_tree None  = "not parsed yet" (NOT "no prerequisites").
@@ -20,6 +21,10 @@ Conventions
 v0.6: AskRequest gains a bounded `history`; Advisor.answer gains `history`.
 v0.7: history cap raised to 10 messages; StudentProfile gains target_graduation_term and interests;
       PlanRequest.graduation_term is optional and falls back to the profile's target.
+v0.8: RuleNode gains `dynamic_ulc`; Requirement gains `allow_overlap` (defaults to False);
+      EligibilityResult gains `notes` for raw restriction strings.
+v0.8.1: DeptId pattern enforced on Course.dept_id, exclude_depts, and equivalent_depts;
+        strict bounds, disjoint equivalence groups, and single-discipline semantics defined for `dynamic_ulc`.
 
 Known limitations (v1): repeated courses, transfer equivalencies, residency rules and
   upper-level credit rules are not modelled. Pod 2 decides how double-counting is handled;
@@ -43,6 +48,7 @@ from pydantic import (
 )
 
 CourseId = Annotated[str, StringConstraints(pattern=r"^[A-Z]{4}\d{3}[A-Z]{0,2}$")]
+DeptId = Annotated[str, StringConstraints(pattern=r"^[A-Z]{4}$")]
 # UMD term months (ASSUMED, verify against umd.io before freezing): 01 spring, 05 summer, 08 fall, 12 winter.
 TERM_MONTHS = (1, 5, 8, 12)
 
@@ -119,7 +125,7 @@ class PrereqNode(BaseModel):
 class Course(BaseModel):
     course_id: CourseId               # "CMSC351"
     name: str
-    dept_id: str                      # "CMSC"
+    dept_id: DeptId                   # "CMSC"
     credits_min: float = Field(ge=0)  # umd.io sends credits as a string; normalize. 0 is allowed
     credits_max: float = Field(ge=0)  # same as min unless variable-credit
     description: str = ""
@@ -163,7 +169,18 @@ class Edge(BaseModel):
 # --------------------------------------------------------------------------
 
 class RuleNode(BaseModel):
-    """What it takes to satisfy a requirement."""
+    """What it takes to satisfy a requirement.
+
+    dynamic_ulc (Upper Level Concentration):
+      Satisfied when the student completes at least `min_credits` of courses at or
+      above `min_level` (where course level is `int(course_id[4:7])`) ALL WITHIN A
+      SINGLE DISCIPLINE (`dept_id` bucket).
+      * Courses whose `dept_id` is in `exclude_depts` (e.g. ["CMSC"]) never count.
+      * Each inner list in `equivalent_depts` (e.g. [["MATH", "STAT"]]) merges those
+        departments into a single combined discipline bucket before checking if any
+        bucket reaches `min_credits`. Groups in `equivalent_depts` must be disjoint.
+      * If `min_grade` is set (e.g. "C-"), only courses meeting that minimum grade count.
+    """
     kind: Literal["course", "all_of", "any_of", "n_of", "credits_of", "text", "dynamic_ulc"]
     course_id: Optional[CourseId] = None
     min_grade: Optional[str] = None
@@ -171,12 +188,12 @@ class RuleNode(BaseModel):
     credits: Optional[float] = None   # credits_of: this many credits from children
     children: list[RuleNode] = Field(default_factory=list)
     text: Optional[str] = None        # kind == "text": rules we can't encode yet
-    
-    # --- New fields for dynamic_ulc ---
+
+    # --- Fields for dynamic_ulc ---
     min_credits: Optional[int] = None
     min_level: Optional[int] = None
-    exclude_depts: Optional[list[str]] = None
-    equivalent_depts: Optional[list[list[str]]] = None
+    exclude_depts: Optional[list[DeptId]] = None
+    equivalent_depts: Optional[list[list[DeptId]]] = None
 
     @model_validator(mode="after")
     def _check(self) -> "RuleNode":
@@ -188,17 +205,22 @@ class RuleNode(BaseModel):
             "n_of": {"children", "n"},
             "credits_of": {"children", "credits"},
             "text": {"text"},
-            "dynamic_ulc": {"min_credits", "min_level", "exclude_depts", "equivalent_depts"}
+            "dynamic_ulc": {"min_credits", "min_level", "exclude_depts", "equivalent_depts", "min_grade"},
         }[k]
-        
-        present = {f for f in ("course_id", "min_grade", "n", "credits", "text", "min_credits", "min_level", "exclude_depts", "equivalent_depts") if getattr(self, f) is not None}
-        
+
+        present = {
+            f for f in (
+                "course_id", "min_grade", "n", "credits", "text",
+                "min_credits", "min_level", "exclude_depts", "equivalent_depts"
+            ) if getattr(self, f) is not None
+        }
+
         if self.children:
             present.add("children")
         extra = present - allowed
         if extra:
             raise ValueError(f"kind='{k}' cannot carry {sorted(extra)}")
-            
+
         if k == "course" and not self.course_id:
             raise ValueError("kind='course' needs a course_id")
         if k in ("all_of", "any_of", "n_of", "credits_of") and not self.children:
@@ -209,9 +231,27 @@ class RuleNode(BaseModel):
             raise ValueError("credits_of needs a positive credits value")
         if k == "text" and not self.text:
             raise ValueError("kind='text' needs the original wording")
-        if k == "dynamic_ulc" and not self.min_credits:
-            raise ValueError("kind='dynamic_ulc' needs min_credits")
-            
+
+        if k == "dynamic_ulc":
+            if self.min_credits is None or not (1 <= self.min_credits <= 60):
+                raise ValueError("kind='dynamic_ulc' needs min_credits between 1 and 60")
+            if self.min_level is None or not (100 <= self.min_level <= 899):
+                raise ValueError("kind='dynamic_ulc' needs min_level between 100 and 899")
+            if self.exclude_depts is None:
+                raise ValueError("kind='dynamic_ulc' needs exclude_depts list (can be empty)")
+            if self.equivalent_depts:
+                excluded = set(self.exclude_depts)
+                seen: set[str] = set()
+                for group in self.equivalent_depts:
+                    gset = set(group)
+                    if len(gset) < 2:
+                        raise ValueError("each equivalent_depts group needs at least 2 distinct departments")
+                    if gset & excluded:
+                        raise ValueError("equivalent_depts cannot contain an excluded department")
+                    if gset & seen:
+                        raise ValueError("equivalent_depts groups cannot share departments")
+                    seen |= gset
+
         return self
 
 
@@ -225,7 +265,7 @@ class Requirement(BaseModel):
     source_url: str                   # required: every rule traces to a page
     verified: bool = False            # True only after a second person checks it against the source
     verified_on: Optional[date] = None  # date of that check
-    allow_overlap: bool = True        # True = can count for multiple requirements
+    allow_overlap: bool = False       # False by default: courses cannot double-count unless source page permits
 
     @model_validator(mode="after")
     def _check(self) -> "Requirement":
@@ -277,6 +317,7 @@ class EligibilityResult(BaseModel):
     course_id: CourseId
     status: Literal["eligible", "not_eligible", "unknown"]
     blockers: list[Blocker] = Field(default_factory=list)
+    notes: list[str] = Field(default_factory=list)  # raw course restrictions (e.g. major/permission notes)
 
     @model_validator(mode="after")
     def _check(self) -> "EligibilityResult":
@@ -467,3 +508,5 @@ class ValidatePlanRequest(BaseModel):
 
 PrereqNode.model_rebuild()
 RuleNode.model_rebuild()
+
+```
