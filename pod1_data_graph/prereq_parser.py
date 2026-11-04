@@ -1,0 +1,158 @@
+"""Pod 1: umd.io prerequisite sentence -> PrereqNode tree.
+
+Rules: no prerequisites -> all_of with no children. Anything we are not sure about becomes
+kind="other" with the wording kept. Never guess, never drop text.
+Semicolons are top-level separators; "; or" binds tighter than "; and".
+Inside a clause, "and" binds tighter than "or".
+"""
+import re
+from contract import PrereqNode
+
+COURSE = r"[A-Z]{4}\d{3}[A-Z]{0,2}"
+COURSE_RE = re.compile(rf"\b{COURSE}\b")
+COURSE_FULL = re.compile(COURSE)
+GRADE = r"[A-D][+-]?"
+MIN_RE = re.compile(rf"minimum grade of\s+({GRADE})\s+in\s+(.*)", re.I | re.S)
+N_RE = re.compile(rf"(\d+)\s+courses?\s+(?:with a minimum grade of\s+({GRADE})\s+)?from\s+\((.*)\)",
+                  re.I | re.S)
+SEP = re.compile(r",\s*(?:(and|or)\s+)?|\s+(and|or)\s+", re.I)
+
+
+def _other(text):
+    return PrereqNode(kind="other", text=text.strip())
+
+
+def _collapse(kind, kids):
+    return kids[0] if len(kids) == 1 else PrereqNode(kind=kind, children=kids)
+
+
+def _normalize(text):
+    text = re.sub(r"\s+", " ", text).strip()
+    text = re.sub(r"\b([A-D][+-])(?=in\b)", r"\1 ", text)           # "C-in" -> "C- in"
+    text = re.sub(rf"({GRADE})\s+or higher\s+in\b", r"\1 in", text)  # "C- or higher in"
+    return text
+
+
+def _split_top(text, sep):
+    """Split on sep, ignoring anything inside parentheses."""
+    parts, depth, buf = [], 0, ""
+    for ch in text:
+        if ch == "(":
+            depth += 1
+        elif ch == ")":
+            depth -= 1
+        if ch == sep and depth == 0:
+            parts.append(buf)
+            buf = ""
+        else:
+            buf += ch
+    parts.append(buf)
+    return [p.strip() for p in parts if p.strip()]
+
+
+def _split_items(text):
+    """Split at top-level commas, ' and ', ' or '. Returns (items, ops); ops[i] joins items[i], items[i+1]."""
+    items, ops, depth, start, i = [], [], 0, 0, 0
+    while i < len(text):
+        ch = text[i]
+        if ch == "(":
+            depth += 1
+        elif ch == ")":
+            depth -= 1
+        elif depth == 0:
+            m = SEP.match(text, i)
+            if m:
+                items.append(text[start:i].strip())
+                ops.append((m.group(1) or m.group(2) or "").lower())
+                i = m.end()
+                start = i
+                continue
+        i += 1
+    items.append(text[start:].strip())
+    nxt = "and"
+    for k in range(len(ops) - 1, -1, -1):   # a plain comma takes the next explicit connector
+        if ops[k]:
+            nxt = ops[k]
+        else:
+            ops[k] = nxt
+    return items, ops
+
+
+def _wrapped(text):
+    if not (text.startswith("(") and text.endswith(")")):
+        return False
+    depth = 0
+    for i, ch in enumerate(text):
+        depth += ch == "("
+        depth -= ch == ")"
+        if depth == 0 and i < len(text) - 1:
+            return False
+    return depth == 0
+
+
+def _parse_atom(text, grade):
+    text = text.strip().rstrip(".").strip()
+    if not text:
+        return _other("(empty)")
+    m = N_RE.fullmatch(text)
+    if m:
+        n, g, inner = int(m.group(1)), m.group(2), m.group(3)
+        ids = COURSE_RE.findall(inner)
+        leftovers = re.sub(r"[\s,]|\bor\b", "", re.sub(COURSE, "", inner))
+        if n == 1 and ids and not leftovers:
+            g = g.upper() if g else None
+            return _collapse("any_of", [PrereqNode(kind="course", course_id=i, min_grade=g) for i in ids])
+        return _other(text)             # "2 courses from ..." has no node type, keep the wording
+    if _wrapped(text):
+        return _parse_top(text[1:-1].strip())
+    if COURSE_FULL.fullmatch(text):
+        return PrereqNode(kind="course", course_id=text, min_grade=grade)
+    return _other(text)
+
+
+def _parse_clause(body):
+    original = body.strip().rstrip(".").strip()
+    if re.search(r"concurrent", original, re.I):
+        return _other(original)
+    grade, rest = None, original
+    m = MIN_RE.match(original)
+    if m:
+        grade, rest = m.group(1).upper(), m.group(2)
+    if not COURSE_RE.search(rest):
+        return _other(original)
+    items, ops = _split_items(rest)
+    or_groups, cur = [], [items[0]]
+    for op, item in zip(ops, items[1:]):
+        if op == "or":
+            or_groups.append(cur)
+            cur = [item]
+        else:
+            cur.append(item)
+    or_groups.append(cur)
+    ands = [_collapse("all_of", [_parse_atom(a, grade) for a in g]) for g in or_groups]
+    return _collapse("any_of", ands)
+
+
+def _parse_top(text):
+    groups = []
+    for seg in _split_top(text, ";"):
+        m = re.match(r"(and|or)\s+(.*)", seg, re.I | re.S)
+        conn, body = (m.group(1).lower(), m.group(2)) if m else (None, seg)
+        node = _parse_clause(body)
+        if conn == "or" and groups:
+            groups[-1].append(node)
+        else:
+            groups.append([node])
+    if not groups:
+        return _other(text or "(empty)")
+    return _collapse("all_of", [_collapse("any_of", g) for g in groups])
+
+
+def parse_prereq(text):
+    """umd.io prereq text -> PrereqNode. Empty/None -> no prerequisites. Never raises."""
+    if text is None or not text.strip():
+        return PrereqNode.no_prerequisites()
+    try:
+        return _parse_top(_normalize(text))
+    except Exception:
+        return PrereqNode(kind="other", text=text.strip())
