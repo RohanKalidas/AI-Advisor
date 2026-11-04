@@ -41,26 +41,15 @@ class Planner:
     def validate(self, profile: StudentProfile, plan: Plan, max_credits: float = 18) -> Plan:
         issues, out = [], []
         all_in_catalog = True
-        taken_ids = {t.course_id for t in profile.courses}
-        seen_in_plan = set()
         assumed = [t.model_copy(update={"status": "completed", "grade": "A+" if t.status == "in_progress" else t.grade})
                    for t in profile.courses]
         for sem in sorted(plan.semesters, key=lambda s: s.term):
             snapshot = StudentProfile(courses=list(assumed), programs=profile.programs)
             fixed, total = [], 0.0
-            have_before = {t.course_id for t in snapshot.courses}
-            same_term = {pc.course_id for pc in sem.courses}
             for pc in sem.courses:
                 course = self.courses.get(pc.course_id)
                 credits = course.credits_max if course else pc.credits
                 confirmed = bool(course) and sem.term in course.semesters_offered
-                if pc.course_id in taken_ids:
-                    issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
-                                        message=f"{pc.course_id} is already on the student's record; repeats are not modelled"))
-                elif pc.course_id in seen_in_plan:
-                    issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
-                                        message=f"{pc.course_id} is planned more than once"))
-                seen_in_plan.add(pc.course_id)
                 if course is None:
                     issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
                                         message=f"{pc.course_id} is not in the catalog data"))
@@ -77,14 +66,6 @@ class Planner:
                     elif res.status == "unknown":
                         issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
                                             message=f"{pc.course_id} prerequisites cannot be checked by code ({kinds})"))
-                    if course.raw.coreqs and not course.coreq_ids:
-                        issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
-                                            message=f"{pc.course_id} has corequisite text that has not been parsed"))
-                    for coreq in course.coreq_ids:
-                        if coreq not in have_before and coreq not in same_term:
-                            issues.append(Issue(severity="error", code="PREREQ_UNMET", course_id=pc.course_id,
-                                                message=f"{pc.course_id} needs corequisite {coreq} "
-                                                        f"completed or planned in {sem.label}"))
                 total += credits
                 fixed.append(pc.model_copy(update={"credits": credits, "offering_confirmed": confirmed}))
             if total > max_credits:
