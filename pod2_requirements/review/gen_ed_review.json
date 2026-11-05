@@ -1,0 +1,62 @@
+{
+  "artifact_type": "source_review_checklist_not_requirement_data",
+  "reviewed_on": "2026-11-05",
+  "review_type": "AI-assisted source comparison; independent human review pending",
+  "data_file": "pod2_requirements/data/gen_ed_requirements.json",
+  "status": "Draft. All new Gen Ed records remain unverified. Text rules require manual evaluation even after source verification.",
+  "contract": {
+    "remote_revision": "be53cb2",
+    "version": "0.8.1",
+    "allow_overlap_location": "Top-level Requirement field, alongside rule and source_url; defaults to false.",
+    "gen_ed_overlap": "All Gen Ed records explicitly set allow_overlap=true. Pair-specific restrictions remain in text; this boolean cannot encode every permission and prohibition.",
+    "syntax_blocker": "contract.py line 512 contains a standalone Markdown fence. Direct import fails with SyntaxError. Shared contract was not edited. Temporary validation may remove exactly that fence in memory, and must disclose the workaround.",
+    "dynamic_ulc_location": "Requirement.rule; requirement_id remains the outer identity field, not req_id.",
+    "dynamic_ulc_fields": {
+      "kind": "dynamic_ulc",
+      "min_credits": 12,
+      "min_level": 300,
+      "exclude_depts": ["CMSC"],
+      "equivalent_depts": [["MATH", "STAT"]]
+    },
+    "dynamic_ulc_semantics": "Check one discipline bucket, merging each disjoint equivalent_depts group. min_credits is 1-60, min_level is 100-899, department codes are four uppercase letters, and exclude_depts is required. min_grade is optional. The shape alone does not enforce all UMD ULC policies."
+  },
+  "sources": [
+    "https://academiccatalog.umd.edu/undergraduate/general-education-requirements/",
+    "https://gened.umd.edu/",
+    "https://gened.umd.edu/node/51",
+    "https://gened.umd.edu/students/four-categories/fundamental-studies",
+    "https://gened.umd.edu/students/requirements/distributive-studies",
+    "https://gened.umd.edu/students/four-categories/big-question",
+    "https://gened.umd.edu/students/requirements/diversity",
+    "https://gened.umd.edu/faqs-gened.html",
+    "https://gened.umd.edu/advisors/advisor-resources",
+    "https://gened.umd.edu/index.php/advisors/student-advising",
+    "https://gened.umd.edu/sites/default/files/2024-04/genedtext_0.pdf",
+    "https://undergrad.cs.umd.edu/sites/undergrad.cs.umd.edu/files/images/uploads/2024/04/2401%20Computer%20Science%20General%20Track.pdf",
+    "https://undergrad.cs.umd.edu/upper-level-concentration"
+  ],
+  "changes_to_existing_data": [
+    "Preserve the November 3, 2026 human-review metadata on previously approved ACES, Scholars and FIRE records; unresolved records stay false.",
+    "Set cs-math.allow_overlap=true for authorized calculus/Gen Ed sharing. Do not alter Ayden's course lists or mark CS records reviewed.",
+    "Include Nihal's existing 22-record DCC/GEMS/HGLO Honors draft in honors_requirements.json; leave all unverified. Ayden owns the other four Honors LLPs; ACES is separate."
+  ],
+  "review_checklist": [
+    "Check five Fundamental Studies categories, credits, Academic Writing grade, timing, dual FSMA/FSAR fulfillment and officially recorded exemptions.",
+    "Check the eight Distributive Studies slots, category credits, lab pairing, one-slot-per-course allocation and outside-major DSSP restriction.",
+    "Check two SCIS courses within Distributive Studies, Big Question origin restrictions and the AP limit.",
+    "Check Diversity's two allowed combinations. The checklist gives DVCC as 1-3 credits while the Diversity page gives 0-3; a zero-credit proposal needs clarification.",
+    "Check grading basis, unique credit totals, approved designations for the relevant term, transfer determinations and applicable exemptions.",
+    "Gen Ed records use program=null because these are shared university requirements. The current Pod 4 planner includes null-program records without requiring a new profile program ID. Review cohort and exemption applicability before applying category deficits.",
+    "Confirm with Pod 4 that text restrictions remain manual, and that allow_overlap=true never permits duplicate DS slots, forbidden credential overlap or double-counted earned credits. The currently published planner does not inspect allow_overlap or implement dynamic_ulc; evaluator changes belong to its owner.",
+    "A second human must compare the final new or substantively changed records to sources before setting verified=true and recording the actual review date."
+  ],
+  "remaining_cs_owner_work": {
+    "owner": "Ayden",
+    "published_branch_revision": "9831fc3",
+    "published_tracks": ["General", "Cybersecurity", "Data Science", "Machine Learning"],
+    "not_yet_published": ["Quantum Information", "dynamic ULC Requirement records"],
+    "ulc_policy_caution": "The department explicitly permits mixing MATH and STAT, but the dynamic shape cannot express every eligible-course exclusion, 300/400 upper bound, cap, allocation or approval. Keep companion manual conditions. The department lists a 1.7 ULC GPA while the catalog lists 2.0; this remains unresolved.",
+    "ulc_source_url": "https://undergrad.cs.umd.edu/upper-level-concentration",
+    "ownership": "No new CS tracks or ULC records authored here; preserve the agreed division of work."
+  }
+}
