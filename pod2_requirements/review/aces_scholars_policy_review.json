@@ -1,0 +1,47 @@
+{
+  "artifact_type": "policy_decision_and_review_checklist_not_requirement_data",
+  "recorded_on": "2026-11-05",
+  "status": "Lead guidance applied to JSON; changed records remain unverified pending independent review of the final wording and outstanding source questions.",
+  "guidance_provenance": "Drazah's message supplied by Nihal in this chat. The ACES and STS explanations are lead guidance; the SGC explanation was attributed to Gemini and was checked separately against the official Fall 2026 checklist.",
+  "decisions": [
+    {
+      "topic": "ACES completion GPA",
+      "requirement_ids": ["aces-minor-timing-policy"],
+      "decision": "Use cumulative GPA >=3.2 for completion and award. Existing ACES citation and minor award rules already use 3.2. Do not replace distinct standing/probation thresholds with an award threshold.",
+      "source_url": "https://aces.umd.edu/minor/policies-aces-minor",
+      "additional_source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/undergraduate-studies/advanced-cybersecurity-experience-students-minor/",
+      "remaining_question": "The department standing rule says 3.0; the catalog says 3.2 for good standing. Lead guidance establishes the completion threshold but does not resolve that separate standing conflict.",
+      "verified": false
+    },
+    {
+      "topic": "HACS497 experience approval and timing",
+      "requirement_ids": ["aces-minor-experience-conditions", "aces-minor-course-credit-policy"],
+      "decision": "Require an approved cybersecurity experience of at least 135 hours. Keep approval, hours and timing as unresolved text conditions with verified=false, as the lead explicitly instructed. Preserve the HACS297 exclusion.",
+      "source_url": "https://aces.umd.edu/minor/courses",
+      "additional_source_url": "https://academiccatalog.umd.edu/undergraduate/approved-courses/hacs/",
+      "remaining_question": "Reconcile the department's completed-hours requirement with catalog language permitting enrollment during or after the internship. No automatic eligibility decision from a planned or concurrent internship alone.",
+      "verified": false
+    },
+    {
+      "topic": "SGC supporting-course/CDP overlap",
+      "requirement_ids": ["scholars-sgc-curriculum"],
+      "decision": "Official checklist confirms conditional CDP/supporting overlap. Three distinct A/B/C selections normally require at least 9 unique credits when CDP is covered; otherwise add CDP coursework. Preserve variable credits and approved alternatives.",
+      "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsSGC2026_0.pdf",
+      "source_locations": ["Page 1 supporting-course bullets", "Page 3 CDP and supporting-course instructions"],
+      "overlap_encoding": "allow_overlap=true is on the outer Requirement. Text limits the permission to approved sharing and forbids A/B/C reuse; it is not permission for unrestricted course reuse.",
+      "remaining_question": "An independent human must recheck the revised allocation. Existing printed course-identifier questions and section/approval conditions remain explicit.",
+      "verified": false
+    },
+    {
+      "topic": "STS CPSS220 allocation",
+      "requirement_ids": ["scholars-sts-curriculum"],
+      "decision": "Apply the lead's no-reuse instruction: CPSS220 may satisfy practicum or capstone, never both. If allocated to practicum, the capstone must be a different approved course. Preserve both course lists and all other conditions.",
+      "source_url": "https://scholars.umd.edu/sites/default/files/2026-05/CurriculumRequirementsSTS2026.pdf",
+      "additional_source_url": "https://scholars.umd.edu/programs/science-technology-and-society",
+      "remaining_question": "The public Fall 2026 checklist lists CPSS220 in both slots but does not explicitly state the no-reuse rule. The specific Sophomore Guide cited by the lead was not located; obtain its URL/version and confirm applicability to the 2026 cohort. Biology-number and other approval questions also remain open.",
+      "verified": false
+    }
+  ],
+  "verification_policy": "Do not backdate new policy edits to the earlier November 3 review. Record the real date only after a second human checks the final revised records. A source-verified text rule still requires manual evaluation.",
+  "unaffected_work": "No changes to CS, Gen Ed, Honors or FIRE JSON; no shared contract or implementation changes."
+}
