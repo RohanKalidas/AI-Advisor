@@ -7,7 +7,7 @@ Course.semesters_offered. Requirements apply when their program is in profile.pr
 (or they have no program).
 """
 from contract import (REQUIRED_CHECKS, Course, Issue, Plan, Requirement, StudentProfile, TakenCourse)
-from reference.prereq import ReferenceEvaluator
+from reference.prereq import ReferenceEvaluator, GRADES, grade_meets
 
 
 def _rule_state(rule, have, credits):
@@ -15,7 +15,14 @@ def _rule_state(rule, have, credits):
     if k in ("text", "dynamic_ulc"):
         return "unverified"
     if k == "course":
-        return "satisfied" if rule.course_id in have else "unsatisfied"
+        if rule.course_id not in have:
+            return "unsatisfied"
+        if rule.min_grade is None:
+            return "satisfied"
+        grade = have[rule.course_id]
+        if grade not in GRADES or rule.min_grade not in GRADES:
+            return "unverified"          # missing, P/T, or unusual grade: can't tell
+        return "satisfied" if grade_meets(grade, rule.min_grade) else "unsatisfied"
     kids = [_rule_state(ch, have, credits) for ch in rule.children]
     if k == "all_of":
         return "unsatisfied" if "unsatisfied" in kids else "unverified" if "unverified" in kids else "satisfied"
@@ -40,7 +47,7 @@ class Planner:
 
     def validate(self, profile: StudentProfile, plan: Plan, max_credits: float = 18) -> Plan:
         issues, out = [], []
-        all_in_catalog = True
+        skipped = set()    # checks that could not be fully performed
         assumed = [t.model_copy(update={"status": "completed", "grade": "A+" if t.status == "in_progress" else t.grade})
                    for t in profile.courses]
         for sem in sorted(plan.semesters, key=lambda s: s.term):
@@ -48,12 +55,17 @@ class Planner:
             fixed, total = [], 0.0
             for pc in sem.courses:
                 course = self.courses.get(pc.course_id)
-                credits = course.credits_max if course else pc.credits
+                credits = pc.credits
+                if course is not None and not (course.credits_min <= pc.credits <= course.credits_max):
+                    credits = min(max(pc.credits, course.credits_min), course.credits_max)
+                    issues.append(Issue(severity="error", code="CREDIT_LIMIT", course_id=pc.course_id,
+                                        message=f"{pc.course_id} is planned for {pc.credits:g} credits but the "
+                                                f"catalog allows {course.credits_min:g} to {course.credits_max:g}"))
                 confirmed = bool(course) and sem.term in course.semesters_offered
                 if course is None:
                     issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
                                         message=f"{pc.course_id} is not in the catalog data"))
-                    all_in_catalog = False
+                    skipped.update(("prerequisites", "offerings"))   # no catalog record to check against
                 else:
                     if not confirmed:
                         issues.append(Issue(severity="warning", code="OFFERING_UNCONFIRMED", course_id=pc.course_id,
@@ -71,11 +83,17 @@ class Planner:
             if total > max_credits:
                 issues.append(Issue(severity="error", code="CREDIT_LIMIT",
                                     message=f"{sem.label}: {total:g} credits exceeds the limit of {max_credits:g}"))
-            assumed += [TakenCourse(course_id=pc.course_id, grade="A+") for pc in sem.courses]
+            assumed += [TakenCourse(course_id=pc.course_id, grade="A+", credits=pc.credits) for pc in fixed]
             out.append(sem.model_copy(update={"courses": fixed}))
 
-        have = {t.course_id for t in assumed}
-        credit_map = {cid: c.credits_max for cid, c in self.courses.items()}
+        have = {t.course_id: t.grade for t in assumed}
+        credit_map = {}
+        for t in assumed:
+            cat = self.courses.get(t.course_id)
+            if t.credits is not None:
+                credit_map[t.course_id] = t.credits        # what the student actually recorded
+            elif cat is not None:
+                credit_map[t.course_id] = cat.credits_min  # never overstate earned credits
         status = {}
         for req in self.requirements:
             if req.program is not None and req.program not in profile.programs:
@@ -88,9 +106,7 @@ class Planner:
             elif st == "unsatisfied":
                 issues.append(Issue(severity="error", code="REQUIREMENT_UNMET", requirement_id=req.requirement_id,
                                     message=f"{req.name} is not satisfied by this plan"))
-        checks_run = []
-        if all_in_catalog:
-            checks_run += ["prerequisites", "offerings", "credits"]
-        if status:
-            checks_run.append("requirements")
+        if not status:
+            skipped.add("requirements")      # no requirement applied to this student
+        checks_run = [name for name in REQUIRED_CHECKS if name not in skipped]
         return Plan(semesters=out, requirement_status=status, issues=issues, checks_run=checks_run)
