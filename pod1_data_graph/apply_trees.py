@@ -51,7 +51,7 @@ def main():
     stem = "courses" + (f"_{dept}" if dept else "")
     src, dst = DATA / f"{stem}.json", DATA / f"{stem}_parsed.json"
 
-    records = json.loads(src.read_text())
+    records = json.loads(src.read_text(encoding="utf-8"))
     out, failed, with_other, coreq_unparsed = [], [], [], []
     for rec in records:
         raw = rec.get("raw") or {}
@@ -70,7 +70,7 @@ def main():
         except ValidationError as e:
             failed.append((rec.get("course_id"), str(e)[:200]))
 
-    dst.write_text(json.dumps([c.model_dump(mode="json") for c in out], indent=2))
+    dst.write_text(json.dumps([c.model_dump(mode="json") for c in out], indent=2), encoding="utf-8")
     print(f"wrote {len(out)} courses to {dst}")
     print(f"failed validation: {len(failed)}")
     for cid, err in failed:
