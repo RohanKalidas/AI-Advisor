@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT))
 import contract as c
 from pod1_data_graph.course_graph import InMemoryCourseGraph
 
-fixture_courses = [c.Course.model_validate(x) for x in json.loads((ROOT / "fixtures" / "courses.json").read_text())]
+fixture_courses = [c.Course.model_validate(x) for x in json.loads((ROOT / "fixtures" / "courses.json").read_text(encoding="utf-8"))]
 graph = InMemoryCourseGraph(fixture_courses)
 
 

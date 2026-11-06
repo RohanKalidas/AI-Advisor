@@ -85,7 +85,7 @@ class InMemoryCourseGraph:
 
 
 def load_courses(path) -> list[Course]:
-    return [Course.model_validate(rec) for rec in json.loads(Path(path).read_text())]
+    return [Course.model_validate(rec) for rec in json.loads(Path(path).read_text(encoding="utf-8"))]
 
 
 if __name__ == "__main__":
