@@ -1,4 +1,5 @@
 import pathlib, sys
+import json
 from datetime import date
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -138,3 +139,45 @@ def test_requirements_check_not_reported_when_no_requirement_applies():
     result = Planner([_mk_course("DEMO101")], []).validate(c.StudentProfile(), plan)
     assert "requirements" not in result.checks_run
     assert set(result.checks_run) == {"prerequisites", "offerings", "credits"}
+
+_F = ROOT / "fixtures"
+_load = lambda n: json.loads((_F / n).read_text())
+_courses = [c.Course.model_validate(x) for x in _load("courses.json")]
+_reqs = [c.Requirement.model_validate(x) for x in _load("requirements.json")]
+_students = {k: c.StudentProfile.model_validate(v) for k, v in _load("students.json").items()}
+
+
+def _gen(student, start, grad, cap=18):
+    req = c.PlanRequest(profile=_students[student], start_term=start,
+                        graduation_term=grad, max_credits_per_term=cap)
+    return Planner(_courses, _reqs).generate(req)
+
+
+def _placed(plan):
+    return {pc.course_id: s.term for s in plan.semesters for pc in s.courses}
+
+
+def test_generate_places_the_missing_required_course_when_offered():
+    plan = _gen("ready", 202608, 202708)
+    assert _placed(plan) == {"DEMO351": 202701}          # only offered in Spring 2027
+    assert plan.requirement_status["demo-major-core"] == "satisfied"
+    assert not any(i.severity == "error" for i in plan.issues)
+
+
+def test_generate_can_produce_a_verified_plan():
+    plan = _gen("minor_student", 202608, 202701)
+    assert _placed(plan) == {"DEMO102": 202701}
+    assert plan.status == "verified"
+
+
+def test_generate_reports_unmet_requirement_when_no_term_fits():
+    plan = _gen("minor_student", 202608, 202608)         # DEMO102 is not offered in Fall 2026
+    assert _placed(plan) == {}
+    assert plan.status == "invalid"
+    assert any(i.code == "REQUIREMENT_UNMET" and i.requirement_id == "demo-minor" for i in plan.issues)
+
+
+def test_generate_never_exceeds_the_credit_cap():
+    plan = _gen("ready", 202608, 202708, cap=2)          # DEMO351 needs 3 credits
+    assert _placed(plan) == {}
+    assert all(s.total_credits <= 2 for s in plan.semesters)

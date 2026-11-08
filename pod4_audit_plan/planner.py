@@ -6,7 +6,8 @@ courses will be passed (grade "A+"). An offering counts as confirmed only if the
 Course.semesters_offered. Requirements apply when their program is in profile.programs
 (or they have no program).
 """
-from contract import (REQUIRED_CHECKS, Course, Issue, Plan, Requirement, StudentProfile, TakenCourse)
+from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, PlannedCourse, PlannedSemester,
+                      Requirement, StudentProfile, TakenCourse)
 from reference.prereq import ReferenceEvaluator, GRADES, grade_meets
 
 
@@ -38,6 +39,45 @@ def _rule_state(rule, have, credits):
     maybe = sum(credits.get(ch.course_id, 0) for ch, st in zip(rule.children, kids) if st != "unsatisfied" and ch.kind == "course")
     return "satisfied" if got >= rule.credits else "unverified" if maybe >= rule.credits else "unsatisfied"
 
+
+SEASONS = {1: "Spring", 8: "Fall"}    # first version plans spring and fall only
+
+def _terms_between(start, end):
+    """Spring/Fall term codes from start to end, inclusive, in order."""
+    return [y * 100 + m
+            for y in range(start // 100, end // 100 + 1)
+            for m in (1, 8)
+            if start <= y * 100 + m <= end]
+
+
+def _label(term):
+    return f"{SEASONS[term % 100]} {term // 100}"
+
+
+def _mentions(node, course_id):
+    """True if a prerequisite tree mentions this course."""
+    if node is None:
+        return False
+    if node.kind == "course":
+        return node.course_id == course_id
+    return any(_mentions(ch, course_id) for ch in node.children)
+
+
+def _pick_courses(rule, done):
+    """Courses to add so this rule can be met. First version handles plain course lists only;
+    text, dynamic_ulc and credits_of rules add nothing, and validate reports them."""
+    k = rule.kind
+    if k == "course":
+        return [] if rule.course_id in done else [rule.course_id]
+    if k == "all_of":
+        return [cid for ch in rule.children for cid in _pick_courses(ch, done)]
+    kids = [ch.course_id for ch in rule.children if ch.kind == "course"]
+    if k == "any_of":
+        return [] if not kids or any(cid in done for cid in kids) else [kids[0]]
+    if k == "n_of":
+        need = rule.n - sum(cid in done for cid in kids)
+        return [cid for cid in kids if cid not in done][:max(need, 0)]
+    return []
 
 class Planner:
     def __init__(self, courses: list[Course], requirements: list[Requirement]):
@@ -110,3 +150,42 @@ class Planner:
             skipped.add("requirements")      # no requirement applied to this student
         checks_run = [name for name in REQUIRED_CHECKS if name not in skipped]
         return Plan(semesters=out, requirement_status=status, issues=issues, checks_run=checks_run)
+
+    def generate(self, req: PlanRequest) -> Plan:
+        profile = req.profile
+        done = {t.course_id for t in profile.courses}
+        wanted = []
+        for r in self.requirements:
+            if r.program is not None and r.program not in profile.programs:
+                continue
+            for cid in _pick_courses(r.rule, done):
+                if cid not in wanted:
+                    wanted.append(cid)
+        remaining = [cid for cid in wanted if cid in self.courses]   # can't plan unknown courses
+        unlocks = {cid: sum(_mentions(self.courses[o].prereq_tree, cid) for o in remaining if o != cid)
+                   for cid in remaining}
+
+        assumed = [t.model_copy(update={"status": "completed",
+                                        "grade": "A+" if t.status == "in_progress" else t.grade})
+                   for t in profile.courses]
+        semesters = []
+        for term in _terms_between(req.start_term, req.effective_graduation_term):
+            snapshot = StudentProfile(courses=list(assumed), programs=profile.programs)
+            chosen, total = [], 0.0
+            for cid in sorted(remaining, key=lambda x: (-unlocks[x], x)):
+                course = self.courses[cid]
+                if term not in course.semesters_offered:
+                    continue                                         # only confirmed offerings
+                if self.evaluator.check(cid, snapshot).status != "eligible":
+                    continue                                         # unknown is never eligible
+                if total + course.credits_min > req.max_credits_per_term:
+                    continue
+                chosen.append(PlannedCourse(course_id=cid, credits=course.credits_min,
+                                            offering_confirmed=True))
+                total += course.credits_min
+            if chosen:
+                semesters.append(PlannedSemester(term=term, label=_label(term), courses=chosen))
+                placed = {pc.course_id for pc in chosen}
+                remaining = [cid for cid in remaining if cid not in placed]
+                assumed += [TakenCourse(course_id=pc.course_id, grade="A+", credits=pc.credits) for pc in chosen]
+        return self.validate(profile, Plan(semesters=semesters), max_credits=req.max_credits_per_term)
