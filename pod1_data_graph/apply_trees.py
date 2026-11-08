@@ -1,0 +1,87 @@
+"""Fill in prereq_tree and coreq_ids on the pulled courses, using the Pod 1 parser.
+
+Run from the repo root, with the venv active:
+    python -m pod1_data_graph.apply_trees --dept CMSC
+
+Reads   pod1_data_graph/data/courses_CMSC.json          (from pull_courses; never modified)
+Writes  pod1_data_graph/data/courses_CMSC_parsed.json   (safe to re-run; it re-reads the pull)
+Prints a report of every course whose tree contains an 'other' node for handchecking.
+"""
+
+import argparse
+import json
+import re
+from pathlib import Path
+
+from pydantic import ValidationError
+
+from contract import Course
+from pod1_data_graph.prereq_parser import parse_prereq
+
+DATA = Path(__file__).parent / "data"
+ID = r"[A-Z]{4}\d{3}[A-Z]{0,2}"
+COREQ_TEXT = re.compile(rf"{ID}(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+){ID})*")
+
+
+def parse_coreqs(text):
+    """Returns (ids, ok). ok is False when the text has wording we won't guess at."""
+    if not text or not text.strip():
+        return [], True
+    cleaned = text.strip().rstrip(".").strip()
+    if COREQ_TEXT.fullmatch(cleaned):
+        return re.findall(ID, cleaned), True
+    return [], False
+
+
+def other_texts(node):
+    """Wording of every 'other' node inside a tree (as a plain dict from model_dump)."""
+    if node["kind"] == "other":
+        return [node.get("text") or ""]
+    found = []
+    for child in node.get("children", []):
+        found.extend(other_texts(child))
+    return found
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dept", type=str, default=None, help="department code, e.g. CMSC")
+    args = ap.parse_args()
+    dept = args.dept.upper() if args.dept else None
+    stem = "courses" + (f"_{dept}" if dept else "")
+    src, dst = DATA / f"{stem}.json", DATA / f"{stem}_parsed.json"
+
+    records = json.loads(src.read_text(encoding="utf-8"))
+    out, failed, with_other, coreq_unparsed = [], [], [], []
+    for rec in records:
+        raw = rec.get("raw") or {}
+        rec = dict(rec)
+        tree = parse_prereq(raw.get("prereqs")).model_dump(mode="json")
+        rec["prereq_tree"] = tree
+        ids, ok = parse_coreqs(raw.get("coreqs"))
+        rec["coreq_ids"] = ids
+        if not ok:
+            coreq_unparsed.append((rec["course_id"], raw.get("coreqs")))
+        others = other_texts(tree)
+        if others:
+            with_other.append((rec["course_id"], others))
+        try:
+            out.append(Course.model_validate(rec))
+        except ValidationError as e:
+            failed.append((rec.get("course_id"), str(e)[:200]))
+
+    dst.write_text(json.dumps([c.model_dump(mode="json") for c in out], indent=2), encoding="utf-8")
+    print(f"wrote {len(out)} courses to {dst}")
+    print(f"failed validation: {len(failed)}")
+    for cid, err in failed:
+        print("  ", cid, err)
+    print(f"trees with an 'other' node: {len(with_other)} of {len(out)}")
+    for cid, others in with_other:
+        print("  ", cid, others)
+    print(f"coreq text left unparsed: {len(coreq_unparsed)}")
+    for cid, text in coreq_unparsed:
+        print("  ", cid, text)
+
+
+if __name__ == "__main__":
+    main()

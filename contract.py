@@ -508,5 +508,3 @@ class ValidatePlanRequest(BaseModel):
 
 PrereqNode.model_rebuild()
 RuleNode.model_rebuild()
-
-```
