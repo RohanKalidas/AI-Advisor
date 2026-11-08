@@ -63,20 +63,34 @@ def _mentions(node, course_id):
     return any(_mentions(ch, course_id) for ch in node.children)
 
 
-def _pick_courses(rule, done):
+def _met(course_id, min_grade, have):
+    """True if the course is on record and its grade meets the minimum. A grade we can't compare
+    (P, T, missing) counts as met so we don't plan a pointless retake; validate marks it unverified."""
+    if course_id not in have:
+        return False
+    if min_grade is None:
+        return True
+    grade = have[course_id]
+    if grade not in GRADES or min_grade not in GRADES:
+        return True
+    return grade_meets(grade, min_grade)
+
+
+def _pick_courses(rule, have):
     """Courses to add so this rule can be met. First version handles plain course lists only;
     text, dynamic_ulc and credits_of rules add nothing, and validate reports them."""
     k = rule.kind
     if k == "course":
-        return [] if rule.course_id in done else [rule.course_id]
+        return [] if _met(rule.course_id, rule.min_grade, have) else [rule.course_id]
     if k == "all_of":
-        return [cid for ch in rule.children for cid in _pick_courses(ch, done)]
-    kids = [ch.course_id for ch in rule.children if ch.kind == "course"]
+        return [cid for ch in rule.children for cid in _pick_courses(ch, have)]
+    kids = [ch for ch in rule.children if ch.kind == "course"]
+    open_ = [ch.course_id for ch in kids if not _met(ch.course_id, ch.min_grade, have)]
     if k == "any_of":
-        return [] if not kids or any(cid in done for cid in kids) else [kids[0]]
+        return [] if not kids or len(open_) < len(kids) else [open_[0]]
     if k == "n_of":
-        need = rule.n - sum(cid in done for cid in kids)
-        return [cid for cid in kids if cid not in done][:max(need, 0)]
+        need = rule.n - (len(kids) - len(open_))
+        return open_[:max(need, 0)]
     return []
 
 class Planner:
@@ -153,22 +167,22 @@ class Planner:
 
     def generate(self, req: PlanRequest) -> Plan:
         profile = req.profile
-        done = {t.course_id for t in profile.courses}
+        assumed = [t.model_copy(update={"status": "completed",
+                                        "grade": "A+" if t.status == "in_progress" else t.grade})
+                   for t in profile.courses]
+        have = {t.course_id: t.grade for t in assumed}
         wanted = []
         for r in self.requirements:
             if r.program is not None and r.program not in profile.programs:
                 continue
-            for cid in _pick_courses(r.rule, done):
+            for cid in _pick_courses(r.rule, have):
                 if cid not in wanted:
                     wanted.append(cid)
         remaining = [cid for cid in wanted if cid in self.courses]   # can't plan unknown courses
         unlocks = {cid: sum(_mentions(self.courses[o].prereq_tree, cid) for o in remaining if o != cid)
                    for cid in remaining}
-
-        assumed = [t.model_copy(update={"status": "completed",
-                                        "grade": "A+" if t.status == "in_progress" else t.grade})
-                   for t in profile.courses]
-        semesters = []
+                   
+        semesters = []        
         for term in _terms_between(req.start_term, req.effective_graduation_term):
             snapshot = StudentProfile(courses=list(assumed), programs=profile.programs)
             chosen, total = [], 0.0

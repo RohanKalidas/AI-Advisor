@@ -181,3 +181,44 @@ def test_generate_never_exceeds_the_credit_cap():
     plan = _gen("ready", 202608, 202708, cap=2)          # DEMO351 needs 3 credits
     assert _placed(plan) == {}
     assert all(s.total_credits <= 2 for s in plan.semesters)
+
+def test_uncertain_plan_is_plausible_not_verified():
+    # DEMO420 has a permission rule and no confirmed offering
+    plan = c.Plan(semesters=[c.PlannedSemester(term=202708, label="Fall 2027",
+                  courses=[c.PlannedCourse(course_id="DEMO420", credits=3)])])
+    result = Planner(_courses, _reqs).validate(_students["senior"], plan)
+    codes = {i.code for i in result.issues}
+    assert {"OFFERING_UNCONFIRMED", "RULE_UNVERIFIED"} <= codes
+    assert result.status == "plausible"
+
+
+def test_generate_does_not_place_courses_it_cannot_confirm():
+    plan = _gen("senior", 202708, 202708)               # the only elective candidates are uncertain
+    assert "DEMO420" not in _placed(plan)
+    assert plan.status == "plausible"                   # elective requirement stays unverified
+
+def _gen_inline(taken, rule, start=202608, grad=202608):
+    profile = c.StudentProfile(courses=taken)
+    req = c.PlanRequest(profile=profile, start_term=start, graduation_term=grad)
+    return Planner([_mk_course("DEMO101")], [_mk_req(rule)]).generate(req)
+
+
+def test_generate_plans_a_retake_when_the_grade_is_below_the_minimum():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    plan = _gen_inline([c.TakenCourse(course_id="DEMO101", grade="D")], rule)
+    assert _placed(plan) == {"DEMO101": 202608}
+    assert plan.requirement_status["demo-req"] == "satisfied"
+
+
+def test_generate_does_not_replan_a_course_that_meets_the_minimum():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    plan = _gen_inline([c.TakenCourse(course_id="DEMO101", grade="B")], rule)
+    assert _placed(plan) == {}
+    assert plan.requirement_status["demo-req"] == "satisfied"
+
+
+def test_generate_does_not_place_a_course_whose_prerequisite_grade_is_too_low():
+    plan = _gen("low_grade", 202608, 202708)       # DEMO250 earned a D; DEMO351 needs C-
+    assert _placed(plan) == {}
+    assert plan.status == "invalid"
+    assert any(i.code == "REQUIREMENT_UNMET" and i.requirement_id == "demo-major-core" for i in plan.issues)
