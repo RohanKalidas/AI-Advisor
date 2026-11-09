@@ -8,7 +8,13 @@
     "rule": {
       "kind": "all_of",
       "children": [
-        { "kind": "course", "course_id": "CMSC131", "min_grade": "C-" },
+        {
+          "kind": "any_of",
+          "children": [
+            { "kind": "course", "course_id": "CMSC131", "min_grade": "C-" },
+            { "kind": "course", "course_id": "CMSC133", "min_grade": "C-" }
+          ]
+        },
         { "kind": "course", "course_id": "CMSC132", "min_grade": "C-" },
         { "kind": "course", "course_id": "CMSC216", "min_grade": "C-" },
         { "kind": "course", "course_id": "CMSC250", "min_grade": "C-" },
@@ -16,7 +22,7 @@
         { "kind": "course", "course_id": "CMSC351", "min_grade": "C-" }
       ]
     },
-    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
+    "source_url": "https://undergrad.cs.umd.edu/degree-requirements-cs-major",
     "verified": false
   },
   {
@@ -57,8 +63,8 @@
     "rule": {
         "kind": "any_of",
         "children": [
-            { "kind": "course", "course_id": "STAT400", "min_grade": "C-"},
-            { "kind": "course", "course_id": "STAT410", "min_grade": "C-"}
+            { "kind": "course", "course_id": "STAT400", "min_grade": "C-" },
+            { "kind": "course", "course_id": "STAT410", "min_grade": "C-" }
         ]
     },
     "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
