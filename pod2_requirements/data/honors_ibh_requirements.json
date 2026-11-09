@@ -1,0 +1,74 @@
+[
+  {
+    "requirement_id": "honors-ibh-core",
+    "name": "IBH citation: four core courses",
+    "category": "program",
+    "program": "Honors-IBH",
+    "catalog_year": null,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "HBUS100",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HBUS105",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HBUS200",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HBUS205",
+          "children": []
+        }
+      ]
+    },
+    "source_url": "https://ibh.umd.edu/academics",
+    "verified": false
+  },
+  {
+    "requirement_id": "honors-ibh-elective",
+    "name": "IBH citation: one elective",
+    "category": "program",
+    "program": "Honors-IBH",
+    "catalog_year": null,
+    "rule": {
+      "kind": "any_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "HBUS307",
+          "children": []
+        },
+        {
+          "kind": "text",
+          "children": [],
+          "text": "Other elective options include opportunities such as the IBH Winter Study Abroad course or an interdisciplinary course on campus. The page gives these as examples without course codes; together with the four core courses, the elective completes the five-course, 15-credit curriculum. This schema cannot confirm these options; they require review."
+        }
+      ]
+    },
+    "source_url": "https://ibh.umd.edu/academics",
+    "verified": false
+  },
+  {
+    "requirement_id": "honors-ibh-program-policy",
+    "name": "IBH citation: timing, housing and program rules",
+    "category": "program",
+    "program": "Honors-IBH",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "The IBH program is two years, freshman and sophomore year. Students take one IBH course per semester during their first two years, beginning with HBUS100 followed by HBUS105 in the first year, plus one elective or experiential learning opportunity such as an internship or study abroad. Students who successfully complete the program receive an Honors College citation on their transcript, typically in the fall of their third year after completing the IBH requirements in the spring of their second year. IBH requires students to live in Prince Frederick Hall during their first year and encourages them to stay for the second year. Several IBH courses are approved for General Education credit: HBUS100 and HBUS105 for Scholarship in Practice and I-Series credit, and HBUS200 for Diversity-Understanding Plural Societies credit. As of Fall 2023, students cannot participate in both IBH and Smith Business Leadership Fellows. Neither the FAQ nor the academics page states a minimum course grade or GPA for the citation; do not infer other program thresholds. This schema cannot enforce semester timing or housing; these conditions require review."
+    },
+    "source_url": "https://ibh.umd.edu/frequently-asked-questions",
+    "verified": false
+  }
+]

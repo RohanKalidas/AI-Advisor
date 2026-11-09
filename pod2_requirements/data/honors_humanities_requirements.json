@@ -1,0 +1,64 @@
+[
+  {
+    "requirement_id": "honors-humanities-core",
+    "name": "Honors Humanities citation: core course sequence",
+    "category": "program",
+    "program": "Honors-Humanities",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "HHUM105",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HHUM106",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HHUM205",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HHUM206",
+          "children": []
+        }
+      ]
+    },
+    "source_url": "https://arhu.umd.edu/academics/undergraduate-studies/living-and-learning-programs/honors-humanities/prospective-students/academics",
+    "verified": false
+  },
+  {
+    "requirement_id": "honors-humanities-experience",
+    "name": "Honors Humanities citation: one 3-credit experience",
+    "category": "program",
+    "program": "Honors-Humanities",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Complete one 3-credit experience any time before graduation, chosen from: (1) an upper-level course (300 or 400 level) in the College of Arts & Humanities, where the student's required professional writing course does not count; (2) an internship in which the student examines and documents the applications and manifestations of the arts & humanities in public and private sectors, with the approval request form submitted before beginning the internship; or (3) a credited study abroad experience exploring and documenting the nature and uses of the arts & humanities in a different culture, with the approval request form submitted before studying abroad. Together with the four 3-credit core courses, this makes the 15 citation credits, each with C- or higher. College of Arts & Humanities departments are listed at https://arhu.umd.edu/academics. This schema cannot check department membership or form approval; these conditions require review."
+    },
+    "source_url": "https://arhu.umd.edu/academics/undergraduate-studies/living-and-learning-programs/honors-humanities/prospective-students/academics",
+    "verified": false
+  },
+  {
+    "requirement_id": "honors-humanities-citation-policy",
+    "name": "Honors Humanities citation: GPA, credits and timing",
+    "category": "program",
+    "program": "Honors-Humanities",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Students must maintain a 3.2 GPA average to enroll in Honors courses and receive the Honors citation. The Honors Humanities citation requires 15 Honors Humanities credits with a C- or higher in each course. Published structure: HHUM105 in the fall and HHUM106 in the spring of the first year; HHUM205 in the fall of the second year (students choose one of the seminars offered that fall) and HHUM206 in the spring, where students complete the Keystone project they have worked on for the previous three semesters. Second-year students also participate in workshops to get feedback on their Keystone projects. Syllabi and course themes change year to year, but the structure stays the same. Most students take these courses within their first two years, but students may take up to four years to complete any of the requirements; students who study abroad as sophomores can return to complete the course sequence in their junior or senior years. This schema cannot enforce semester timing; these conditions require review."
+    },
+    "source_url": "https://arhu.umd.edu/academics/undergraduate-studies/living-and-learning-programs/honors-humanities/prospective-students/academics",
+    "verified": false
+  }
+]
