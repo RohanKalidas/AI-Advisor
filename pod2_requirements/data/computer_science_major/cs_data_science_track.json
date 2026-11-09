@@ -9,7 +9,14 @@
             "kind": "all_of",
             "children": [
                 { "kind": "course", "course_id": "STAT400", "min_grade": "C-" },
-                { "kind": "course", "course_id": "MATH240", "min_grade": "C-" }
+                {
+                    "kind": "any_of",
+                    "children": [
+                        { "kind": "course", "course_id": "MATH240", "min_grade": "C-" },
+                        { "kind": "course", "course_id": "MATH341", "min_grade": "C-" },
+                        { "kind": "course", "course_id": "MATH461", "min_grade": "C-" }
+                    ]
+                }
             ]
         },
         "source_url": "https://undergrad.cs.umd.edu/data-science-degree-requirements",
