@@ -5,12 +5,14 @@
         "category": "major",
         "program": "CS-machine-learning",
         "catalog_year": 2026,
-        "rule": "any_of",
-        "children": [
-            { "kind": "course", "course_id": "MATH240", "min_grade": "C-" },
-            { "kind": "course", "course_id": "MATH341", "min_grade": "C-" },
-            { "kind": "course", "course_id": "MATH461", "min_grade": "C-" }
-        ],
+        "rule": {
+            "kind": "any_of",
+                "children": [
+                    { "kind": "course", "course_id": "MATH240", "min_grade": "C-" },
+                    { "kind": "course", "course_id": "MATH341", "min_grade": "C-" },
+                    { "kind": "course", "course_id": "MATH461", "min_grade": "C-" }
+                ]
+        },
         "source_url": "https://undergrad.cs.umd.edu/machine-learning-degree-requirements",
         "verified": false
     },
