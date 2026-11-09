@@ -55,7 +55,7 @@ def to_course(rec: dict, fetched_on: date, semester: str) -> Course:
         description=rec.get("description") or "",
         gen_ed=rec.get("gen_ed") or [],   # kept exactly as umd.io gives it
         core=rec.get("core") or [],
-        semesters_offered=[int(semester)],  # listed by umd.io for this term = offered this term
+        semesters_offered=[],  # listed by umd.io for this term = offered this term
         raw=rec.get("relationships") or {},  # unedited
         fetched_on=fetched_on,
     )
