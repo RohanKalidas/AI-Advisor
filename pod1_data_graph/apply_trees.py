@@ -1,10 +1,13 @@
 """Fill in prereq_tree and coreq_ids on the pulled courses, using the Pod 1 parser.
 
 Run from the repo root, with the venv active:
-    python -m pod1_data_graph.apply_trees --dept CMSC
+    python -m pod1_data_graph.apply_trees --dept CMSC --semester 202608
 
-Reads   pod1_data_graph/data/courses_CMSC.json          (from pull_courses; never modified)
-Writes  pod1_data_graph/data/courses_CMSC_parsed.json   (safe to re-run; it re-reads the pull)
+    --dept XXXX - replace XXXX with department code
+    --semester XXXX0Y - replace XXXX with year and Y with 8 for fall semester and 1 for spring
+
+Reads   pod1_data_graph/data/courses_CMSC_202608.json          (from pull_courses; never modified)
+Writes  pod1_data_graph/data/courses_CMSC_202608_parsed.json   (safe to re-run; it re-reads the pull)
 Prints a report of every course whose tree contains an 'other' node for handchecking.
 """
 
@@ -46,9 +49,10 @@ def other_texts(node):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dept", type=str, default=None, help="department code, e.g. CMSC")
+    ap.add_argument("--semester", type=str, default="202608", help="term code YYYYMM, must match the pull")
     args = ap.parse_args()
     dept = args.dept.upper() if args.dept else None
-    stem = "courses" + (f"_{dept}" if dept else "")
+    stem = "courses" + (f"_{dept}" if dept else "") + f"_{args.semester}"
     src, dst = DATA / f"{stem}.json", DATA / f"{stem}_parsed.json"
 
     records = json.loads(src.read_text(encoding="utf-8"))
