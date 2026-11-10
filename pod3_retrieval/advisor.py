@@ -1,3 +1,4 @@
+
 """
 Pod 3's contract.Advisor: question in, cited Answer out.
 
@@ -13,6 +14,7 @@ wires up the real ones (Pod 1 courses + evaluator, Pod 2 requirements, Pinecone,
 """
 
 from __future__ import annotations
+
 import os
 from datetime import date
 from typing import Callable, Optional
@@ -75,7 +77,7 @@ class PodThreeAdvisor:
         self.today = today   # None -> fetchers use date.today(); tests pin it
 
     @classmethod
-    def default(cls, *, min_score: Optional[float] = None) -> "PodThreeAdvisor":
+    def default(cls) -> "PodThreeAdvisor":
         """Real dependencies. Needs LLM_API_KEY and PINECONE_API_KEY. Call once at startup:
         the RequirementMatcher and course data are built here, never per question.
         Pod 1 and Pod 2 code is only imported and called, not reimplemented.
@@ -86,6 +88,7 @@ class PodThreeAdvisor:
                 f"Missing required environment variable(s): {', '.join(missing)}. "
                 "Set them in pod3_retrieval/api.env."
             )
+
         # Imported here so tests and the module import don't need Pinecone/Pod 1 data.
         from pod1_data_graph.course_graph import InMemoryCourseGraph, load_courses
         from pod1_data_graph.evaluator import PrereqEvaluatorImpl
@@ -95,24 +98,33 @@ class PodThreeAdvisor:
 
         courses = load_courses(COURSES_PATH)
         store = CatalogStore(InMemoryCourseGraph(courses), load_requirements())
+
         return cls(
             store=store,
             evaluator=PrereqEvaluatorImpl(courses),
-            retriever=PineconeRetriever(create_index_connection(), store, min_score=min_score),
+            retriever=PineconeRetriever(create_index_connection()),
             llm=GeminiClient(),
             matcher=RequirementMatcher.from_dir(),
         )
 
-    def answer(self, question: str, profile: Optional[StudentProfile] = None,
-               history: Optional[list[Message]] = None) -> Answer:
+    def answer(
+        self,
+        question: str,
+        profile: Optional[StudentProfile] = None,
+        history: Optional[list[Message]] = None,
+    ) -> Answer:
         """Never raises LLMUnavailable: an LLM outage becomes a "try again later" Answer."""
         try:
             return self._answer(question, profile, history)
         except LLMUnavailable:
             return unavailable()
 
-    def _answer(self, question: str, profile: Optional[StudentProfile],
-                history: Optional[list[Message]]) -> Answer:
+    def _answer(
+        self,
+        question: str,
+        profile: Optional[StudentProfile],
+        history: Optional[list[Message]],
+    ) -> Answer:
         if not question or not question.strip():
             # Not an outage: nothing to route, so ask for a question (no LLM calls).
             return Answer(text=EMPTY_QUESTION_TEXT, status="off_topic")
@@ -132,12 +144,27 @@ class PodThreeAdvisor:
         evidence = self._fetch(route, query, profile)
         return generate_answer(query, evidence, self.llm)
 
-    def _fetch(self, route: str, query: str, profile: Optional[StudentProfile]) -> Evidence:
+    def _fetch(
+        self,
+        route: str,
+        query: str,
+        profile: Optional[StudentProfile],
+    ) -> Evidence:
         course_ids, requirement_ids = extract_ids(query, self.matcher)
+
         if route == "lookup":
-            return fetch_lookup(self.store, course_ids, requirement_ids, today=self.today)
+            return fetch_lookup(
+                self.store, course_ids, requirement_ids, today=self.today
+            )
+
         if route == "check":
-            return fetch_check(self.store, self.evaluator, course_ids, profile, today=self.today)
+            return fetch_check(
+                self.store, self.evaluator, course_ids, profile, today=self.today
+            )
+
         if route == "search":
-            return fetch_search(self.retriever, query, k=self.search_k, today=self.today)
-        raise ValueError(f"Unknown route: {route!r}")   # router guarantees VALID_ROUTES
+            return fetch_search(
+                self.retriever, query, k=self.search_k, today=self.today
+            )
+
+        raise ValueError(f"Unknown route: {route!r}")  # router guarantees VALID_ROUTES

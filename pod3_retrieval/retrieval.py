@@ -2,13 +2,13 @@
 import json
 import os
 from pathlib import Path
-from typing import Optional, Protocol
+from typing import Optional
 
 from dotenv import load_dotenv
 from pinecone import Pinecone
 from pydantic import ValidationError
 
-from contract import Course, RetrievalResult
+from contract import Course, Retriever, RetrievalResult
 
 
 # Configuration
@@ -17,6 +17,9 @@ ENV_PATH = POD3_DIR / "api.env"
 
 INDEX_NAME = "umd-courses"
 NAMESPACE = "courses"
+
+TOP_K = 5
+SIMILARITY_THRESHOLD: Optional[float] = 0.30
 
 # Metadata fields to retrieve from Pinecone
 COURSE_FIELDS = [
@@ -28,7 +31,11 @@ COURSE_FIELDS = [
     "credits_max",
     "gen_ed",
     "core",
+    "semesters_offered",
     "raw",
+    "prereq_tree",
+    "coreq_ids",
+    "cross_listed_ids",
     "fetched_on",
 ]
 
@@ -49,13 +56,13 @@ def create_index_connection():
     return pc.Index(INDEX_NAME)
 
 
-def retrieve_courses(index, question: str, k: int = 5):
-    """
-    Retrieve the top-k courses matching a question.
-
-    Pinecone's integrated embedding model embeds the question
-    and searches the index. No similarity threshold is applied yet.
-    """
+def retrieve_courses(
+    index,
+    question: str,
+    k: int = TOP_K,
+    min_score: Optional[float] = SIMILARITY_THRESHOLD,
+):
+    """Retrieve top-k courses and optionally filter by similarity score."""
 
     if not question.strip():
         return []
@@ -69,7 +76,15 @@ def retrieve_courses(index, question: str, k: int = 5):
         fields=COURSE_FIELDS,
     )
 
-    return response.result.hits
+    hits = response.result.hits
+
+    if min_score is None:
+        return hits
+
+    return [
+        hit for hit in hits
+        if hit.score >= min_score
+    ]
 
 
 def decode_metadata(fields):
@@ -77,122 +92,114 @@ def decode_metadata(fields):
 
     decoded = dict(fields)
 
-    for field in ("gen_ed", "raw"):
+    for field in ("gen_ed", "raw", "prereq_tree"):
         value = decoded.get(field)
 
-        # Preserve missing and explicitly empty values.
-        if value is None:
+        if value is None or not isinstance(value, str):
             continue
 
         try:
             decoded[field] = json.loads(value)
-        except (TypeError, json.JSONDecodeError):
-            print(f"Warning: Could not decode metadata field '{field}'.")
+        except json.JSONDecodeError as exc:
+            raise ValueError(
+                f"Invalid JSON in metadata field '{field}': {exc}"
+            ) from exc
 
     return decoded
 
 
-class CourseSource(Protocol):
-    """Anything that can hand back a full Course record (RecordStore, CourseGraph)."""
+def hit_to_course(hit) -> Course:
+    """Convert a Pinecone result into a validated Course object."""
 
-    def get_course(self, course_id: str) -> Optional[Course]: ...
-
-
-def course_from_metadata(fields) -> Optional[Course]:
-    """Rebuild a Course from decoded Pinecone metadata, or None if it won't validate.
-
-    Pinecone has no prereq_tree, so the result keeps prereq_tree=None
-    ("not parsed yet"), and the evidence layer warns about that.
-    """
-    data = {key: value for key, value in fields.items() if value is not None}
-    try:
-        return Course.model_validate(data)
-    except ValidationError as exc:
-        print(f"Warning: Skipping hit with invalid course metadata: {exc}")
-        return None
+    fields = decode_metadata(hit.fields)
+    return Course.model_validate(fields)
 
 
-class PineconeRetriever:
-    """contract.Retriever over the Pinecone course index.
+class PineconeRetriever(Retriever):
+    """Retrieve and validate courses from the Pinecone index."""
 
-    Each hit is looked up by course_id in `store`, the authoritative record
-    that carries prereq_tree, coreqs, and so on. Only hits missing from the
-    store fall back to the Pinecone metadata. Hits keep Pinecone's order
-    (most relevant first), and duplicate course_ids are dropped.
-
-    `min_score`: hits scoring below it are discarded, so an empty result
-    means nothing relevant was found. None keeps every hit.
-    """
-
-    def __init__(self, index, store: CourseSource, min_score: Optional[float] = None):
-        self.index = index
-        self.store = store
+    def __init__(
+        self,
+        index=None,
+        min_score: Optional[float] = SIMILARITY_THRESHOLD,
+    ):
+        self.index = index if index is not None else create_index_connection()
         self.min_score = min_score
 
-    def retrieve(self, question: str, k: int = 5) -> RetrievalResult:
-        courses: list[Course] = []
-        seen: set[str] = set()
+    def retrieve_with_scores(self, question: str, k: int = TOP_K):
+        """
+        Retrieve courses and their similarity scores.
 
-        for hit in retrieve_courses(self.index, question, k=k):
-            if self.min_score is not None and hit.score < self.min_score:
-                continue
+        Returns:
+            A tuple containing:
+            - RetrievalResult
+            - Dictionary mapping course IDs to similarity scores
 
-            fields = decode_metadata(hit.fields)
-            course_id = str(fields.get("course_id") or "").strip().upper()
-            if not course_id or course_id in seen:
-                continue
+        Invalid courses are skipped individually.
+        Duplicate course IDs are removed.
+        """
 
-            course = self.store.get_course(course_id) or course_from_metadata(fields)
-            if course is None:
-                continue
+        if not question.strip():
+            return RetrievalResult(), {}
 
-            seen.add(course_id)
-            courses.append(course)
-
-        return RetrievalResult(courses=courses)
-
-
-def display_results(question: str, hits):
-    """Display retrieved courses and their metadata."""
-
-    print(f"\nQuestion: {question}")
-    print(f"Results returned: {len(hits)}")
-    print("=" * 60)
-
-    for rank, hit in enumerate(hits, start=1):
-        fields = decode_metadata(hit.fields)
-
-        print(f"\nRank: {rank}")
-        print(f"Course ID: {fields.get('course_id', 'Unknown')}")
-        print(f"Name: {fields.get('name', 'Unknown')}")
-        print(f"Department: {fields.get('dept_id', 'Unknown')}")
-        print(f"Score: {hit.score:.4f}")
-        print(f"Description: {fields.get('description', '')}")
-
-        print(
-            f"Credits: {fields.get('credits_min', 'Unknown')}"
-            f"-{fields.get('credits_max', 'Unknown')}"
+        hits = retrieve_courses(
+            self.index,
+            question,
+            k=k,
+            min_score=self.min_score,
         )
 
-        print(f"Gen Ed: {fields.get('gen_ed', [])}")
-        print(f"Core: {fields.get('core', [])}")
+        courses = []
+        scores = {}
+        seen = set()
 
-        print("\nRaw Relationships:")
-        raw = fields.get("raw")
+        for hit in hits:
+            fields = hit.fields
+            course_id = str(
+                fields.get("course_id") or ""
+            ).strip().upper()
 
-        if isinstance(raw, dict):
-            for field, value in raw.items():
-                print(f"  {field}: {value}")
-        else:
-            print(f"  {raw}")
+            if not course_id:
+                print("Skipping hit: missing course_id.")
+                continue
 
-        print(f"\nFetched On: {fields.get('fetched_on')}")
-        print("-" * 60)
+            if course_id in seen:
+                continue
+
+            try:
+                course = hit_to_course(hit)
+
+                courses.append(course)
+                scores[course.course_id] = hit.score
+                seen.add(course_id)
+
+            except (ValidationError, ValueError, TypeError) as exc:
+                print(
+                    f"Skipping course {course_id}: "
+                    f"{type(exc).__name__}: {exc}"
+                )
+
+        result = RetrievalResult(
+            courses=courses,
+            edges=[],
+            requirements=[],
+        )
+
+        return result, scores
+
+    def retrieve(self, question: str, k: int = TOP_K) -> RetrievalResult:
+        """Return the RetrievalResult required by the shared contract."""
+
+        result, _ = self.retrieve_with_scores(question, k)
+        return result
 
 
 def main():
-    index = create_index_connection()
+    retriever = PineconeRetriever()
+
     print(f"Connected to Pinecone index: {INDEX_NAME}")
+    print(f"Similarity threshold: {retriever.min_score}")
+    print(f"Top K: {TOP_K}")
 
     while True:
         question = input(
@@ -206,10 +213,29 @@ def main():
             continue
 
         try:
-            hits = retrieve_courses(index, question, k=5)
-            display_results(question, hits)
+            result, scores = retriever.retrieve_with_scores(
+                question,
+                k=TOP_K,
+            )
+
+            print("\nRetrievalResult:")
+            print(result.model_dump_json(indent=2))
+
+            print("\nSimilarity Scores:")
+            if scores:
+                for course_id, score in scores.items():
+                    print(f"{course_id}: {score:.4f}")
+            else:
+                print("No valid courses retrieved.")
+
+            print(f"\nTotal valid courses: {len(result.courses)}")
+            print(f"Total edges: {len(result.edges)}")
+            print(f"Total requirements: {len(result.requirements)}")
+
         except Exception as exc:
-            print(f"Retrieval error: {type(exc).__name__}: {exc}")
+            print(
+                f"Retrieval error: {type(exc).__name__}: {exc}"
+            )
 
 
 if __name__ == "__main__":
