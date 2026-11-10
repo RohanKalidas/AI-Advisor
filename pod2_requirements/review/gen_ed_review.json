@@ -1,15 +1,14 @@
 {
   "artifact_type": "source_review_checklist_not_requirement_data",
   "reviewed_on": "2026-11-05",
-  "review_type": "AI-assisted source comparison; independent human review pending",
-  "data_file": "pod2_requirements/data/gen_ed_requirements.json",
-  "status": "Draft. All new Gen Ed records remain unverified. Text rules require manual evaluation even after source verification.",
+  "review_type": "AI-assisted source comparison followed by Ayden Barrios's independent review",
+  "data_file": "pod2_requirements/data/gen_ed/gen_ed_requirements.json",
+  "status": "Ayden reviewed PR #9 on November 8, 2026. Sixteen Gen Ed records are verified. The Diversity credit discrepancy remains open. Text rules require manual evaluation.",
   "contract": {
-    "remote_revision": "be53cb2",
+    "remote_revision": "b8d171a",
     "version": "0.8.1",
     "allow_overlap_location": "Top-level Requirement field, alongside rule and source_url; defaults to false.",
     "gen_ed_overlap": "All Gen Ed records explicitly set allow_overlap=true. Pair-specific restrictions remain in text; this boolean cannot encode every permission and prohibition.",
-    "syntax_blocker": "contract.py line 512 contains a standalone Markdown fence. Direct import fails with SyntaxError. Shared contract was not edited. Temporary validation may remove exactly that fence in memory, and must disclose the workaround.",
     "dynamic_ulc_location": "Requirement.rule; requirement_id remains the outer identity field, not req_id.",
     "dynamic_ulc_fields": {
       "kind": "dynamic_ulc",
@@ -37,8 +36,8 @@
   ],
   "changes_to_existing_data": [
     "Preserve the November 3, 2026 human-review metadata on previously approved ACES, Scholars and FIRE records; unresolved records stay false.",
-    "Set cs-math.allow_overlap=true for authorized calculus/Gen Ed sharing. Do not alter Ayden's course lists or mark CS records reviewed.",
-    "Include Nihal's existing 22-record DCC/GEMS/HGLO Honors draft in honors_requirements.json; leave all unverified. Ayden owns the other four Honors LLPs; ACES is separate."
+    "Preserve cs-math.allow_overlap=true for authorized calculus and Gen Ed sharing.",
+    "Organize data by program group. Ayden's four Honors files and the DCC/GEMS/HGLO records share the Honors folder with the separate ACES dataset."
   ],
   "review_checklist": [
     "Check five Fundamental Studies categories, credits, Academic Writing grade, timing, dual FSMA/FSAR fulfillment and officially recorded exemptions.",
@@ -47,16 +46,16 @@
     "Check Diversity's two allowed combinations. The checklist gives DVCC as 1-3 credits while the Diversity page gives 0-3; a zero-credit proposal needs clarification.",
     "Check grading basis, unique credit totals, approved designations for the relevant term, transfer determinations and applicable exemptions.",
     "Gen Ed records use program=null because these are shared university requirements. The current Pod 4 planner includes null-program records without requiring a new profile program ID. Review cohort and exemption applicability before applying category deficits.",
-    "Confirm with Pod 4 that text restrictions remain manual, and that allow_overlap=true never permits duplicate DS slots, forbidden credential overlap or double-counted earned credits. The currently published planner does not inspect allow_overlap or implement dynamic_ulc; evaluator changes belong to its owner.",
+    "The planner honors allow_overlap when deciding whether a satisfied requirement consumes courses. It evaluates in input order, so checks that share courses must run before requirements that consume them. Text and dynamic ULC rules remain manual. The requirement loader needs to discover the grouped JSON files recursively.",
     "A second human must compare the final new or substantively changed records to sources before setting verified=true and recording the actual review date."
   ],
-  "remaining_cs_owner_work": {
-    "owner": "Ayden",
-    "published_branch_revision": "9831fc3",
-    "published_tracks": ["General", "Cybersecurity", "Data Science", "Machine Learning"],
-    "not_yet_published": ["Quantum Information", "dynamic ULC Requirement records"],
+  "integrated_cs_work": {
+    "author": "Ayden Barrios",
+    "published_branch_revision": "40af2a9",
+    "pull_request": "https://github.com/RohanKalidas/AI-Advisor/pull/13",
+    "published_tracks": ["General", "Cybersecurity", "Data Science", "Machine Learning", "Quantum Information"],
     "ulc_policy_caution": "The department explicitly permits mixing MATH and STAT, but the dynamic shape cannot express every eligible-course exclusion, 300/400 upper bound, cap, allocation or approval. Keep companion manual conditions. The department lists a 1.7 ULC GPA while the catalog lists 2.0; this remains unresolved.",
     "ulc_source_url": "https://undergrad.cs.umd.edu/upper-level-concentration",
-    "ownership": "No new CS tracks or ULC records authored here; preserve the agreed division of work."
+    "planner_follow_up": "A synthetic run confirmed that Data Science and the core can both check STAT400 when the Data Science overlap record runs first. If core statistics runs first, it consumes STAT400 and the track check fails. The Cybersecurity and Machine Learning files put the overlap checks before their course-consuming records. Pod 4 should handle ordering across files."
   }
 }

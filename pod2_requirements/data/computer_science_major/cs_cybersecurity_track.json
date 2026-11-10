@@ -1,5 +1,37 @@
 [
     {
+        "requirement_id": "cs-cybersecurity-third-area",
+        "name": "CS Cybersecurity third area (one Area 2, 3, or 5 class)",
+        "category": "major",
+        "program": "CS-cybersecurity",
+        "catalog_year": 2026,
+        "rule": {
+            "kind": "any_of",
+            "children": [
+                { "kind": "course", "course_id": "CMSC420", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC421", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC422", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC423", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC424", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC426", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC427", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC470", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC471", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC472", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC430", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC433", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC434", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC435", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC436", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC460", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC466", "min_grade": "C-" }
+            ]
+        },
+        "source_url": "https://undergrad.cs.umd.edu/cybersecurity-degree-requirements",
+        "verified": false,
+        "allow_overlap": true
+    },
+    {
         "requirement_id": "cs-cybersecurity-required",
         "name": "CS Cybersecurity required courses",
         "category": "major",
@@ -31,37 +63,6 @@
                 { "kind": "course", "course_id": "CMSC430", "min_grade": "C-" },
                 { "kind": "course", "course_id": "CMSC433", "min_grade": "C-" },
                 { "kind": "course", "course_id": "CMSC451", "min_grade": "C-" }
-            ]
-        },
-        "source_url": "https://undergrad.cs.umd.edu/cybersecurity-degree-requirements",
-        "verified": false
-    },
-    {
-        "requirement_id": "cs-cybersecurity-third-area",
-        "name": "CS Cybersecurity third area (one Area 2, 3, or 5 class)",
-        "category": "major",
-        "program": "CS-cybersecurity",
-        "catalog_year": 2026,
-        "rule": {
-            "kind": "any_of",
-            "children": [
-                { "kind": "course", "course_id": "CMSC420", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC421", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC422", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC423", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC424", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC426", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC427", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC470", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC471", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC472", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC430", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC433", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC434", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC435", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC436", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC460", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC466", "min_grade": "C-" }
             ]
         },
         "source_url": "https://undergrad.cs.umd.edu/cybersecurity-degree-requirements",

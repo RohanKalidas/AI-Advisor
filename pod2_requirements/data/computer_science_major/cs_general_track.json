@@ -177,32 +177,15 @@
     },
     {
         "requirement_id": "cs-general-upper-electives-two",
-        "name": "CS General Track 2 upper level classes",
+        "name": "CS General Track upper level elective credits",
         "category": "major",
         "program": "CS-general",
         "catalog_year": 2026,
         "rule": {
-            "kind": "n_of",
-            "n": 2,
-            "children": [
-                {"kind": "course", "course_id": "CMSC320", "min_grade": "C-"},
-                {"kind": "course", "course_id": "CMSC335", "min_grade": "C-"},
-                {"kind": "course", "course_id": "CMSC389A", "min_grade": "C-"},
-                {"kind": "course", "course_id": "CMSC401", "min_grade": "C-"},
-                {"kind": "course", "course_id": "CMSC425", "min_grade": "C-"},
-                {"kind": "course", "course_id": "CMSC437", "min_grade": "C-"},
-                {
-                    "kind": "any_of",
-                    "children": [
-                        {"kind": "course", "course_id": "CMSC473", "min_grade": "C-"},
-                        {"kind": "course", "course_id": "CMSC476", "min_grade": "C-"}
-                    ]
-                },
-                {"kind": "course", "course_id": "CMSC475", "min_grade": "C-"},
-                {"kind": "course", "course_id": "CMSC477", "min_grade": "C-"}
-            ]
+            "kind": "text",
+            "text": "Upper Level Elective Courses: six credits from CMSC3XX or CMSC4XX excluding CMSC330 and CMSC351. Minimum grade C-."
         },
-        "source_url": "https://undergrad.cs.umd.edu/degree-requirements-cs-major",
+        "source_url": "https://undergrad.cs.umd.edu/general-track-degree-requirements-distributive-areas-all-tracks",
         "verified": false
     }
 ]

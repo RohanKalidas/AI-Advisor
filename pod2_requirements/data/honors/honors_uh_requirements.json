@@ -1,0 +1,54 @@
+[
+  {
+    "requirement_id": "honors-uh-required",
+    "name": "University Honors citation: Gateway and Vantage Point seminars",
+    "category": "program",
+    "program": "Honors-UH",
+    "catalog_year": null,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "HNUH100",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HNUH300",
+          "children": []
+        }
+      ]
+    },
+    "source_url": "https://universityhonors.umd.edu/curriculum/",
+    "verified": false
+  },
+  {
+    "requirement_id": "honors-uh-pairings",
+    "name": "University Honors citation: two HNUH2xx course pairings",
+    "category": "program",
+    "program": "Honors-UH",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Elective Course Pairings (12 credits): complete two pairs of HNUH2xx courses of your choosing, either two Thematic Clusters, two Theory & Practice Tracks, or one Thematic Cluster and one Theory & Practice Track. A Thematic Cluster (6 credits) is a Big Question course (that also satisfies one of your general education requirements) and your choice of an accompanying HNUH2xx course; clusters are only offered for two years at a time, with four new clusters beginning each academic year, and can be taken in any order. A Theory & Practice Track (6 credits) is a Theory course (offered every fall) and an experiential Practice course (offered every spring); tracks do not have an expiration date and are offered annually. Together with the 3 credits of required seminars, these make up the curriculum. Current options are listed at https://universityhonors.umd.edu/thematic-clusters/ and https://universityhonors.umd.edu/theory-practice-tracks/, and past clusters at https://universityhonors.umd.edu/thematic-clusters-archive/. The pairings rotate, so this schema does not encode specific course pairs; these conditions require review."
+    },
+    "source_url": "https://universityhonors.umd.edu/curriculum/",
+    "verified": false
+  },
+  {
+    "requirement_id": "honors-uh-program-policy",
+    "name": "University Honors citation: timing, probation and standing",
+    "category": "program",
+    "program": "Honors-UH",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "The University Honors curriculum is designed to be completed in 4-5 semesters, beginning with HNUH100 Gateway Seminar (taken by all first-semester UH students) and ending with HNUH300 Vantage Point Seminar (taken in the fourth or fifth semester). Students are expected to complete their clusters and tracks within 2 years; because one set of clusters cycles out the year a student enters, a student may need to complete a cluster in 1 year, and students are expected to plan their schedules according to the cycle of the cluster they choose. Students ideally finish or are enrolled in their last content seminars when they take Vantage Point. A student may be placed on UH probation if (A) their cumulative GPA is below 3.0, (B) they are found responsible for academic misconduct for receiving an unresolved XF in a non-UH course (regardless of GPA), and/or (C) they are found responsible by the Office of Student Conduct for behavioral misconduct. A student on UH probation has a registration block and cannot register for HNUH courses without permission. A student on probation due to GPA must meet with the Assistant Director for Academic Life to create a recovery plan and must request permission to enroll in UH courses every semester until their cumulative GPA reaches 3.0; they are still expected to complete UH requirements by the end of their 5th semester. A student with an XF cannot be awarded the citation unless the X is removed by completing the Academic Integrity Seminar and successfully petitioning the Appellate Board. Students receiving lower than a C- in an LLP course may be removed from their LLP and the Honors College. The page does not state a separate citation GPA or minimum course grade; 3.0 is the probation threshold. Students who need an exception to a UH academic policy submit the Exception to Policy form and meet with the UH Advisor. This schema cannot enforce semester timing, probation or conduct status; these conditions require review."
+    },
+    "source_url": "https://universityhonors.umd.edu/program-governance-policies/",
+    "verified": false
+  }
+]
