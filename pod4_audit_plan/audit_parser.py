@@ -40,6 +40,8 @@ def _term(season: str, year: str) -> int | None:
 def _program(name: str) -> str:
     """'CS Major' -> 'CS-major', 'UH' -> 'UH' (the profile.programs convention)."""
     words = name.split()
+    if " ".join(words).lower() in ("cs major", "cmsc major", "computer science major"):
+        return "CS-major"
     if len(words) >= 2 and words[-1].lower() in ("major", "minor"):
         return f"{'-'.join(words[:-1])}-{words[-1].lower()}"
     return "-".join(words)

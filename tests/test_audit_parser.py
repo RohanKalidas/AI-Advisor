@@ -8,9 +8,9 @@ from pod4_audit_plan.planner import Planner
 from reference.prereq import ReferenceEvaluator
 
 F = ROOT / "fixtures"
-load = lambda n: json.loads((F / n).read_text())
+load = lambda n: json.loads((F / n).read_text(encoding="utf-8"))
 parser = AuditParser()
-sample = (F / "sample_audit.txt").read_text()
+sample = (F / "sample_audit.txt").read_text(encoding="utf-8")
 courses = [c.Course.model_validate(x) for x in load("courses.json")]
 reqs = [c.Requirement.model_validate(x) for x in load("requirements.json")]
 
@@ -45,8 +45,14 @@ def test_terms_and_variant_formats():
     assert _rows(p) == [("CMSC132", "completed", "B-", 4.0, 202505),
                         ("MATH141H", "completed", "P", 4.0, 202512),
                         ("MATH140", "transfer", "A", 4.0, 202308)]
-    assert p.programs == ["CMSC-major", "STAT-minor", "UH"]
+    assert p.programs == ["CS-major", "STAT-minor", "UH"]
     assert (p.catalog_year, p.target_graduation_term, p.unreadable) == (2024, 202801, [])
+
+
+def test_computer_science_major_aliases():
+    for name in ("CS Major", "CMSC Major", "Computer Science Major"):
+        p = parser.parse(f"Program: {name}\nCOMPLETED\n")
+        assert p.programs == ["CS-major"]
 
 
 def test_unreadable_lines_are_recorded_not_guessed():
