@@ -82,7 +82,8 @@ class PrereqEvaluatorImpl:
                                                        text="course not found in catalog data")])
         if course.prereq_tree is None:
             return EligibilityResult(course_id=course_id, status="unknown",
-                                     blockers=[Blocker(kind="unparsed", text=course.raw.prereqs or "")])
+                                     blockers=[Blocker(kind="unparsed", text=course.raw.prereqs or "")],
+                                     notes=self._notes(course))
         taken = {}
         for t in profile.courses:
             if t.course_id not in taken or _rank(t) > _rank(taken[t.course_id]):
@@ -90,4 +91,9 @@ class PrereqEvaluatorImpl:
         state, blockers = self._eval(course.prereq_tree, taken)
         status = {"met": "eligible", "unmet": "not_eligible", "unknown": "unknown"}[state]
         return EligibilityResult(course_id=course_id, status=status,
-                                 blockers=[] if state == "met" else blockers)
+                                 blockers=[] if state == "met" else blockers,
+                                 notes=self._notes(course))
+
+    def _notes(self, course):
+        r = (course.raw.restrictions or "").strip()
+        return [r] if r else []
