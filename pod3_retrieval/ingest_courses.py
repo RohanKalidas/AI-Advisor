@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 from pinecone import Pinecone
 from pydantic import ValidationError
 
-from pod3_retrieval.models import Course
+from contract import Course
 
 
 # Project paths

@@ -55,9 +55,9 @@ class GeminiClient:
         max_output_tokens: int = 2048,   # Looser than 2000 to prevent answers from cutting off mid-sentence
         timeout_ms: int = DEFAULT_TIMEOUT_MS,
     ):
-        key = api_key if api_key is not None else os.getenv("GEMINI_API_KEY")
+        key = api_key if api_key is not None else os.getenv("LLM_API_KEY")
         if not key:
-            raise RuntimeError("GEMINI_API_KEY is not set (put it in .env and export it).")
+            raise RuntimeError("LLM_API_KEY is not set (put it in .env and export it).")
         self.model = model or os.getenv("GEMINI_MODEL", DEFAULT_MODEL)
         self._client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=timeout_ms))
         self._config = dict(

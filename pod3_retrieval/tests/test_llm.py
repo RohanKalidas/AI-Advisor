@@ -113,6 +113,6 @@ def test_bad_request_is_not_swallowed():
 
 
 def test_missing_key_fails_loudly(monkeypatch):
-    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
-    with pytest.raises(RuntimeError, match="GEMINI_API_KEY"):
+    monkeypatch.delenv("LLM_API_KEY", raising=False)
+    with pytest.raises(RuntimeError, match="LLM_API_KEY"):
         GeminiClient()
