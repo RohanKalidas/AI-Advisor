@@ -1,7 +1,7 @@
 """
 The real RecordStore behind fetchers.py: courses from Pod 1, requirements from Pod 2.
 
-* Courses: Pod 1's InMemoryCourseGraph (load_courses on courses_CMSC.json).
+* Courses: Pod 1's InMemoryCourseGraph (load_courses on courses_CMSC_parsed.json, the output of apply_trees.py).
 * Requirements: Pod 2 has no store class yet, only JSON files, so this module
   loads pod2_requirements/data/*.json into a plain id -> Requirement dict.
   This is NOT the RequirementStore from contract.py; that's Pod 2's to build.
@@ -22,7 +22,7 @@ from pod1_data_graph.course_graph import InMemoryCourseGraph, load_courses
 from pod3_retrieval.ids import REQ_DATA_DIR
 
 ROOT = Path(__file__).resolve().parents[1]
-COURSES_PATH = ROOT / "pod1_data_graph" / "data" / "courses_CMSC.json"
+COURSES_PATH = ROOT / "pod1_data_graph" / "data" / "courses_CMSC_parsed.json"
 
 PathLike = Union[str, Path]
 
