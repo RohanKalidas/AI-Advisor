@@ -1,4 +1,3 @@
-
 import json
 import os
 from pathlib import Path
@@ -7,7 +6,7 @@ from dotenv import load_dotenv
 from pinecone import Pinecone
 from pydantic import ValidationError
 
-from pod3_retrieval.models import Course
+from contract import Course
 
 
 # Project paths
@@ -16,7 +15,7 @@ DATA_PATH = (
     PROJECT_ROOT
     / "pod1_data_graph"
     / "data"
-    / "courses_CMSC.json"
+    / "courses_CMSC_parsed.json"
 )
 ENV_PATH = PROJECT_ROOT / "pod3_retrieval" / "api.env"
 
@@ -33,7 +32,7 @@ if not API_KEY:
 
 
 def build_course_text(course: Course) -> str:
-    """Build searchable text from the retained course fields."""
+    """Build semantic embedding text from course information."""
 
     gen_ed = "; ".join(
         ", ".join(group)
@@ -42,16 +41,23 @@ def build_course_text(course: Course) -> str:
 
     core = ", ".join(course.core)
 
-    # Keep None distinct from an explicitly empty string.
-    raw_relationships = "\n".join(
-        f"{field}: {'None' if value is None else value}"
-        for field, value in course.raw.model_dump().items()
+    semesters = ", ".join(
+        str(term) for term in course.semesters_offered
     )
 
-    fetched_on = (
-        course.fetched_on.isoformat()
-        if course.fetched_on is not None
-        else "None"
+    coreq_ids = ", ".join(
+        str(course_id) for course_id in course.coreq_ids
+    )
+
+    cross_listed_ids = ", ".join(
+        str(course_id) for course_id in course.cross_listed_ids
+    )
+
+    # Include original relationship wording, but omit missing values.
+    raw_relationships = "\n".join(
+        f"{field}: {value}"
+        for field, value in course.raw.model_dump().items()
+        if value is not None and value.strip()
     )
 
     return (
@@ -62,8 +68,10 @@ def build_course_text(course: Course) -> str:
         f"Credits: {course.credits_min}-{course.credits_max}\n"
         f"Gen Ed: {gen_ed}\n"
         f"Core: {core}\n"
-        f"Raw Relationships:\n{raw_relationships}\n"
-        f"Fetched On: {fetched_on}"
+        f"Semesters Offered: {semesters}\n"
+        f"Corequisite IDs: {coreq_ids}\n"
+        f"Cross-listed IDs: {cross_listed_ids}\n"
+        f"Raw Relationships:\n{raw_relationships}"
     )
 
 
@@ -94,32 +102,42 @@ def load_courses():
             print(f"Skipping incomplete course: {record}")
             continue
 
-        unique_courses[course_id] = {
+        # Serialize nested structures for Pinecone metadata.
+        metadata = {
             "_id": course_id,
             "text": build_course_text(course),
 
-            # Structured metadata
             "course_id": course_id,
             "name": name,
             "dept_id": course.dept_id,
-            "description": course.description,
             "credits_min": course.credits_min,
             "credits_max": course.credits_max,
-
-            # Preserve nested structures
+            "description": course.description,
             "gen_ed": json.dumps(course.gen_ed),
             "core": course.core,
-
-            # Preserve original relationship values, including nulls
+            "semesters_offered": [
+                str(term) for term in course.semesters_offered
+            ],
             "raw": json.dumps(course.raw.model_dump()),
-
-            # Store the date as an ISO-formatted string
-            "fetched_on": (
-                course.fetched_on.isoformat()
-                if course.fetched_on is not None
-                else None
-            ),
+            "coreq_ids": [
+                str(course_id) for course_id in course.coreq_ids
+            ],
+            "cross_listed_ids": [
+                str(course_id) for course_id in course.cross_listed_ids
+            ],
         }
+
+        # Only include prereq_tree when it exists.
+        if course.prereq_tree is not None:
+            metadata["prereq_tree"] = json.dumps(
+                course.prereq_tree.model_dump(mode="json")
+            )
+
+        # Only include fetched_on when it exists.
+        if course.fetched_on is not None:
+            metadata["fetched_on"] = course.fetched_on.isoformat()
+
+        unique_courses[course_id] = metadata
 
     return list(unique_courses.values())
 
