@@ -17,7 +17,8 @@ from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from contract import Answer, AskRequest, Citation
+from contract import (Answer, AskRequest, AuditParseRequest, Citation, Plan, StudentProfile,
+                      ValidatePlanRequest)
 
 ROOT = Path(__file__).resolve().parents[1]
 load_dotenv(ROOT / "pod3_retrieval" / "api.env")   # LLM_API_KEY, PINECONE_API_KEY
@@ -49,6 +50,14 @@ async def lifespan(app: FastAPI):
     else:
         from pod3_retrieval.advisor import PodThreeAdvisor   # heavy imports only when real
         app.state.advisor = PodThreeAdvisor.default()         # built once, never per question
+    # Pod 4 needs only local data (no API keys), so it loads in both real and fake mode.
+    from pod3_retrieval.store import CatalogStore
+    from pod4_audit_plan.audit_parser import AuditParser
+    from pod4_audit_plan.planner import Planner
+
+    store = CatalogStore.default()
+    app.state.audit_parser = AuditParser()
+    app.state.planner = Planner(list(store.courses._courses.values()), list(store.requirements.values()))
     yield
 
 
@@ -69,3 +78,13 @@ def health() -> dict:
 @app.post("/ask", response_model=Answer)
 def ask(req: AskRequest) -> Answer:
     return app.state.advisor.answer(req.question, req.profile, req.history)
+
+
+@app.post("/audit/parse", response_model=StudentProfile)
+def parse_audit(req: AuditParseRequest) -> StudentProfile:
+    return app.state.audit_parser.parse(req.audit_text)
+
+
+@app.post("/plan/validate", response_model=Plan)
+def validate_plan(req: ValidatePlanRequest) -> Plan:
+    return app.state.planner.validate(req.profile, req.plan)
