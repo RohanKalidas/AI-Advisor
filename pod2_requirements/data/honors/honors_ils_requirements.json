@@ -1,0 +1,194 @@
+[
+  {
+    "requirement_id": "honors-ils-core",
+    "name": "ILS citation: core course sequence",
+    "category": "program",
+    "program": "Honors-ILS",
+    "catalog_year": null,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "any_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "HLSC100",
+              "children": []
+            },
+            {
+              "kind": "text",
+              "children": [],
+              "text": "Students entering ILS as rising second-year students may substitute other UNIV 100 courses for HLSC100."
+            }
+          ]
+        },
+        {
+          "kind": "course",
+          "course_id": "HLSC280",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HLSC322",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HLSC102",
+          "children": []
+        }
+      ]
+    },
+    "source_url": "https://www.ils.umd.edu/courses",
+    "verified": false
+  },
+  {
+    "requirement_id": "honors-ils-second-year",
+    "name": "ILS citation: one fall-list course and a different spring-list course",
+    "category": "program",
+    "program": "Honors-ILS",
+    "catalog_year": null,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "any_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BSCI330H",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "BSCI411H",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "ENGL390H",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "HLSC374",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "HLTH234H",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "HLTH264H",
+              "children": []
+            }
+          ]
+        },
+        {
+          "kind": "any_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENGL390H",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "HLTH285H",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "HLTH264H",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "HLSC227",
+              "children": []
+            }
+          ]
+        },
+        {
+          "kind": "n_of",
+          "n": 2,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BSCI330H",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "BSCI411H",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "ENGL390H",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "HLSC374",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "HLTH234H",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "HLTH264H",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "HLTH285H",
+              "children": []
+            },
+            {
+              "kind": "course",
+              "course_id": "HLSC227",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "source_url": "https://www.ils.umd.edu/courses",
+    "verified": false
+  },
+  {
+    "requirement_id": "honors-ils-research",
+    "name": "ILS citation: 240-hour research experience",
+    "category": "program",
+    "program": "Honors-ILS",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Complete a 240-hour relevant biology-related research experience, including an electronic portfolio (ePortfolio), in the first two years on campus in order to receive the ILS honors citation. 240 hours is approximately two semesters at 10 hours per week or one summer full-time at 40 hours per week. Research can be completed in fall or spring semesters, winter sessions, or summer break, on or off campus; ILS strongly advises students not to begin research until the summer after their first year at the earliest. Being a member of the iGEM team is one way to fulfill the requirement. This schema cannot track research hours or the ePortfolio; these conditions require review."
+    },
+    "source_url": "https://www.ils.umd.edu/research",
+    "verified": false
+  },
+  {
+    "requirement_id": "honors-ils-citation-policy",
+    "name": "ILS citation: credits, service, timing and registration",
+    "category": "program",
+    "program": "Honors-ILS",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "ILS students are awarded an Honors College Citation in Integrated Life Sciences for completing the course sequence totaling 16 credits, which includes a service-learning experience, and an authentic research experience. Service learning starts in HLSC100 in the first fall and is completed in HLSC102 in the first spring with 25 hours of service with a community partner. Published sequence: first fall HLSC100 and HLSC280; first spring HLSC322 and HLSC102, with BSCI279H (Catalyst Seminar, 1 credit, first-year students only) suggested but not required; second fall one course from BSCI330H, BSCI411H, ENGL390H, HLSC374, HLTH234H, HLTH264H; second spring one course from ENGL390H, HLTH285H, HLTH264H, HLSC227. Incoming students with a 4/5 on the AP Biology exam, a 6/7 on the IB Biology exam, or transfer credit equivalent to BSCI170/171 register for HLSC280 in the first fall; other students register for BSCI170 and its lab in the first fall (the page lists BSCI170/180 in the table and BSCI170/171 in the note) and must complete HLSC280 in the first semester of their sophomore year. The page states 16 credits, but the listed choices total 13-16 credits depending on the second-year selections (the catalog lists HLSC227 as 1 credit); whether fewer than 16 credits completes the citation requires review. Most students finish within their first two years; the program allows second-year flexibility for study abroad, the federal semester program and similar conflicts, and students must discuss their plans with the ILS Associate Director as soon as they see a conflict. Citations are awarded at the Honors College ceremony each fall: students who finish coursework in their first two years receive the citation in the fall of junior year, and students who finish as juniors receive it in the fall of senior year. ENGL390H double counts for ILS and the graduation requirement; it is popular, so many students take it as juniors and receive the citation in the fall of senior year. ILS cannot reserve seats in courses taught outside the program; HLSC courses have guaranteed seats, and HLTH234H and HLTH264H require contacting Dr. Kramer to get permission from departmental schedulers to register. The page states no minimum course grade or GPA for the citation; do not infer Honors Humanities or other program thresholds. This schema cannot enforce semester timing; these conditions require review."
+    },
+    "source_url": "https://www.ils.umd.edu/courses",
+    "verified": false
+  }
+]
