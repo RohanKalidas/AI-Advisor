@@ -31,7 +31,7 @@ def load_requirements(source: PathLike = REQ_DATA_DIR) -> list[Requirement]:
     """Validate every record in a Pod 2 JSON file, or in every *.json in a directory.
     Files are read in sorted order, so the result is deterministic."""
     source = Path(source)
-    files = sorted(source.glob("*.json")) if source.is_dir() else [source]
+    files = sorted(source.rglob("*.json")) if source.is_dir() else [source]
     if not files:
         raise FileNotFoundError(f"No requirement JSON files found at {source}")
     reqs: list[Requirement] = []
