@@ -45,38 +45,36 @@
 
   /* TRUE LIQUID GLASS CSS */
   .glass-panel {
-    background: linear-gradient(135deg, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0.15) 100%);
-    backdrop-filter: blur(28px) saturate(160%);
-    -webkit-backdrop-filter: blur(28px) saturate(160%);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.05) 100%);
+    backdrop-filter: blur(32px) saturate(160%);
+    -webkit-backdrop-filter: blur(32px) saturate(160%);
     border: 1px solid rgba(255, 255, 255, 0.5);
     border-top: 1.5px solid rgba(255, 255, 255, 0.9);
     border-left: 1.5px solid rgba(255, 255, 255, 0.9);
     box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15), inset 0 2px 5px rgba(255, 255, 255, 0.4);
   }
 
+  /* Lowered opacity on the yellow gradient to show more blur/background */
   .glass-yellow {
-    background: linear-gradient(135deg, rgba(255, 236, 139, 0.75) 0%, rgba(255, 236, 139, 0.35) 100%);
+    background: linear-gradient(135deg, rgba(255, 236, 139, 0.55) 0%, rgba(255, 236, 139, 0.15) 100%);
     backdrop-filter: blur(28px) saturate(180%);
     -webkit-backdrop-filter: blur(28px) saturate(180%);
-    border: 1px solid rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.6);
     border-top: 1.5px solid rgba(255, 255, 255, 1);
     border-left: 1.5px solid rgba(255, 255, 255, 1);
-    box-shadow: 0 16px 32px rgba(122, 0, 16, 0.2), inset 0 2px 5px rgba(255, 255, 255, 0.7);
+    box-shadow: 0 16px 32px rgba(122, 0, 16, 0.15), inset 0 2px 5px rgba(255, 255, 255, 0.6);
   }
 
+  /* Lowered opacity on the red gradient to show more blur/background */
   .glass-red {
-    background: linear-gradient(135deg, rgba(122, 0, 16, 0.85) 0%, rgba(122, 0, 16, 0.65) 100%);
-    backdrop-filter: blur(20px) saturate(150%);
-    -webkit-backdrop-filter: blur(20px) saturate(150%);
-    border: 1px solid rgba(255, 255, 255, 0.4);
-    border-top: 1.5px solid rgba(255, 255, 255, 0.7);
-    border-left: 1.5px solid rgba(255, 255, 255, 0.7);
-    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3), inset 0 2px 4px rgba(255, 255, 255, 0.4);
+    background: linear-gradient(135deg, rgba(122, 0, 16, 0.65) 0%, rgba(122, 0, 16, 0.3) 100%);
+    backdrop-filter: blur(24px) saturate(150%);
+    -webkit-backdrop-filter: blur(24px) saturate(150%);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-top: 1.5px solid rgba(255, 255, 255, 0.6);
+    border-left: 1.5px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2), inset 0 2px 4px rgba(255, 255, 255, 0.3);
   }
-
-  /* Clean, smooth top-left/top-right tails for chat bubbles */
-  .bubble-bot { border-top-left-radius: 4px !important; }
-  .bubble-user { border-top-right-radius: 4px !important; }
 </style>
 </head>
 <body class="bg-customBgRed text-slate-900 flex flex-col h-screen antialiased">
@@ -84,7 +82,6 @@
 <!-- HEADER -->
 <header class="border-b-[6px] border-darkerRed/30 px-6 py-4 flex items-center shadow-2xl z-10 shrink-0 bg-maryland-arms relative">
   <div class="glass-yellow px-6 py-3 rounded-2xl flex items-center">
-    <!-- Using ultra-reliable ESPN CDN for the Maryland Logo -->
     <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/120.png" alt="Maryland Logo" class="w-14 h-auto mr-4 drop-shadow-md">
     <h1 class="text-3xl font-black tracking-tight text-darkerRed uppercase drop-shadow-sm">UMD AI Advisor</h1>
   </div>
@@ -93,7 +90,7 @@
 <!-- MAIN CONTENT SPLIT -->
 <main class="flex-1 max-w-[98%] w-full mx-auto p-4 md:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6 min-h-0">
   
-  <!-- LEFT COLUMN: Audit & Profile (Tighter padding to fit vertically) -->
+  <!-- LEFT COLUMN: Audit & Profile -->
   <section id="auditCard" class="lg:col-span-3 flex flex-col space-y-6 min-h-0 pb-2">
     
     <!-- Upload State (Glass) -->
@@ -142,7 +139,7 @@
     <!-- Floating Chat Input Pill -->
     <div class="absolute bottom-6 left-0 right-0 px-6">
       
-      <!-- Suggestions (Opaque Yellow, wrapped safely so they don't clip) -->
+      <!-- Suggestions (Now using glass-yellow) -->
       <div id="suggest" class="flex flex-wrap gap-3 justify-center mb-4 w-full px-2"></div>
       
       <form id="form" class="max-w-5xl mx-auto flex flex-col">
@@ -207,9 +204,9 @@ function scrollLog() { $("log").scrollTop = $("log").scrollHeight; }
 function addMsg(role, text, opts = {}) {
   const wrapper = el("div", "flex " + (role === "user" ? "justify-end" : "justify-start") + " mb-2");
   
-  // Both boxes use liquid glass effects and subtle CSS tails
-  const userStyle = "bubble-user glass-red text-white font-bold rounded-[2rem] px-8 py-5 max-w-[80%] text-lg leading-relaxed shadow-lg";
-  const botStyle = "bubble-bot glass-yellow text-slate-900 rounded-[2rem] p-8 max-w-[90%] text-lg font-bold leading-relaxed shadow-lg " + (opts.err ? "!bg-red-500/90 text-white border-white/50" : "");
+  // Both boxes use liquid glass effects. Tails achieved via native rounded corners to preserve backdrop blur.
+  const userStyle = "glass-red text-white font-bold rounded-[2rem] rounded-tr-md px-8 py-5 max-w-[80%] text-lg leading-relaxed shadow-lg";
+  const botStyle = "glass-yellow text-slate-900 rounded-[2rem] rounded-tl-md p-8 max-w-[90%] text-lg font-bold leading-relaxed shadow-lg " + (opts.err ? "!bg-red-500/90 text-white border-white/50" : "");
   
   const m = el("div", role === "user" ? userStyle : botStyle);
   
@@ -284,8 +281,8 @@ $("resetChat").addEventListener("click", () => { state.history = []; $("log").re
 function showSuggestions() {
   const s = $("suggest"); s.hidden = false; s.replaceChildren();
   for (const q of ["What are the prerequisites for CMSC216?", "Can I take CMSC351?", "Which CMSC courses cover machine learning?"]) {
-    // Solid opaque yellow buttons, wrapping allowed
-    const b = el("button", "text-sm font-black bg-solidYellow border-2 border-white/80 text-darkerRed px-5 py-2.5 rounded-2xl hover:brightness-105 transition-all shadow-md uppercase tracking-wider", q); 
+    // Replaced solid background with glass-yellow for the buttons
+    const b = el("button", "text-sm font-black glass-yellow text-darkerRed px-5 py-2.5 rounded-2xl hover:brightness-105 transition-all shadow-md uppercase tracking-wider", q); 
     b.type = "button"; b.addEventListener("click", () => ask(q)); s.appendChild(b);
   }
 }
