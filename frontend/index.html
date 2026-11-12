@@ -18,8 +18,9 @@
       extend: {
         fontFamily: { sans: ['Inter', 'sans-serif'] },
         colors: { 
-            customBgRed: '#FA284C', /* Vibrant Red Background */
-            darkerRed: '#7a0010'    /* Deep crimson for text/accents */
+            customBgRed: '#FA284C', 
+            darkerRed: '#7a0010',
+            solidYellow: '#FFEC8B'
         }
       }
     }
@@ -29,7 +30,6 @@
 <style>
   html, body { height: 100%; overflow: hidden; font-size: 16px; }
   
-  /* Scrollbar Styling */
   ::-webkit-scrollbar { width: 10px; height: 10px; }
   ::-webkit-scrollbar-track { background: transparent; }
   ::-webkit-scrollbar-thumb { background: rgba(122, 0, 16, 0.4); border-radius: 10px; border: 2px solid transparent; background-clip: padding-box; }
@@ -43,10 +43,7 @@
     background-size: 120px 120px;
   }
 
-  /* 
-   * TRUE LIQUID GLASS CSS 
-   * Uses gradients, heavy blurring, and distinct inner top/left highlights to simulate light hitting a 3D glass edge.
-   */
+  /* TRUE LIQUID GLASS CSS */
   .glass-panel {
     background: linear-gradient(135deg, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0.15) 100%);
     backdrop-filter: blur(28px) saturate(160%);
@@ -58,115 +55,109 @@
   }
 
   .glass-yellow {
-    background: linear-gradient(135deg, rgba(255, 236, 139, 0.65) 0%, rgba(255, 236, 139, 0.25) 100%);
+    background: linear-gradient(135deg, rgba(255, 236, 139, 0.75) 0%, rgba(255, 236, 139, 0.35) 100%);
     backdrop-filter: blur(28px) saturate(180%);
     -webkit-backdrop-filter: blur(28px) saturate(180%);
-    border: 1px solid rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.7);
     border-top: 1.5px solid rgba(255, 255, 255, 1);
     border-left: 1.5px solid rgba(255, 255, 255, 1);
-    box-shadow: 0 16px 40px rgba(122, 0, 16, 0.25), inset 0 2px 5px rgba(255, 255, 255, 0.6);
+    box-shadow: 0 16px 32px rgba(122, 0, 16, 0.2), inset 0 2px 5px rgba(255, 255, 255, 0.7);
   }
 
   .glass-red {
-    background: linear-gradient(135deg, rgba(122, 0, 16, 0.85) 0%, rgba(122, 0, 16, 0.6) 100%);
+    background: linear-gradient(135deg, rgba(122, 0, 16, 0.85) 0%, rgba(122, 0, 16, 0.65) 100%);
     backdrop-filter: blur(20px) saturate(150%);
     -webkit-backdrop-filter: blur(20px) saturate(150%);
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    border-top: 1px solid rgba(255, 255, 255, 0.6);
-    border-left: 1px solid rgba(255, 255, 255, 0.6);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3), inset 0 2px 4px rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-top: 1.5px solid rgba(255, 255, 255, 0.7);
+    border-left: 1.5px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3), inset 0 2px 4px rgba(255, 255, 255, 0.4);
   }
 
   /* Clean, smooth top-left/top-right tails for chat bubbles */
   .bubble-bot { border-top-left-radius: 4px !important; }
   .bubble-user { border-top-right-radius: 4px !important; }
-  
-  /* Hide scrollbar for inline suggestions */
-  .no-scrollbar::-webkit-scrollbar { display: none; }
-  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 </style>
 </head>
 <body class="bg-customBgRed text-slate-900 flex flex-col h-screen antialiased">
 
-<!-- HEADER: Full Width Maryland Flag Pattern -->
-<header class="border-b-[6px] border-darkerRed/30 px-8 py-5 flex items-center shadow-2xl z-10 shrink-0 bg-maryland-arms relative">
-  <div class="glass-yellow px-8 py-4 rounded-3xl flex items-center">
-    <!-- Double-fallback robust Testudo image loading -->
-    <img src="https://brand.umd.edu/files/2023-09/primary-mark-1.svg" 
-         onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Maryland_Terrapins_logo.svg/200px-Maryland_Terrapins_logo.svg.png';" 
-         alt="Testudo" class="w-20 h-auto mr-6 drop-shadow-md">
-    <h1 class="text-4xl font-black tracking-tight text-darkerRed uppercase drop-shadow-sm">UMD AI Advisor</h1>
+<!-- HEADER -->
+<header class="border-b-[6px] border-darkerRed/30 px-6 py-4 flex items-center shadow-2xl z-10 shrink-0 bg-maryland-arms relative">
+  <div class="glass-yellow px-6 py-3 rounded-2xl flex items-center">
+    <!-- Using ultra-reliable ESPN CDN for the Maryland Logo -->
+    <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/120.png" alt="Maryland Logo" class="w-14 h-auto mr-4 drop-shadow-md">
+    <h1 class="text-3xl font-black tracking-tight text-darkerRed uppercase drop-shadow-sm">UMD AI Advisor</h1>
   </div>
 </header>
 
 <!-- MAIN CONTENT SPLIT -->
-<!-- max-w-[95%] scales the grid to the edges of the monitor -->
-<main class="flex-1 max-w-[95%] w-full mx-auto p-6 md:p-10 grid grid-cols-1 lg:grid-cols-12 gap-10 min-h-0">
+<main class="flex-1 max-w-[98%] w-full mx-auto p-4 md:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6 min-h-0">
   
-  <!-- LEFT COLUMN: Audit & Profile (Removed scrollbar, sized naturally) -->
-  <section id="auditCard" class="lg:col-span-3 flex flex-col space-y-8 min-h-0 pb-4">
+  <!-- LEFT COLUMN: Audit & Profile (Tighter padding to fit vertically) -->
+  <section id="auditCard" class="lg:col-span-3 flex flex-col space-y-6 min-h-0 pb-2">
     
     <!-- Upload State (Glass) -->
-    <div class="glass-yellow rounded-[2.5rem] p-10 flex flex-col shrink-0">
-      <div class="flex items-center justify-between mb-8 border-b-[3px] border-darkerRed/10 pb-4">
-        <h2 class="text-2xl font-black text-darkerRed uppercase tracking-wider">Your Degree Audit</h2>
-        <button id="clearBtn" type="button" class="text-base font-black text-darkerRed/60 hover:text-darkerRed underline transition-colors">Reset</button>
+    <div class="glass-yellow rounded-[2rem] p-6 flex flex-col shrink-0">
+      <div class="flex items-center justify-between mb-4 border-b-2 border-darkerRed/10 pb-2">
+        <h2 class="text-xl font-black text-darkerRed uppercase tracking-wide">Your Degree Audit</h2>
+        <button id="clearBtn" type="button" class="text-sm font-bold text-darkerRed/60 hover:text-darkerRed underline transition-colors">Reset</button>
       </div>
       
-      <label for="file" class="block text-lg font-black text-darkerRed mb-3">Upload PDF or .txt</label>
+      <label for="file" class="block text-sm font-black text-darkerRed mb-2">Upload PDF or .txt</label>
+      <input type="file" id="file" accept=".pdf,.txt,application/pdf,text/plain" class="block w-full text-sm text-darkerRed file:mr-4 file:py-2.5 file:px-5 file:rounded-xl file:border-none file:text-sm file:font-black file:bg-white/80 file:text-darkerRed hover:file:bg-white mb-4 cursor-pointer transition-all shadow-sm">
       
-      <!-- Scaled up file input -->
-      <input type="file" id="file" accept=".pdf,.txt,application/pdf,text/plain" class="block w-full text-lg text-darkerRed file:mr-6 file:py-4 file:px-8 file:rounded-2xl file:border-none file:text-lg file:font-black file:bg-white/80 file:text-darkerRed hover:file:bg-white mb-8 cursor-pointer transition-all shadow-sm">
+      <label for="auditText" class="block text-sm font-black text-darkerRed mb-2">...or paste text</label>
+      <textarea id="auditText" rows="3" placeholder="Paste audit text here..." class="w-full liquid-glass rounded-xl p-3 text-sm font-mono font-bold focus:outline-none focus:bg-white/70 focus:border-white focus:ring-4 focus:ring-white/50 transition-all resize-none mb-4 shadow-inner text-slate-800"></textarea>
       
-      <div class="flex gap-4 mb-4">
-        <button id="parseBtn" disabled class="flex-1 glass-red hover:brightness-110 disabled:opacity-50 text-white font-black py-5 rounded-[1.5rem] transition-all shadow-xl text-lg uppercase tracking-widest">Read Audit</button>
+      <div class="flex gap-3">
+        <button id="parseBtn" disabled class="flex-1 glass-red hover:brightness-110 disabled:opacity-50 text-white font-black py-3 rounded-xl transition-all shadow-lg text-lg uppercase tracking-wider">Read Audit</button>
       </div>
-      <div class="text-sm font-bold text-darkerRed/70 mt-3 text-center">Audits stay local. Use redacted data for demos.</div>
       
       <!-- Error / Output containers -->
-      <div id="auditErr" class="mt-8 glass-red !bg-red-500/80 border-l-[8px] !border-white p-5 text-white font-bold text-lg rounded-r-2xl" hidden></div>
-      <div id="auditOut" class="mt-8" hidden></div>
+      <div id="auditErr" class="mt-4 glass-red !bg-red-500/80 border-l-[6px] !border-white p-4 text-white font-bold text-sm rounded-r-xl" hidden></div>
+      <div id="auditOut" class="mt-4" hidden></div>
     </div>
 
     <!-- Profile Goals (Glass) -->
-    <div class="glass-yellow rounded-[2.5rem] p-10 space-y-8 shrink-0">
+    <div class="glass-yellow rounded-[2rem] p-6 space-y-4 shrink-0">
       <div>
-        <label for="grad" class="block text-lg font-black text-darkerRed mb-3">Target Graduation</label>
-        <select id="grad" class="w-full glass-panel rounded-2xl px-6 py-5 text-lg font-bold text-slate-800 focus:outline-none focus:bg-white/80 focus:ring-4 focus:ring-white/50 transition-all cursor-pointer">
+        <label for="grad" class="block text-sm font-black text-darkerRed mb-2">Target Graduation</label>
+        <select id="grad" class="w-full glass-panel rounded-xl px-4 py-3 text-base font-bold text-slate-800 focus:outline-none focus:bg-white/80 focus:ring-4 focus:ring-white/50 transition-all cursor-pointer">
           <option value="">Not set</option>
         </select>
       </div>
       <div>
-        <label for="interests" class="block text-lg font-black text-darkerRed mb-3">Interests</label>
-        <input type="text" id="interests" placeholder="e.g. machine learning, security" class="w-full glass-panel rounded-2xl px-6 py-5 text-lg font-bold text-slate-800 focus:outline-none focus:bg-white/80 focus:ring-4 focus:ring-white/50 transition-all" autocomplete="off">
+        <label for="interests" class="block text-sm font-black text-darkerRed mb-2">Interests</label>
+        <input type="text" id="interests" placeholder="e.g. machine learning, security" class="w-full glass-panel rounded-xl px-4 py-3 text-base font-bold text-slate-800 focus:outline-none focus:bg-white/80 focus:ring-4 focus:ring-white/50 transition-all" autocomplete="off">
       </div>
     </div>
   </section>
 
   <!-- RIGHT COLUMN: Chat Interface (Glass) -->
-  <section id="chatCard" class="lg:col-span-9 flex flex-col relative min-h-0 glass-panel rounded-[3rem] p-6 sm:p-10 mb-4">
+  <section id="chatCard" class="lg:col-span-9 flex flex-col relative min-h-0 glass-panel rounded-[2.5rem] p-4 sm:p-6 mb-2">
     
     <!-- Chat History Area -->
-    <div id="log" aria-live="polite" class="flex-1 overflow-y-auto pb-[18rem] space-y-10 pr-4 lg:pr-6 scroll-smooth pt-4"></div>
+    <div id="log" aria-live="polite" class="flex-1 overflow-y-auto pb-44 space-y-6 pr-3 lg:pr-5 scroll-smooth pt-2"></div>
 
     <!-- Floating Chat Input Pill -->
-    <div class="absolute bottom-8 left-0 right-0 px-10">
-      <!-- Suggestions (Forced inline, no wrap) -->
-      <div id="suggest" class="flex flex-row gap-4 justify-center mb-8 w-full overflow-x-auto no-scrollbar whitespace-nowrap px-4"></div>
+    <div class="absolute bottom-6 left-0 right-0 px-6">
       
-      <form id="form" class="max-w-6xl mx-auto flex flex-col">
-        <div class="w-full glass-yellow rounded-full p-4 flex items-center focus-within:ring-4 focus-within:ring-white/60 transition-all relative">
+      <!-- Suggestions (Opaque Yellow, wrapped safely so they don't clip) -->
+      <div id="suggest" class="flex flex-wrap gap-3 justify-center mb-4 w-full px-2"></div>
+      
+      <form id="form" class="max-w-5xl mx-auto flex flex-col">
+        <div class="w-full glass-yellow rounded-full p-2 flex items-center focus-within:ring-4 focus-within:ring-white/60 transition-all relative">
           
-          <input type="text" id="q" maxlength="2000" placeholder="Ask about a UMD course or requirement..." class="flex-1 bg-transparent px-8 py-5 text-2xl font-bold text-darkerRed focus:outline-none placeholder-darkerRed/50" autocomplete="off">
+          <input type="text" id="q" maxlength="2000" placeholder="Ask about a UMD course or requirement..." class="flex-1 bg-transparent px-6 py-3 text-lg font-bold text-darkerRed focus:outline-none placeholder-darkerRed/60" autocomplete="off">
           
-          <button id="resetChat" type="button" class="text-base font-black text-darkerRed/60 hover:text-darkerRed px-6 transition-colors uppercase tracking-wider">Clear</button>
+          <button id="resetChat" type="button" class="text-sm font-black text-darkerRed/60 hover:text-darkerRed px-4 transition-colors uppercase tracking-wider">Clear</button>
           
           <!-- Liquid Red Send Button -->
-          <button id="send" type="submit" class="glass-red hover:brightness-110 disabled:opacity-50 transition-all text-white rounded-full px-12 py-5 text-xl font-black shadow-lg ml-3 uppercase tracking-widest">Send</button>
+          <button id="send" type="submit" class="glass-red hover:brightness-110 disabled:opacity-50 transition-all text-solidYellow rounded-full px-10 py-3 text-lg font-black shadow-md ml-2 uppercase tracking-widest">Send</button>
         </div>
         
         <!-- Character counter naturally below the input box -->
-        <div class="text-right mt-4 mr-10 text-base font-bold text-darkerRed drop-shadow-sm">
+        <div class="text-right mt-2 mr-8 text-sm font-bold text-darkerRed drop-shadow-sm">
           <span id="count">0</span> / 2000
         </div>
       </form>
@@ -178,6 +169,27 @@
 const MAX_HISTORY = 10, MAX_MSG = 4000, MAX_Q = 2000;
 const state = { parsed: null, history: [], busy: false, file: null };
 const $ = id => document.getElementById(id);
+
+const SAMPLE = `SYNTHETIC SAMPLE AUDIT. Fake data, not a real student.
+Student: Sample Student        Program: CS Major        Catalog year: 2025
+
+COMPLETED
+  CMSC131  Object-Oriented Programming I    A    4 cr   Fall 2025
+  CMSC132  Object-Oriented Programming II   B+   4 cr   Spring 2026
+  MATH140  Calculus I                       A-   4 cr   Fall 2025
+  MATH141  Calculus II                      B    4 cr   Spring 2026
+  CMSC250  Discrete Structures              B    4 cr   Spring 2026
+
+IN PROGRESS
+  CMSC216  Introduction to Computer Systems       4 cr   Fall 2026
+
+REMAINING
+  Major core:        CMSC330, CMSC351
+  Upper-level electives:  5 more
+
+TRANSFER CREDIT
+  (table not shown)
+`;
 
 (function fillTerms() {
   const names = { "01": "Spring", "08": "Fall", "12": "Winter" };
@@ -193,32 +205,32 @@ function scrollLog() { $("log").scrollTop = $("log").scrollHeight; }
 
 /* ---------- chat ---------- */
 function addMsg(role, text, opts = {}) {
-  const wrapper = el("div", "flex " + (role === "user" ? "justify-end" : "justify-start") + " mb-4");
+  const wrapper = el("div", "flex " + (role === "user" ? "justify-end" : "justify-start") + " mb-2");
   
   // Both boxes use liquid glass effects and subtle CSS tails
-  const userStyle = "bubble-user glass-red text-white font-bold rounded-[2.5rem] px-10 py-6 max-w-[80%] text-xl leading-relaxed";
-  const botStyle = "bubble-bot glass-yellow text-slate-900 rounded-[2.5rem] p-10 max-w-[90%] text-xl font-bold leading-relaxed " + (opts.err ? "!bg-red-500/90 text-white border-white/50" : "");
+  const userStyle = "bubble-user glass-red text-white font-bold rounded-[2rem] px-8 py-5 max-w-[80%] text-lg leading-relaxed shadow-lg";
+  const botStyle = "bubble-bot glass-yellow text-slate-900 rounded-[2rem] p-8 max-w-[90%] text-lg font-bold leading-relaxed shadow-lg " + (opts.err ? "!bg-red-500/90 text-white border-white/50" : "");
   
   const m = el("div", role === "user" ? userStyle : botStyle);
   
   m.appendChild(el("div", "whitespace-pre-wrap", text));
   
   if (opts.answer) {
-    const meta = el("div", "mt-8 pt-6 border-t-[3px] border-darkerRed/20 flex flex-wrap gap-4 items-center");
+    const meta = el("div", "mt-6 pt-5 border-t-[3px] border-darkerRed/20 flex flex-wrap gap-3 items-center");
     
     if (opts.answer.status === "insufficient_evidence") {
-      meta.appendChild(el("span", "text-sm font-black text-amber-900 bg-amber-400/90 border-2 border-white/60 px-4 py-2 rounded-xl shadow-md uppercase tracking-wider", "Not enough evidence"));
+      meta.appendChild(el("span", "text-xs font-black text-amber-900 bg-amber-400/90 border-2 border-white/60 px-3 py-1.5 rounded-lg shadow-sm uppercase tracking-wider backdrop-blur-sm", "Not enough evidence"));
     } else if (opts.answer.status === "off_topic") {
-      meta.appendChild(el("span", "text-sm font-black text-slate-800 bg-slate-300/90 border-2 border-white/60 px-4 py-2 rounded-xl shadow-md uppercase tracking-wider", "Off topic"));
+      meta.appendChild(el("span", "text-xs font-black text-slate-800 bg-slate-300/90 border-2 border-white/60 px-3 py-1.5 rounded-lg shadow-sm uppercase tracking-wider backdrop-blur-sm", "Off topic"));
     }
 
     for (const c of opts.answer.citations || []) {
-      const d = el("div", "inline-flex items-center px-5 py-2.5 rounded-full text-sm font-black bg-white/70 text-darkerRed border-2 border-white/90 shadow-md backdrop-blur-xl");
-      d.appendChild(el("strong", "mr-3 text-darkerRed", c.source_id));
+      const d = el("div", "inline-flex items-center px-4 py-2 rounded-full text-xs font-black bg-white/70 text-darkerRed border-2 border-white/90 shadow-sm backdrop-blur-md");
+      d.appendChild(el("strong", "mr-2 text-darkerRed", c.source_id));
       if(c.detail) d.appendChild(document.createTextNode(c.detail));
       if(c.as_of) d.appendChild(document.createTextNode(" (" + c.as_of + ")"));
       if(c.source_url) {
-        const a = el("a", "ml-3 text-blue-700 hover:text-blue-900 hover:underline", "source");
+        const a = el("a", "ml-2 text-blue-700 hover:text-blue-900 hover:underline", "source");
         a.href = c.source_url; a.target = "_blank"; a.rel = "noopener";
         d.appendChild(a);
       }
@@ -272,7 +284,8 @@ $("resetChat").addEventListener("click", () => { state.history = []; $("log").re
 function showSuggestions() {
   const s = $("suggest"); s.hidden = false; s.replaceChildren();
   for (const q of ["What are the prerequisites for CMSC216?", "Can I take CMSC351?", "Which CMSC courses cover machine learning?"]) {
-    const b = el("button", "text-base font-black glass-yellow text-darkerRed px-8 py-4 rounded-full hover:brightness-110 hover:scale-[1.02] transition-all shadow-lg uppercase tracking-wider whitespace-nowrap", q); 
+    // Solid opaque yellow buttons, wrapping allowed
+    const b = el("button", "text-sm font-black bg-solidYellow border-2 border-white/80 text-darkerRed px-5 py-2.5 rounded-2xl hover:brightness-105 transition-all shadow-md uppercase tracking-wider", q); 
     b.type = "button"; b.addEventListener("click", () => ask(q)); s.appendChild(b);
   }
 }
@@ -310,27 +323,27 @@ $("parseBtn").addEventListener("click", async () => {
 function renderAudit(p) {
   const out = $("auditOut"); out.replaceChildren(); out.hidden = false;
   
-  const head = el("div", "flex flex-wrap gap-4 mb-6 border-t-[3px] border-darkerRed/20 pt-6");
-  head.appendChild(el("span", "text-base font-black text-white glass-red px-5 py-2.5 rounded-xl shadow-md uppercase tracking-widest", p.courses.length + " courses read"));
-  if(p.catalog_year) head.appendChild(el("span", "text-base font-black text-white glass-red px-5 py-2.5 rounded-xl shadow-md uppercase tracking-widest", "Catalog: " + p.catalog_year));
-  for (const x of p.programs) head.appendChild(el("span", "text-base font-black text-darkerRed glass-yellow px-5 py-2.5 rounded-xl shadow-md uppercase tracking-widest", x));
+  const head = el("div", "flex flex-wrap gap-3 mb-4 border-t-[3px] border-darkerRed/20 pt-4");
+  head.appendChild(el("span", "text-sm font-black text-white glass-red px-4 py-2 rounded-xl shadow-sm uppercase tracking-widest", p.courses.length + " courses read"));
+  if(p.catalog_year) head.appendChild(el("span", "text-sm font-black text-white glass-red px-4 py-2 rounded-xl shadow-sm uppercase tracking-widest", "Catalog: " + p.catalog_year));
+  for (const x of p.programs) head.appendChild(el("span", "text-sm font-black text-darkerRed glass-yellow px-4 py-2 rounded-xl shadow-sm uppercase tracking-widest", x));
   out.appendChild(head);
 
   if (p.courses.length) {
-    const wrap = el("div", "overflow-hidden rounded-3xl glass-panel shadow-inner");
-    const t = el("table", "w-full text-base text-left");
-    const hr = el("tr", "glass-yellow border-b-4 border-white/50");
+    const wrap = el("div", "overflow-hidden rounded-2xl glass-panel shadow-inner");
+    const t = el("table", "w-full text-sm text-left");
+    const hr = el("tr", "glass-yellow border-b-2 border-white/50");
     for (const h of ["Course", "Status", "Grade", "Term"]) {
-      hr.appendChild(el("th", "py-5 px-6 font-black text-darkerRed uppercase tracking-widest", h));
+      hr.appendChild(el("th", "py-3 px-4 font-black text-darkerRed uppercase tracking-widest", h));
     }
     t.appendChild(hr);
     for (const c of p.courses) {
-      const r = el("tr", "border-b-2 border-darkerRed/10 last:border-0 hover:bg-white/50 transition-colors"); 
-      r.appendChild(el("td", "py-4 px-6 font-black text-slate-900", c.course_id));
+      const r = el("tr", "border-b-[1px] border-darkerRed/10 last:border-0 hover:bg-white/50 transition-colors"); 
+      r.appendChild(el("td", "py-3 px-4 font-black text-slate-900", c.course_id));
       const statusColor = c.status === "completed" ? "text-emerald-800" : "text-slate-800";
-      r.appendChild(el("td", `py-4 px-6 font-black uppercase tracking-wider ${statusColor}`, c.status === "transfer" ? "Transfer" : c.status.replace("_", " "))); 
-      r.appendChild(el("td", "py-4 px-6 font-black text-slate-900 text-lg", c.grade || "—")); 
-      r.appendChild(el("td", "py-4 px-6 font-bold text-slate-700", termName(c.term)));
+      r.appendChild(el("td", `py-3 px-4 font-black uppercase tracking-wider ${statusColor}`, c.status === "transfer" ? "Transfer" : c.status.replace("_", " "))); 
+      r.appendChild(el("td", "py-3 px-4 font-black text-slate-900 text-base", c.grade || "—")); 
+      r.appendChild(el("td", "py-3 px-4 font-bold text-slate-700", termName(c.term)));
       t.appendChild(r);
     }
     wrap.appendChild(t);
@@ -338,9 +351,9 @@ function renderAudit(p) {
   }
 
   if (p.unreadable.length) { 
-    const w = el("div", "mt-8 glass-yellow !bg-amber-300/90 border-[4px] !border-white/80 p-8 rounded-3xl shadow-xl"); 
-    w.appendChild(el("strong", "block text-lg font-black text-amber-900 mb-4 uppercase tracking-widest", "Audit Warnings (Couldn't Read):")); 
-    const ul = el("ul", "text-sm font-bold text-amber-900 list-disc list-inside space-y-3");
+    const w = el("div", "mt-6 glass-yellow !bg-amber-300/90 border-[3px] !border-white/80 p-6 rounded-2xl shadow-lg"); 
+    w.appendChild(el("strong", "block text-base font-black text-amber-900 mb-3 uppercase tracking-widest", "Audit Warnings (Couldn't Read):")); 
+    const ul = el("ul", "text-sm font-bold text-amber-900 list-disc list-inside space-y-2");
     for (const u of p.unreadable) ul.appendChild(el("li", "truncate", u)); 
     w.appendChild(ul);
     out.appendChild(w); 
