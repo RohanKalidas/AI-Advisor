@@ -45,6 +45,9 @@ def test_unknown_course_means_checks_did_not_all_run():
     assert "prerequisites" not in result.checks_run
     assert result.status != "verified"
 
+def _took(cid, credits=3, grade="A"):
+    return c.TakenCourse(course_id=cid, credits=credits, grade=grade)
+
 def _mk_course(cid, cmin=3, cmax=3):
     return c.Course(course_id=cid, name=cid, dept_id="DEMO", credits_min=cmin, credits_max=cmax,
                     prereq_tree=c.PrereqNode.no_prerequisites(), semesters_offered=[202608])
@@ -217,8 +220,51 @@ def test_generate_does_not_replan_a_course_that_meets_the_minimum():
     assert plan.requirement_status["demo-req"] == "satisfied"
 
 
-def test_generate_does_not_place_a_course_whose_prerequisite_grade_is_too_low():
+def test_generate_plans_a_retake_when_a_prerequisite_grade_is_too_low():
     plan = _gen("low_grade", 202608, 202708)       # DEMO250 earned a D; DEMO351 needs C-
-    assert _placed(plan) == {}
-    assert plan.status == "invalid"
-    assert any(i.code == "REQUIREMENT_UNMET" and i.requirement_id == "demo-major-core" for i in plan.issues)
+    assert _placed(plan) == {"DEMO250": 202608, "DEMO351": 202701}
+    assert not any(i.severity == "error" for i in plan.issues)
+
+def _chain_course(cid, prereq=None, terms=(202608, 202701)):
+    tree = (c.PrereqNode.no_prerequisites() if prereq is None
+            else c.PrereqNode(kind="course", course_id=prereq, min_grade="C-"))
+    return c.Course(course_id=cid, name=cid, dept_id="DEMO", credits_min=3, credits_max=3,
+                    prereq_tree=tree, semesters_offered=list(terms))
+
+def _gen_chain(courses, rule, taken=(), start=202608, grad=202701):
+    req = c.PlanRequest(profile=c.StudentProfile(courses=list(taken)), start_term=start, graduation_term=grad)
+    return Planner(courses, [_mk_req(rule)]).generate(req)
+
+
+def test_generate_adds_a_prerequisite_that_no_requirement_lists():
+    rule = c.RuleNode(kind="course", course_id="DEMO102")
+    plan = _gen_chain([_chain_course("DEMO101"), _chain_course("DEMO102", prereq="DEMO101")], rule)
+    assert _placed(plan) == {"DEMO101": 202608, "DEMO102": 202701}
+    assert plan.status == "verified"
+
+
+def test_generate_does_not_add_a_prerequisite_the_student_already_has():
+    rule = c.RuleNode(kind="course", course_id="DEMO102")
+    plan = _gen_chain([_chain_course("DEMO101"), _chain_course("DEMO102", prereq="DEMO101")], rule,
+                      taken=[_took("DEMO101")])
+    assert _placed(plan) == {"DEMO102": 202608}
+
+
+def test_generate_picks_the_first_listed_option_of_an_or_prerequisite():
+    anyof = c.PrereqNode(kind="any_of", children=[
+        c.PrereqNode(kind="course", course_id="DEMO101", min_grade="C-"),
+        c.PrereqNode(kind="course", course_id="DEMO102", min_grade="C-")])
+    c103 = c.Course(course_id="DEMO103", name="DEMO103", dept_id="DEMO", credits_min=3, credits_max=3,
+                    prereq_tree=anyof, semesters_offered=[202608, 202701])
+    rule = c.RuleNode(kind="course", course_id="DEMO103")
+    plan = _gen_chain([_chain_course("DEMO101"), _chain_course("DEMO102"), c103], rule)
+    assert set(_placed(plan)) == {"DEMO101", "DEMO103"}
+
+
+def test_generate_prefers_an_alternative_it_can_actually_schedule():
+    rule = c.RuleNode(kind="any_of", children=[c.RuleNode(kind="course", course_id="DEMO201"),
+                                               c.RuleNode(kind="course", course_id="DEMO202")])
+    courses = [_chain_course("DEMO201", terms=()), _chain_course("DEMO202", terms=(202608,))]
+    plan = _gen_chain(courses, rule, grad=202608)
+    assert _placed(plan) == {"DEMO202": 202608}
+    assert plan.requirement_status["demo-req"] == "satisfied"

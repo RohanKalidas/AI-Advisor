@@ -6,6 +6,7 @@ courses will be passed (grade "A+"). An offering counts as confirmed only if the
 Course.semesters_offered. Requirements apply when their program is in profile.programs
 (or they have no program).
 """
+
 from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, PlannedCourse, PlannedSemester,
                       Requirement, StudentProfile, TakenCourse)
 from reference.prereq import ReferenceEvaluator, GRADES, grade_meets
@@ -76,16 +77,42 @@ def _met(course_id, min_grade, have):
     return grade_meets(grade, min_grade)
 
 
-def _pick_courses(rule, have):
+def _has_other(node):
+    """True if a prerequisite tree can't be satisfied by code alone (unparsed, or a permission-type node)."""
+    if node is None or node.kind == "other":
+        return True
+    return any(_has_other(ch) for ch in node.children)
+
+
+def _prereq_courses(node, have, courses):
+    """Course ids that would have to be added so this prerequisite tree can be met.
+    Unparsed trees and 'other' nodes add nothing; the evaluator reports those as unknown."""
+    if node is None or node.kind == "other":
+        return []
+    if node.kind == "course":
+        return [] if _met(node.course_id, node.min_grade, have) else [node.course_id]
+    if node.kind == "all_of":
+        return [cid for ch in node.children for cid in _prereq_courses(ch, have, courses)]
+    options = [_prereq_courses(ch, have, courses) for ch in node.children]       # any_of
+    if any(not o and ch.kind != "other" for o, ch in zip(options, node.children)):
+        return []                                                                # one branch already met
+    for o in options:
+        if o and all(cid in courses for cid in o):
+            return o                                                             # first branch we can plan
+    return []
+
+
+def _pick_courses(rule, have, prefer=lambda cid: True):
     """Courses to add so this rule can be met. First version handles plain course lists only;
     text, dynamic_ulc and credits_of rules add nothing, and validate reports them."""
     k = rule.kind
     if k == "course":
         return [] if _met(rule.course_id, rule.min_grade, have) else [rule.course_id]
     if k == "all_of":
-        return [cid for ch in rule.children for cid in _pick_courses(ch, have)]
+        return [cid for ch in rule.children for cid in _pick_courses(ch, have, prefer)]
     kids = [ch for ch in rule.children if ch.kind == "course"]
     open_ = [ch.course_id for ch in kids if not _met(ch.course_id, ch.min_grade, have)]
+    open_.sort(key=lambda cid: not prefer(cid))      # schedulable options first, listed order otherwise
     if k == "any_of":
         return [] if not kids or len(open_) < len(kids) else [open_[0]]
     if k == "n_of":
@@ -171,19 +198,37 @@ class Planner:
                                         "grade": "A+" if t.status == "in_progress" else t.grade})
                    for t in profile.courses]
         have = {t.course_id: t.grade for t in assumed}
+        terms = _terms_between(req.start_term, req.effective_graduation_term)
+
+        def plannable(cid):
+            """Worth choosing: in the catalog, offered in the window, no unparsed or permission prerequisite."""
+            course = self.courses.get(cid)
+            return (course is not None and not _has_other(course.prereq_tree)
+                    and any(t in course.semesters_offered for t in terms))
+
         wanted = []
         for r in self.requirements:
             if r.program is not None and r.program not in profile.programs:
                 continue
-            for cid in _pick_courses(r.rule, have):
+            for cid in _pick_courses(r.rule, have, plannable):
                 if cid not in wanted:
                     wanted.append(cid)
+        queue = list(wanted)                  # also add prerequisites that no requirement lists
+        while queue:
+            course = self.courses.get(queue.pop(0))
+            if course is None:
+                continue
+            planned = {**have, **{w: "A+" for w in wanted}}
+            for pre in _prereq_courses(course.prereq_tree, planned, self.courses):
+                if pre in self.courses and pre not in wanted:
+                    wanted.append(pre)
+                    queue.append(pre)
         remaining = [cid for cid in wanted if cid in self.courses]   # can't plan unknown courses
         unlocks = {cid: sum(_mentions(self.courses[o].prereq_tree, cid) for o in remaining if o != cid)
                    for cid in remaining}
                    
         semesters = []        
-        for term in _terms_between(req.start_term, req.effective_graduation_term):
+        for term in terms:
             snapshot = StudentProfile(courses=list(assumed), programs=profile.programs)
             chosen, total = [], 0.0
             for cid in sorted(remaining, key=lambda x: (-unlocks[x], x)):
