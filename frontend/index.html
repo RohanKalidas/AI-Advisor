@@ -8,7 +8,7 @@
 <!-- Modern Font & Tailwind CSS via CDN -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
 
 <!-- Custom Tailwind Configuration -->
@@ -19,8 +19,9 @@
         fontFamily: { sans: ['Inter', 'sans-serif'] },
         colors: { 
             umdRed: '#E21833',
-            customBgRed: '#FA284C', /* Vibrant Red from your image */
+            customBgRed: '#f5294c', /* Bright Red from your mockup */
             boxYellow: '#FFEC8B',   /* Light Goldenrod */
+            flagYellow: '#eaab00',  /* Deep Maryland Flag Yellow */
             darkerRed: '#8A0014'    /* Deep crimson for borders/buttons */
         }
       }
@@ -34,15 +35,25 @@
   ::-webkit-scrollbar-track { background: transparent; }
   ::-webkit-scrollbar-thumb { background: #8A0014; border-radius: 10px; opacity: 0.8; }
   ::-webkit-scrollbar-thumb:hover { background: #5a000d; }
+  
+  /* Calvert Arms Maryland Flag Pattern */
+  .bg-maryland-arms {
+    background-color: #000000;
+    background-image: repeating-linear-gradient(45deg, #eaab00 25%, transparent 25%, transparent 75%, #eaab00 75%, #eaab00), repeating-linear-gradient(45deg, #eaab00 25%, #000000 25%, #000000 75%, #eaab00 75%, #eaab00);
+    background-position: 0 0, 40px 40px;
+    background-size: 80px 80px;
+  }
 </style>
 </head>
 <body class="bg-customBgRed text-slate-900 flex flex-col h-screen antialiased">
 
-<!-- HEADER: Maryland Flag (Calvert Arms) Pattern with Testudo Mascot -->
-<header class="border-b-4 border-darkerRed px-6 py-4 flex items-center shadow-lg z-10 shrink-0 bg-cover bg-center" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Flag_of_Maryland_%28Calvert_Arms%29.svg/1024px-Flag_of_Maryland_%28Calvert_Arms%29.svg.png');">
-  <div class="bg-boxYellow/95 backdrop-blur-md px-5 py-2.5 rounded-2xl flex items-center border-4 border-darkerRed shadow-md">
-    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/3e/University_of_Maryland_Terrapins_logo.svg/200px-University_of_Maryland_Terrapins_logo.svg.png" onerror="this.src='testudo.png';" alt="Testudo" class="w-12 h-auto mr-4 drop-shadow-sm">
-    <h1 class="text-3xl font-extrabold tracking-tight text-darkerRed uppercase">UMD AI Advisor</h1>
+<!-- HEADER: Maryland Flag Pattern with Testudo Mascot -->
+<header class="border-b-4 border-darkerRed px-6 py-4 flex items-center shadow-lg z-10 shrink-0 bg-maryland-arms">
+  <div class="bg-boxYellow/95 backdrop-blur-md px-6 py-3 rounded-2xl flex items-center border-4 border-darkerRed shadow-md">
+    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/3e/University_of_Maryland_Terrapins_logo.svg/200px-University_of_Maryland_Terrapins_logo.svg.png" 
+         onerror="this.src='https://brand.umd.edu/files/2023-09/primary-mark-1.svg';" 
+         alt="Testudo" class="w-14 h-auto mr-4 drop-shadow-sm">
+    <h1 class="text-3xl font-black tracking-tight text-darkerRed uppercase">UMD AI Advisor</h1>
   </div>
 </header>
 
@@ -66,7 +77,7 @@
       <textarea id="auditText" rows="4" placeholder="Paste audit text here..." class="w-full bg-white border-2 border-darkerRed/40 rounded-xl p-3 text-xs font-mono font-medium focus:outline-none focus:border-darkerRed focus:ring-4 focus:ring-darkerRed/20 transition-all resize-none mb-4 shadow-inner text-slate-800"></textarea>
       
       <div class="flex gap-3 mb-2">
-        <button id="parseBtn" class="flex-1 bg-darkerRed hover:bg-black disabled:bg-red-300 text-white font-bold py-2.5 rounded-xl transition-colors shadow-md text-sm">Read Audit</button>
+        <button id="parseBtn" class="flex-1 bg-darkerRed hover:bg-[#5a000d] disabled:bg-red-300 text-white font-bold py-2.5 rounded-xl transition-colors shadow-md text-sm">Read Audit</button>
         <button id="sampleBtn" type="button" class="px-5 bg-white border-2 border-darkerRed hover:bg-red-50 text-darkerRed font-bold py-2.5 rounded-xl transition-colors text-sm shadow-sm">Sample</button>
       </div>
       <div class="text-[11px] font-bold text-darkerRed/60 mt-1 text-center">Audits stay local. Use redacted data for demos.</div>
@@ -92,24 +103,25 @@
   </section>
 
   <!-- RIGHT COLUMN: Chat Interface -->
-  <section id="chatCard" class="lg:col-span-8 flex flex-col relative min-h-0 bg-white/10 backdrop-blur-md rounded-3xl border-4 border-white/30 shadow-2xl p-2 sm:p-4 mb-2">
+  <section id="chatCard" class="lg:col-span-8 flex flex-col relative min-h-0 bg-white/15 backdrop-blur-sm rounded-3xl border-4 border-white/30 shadow-2xl p-2 sm:p-4 mb-2">
     
     <!-- Chat History Area -->
-    <div id="log" aria-live="polite" class="flex-1 overflow-y-auto pb-32 space-y-6 pr-2 lg:pr-4 scroll-smooth"></div>
+    <div id="log" aria-live="polite" class="flex-1 overflow-y-auto pb-40 space-y-6 pr-2 lg:pr-4 scroll-smooth"></div>
 
     <!-- Floating Chat Input Pill -->
-    <div class="absolute bottom-4 left-0 right-0 px-4">
+    <div class="absolute bottom-6 left-0 right-0 px-4">
       <div id="suggest" class="flex gap-2 flex-wrap justify-center mb-4"></div>
-      <form id="form" class="max-w-3xl mx-auto flex flex-col items-end">
-        <div class="w-full bg-boxYellow rounded-full shadow-2xl border-4 border-darkerRed p-2 flex items-center focus-within:ring-4 focus-within:ring-darkerRed/40 transition-all">
-          <input type="text" id="q" maxlength="2000" placeholder="Ask about a UMD course or requirement..." class="flex-1 bg-transparent px-5 py-2 text-sm font-bold text-darkerRed focus:outline-none placeholder-darkerRed/50" autocomplete="off">
+      <form id="form" class="max-w-3xl mx-auto flex flex-col">
+        <div class="w-full bg-boxYellow rounded-full shadow-2xl border-4 border-darkerRed p-2 flex items-center focus-within:ring-4 focus-within:ring-darkerRed/40 transition-all relative">
+          <input type="text" id="q" maxlength="2000" placeholder="Ask about a UMD course or requirement..." class="flex-1 bg-transparent px-5 py-3 text-sm font-bold text-darkerRed focus:outline-none placeholder-darkerRed/60" autocomplete="off">
           
           <button id="resetChat" type="button" class="text-xs font-extrabold text-darkerRed/60 hover:text-darkerRed px-4 transition-colors">Clear</button>
-          <button id="send" type="submit" class="bg-darkerRed hover:bg-black disabled:bg-red-400 transition-colors text-boxYellow rounded-full px-7 py-2.5 text-sm font-bold shadow-md ml-1">Send</button>
-        </div>
-        <!-- Counter flows naturally beneath the input, never overlapping -->
-        <div class="mt-2 mr-6 text-[11px] text-white font-bold drop-shadow-md">
-          <span id="count">0</span> / 2000
+          <button id="send" type="submit" class="bg-darkerRed hover:bg-[#5a000d] disabled:bg-red-400 transition-colors text-boxYellow rounded-full px-7 py-3 text-sm font-bold shadow-md ml-1 z-10">Send</button>
+          
+          <!-- Counter nested safely inside the pill -->
+          <div class="absolute bottom-[-18px] right-8 text-[11px] text-white/90 font-bold drop-shadow-md">
+            <span id="count">0</span> / 2000
+          </div>
         </div>
       </form>
     </div>
@@ -158,8 +170,7 @@ function scrollLog() { $("log").scrollTop = $("log").scrollHeight; }
 function addMsg(role, text, opts = {}) {
   const wrapper = el("div", "flex " + (role === "user" ? "justify-end" : "justify-start"));
   
-  // Both boxes use Yellow undertones and thick dark red borders
-  const userStyle = "bg-boxYellow text-darkerRed border-4 border-darkerRed font-bold rounded-3xl rounded-tr-sm px-6 py-4 max-w-[85%] shadow-xl text-sm";
+  const userStyle = "bg-darkerRed text-white border-4 border-darkerRed font-bold rounded-3xl rounded-tr-sm px-6 py-4 max-w-[85%] shadow-xl text-sm";
   const botStyle = "bg-boxYellow text-slate-900 border-4 border-darkerRed rounded-3xl rounded-tl-sm p-6 max-w-[95%] shadow-xl text-sm font-semibold leading-relaxed " + (opts.err ? "border-red-600 bg-red-100 text-red-900" : "");
   
   const m = el("div", role === "user" ? userStyle : botStyle);
@@ -280,13 +291,13 @@ function renderAudit(p) {
   if (p.courses.length) {
     const wrap = el("div", "overflow-hidden rounded-xl border-4 border-darkerRed bg-white shadow-inner");
     const t = el("table", "w-full text-xs text-left");
-    const hr = el("tr", "bg-boxYellow border-b-4 border-darkerRed");
+    const hr = el("tr", "bg-slate-100 border-b-4 border-darkerRed");
     for (const h of ["Course", "Status", "Grade", "Term"]) {
       hr.appendChild(el("th", "py-2 px-3 font-extrabold text-darkerRed uppercase", h));
     }
     t.appendChild(hr);
     for (const c of p.courses) {
-      const r = el("tr", "border-b-2 border-slate-200 last:border-0 hover:bg-slate-100 transition-colors"); 
+      const r = el("tr", "border-b-2 border-slate-200 last:border-0 hover:bg-slate-50 transition-colors"); 
       r.appendChild(el("td", "py-2 px-3 font-bold text-slate-900", c.course_id));
       const statusColor = c.status === "completed" ? "text-emerald-700" : "text-slate-600";
       r.appendChild(el("td", `py-2 px-3 font-extrabold ${statusColor}`, c.status === "transfer" ? "Transfer" : c.status.replace("_", " "))); 
