@@ -1,20 +1,3 @@
-```python
-with open("my_repo/AI-Advisor copy/frontend/index.html", "r") as f:
-    content = f.read()
-    # We want to change the header background from bg-white to a pastel red, maybe bg-red-100 or something similar.
-    # And add Testudo.
-    # We'll use a placeholder URL for Testudo or just use the official UMD red.
-
-
-```
-
-To bring back that Maryland pride without losing the modern, clean structure, we can swap the stark white header for a soft, pastel version of the official UMD Red, and incorporate Testudo directly into the header next to the title.
-
-Here is the updated `frontend/index.html` file. I've adjusted the header to use a soft rose/red gradient and added the Testudo mascot logo right next to the "UMD AI Advisor" text.
-
-Replace the contents of your `frontend/index.html` on GitHub with this:
-
-```html
 <!doctype html>
 <html lang="en">
 <head>
@@ -37,7 +20,7 @@ Replace the contents of your `frontend/index.html` on GitHub with this:
         colors: { 
             umdRed: '#E21833', 
             umdGold: '#ffd200',
-            umdPastel: '#ffebe9' /* Soft, pastel red */
+            umdPastel: '#ffebe9'
         }
       }
     }
@@ -45,10 +28,7 @@ Replace the contents of your `frontend/index.html` on GitHub with this:
 </script>
 
 <style>
-  /* Base structural fixes to keep the layout from jumping */
   html, body { height: 100%; overflow: hidden; }
-  
-  /* Scrollbar styling for a cleaner look */
   ::-webkit-scrollbar { width: 6px; height: 6px; }
   ::-webkit-scrollbar-track { background: transparent; }
   ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
@@ -59,7 +39,7 @@ Replace the contents of your `frontend/index.html` on GitHub with this:
 
 <!-- HEADER: Pastel UMD Red with Testudo Mascot -->
 <header class="bg-gradient-to-r from-umdPastel to-white border-b border-red-100 px-6 py-3 flex items-center shadow-sm z-10 shrink-0">
-  <img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/3e/University_of_Maryland_Terrapins_logo.svg/1200px-University_of_Maryland_Terrapins_logo.svg.png" alt="Testudo" class="w-10 h-auto mr-3">
+  <img src="testudo.png" alt="Testudo" class="w-10 h-auto mr-3">
   <h1 class="text-xl font-semibold tracking-tight text-slate-900">UMD AI Advisor</h1>
   <span class="ml-4 text-sm text-slate-500 font-medium border-l border-red-200 pl-4 hidden sm:block">Courses, prerequisites and degree requirements · CS</span>
 </header>
@@ -134,7 +114,6 @@ Replace the contents of your `frontend/index.html` on GitHub with this:
 </main>
 
 <script>
-// Logic strictly preserved from original file.
 const MAX_HISTORY = 10, MAX_MSG = 4000, MAX_Q = 2000;
 const state = { parsed: null, history: [], busy: false, file: null };
 const $ = id => document.getElementById(id);
@@ -172,7 +151,6 @@ function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.
 function termName(t) { if (!t) return ""; const m = { 1: "Spring", 5: "Summer", 8: "Fall", 12: "Winter" }[t % 100]; return m ? m + " " + Math.floor(t / 100) : String(t); }
 function scrollLog() { $("log").scrollTop = $("log").scrollHeight; }
 
-/* ---------- chat ---------- */
 function addMsg(role, text, opts = {}) {
   const wrapper = el("div", "flex " + (role === "user" ? "justify-end" : "justify-start"));
   const m = el("div", role === "user" 
@@ -184,14 +162,12 @@ function addMsg(role, text, opts = {}) {
   if (opts.answer) {
     const meta = el("div", "mt-3 pt-3 border-t border-slate-50 flex flex-wrap gap-2 items-center");
     
-    // Status Badge
     if (opts.answer.status === "insufficient_evidence") {
       meta.appendChild(el("span", "text-[11px] font-semibold text-amber-700 bg-amber-100 px-2 py-1 rounded-md", "Not enough evidence"));
     } else if (opts.answer.status === "off_topic") {
       meta.appendChild(el("span", "text-[11px] font-semibold text-slate-500 bg-slate-200 px-2 py-1 rounded-md", "Off topic"));
     }
 
-    // Citations
     for (const c of opts.answer.citations || []) {
       const d = el("div", "inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-medium bg-slate-100 text-slate-600 border border-slate-200");
       d.appendChild(el("strong", "mr-1 text-slate-800", c.source_id));
@@ -258,7 +234,6 @@ function showSuggestions() {
 }
 function greet() { addMsg("bot", "Hi! Ask me about UMD CS courses, prerequisites or requirements. Read your audit on the left and I can check whether you're eligible for a course."); }
 
-/* ---------- audit ---------- */
 $("file").addEventListener("change", e => {
   const f = e.target.files[0]; state.file = null; if (!f) return;
   hideAuditErr();
@@ -331,5 +306,3 @@ showSuggestions(); greet();
 </script>
 </body>
 </html>
-
-```
