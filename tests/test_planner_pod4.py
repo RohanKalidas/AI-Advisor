@@ -268,3 +268,16 @@ def test_generate_prefers_an_alternative_it_can_actually_schedule():
     plan = _gen_chain(courses, rule, grad=202608)
     assert _placed(plan) == {"DEMO202": 202608}
     assert plan.requirement_status["demo-req"] == "satisfied"
+
+def test_generate_picks_the_schedulable_branch_of_an_or_prerequisite():
+    anyof = c.PrereqNode(kind="any_of", children=[
+        c.PrereqNode(kind="course", course_id="DEMO101", min_grade="C-"),
+        c.PrereqNode(kind="course", course_id="DEMO102", min_grade="C-")])
+    c103 = c.Course(course_id="DEMO103", name="DEMO103", dept_id="DEMO", credits_min=3, credits_max=3,
+                    prereq_tree=anyof, semesters_offered=[202701])
+    courses = [_chain_course("DEMO101", terms=()),            # first option is never offered
+               _chain_course("DEMO102", terms=(202608,)),     # second option is
+               c103]
+    plan = _gen_chain(courses, c.RuleNode(kind="course", course_id="DEMO103"))
+    assert _placed(plan) == {"DEMO102": 202608, "DEMO103": 202701}
+    assert plan.status == "verified"

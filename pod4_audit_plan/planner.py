@@ -84,7 +84,7 @@ def _has_other(node):
     return any(_has_other(ch) for ch in node.children)
 
 
-def _prereq_courses(node, have, courses):
+def _prereq_courses(node, have, courses, prefer=lambda cid: True):
     """Course ids that would have to be added so this prerequisite tree can be met.
     Unparsed trees and 'other' nodes add nothing; the evaluator reports those as unknown."""
     if node is None or node.kind == "other":
@@ -92,13 +92,16 @@ def _prereq_courses(node, have, courses):
     if node.kind == "course":
         return [] if _met(node.course_id, node.min_grade, have) else [node.course_id]
     if node.kind == "all_of":
-        return [cid for ch in node.children for cid in _prereq_courses(ch, have, courses)]
-    options = [_prereq_courses(ch, have, courses) for ch in node.children]       # any_of
+        return [cid for ch in node.children for cid in _prereq_courses(ch, have, courses, prefer)]
+    options = [_prereq_courses(ch, have, courses, prefer) for ch in node.children]   # any_of
     if any(not o and ch.kind != "other" for o, ch in zip(options, node.children)):
         return []                                                                # one branch already met
-    for o in options:
-        if o and all(cid in courses for cid in o):
-            return o                                                             # first branch we can plan
+    for o in options:                                      # first branch we can actually schedule
+        if o and all(cid in courses and prefer(cid) for cid in o):
+            return o
+    for o in options:                                      # nothing schedulable: fall back to the first
+        if o and all(cid in courses for cid in o):         # known branch so validate reports the failure
+            return o
     return []
 
 
@@ -219,7 +222,7 @@ class Planner:
             if course is None:
                 continue
             planned = {**have, **{w: "A+" for w in wanted}}
-            for pre in _prereq_courses(course.prereq_tree, planned, self.courses):
+            for pre in _prereq_courses(course.prereq_tree, planned, self.courses, plannable):
                 if pre in self.courses and pre not in wanted:
                     wanted.append(pre)
                     queue.append(pre)
