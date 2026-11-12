@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UMD AI Advisor</title>
+<style>
+  :root { --red:#c8102e; --gold:#ffd200; --ink:#1f2328; --muted:#656d76; --line:#d8dee4; --bg:#f6f8fa; --card:#fff;
+          --ok:#1a7f37; --warn:#9a6700; --bad:#cf222e; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:var(--red); color:#fff; padding:14px 24px; display:flex; align-items:baseline; gap:12px; border-bottom:4px solid var(--gold); }
+  header h1 { margin:0; font-size:20px; } header span { opacity:.85; font-size:13px; }
+  main { display:grid; grid-template-columns: 380px 1fr; gap:16px; padding:16px; height:calc(100vh - 66px); }
+  @media (max-width: 900px) { main { grid-template-columns:1fr; height:auto; } #chatCard { height:70vh; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; display:flex; flex-direction:column; min-height:0; }
+  .card h2 { margin:0; padding:12px 16px; font-size:15px; border-bottom:1px solid var(--line); }
+  .body { padding:14px 16px; overflow:auto; flex:1; min-height:0; }
+  label { display:block; font-size:12px; font-weight:600; color:var(--muted); margin:12px 0 4px; }
+  textarea, select, input[type=text] { width:100%; font:inherit; padding:8px 10px; border:1px solid var(--line); border-radius:6px; background:#fff; }
+  textarea { resize:vertical; font-family:ui-monospace, Menlo, monospace; font-size:12px; }
+  button { font:inherit; cursor:pointer; border-radius:6px; border:1px solid var(--line); background:#fff; padding:7px 12px; }
+  button.primary { background:var(--red); border-color:var(--red); color:#fff; font-weight:600; }
+  button:disabled { opacity:.5; cursor:not-allowed; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+  .note { font-size:12px; color:var(--muted); margin-top:6px; }
+  .pill { display:inline-block; font-size:12px; padding:1px 8px; border-radius:99px; border:1px solid var(--line); background:var(--bg); margin:2px 4px 2px 0; }
+  .warn { background:#fff8c5; border:1px solid #d4a72c; border-radius:6px; padding:8px 10px; font-size:13px; margin-top:10px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; margin-top:6px; }
+  th, td { text-align:left; padding:4px 6px; border-bottom:1px solid var(--line); } th { color:var(--muted); font-weight:600; }
+  #log { flex:1; overflow:auto; padding:16px; display:flex; flex-direction:column; gap:12px; min-height:0; }
+  .msg { max-width:80%; padding:10px 14px; border-radius:12px; white-space:pre-wrap; word-wrap:break-word; }
+  .msg.user { align-self:flex-end; background:var(--red); color:#fff; border-bottom-right-radius:3px; }
+  .msg.bot { align-self:flex-start; background:var(--bg); border:1px solid var(--line); border-bottom-left-radius:3px; }
+  .msg.err { background:#ffebe9; border-color:#ff8182; }
+  .meta { margin-top:8px; font-size:12px; }
+  .badge { font-weight:600; padding:1px 8px; border-radius:99px; font-size:11px; }
+  .badge.answered { background:#dafbe1; color:var(--ok); } .badge.insufficient_evidence { background:#fff8c5; color:var(--warn); }
+  .badge.off_topic { background:#eaeef2; color:var(--muted); }
+  .cite { display:block; margin-top:4px; padding:4px 8px; border-left:3px solid var(--gold); background:#fff; font-size:12px; }
+  .cite a { color:var(--red); }
+  .suggest { display:flex; gap:8px; flex-wrap:wrap; padding:0 16px 8px; }
+  .suggest button { font-size:13px; border-radius:99px; }
+  form { display:flex; gap:8px; padding:12px 16px; border-top:1px solid var(--line); }
+  form input { flex:1; }
+  .counter { font-size:11px; color:var(--muted); padding:0 16px 8px; text-align:right; }
+</style>
+</head>
+<body>
+<header><h1>UMD AI Advisor</h1><span>Courses, prerequisites and degree requirements · CS</span></header>
+<main>
+  <section class="card" id="auditCard">
+    <h2>Your degree audit</h2>
+    <div class="body">
+      <label for="file">Upload your audit (PDF or .txt)</label>
+      <input type="file" id="file" accept=".pdf,.txt,application/pdf,text/plain">
+      <label for="auditText">…or paste it here</label>
+      <textarea id="auditText" rows="6" placeholder="Paste audit text"></textarea>
+      <div class="row">
+        <button class="primary" id="parseBtn">Read audit</button>
+        <button id="sampleBtn" type="button">Load sample</button>
+        <button id="clearBtn" type="button">Clear</button>
+      </div>
+      <div class="note">Your audit goes only to your own server. For shared demos, use a fake or redacted audit.</div>
+      <div id="auditErr" class="warn" hidden></div>
+      <div id="auditOut" hidden></div>
+
+      <label for="grad">Target graduation term</label>
+      <select id="grad"><option value="">Not set</option></select>
+      <label for="interests">Interests (comma-separated, up to 10)</label>
+      <input type="text" id="interests" placeholder="e.g. machine learning, security">
+    </div>
+  </section>
+
+  <section class="card" id="chatCard">
+    <h2>Ask the advisor</h2>
+    <div id="log" aria-live="polite"></div>
+    <div class="suggest" id="suggest"></div>
+    <div class="counter"><span id="count">0</span>/2000</div>
+    <form id="form">
+      <input type="text" id="q" maxlength="2000" placeholder="Ask about a UMD course or requirement…" autocomplete="off">
+      <button class="primary" id="send" type="submit">Send</button>
+      <button type="button" id="resetChat">New chat</button>
+    </form>
+  </section>
+</main>
+
+<script>
+const MAX_HISTORY = 10, MAX_MSG = 4000, MAX_Q = 2000;
+const state = { parsed: null, history: [], busy: false, file: null };
+const $ = id => document.getElementById(id);
+
+const SAMPLE = `SYNTHETIC SAMPLE AUDIT. Fake data, not a real student.
+Student: Sample Student        Program: CS Major        Catalog year: 2025
+
+COMPLETED
+  CMSC131  Object-Oriented Programming I    A    4 cr   Fall 2025
+  CMSC132  Object-Oriented Programming II   B+   4 cr   Spring 2026
+  MATH140  Calculus I                       A-   4 cr   Fall 2025
+  MATH141  Calculus II                      B    4 cr   Spring 2026
+  CMSC250  Discrete Structures              B    4 cr   Spring 2026
+
+IN PROGRESS
+  CMSC216  Introduction to Computer Systems       4 cr   Fall 2026
+
+REMAINING
+  Major core:        CMSC330, CMSC351
+  Upper-level electives:  5 more
+
+TRANSFER CREDIT
+  (table not shown)
+`;
+
+// Graduation terms: UMD term months are 01 spring, 05 summer, 08 fall, 12 winter (contract.py).
+(function fillTerms() {
+  const names = { "01": "Spring", "08": "Fall", "12": "Winter" };
+  for (let y = 2026; y <= 2030; y++) for (const m of ["01", "08", "12"]) {
+    const o = document.createElement("option");
+    o.value = y + m; o.textContent = names[m] + " " + y; $("grad").appendChild(o);
+  }
+})();
+
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+function termName(t) { if (!t) return ""; const m = { 1: "Spring", 5: "Summer", 8: "Fall", 12: "Winter" }[t % 100]; return m ? m + " " + Math.floor(t / 100) : String(t); }
+function scrollLog() { $("log").scrollTop = $("log").scrollHeight; }
+
+/* ---------- chat ---------- */
+function addMsg(role, text, opts = {}) {
+  const m = el("div", "msg " + (role === "user" ? "user" : "bot") + (opts.err ? " err" : ""));
+  m.appendChild(el("div", null, text));
+  if (opts.answer) {
+    const meta = el("div", "meta");
+    const label = { answered: "Answered", insufficient_evidence: "Not enough evidence", off_topic: "Off topic" }[opts.answer.status] || opts.answer.status;
+    meta.appendChild(el("span", "badge " + opts.answer.status, label));
+    for (const c of opts.answer.citations || []) {
+      const d = el("div", "cite");
+      d.appendChild(el("strong", null, c.source_id));
+      d.appendChild(document.createTextNode(c.detail ? " — " + c.detail : ""));
+      if (c.as_of) d.appendChild(document.createTextNode(" (as of " + c.as_of + ")"));
+      if (c.source_url) { d.appendChild(document.createTextNode(" ")); const a = el("a", null, "source"); a.href = c.source_url; a.target = "_blank"; a.rel = "noopener"; d.appendChild(a); }
+      meta.appendChild(d);
+    }
+    m.appendChild(meta);
+  }
+  $("log").appendChild(m); scrollLog(); return m;
+}
+
+function buildProfile() {
+  const grad = $("grad").value ? Number($("grad").value) : null;
+  const interests = $("interests").value.split(",").map(s => s.trim().slice(0, 60)).filter(Boolean).slice(0, 10);
+  if (!state.parsed && !grad && !interests.length) return null;
+  const base = state.parsed || { courses: [], programs: [], catalog_year: null, unreadable: [] };
+  return { ...base, target_graduation_term: grad || base.target_graduation_term || null, interests };
+}
+
+async function ask(question) {
+  if (state.busy || !question.trim()) return;
+  state.busy = true; $("send").disabled = true;
+  $("suggest").hidden = true;
+  addMsg("user", question);
+  const thinking = addMsg("bot", "Thinking…");
+  // The backend rejects long histories, so send only the last 10 messages, each trimmed to 4000 chars.
+  const history = state.history.slice(-MAX_HISTORY).map(m => ({ role: m.role, text: m.text.slice(0, MAX_MSG) }));
+  const body = { question: question.slice(0, MAX_Q), history };
+  const profile = buildProfile(); if (profile) body.profile = profile;
+  try {
+    const r = await fetch("/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    thinking.remove();
+    if (!r.ok) { addMsg("bot", r.status === 422 ? "The server rejected that request (it may be too long or malformed)." : "Server error (" + r.status + "). Try again.", { err: true }); }
+    else {
+      const a = await r.json();
+      addMsg("bot", a.text, { answer: a });
+      state.history.push({ role: "user", text: question }, { role: "assistant", text: a.text });
+    }
+  } catch (e) {
+    thinking.remove(); addMsg("bot", "Can't reach the server. Is it running on this address?", { err: true });
+  }
+  state.busy = false; $("send").disabled = false; $("q").focus();
+}
+
+$("form").addEventListener("submit", e => { e.preventDefault(); const q = $("q").value; $("q").value = ""; $("count").textContent = "0"; ask(q); });
+$("q").addEventListener("input", () => $("count").textContent = $("q").value.length);
+$("resetChat").addEventListener("click", () => { state.history = []; $("log").replaceChildren(); showSuggestions(); greet(); });
+
+function showSuggestions() {
+  const s = $("suggest"); s.hidden = false; s.replaceChildren();
+  for (const q of ["What are the prerequisites for CMSC216?", "Can I take CMSC351?", "Which CMSC courses cover machine learning?"]) {
+    const b = el("button", null, q); b.type = "button"; b.addEventListener("click", () => ask(q)); s.appendChild(b);
+  }
+}
+function greet() { addMsg("bot", "Hi! Ask me about UMD CS courses, prerequisites or requirements. Read your audit on the left and I can check whether you're eligible for a course."); }
+
+/* ---------- audit ---------- */
+$("file").addEventListener("change", e => {
+  const f = e.target.files[0]; state.file = null; if (!f) return;
+  hideAuditErr();
+  if (/\.pdf$/i.test(f.name)) { state.file = f; $("auditText").value = ""; $("auditText").placeholder = "PDF selected: " + f.name + ". Click “Read audit”."; return; }
+  if (!/\.(txt|text)$/i.test(f.name)) { showAuditErr("Upload a PDF or .txt audit."); return; }
+  const r = new FileReader(); r.onload = () => { $("auditText").value = r.result; }; r.readAsText(f);
+});
+$("sampleBtn").addEventListener("click", () => { state.file = null; $("file").value = ""; $("auditText").value = SAMPLE; hideAuditErr(); });
+$("clearBtn").addEventListener("click", () => { $("auditText").value = ""; $("auditText").placeholder = "Paste audit text"; $("file").value = ""; state.file = null; state.parsed = null; $("auditOut").hidden = true; hideAuditErr(); });
+function showAuditErr(t) { $("auditErr").textContent = t; $("auditErr").hidden = false; }
+function hideAuditErr() { $("auditErr").hidden = true; }
+
+$("parseBtn").addEventListener("click", async () => {
+  const text = $("auditText").value.trim();
+  if (!state.file && !text) { showAuditErr("Upload or paste an audit first."); return; }
+  hideAuditErr(); $("parseBtn").disabled = true;
+  try {
+    let r;
+    if (state.file) { const fd = new FormData(); fd.append("file", state.file); r = await fetch("/audit/parse-file", { method: "POST", body: fd }); }
+    else r = await fetch("/audit/parse", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ audit_text: text }) });
+    if (!r.ok) { let d = ""; try { d = (await r.json()).detail; } catch (_) {} throw new Error(typeof d === "string" && d ? d : "status " + r.status); }
+    state.parsed = await r.json(); renderAudit(state.parsed);
+  } catch (e) { state.parsed = null; $("auditOut").hidden = true; showAuditErr("Couldn't read that audit: " + e.message); }
+  $("parseBtn").disabled = false;
+});
+
+function renderAudit(p) {
+  const out = $("auditOut"); out.replaceChildren(); out.hidden = false;
+  const head = el("div", null); head.style.marginTop = "12px";
+  head.appendChild(el("strong", null, p.courses.length + " courses read"));
+  head.appendChild(document.createTextNode(p.catalog_year ? " · catalog year " + p.catalog_year : ""));
+  out.appendChild(head);
+  if (p.programs.length) { const d = el("div"); for (const x of p.programs) d.appendChild(el("span", "pill", x)); out.appendChild(d); }
+  if (p.courses.length) {
+    const t = el("table"); const hr = el("tr"); for (const h of ["Course", "Status", "Grade", "Term"]) hr.appendChild(el("th", null, h)); t.appendChild(hr);
+    for (const c of p.courses) {
+      const r = el("tr"); r.appendChild(el("td", null, c.course_id));
+      r.appendChild(el("td", null, c.status === "transfer" ? "transfer / AP" : c.status.replace("_", " "))); r.appendChild(el("td", null, c.grade || "—")); r.appendChild(el("td", null, termName(c.term)));
+      t.appendChild(r);
+    }
+    out.appendChild(t);
+  }
+  if (p.unreadable.length) { const w = el("div", "warn"); w.appendChild(el("strong", null, "Couldn't read:")); for (const u of p.unreadable) w.appendChild(el("div", null, "• " + u)); out.appendChild(w); }
+  if (p.target_graduation_term && !$("grad").value) $("grad").value = String(p.target_graduation_term);
+}
+
+showSuggestions(); greet();
+</script>
+</body>
+</html>
