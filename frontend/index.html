@@ -19,10 +19,9 @@
         fontFamily: { sans: ['Inter', 'sans-serif'] },
         colors: { 
             umdRed: '#E21833',
-            customBgRed: '#f5294c', /* Bright Red from your mockup */
-            boxYellow: '#FFEC8B',   /* Light Goldenrod */
-            flagYellow: '#eaab00',  /* Deep Maryland Flag Yellow */
-            darkerRed: '#8A0014'    /* Deep crimson for borders/buttons */
+            customBgRed: '#f5294c', 
+            bubbleYellow: '#ffebb3',
+            darkerRed: '#7a0010'
         }
       }
     }
@@ -30,98 +29,160 @@
 </script>
 
 <style>
-  html, body { height: 100%; overflow: hidden; }
-  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  html, body { height: 100%; overflow: hidden; font-size: 16px; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
   ::-webkit-scrollbar-track { background: transparent; }
-  ::-webkit-scrollbar-thumb { background: #8A0014; border-radius: 10px; opacity: 0.8; }
-  ::-webkit-scrollbar-thumb:hover { background: #5a000d; }
+  ::-webkit-scrollbar-thumb { background: rgba(122, 0, 16, 0.6); border-radius: 10px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(122, 0, 16, 0.9); }
   
   /* Calvert Arms Maryland Flag Pattern */
   .bg-maryland-arms {
     background-color: #000000;
     background-image: repeating-linear-gradient(45deg, #eaab00 25%, transparent 25%, transparent 75%, #eaab00 75%, #eaab00), repeating-linear-gradient(45deg, #eaab00 25%, #000000 25%, #000000 75%, #eaab00 75%, #eaab00);
-    background-position: 0 0, 40px 40px;
-    background-size: 80px 80px;
+    background-position: 0 0, 60px 60px;
+    background-size: 120px 120px;
+  }
+
+  /* iOS Liquid Glass Effect with Yellow Undertone */
+  .ios-glass {
+    background: rgba(255, 245, 180, 0.45);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 24px 48px rgba(122, 0, 16, 0.25);
+  }
+
+  /* Custom Speech Bubbles with Tails */
+  .bubble-bot {
+    background-color: #ffebb3;
+    border: 3px solid #7a0010;
+    border-radius: 1.5rem;
+    border-top-left-radius: 0;
+    position: relative;
+    margin-left: 14px;
+    color: #1e293b;
+  }
+  .bubble-bot::before {
+    content: "";
+    position: absolute;
+    top: -3px;
+    left: -15px;
+    width: 0;
+    height: 0;
+    border-top: 0px solid transparent;
+    border-right: 15px solid #7a0010;
+    border-bottom: 22px solid transparent;
+  }
+  .bubble-bot::after {
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: -9px;
+    width: 0;
+    height: 0;
+    border-top: 0px solid transparent;
+    border-right: 11px solid #ffebb3;
+    border-bottom: 16px solid transparent;
+  }
+
+  .bubble-user {
+    background-color: #7a0010;
+    border: 3px solid #7a0010;
+    border-radius: 1.5rem;
+    border-top-right-radius: 0;
+    position: relative;
+    margin-right: 14px;
+    color: #ffffff;
+  }
+  .bubble-user::before {
+    content: "";
+    position: absolute;
+    top: -3px;
+    right: -15px;
+    width: 0;
+    height: 0;
+    border-top: 0px solid transparent;
+    border-left: 15px solid #7a0010;
+    border-bottom: 22px solid transparent;
   }
 </style>
 </head>
 <body class="bg-customBgRed text-slate-900 flex flex-col h-screen antialiased">
 
-<!-- HEADER: Maryland Flag Pattern with Testudo Mascot -->
-<header class="border-b-4 border-darkerRed px-6 py-4 flex items-center shadow-lg z-10 shrink-0 bg-maryland-arms">
-  <div class="bg-boxYellow/95 backdrop-blur-md px-6 py-3 rounded-2xl flex items-center border-4 border-darkerRed shadow-md">
-    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/3e/University_of_Maryland_Terrapins_logo.svg/200px-University_of_Maryland_Terrapins_logo.svg.png" 
-         onerror="this.src='https://brand.umd.edu/files/2023-09/primary-mark-1.svg';" 
-         alt="Testudo" class="w-14 h-auto mr-4 drop-shadow-sm">
-    <h1 class="text-3xl font-black tracking-tight text-darkerRed uppercase">UMD AI Advisor</h1>
+<!-- HEADER: Full Width Maryland Flag Pattern -->
+<header class="border-b-[6px] border-darkerRed px-8 py-5 flex items-center shadow-xl z-10 shrink-0 bg-maryland-arms relative">
+  <div class="bg-[#fff9d6]/95 backdrop-blur-md px-8 py-3 rounded-2xl flex items-center border-4 border-darkerRed shadow-lg">
+    <!-- Using reliable Wikimedia Commons link -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Maryland_Terrapins_logo.svg/200px-Maryland_Terrapins_logo.svg.png" alt="Testudo" class="w-16 h-auto mr-5 drop-shadow-md">
+    <h1 class="text-3xl font-black tracking-tight text-darkerRed uppercase drop-shadow-sm">UMD AI Advisor</h1>
   </div>
 </header>
 
 <!-- MAIN CONTENT SPLIT -->
-<main class="flex-1 max-w-7xl w-full mx-auto p-4 md:p-6 grid grid-cols-1 lg:grid-cols-12 gap-8 min-h-0">
+<main class="flex-1 max-w-[1400px] w-full mx-auto p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-10 min-h-0">
   
   <!-- LEFT COLUMN: Audit & Profile -->
-  <section id="auditCard" class="lg:col-span-4 flex flex-col space-y-6 min-h-0 overflow-y-auto pr-2 pb-4">
+  <section id="auditCard" class="lg:col-span-4 flex flex-col space-y-8 min-h-0 overflow-y-auto pr-3 pb-4">
     
-    <!-- Upload State -->
-    <div class="bg-boxYellow rounded-3xl p-6 shadow-2xl border-4 border-darkerRed flex flex-col shrink-0">
-      <div class="flex items-center justify-between mb-4 border-b-2 border-darkerRed/20 pb-2">
-        <h2 class="text-lg font-extrabold text-darkerRed">Your Degree Audit</h2>
-        <button id="clearBtn" type="button" class="text-xs font-bold text-darkerRed/60 hover:text-darkerRed underline transition-colors">Reset</button>
+    <!-- Upload State (Glass) -->
+    <div class="ios-glass rounded-[2rem] p-8 flex flex-col shrink-0">
+      <div class="flex items-center justify-between mb-6 border-b-2 border-darkerRed/20 pb-3">
+        <h2 class="text-xl font-black text-darkerRed uppercase tracking-wide">Your Degree Audit</h2>
+        <button id="clearBtn" type="button" class="text-sm font-bold text-darkerRed/70 hover:text-darkerRed underline transition-colors">Reset</button>
       </div>
       
-      <label for="file" class="block text-sm font-bold text-darkerRed/90 mb-1">Upload PDF or .txt</label>
-      <input type="file" id="file" accept=".pdf,.txt,application/pdf,text/plain" class="block w-full text-sm text-darkerRed file:mr-4 file:py-2 file:px-4 file:rounded-xl file:border-2 file:border-darkerRed file:text-sm file:font-bold file:bg-white file:text-darkerRed hover:file:bg-red-50 mb-4 cursor-pointer transition-colors">
+      <label for="file" class="block text-base font-bold text-darkerRed mb-2">Upload PDF or .txt</label>
+      <input type="file" id="file" accept=".pdf,.txt,application/pdf,text/plain" class="block w-full text-base text-darkerRed file:mr-4 file:py-3 file:px-6 file:rounded-xl file:border-4 file:border-darkerRed file:text-base file:font-black file:bg-white file:text-darkerRed hover:file:bg-red-50 mb-6 cursor-pointer transition-colors shadow-sm">
       
-      <label for="auditText" class="block text-sm font-bold text-darkerRed/90 mb-1">...or paste text</label>
-      <textarea id="auditText" rows="4" placeholder="Paste audit text here..." class="w-full bg-white border-2 border-darkerRed/40 rounded-xl p-3 text-xs font-mono font-medium focus:outline-none focus:border-darkerRed focus:ring-4 focus:ring-darkerRed/20 transition-all resize-none mb-4 shadow-inner text-slate-800"></textarea>
+      <label for="auditText" class="block text-base font-bold text-darkerRed mb-2">...or paste text</label>
+      <textarea id="auditText" rows="4" placeholder="Paste audit text here..." class="w-full bg-white/90 border-4 border-darkerRed/40 rounded-2xl p-4 text-sm font-mono font-bold focus:outline-none focus:border-darkerRed focus:bg-white focus:ring-4 focus:ring-darkerRed/20 transition-all resize-none mb-5 shadow-inner text-slate-800"></textarea>
       
-      <div class="flex gap-3 mb-2">
-        <button id="parseBtn" class="flex-1 bg-darkerRed hover:bg-[#5a000d] disabled:bg-red-300 text-white font-bold py-2.5 rounded-xl transition-colors shadow-md text-sm">Read Audit</button>
-        <button id="sampleBtn" type="button" class="px-5 bg-white border-2 border-darkerRed hover:bg-red-50 text-darkerRed font-bold py-2.5 rounded-xl transition-colors text-sm shadow-sm">Sample</button>
+      <div class="flex gap-4 mb-3">
+        <button id="parseBtn" class="flex-1 bg-darkerRed hover:bg-black disabled:bg-red-400 text-white font-black py-4 rounded-2xl transition-colors shadow-xl text-base uppercase tracking-wider">Read Audit</button>
+        <button id="sampleBtn" type="button" class="px-6 bg-white border-4 border-darkerRed hover:bg-red-50 text-darkerRed font-black py-4 rounded-2xl transition-colors text-base shadow-lg uppercase tracking-wider">Sample</button>
       </div>
-      <div class="text-[11px] font-bold text-darkerRed/60 mt-1 text-center">Audits stay local. Use redacted data for demos.</div>
+      <div class="text-xs font-bold text-darkerRed/70 mt-2 text-center">Audits stay local. Use redacted data for demos.</div>
       
       <!-- Error / Output containers -->
-      <div id="auditErr" class="mt-4 bg-red-100 border-l-4 border-darkerRed p-3 text-darkerRed font-bold text-sm rounded-r-lg shadow-sm" hidden></div>
-      <div id="auditOut" class="mt-4" hidden></div>
+      <div id="auditErr" class="mt-6 bg-red-100 border-l-[6px] border-darkerRed p-4 text-darkerRed font-bold text-base rounded-r-2xl shadow-md" hidden></div>
+      <div id="auditOut" class="mt-6" hidden></div>
     </div>
 
-    <!-- Profile Goals -->
-    <div class="bg-boxYellow rounded-3xl p-6 shadow-2xl border-4 border-darkerRed space-y-4 shrink-0">
+    <!-- Profile Goals (Glass) -->
+    <div class="ios-glass rounded-[2rem] p-8 space-y-6 shrink-0">
       <div>
-        <label for="grad" class="block text-sm font-bold text-darkerRed/90 mb-1">Target Graduation</label>
-        <select id="grad" class="w-full bg-white border-2 border-darkerRed/40 rounded-xl px-3 py-2.5 text-sm font-bold text-slate-800 focus:outline-none focus:border-darkerRed focus:ring-4 focus:ring-darkerRed/20 shadow-inner transition-all cursor-pointer">
+        <label for="grad" class="block text-base font-bold text-darkerRed mb-2">Target Graduation</label>
+        <select id="grad" class="w-full bg-white/90 border-4 border-darkerRed/40 rounded-xl px-4 py-3 text-base font-bold text-slate-800 focus:outline-none focus:bg-white focus:border-darkerRed focus:ring-4 focus:ring-darkerRed/20 shadow-inner transition-all cursor-pointer">
           <option value="">Not set</option>
         </select>
       </div>
       <div>
-        <label for="interests" class="block text-sm font-bold text-darkerRed/90 mb-1">Interests</label>
-        <input type="text" id="interests" placeholder="e.g. machine learning, security" class="w-full bg-white border-2 border-darkerRed/40 rounded-xl px-3 py-2.5 text-sm font-bold text-slate-800 focus:outline-none focus:border-darkerRed focus:ring-4 focus:ring-darkerRed/20 shadow-inner transition-all" autocomplete="off">
+        <label for="interests" class="block text-base font-bold text-darkerRed mb-2">Interests</label>
+        <input type="text" id="interests" placeholder="e.g. machine learning, security" class="w-full bg-white/90 border-4 border-darkerRed/40 rounded-xl px-4 py-3 text-base font-bold text-slate-800 focus:outline-none focus:bg-white focus:border-darkerRed focus:ring-4 focus:ring-darkerRed/20 shadow-inner transition-all" autocomplete="off">
       </div>
     </div>
   </section>
 
-  <!-- RIGHT COLUMN: Chat Interface -->
-  <section id="chatCard" class="lg:col-span-8 flex flex-col relative min-h-0 bg-white/15 backdrop-blur-sm rounded-3xl border-4 border-white/30 shadow-2xl p-2 sm:p-4 mb-2">
+  <!-- RIGHT COLUMN: Chat Interface (Glass) -->
+  <section id="chatCard" class="lg:col-span-8 flex flex-col relative min-h-0 ios-glass rounded-[2rem] p-4 sm:p-6 mb-4">
     
     <!-- Chat History Area -->
-    <div id="log" aria-live="polite" class="flex-1 overflow-y-auto pb-40 space-y-6 pr-2 lg:pr-4 scroll-smooth"></div>
+    <div id="log" aria-live="polite" class="flex-1 overflow-y-auto pb-48 space-y-8 pr-3 lg:pr-5 scroll-smooth pt-4"></div>
 
-    <!-- Floating Chat Input Pill -->
-    <div class="absolute bottom-6 left-0 right-0 px-4">
-      <div id="suggest" class="flex gap-2 flex-wrap justify-center mb-4"></div>
-      <form id="form" class="max-w-3xl mx-auto flex flex-col">
-        <div class="w-full bg-boxYellow rounded-full shadow-2xl border-4 border-darkerRed p-2 flex items-center focus-within:ring-4 focus-within:ring-darkerRed/40 transition-all relative">
-          <input type="text" id="q" maxlength="2000" placeholder="Ask about a UMD course or requirement..." class="flex-1 bg-transparent px-5 py-3 text-sm font-bold text-darkerRed focus:outline-none placeholder-darkerRed/60" autocomplete="off">
+    <!-- Floating Chat Input Pill (Safely spaced above the bottom) -->
+    <div class="absolute bottom-6 left-0 right-0 px-6">
+      <div id="suggest" class="flex gap-3 flex-wrap justify-center mb-5"></div>
+      <form id="form" class="max-w-4xl mx-auto flex flex-col">
+        <div class="w-full bg-bubbleYellow rounded-full shadow-2xl border-[5px] border-darkerRed p-3 flex items-center focus-within:ring-[6px] focus-within:ring-darkerRed/30 transition-all relative">
+          <input type="text" id="q" maxlength="2000" placeholder="Ask about a UMD course or requirement..." class="flex-1 bg-transparent px-6 py-3 text-lg font-bold text-darkerRed focus:outline-none placeholder-darkerRed/60" autocomplete="off">
           
-          <button id="resetChat" type="button" class="text-xs font-extrabold text-darkerRed/60 hover:text-darkerRed px-4 transition-colors">Clear</button>
-          <button id="send" type="submit" class="bg-darkerRed hover:bg-[#5a000d] disabled:bg-red-400 transition-colors text-boxYellow rounded-full px-7 py-3 text-sm font-bold shadow-md ml-1 z-10">Send</button>
-          
-          <!-- Counter nested safely inside the pill -->
-          <div class="absolute bottom-[-18px] right-8 text-[11px] text-white/90 font-bold drop-shadow-md">
-            <span id="count">0</span> / 2000
-          </div>
+          <button id="resetChat" type="button" class="text-sm font-black text-darkerRed/60 hover:text-darkerRed px-5 transition-colors uppercase tracking-wide">Clear</button>
+          <button id="send" type="submit" class="bg-darkerRed hover:bg-black disabled:bg-red-400 transition-colors text-bubbleYellow rounded-full px-10 py-4 text-base font-black shadow-lg ml-2 uppercase tracking-widest">Send</button>
+        </div>
+        
+        <!-- Character counter naturally below the input box -->
+        <div class="text-right mt-3 mr-8 text-sm font-bold text-white/90 drop-shadow-md">
+          <span id="count">0</span> / 2000
         </div>
       </form>
     </div>
@@ -170,29 +231,26 @@ function scrollLog() { $("log").scrollTop = $("log").scrollHeight; }
 function addMsg(role, text, opts = {}) {
   const wrapper = el("div", "flex " + (role === "user" ? "justify-end" : "justify-start"));
   
-  const userStyle = "bg-darkerRed text-white border-4 border-darkerRed font-bold rounded-3xl rounded-tr-sm px-6 py-4 max-w-[85%] shadow-xl text-sm";
-  const botStyle = "bg-boxYellow text-slate-900 border-4 border-darkerRed rounded-3xl rounded-tl-sm p-6 max-w-[95%] shadow-xl text-sm font-semibold leading-relaxed " + (opts.err ? "border-red-600 bg-red-100 text-red-900" : "");
-  
-  const m = el("div", role === "user" ? userStyle : botStyle);
+  const m = el("div", role === "user" ? "bubble-user px-7 py-5 max-w-[85%] shadow-2xl text-base font-bold" : "bubble-bot p-7 max-w-[95%] shadow-2xl text-base font-semibold leading-relaxed " + (opts.err ? "border-red-600 bg-red-100 text-red-900" : ""));
   
   m.appendChild(el("div", "whitespace-pre-wrap", text));
   
   if (opts.answer) {
-    const meta = el("div", "mt-4 pt-4 border-t-2 border-darkerRed/20 flex flex-wrap gap-2 items-center");
+    const meta = el("div", "mt-5 pt-4 border-t-[3px] border-darkerRed/20 flex flex-wrap gap-3 items-center");
     
     if (opts.answer.status === "insufficient_evidence") {
-      meta.appendChild(el("span", "text-[11px] font-bold text-amber-900 bg-amber-300 border-2 border-amber-500 px-2 py-1 rounded-md shadow-sm", "Not enough evidence"));
+      meta.appendChild(el("span", "text-[13px] font-black text-amber-900 bg-amber-300 border-[3px] border-amber-500 px-3 py-1.5 rounded-lg shadow-md uppercase tracking-wider", "Not enough evidence"));
     } else if (opts.answer.status === "off_topic") {
-      meta.appendChild(el("span", "text-[11px] font-bold text-slate-700 bg-slate-300 border-2 border-slate-400 px-2 py-1 rounded-md shadow-sm", "Off topic"));
+      meta.appendChild(el("span", "text-[13px] font-black text-slate-700 bg-slate-300 border-[3px] border-slate-400 px-3 py-1.5 rounded-lg shadow-md uppercase tracking-wider", "Off topic"));
     }
 
     for (const c of opts.answer.citations || []) {
-      const d = el("div", "inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold bg-white text-darkerRed border-2 border-darkerRed/40 shadow-sm");
-      d.appendChild(el("strong", "mr-1 text-darkerRed", c.source_id));
+      const d = el("div", "inline-flex items-center px-4 py-1.5 rounded-full text-[13px] font-black bg-white text-darkerRed border-[3px] border-darkerRed/40 shadow-md");
+      d.appendChild(el("strong", "mr-2 text-darkerRed", c.source_id));
       if(c.detail) d.appendChild(document.createTextNode(c.detail));
       if(c.as_of) d.appendChild(document.createTextNode(" (" + c.as_of + ")"));
       if(c.source_url) {
-        const a = el("a", "ml-1 text-blue-700 hover:text-blue-900 hover:underline", "source");
+        const a = el("a", "ml-2 text-blue-700 hover:text-blue-900 hover:underline", "source");
         a.href = c.source_url; a.target = "_blank"; a.rel = "noopener";
         d.appendChild(a);
       }
@@ -246,7 +304,7 @@ $("resetChat").addEventListener("click", () => { state.history = []; $("log").re
 function showSuggestions() {
   const s = $("suggest"); s.hidden = false; s.replaceChildren();
   for (const q of ["What are the prerequisites for CMSC216?", "Can I take CMSC351?", "Which CMSC courses cover machine learning?"]) {
-    const b = el("button", "text-[11px] font-bold bg-boxYellow border-2 border-darkerRed text-darkerRed px-4 py-2 rounded-full hover:bg-white hover:scale-105 transition-all shadow-md", q); 
+    const b = el("button", "text-xs font-black bg-bubbleYellow border-4 border-darkerRed text-darkerRed px-5 py-2.5 rounded-full hover:bg-white hover:scale-105 transition-all shadow-lg uppercase tracking-wide", q); 
     b.type = "button"; b.addEventListener("click", () => ask(q)); s.appendChild(b);
   }
 }
@@ -282,27 +340,27 @@ $("parseBtn").addEventListener("click", async () => {
 function renderAudit(p) {
   const out = $("auditOut"); out.replaceChildren(); out.hidden = false;
   
-  const head = el("div", "flex flex-wrap gap-2 mb-4 border-t-2 border-darkerRed/20 pt-4");
-  head.appendChild(el("span", "text-xs font-extrabold text-white bg-darkerRed border-2 border-darkerRed px-3 py-1 rounded-lg shadow-sm", p.courses.length + " courses read"));
-  if(p.catalog_year) head.appendChild(el("span", "text-xs font-extrabold text-white bg-darkerRed border-2 border-darkerRed px-3 py-1 rounded-lg shadow-sm", "Catalog: " + p.catalog_year));
-  for (const x of p.programs) head.appendChild(el("span", "text-xs font-extrabold text-darkerRed bg-white border-2 border-darkerRed px-3 py-1 rounded-lg shadow-sm", x));
+  const head = el("div", "flex flex-wrap gap-3 mb-5 border-t-4 border-darkerRed/20 pt-5");
+  head.appendChild(el("span", "text-sm font-black text-white bg-darkerRed border-2 border-darkerRed px-4 py-1.5 rounded-lg shadow-md uppercase tracking-wider", p.courses.length + " courses read"));
+  if(p.catalog_year) head.appendChild(el("span", "text-sm font-black text-white bg-darkerRed border-2 border-darkerRed px-4 py-1.5 rounded-lg shadow-md uppercase tracking-wider", "Catalog: " + p.catalog_year));
+  for (const x of p.programs) head.appendChild(el("span", "text-sm font-black text-darkerRed bg-white border-2 border-darkerRed px-4 py-1.5 rounded-lg shadow-md uppercase tracking-wider", x));
   out.appendChild(head);
 
   if (p.courses.length) {
-    const wrap = el("div", "overflow-hidden rounded-xl border-4 border-darkerRed bg-white shadow-inner");
-    const t = el("table", "w-full text-xs text-left");
-    const hr = el("tr", "bg-slate-100 border-b-4 border-darkerRed");
+    const wrap = el("div", "overflow-hidden rounded-2xl border-4 border-darkerRed bg-white shadow-inner");
+    const t = el("table", "w-full text-sm text-left");
+    const hr = el("tr", "bg-bubbleYellow border-b-4 border-darkerRed");
     for (const h of ["Course", "Status", "Grade", "Term"]) {
-      hr.appendChild(el("th", "py-2 px-3 font-extrabold text-darkerRed uppercase", h));
+      hr.appendChild(el("th", "py-3 px-4 font-black text-darkerRed uppercase tracking-wider", h));
     }
     t.appendChild(hr);
     for (const c of p.courses) {
-      const r = el("tr", "border-b-2 border-slate-200 last:border-0 hover:bg-slate-50 transition-colors"); 
-      r.appendChild(el("td", "py-2 px-3 font-bold text-slate-900", c.course_id));
+      const r = el("tr", "border-b-[3px] border-slate-100 last:border-0 hover:bg-slate-50 transition-colors"); 
+      r.appendChild(el("td", "py-3 px-4 font-black text-slate-900", c.course_id));
       const statusColor = c.status === "completed" ? "text-emerald-700" : "text-slate-600";
-      r.appendChild(el("td", `py-2 px-3 font-extrabold ${statusColor}`, c.status === "transfer" ? "Transfer" : c.status.replace("_", " "))); 
-      r.appendChild(el("td", "py-2 px-3 font-bold text-slate-900", c.grade || "—")); 
-      r.appendChild(el("td", "py-2 px-3 font-semibold text-slate-500", termName(c.term)));
+      r.appendChild(el("td", `py-3 px-4 font-black uppercase tracking-wide ${statusColor}`, c.status === "transfer" ? "Transfer" : c.status.replace("_", " "))); 
+      r.appendChild(el("td", "py-3 px-4 font-black text-slate-900", c.grade || "—")); 
+      r.appendChild(el("td", "py-3 px-4 font-bold text-slate-500", termName(c.term)));
       t.appendChild(r);
     }
     wrap.appendChild(t);
@@ -310,9 +368,9 @@ function renderAudit(p) {
   }
 
   if (p.unreadable.length) { 
-    const w = el("div", "mt-5 bg-amber-100 border-4 border-amber-500 p-4 rounded-xl shadow-md"); 
-    w.appendChild(el("strong", "block text-xs font-extrabold text-amber-900 mb-2 uppercase", "Audit Warnings (Couldn't Read):")); 
-    const ul = el("ul", "text-[11px] font-bold text-amber-800 list-disc list-inside space-y-1");
+    const w = el("div", "mt-6 bg-amber-100 border-[5px] border-amber-500 p-5 rounded-2xl shadow-lg"); 
+    w.appendChild(el("strong", "block text-sm font-black text-amber-900 mb-3 uppercase tracking-wider", "Audit Warnings (Couldn't Read):")); 
+    const ul = el("ul", "text-xs font-bold text-amber-800 list-disc list-inside space-y-2");
     for (const u of p.unreadable) ul.appendChild(el("li", "truncate", u)); 
     w.appendChild(ul);
     out.appendChild(w); 
