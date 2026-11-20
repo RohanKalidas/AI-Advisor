@@ -12,7 +12,11 @@ COURSE = r"[A-Z]{4}\d{3}[A-Z]{0,2}"
 COURSE_RE = re.compile(rf"\b{COURSE}\b")
 COURSE_FULL = re.compile(COURSE)
 GRADE = r"[A-D][+-]?"
-MIN_RE = re.compile(rf"minimum grade of\s+({GRADE})\s+in\s+(.*)", re.I | re.S)
+MIN_RE = re.compile(rf"(?:an?\s+)?minimum grade of\s+({GRADE})\s+in\s+(.*)", re.I | re.S)
+SUFFIX_RE = re.compile(r"\s+with an?\s+(?:minimum grade of\s+)?((?-i:[A-D][+-]?))(?:\s+or\s+(?:better|higher))?\s*$", re.I)
+G_FROM_RE = re.compile(rf"(?:an?\s+)?minimum grade of\s+({GRADE})\s+from\s+\((.*)\)", re.I | re.S)
+ONE_OF_RE = re.compile(r"(?:any\s+)?one of\s*\((.*)\)", re.I | re.S)
+COMPLETED_RE = re.compile(r"^(?:must\s+have\s+|have\s+)(?:successfully\s+)?completed\s+", re.I)
 N_RE = re.compile(rf"(\d+)\s+courses?\s+(?:with a minimum grade of\s+({GRADE})\s+)?from\s+\((.*)\)",
                   re.I | re.S)
 SEP = re.compile(r",\s*(?:(and|or)\s+)?|\s+(and|or)\s+", re.I)
@@ -28,8 +32,8 @@ def _collapse(kind, kids):
 
 def _normalize(text):
     text = re.sub(r"\s+", " ", text).strip()
-    text = re.sub(r"\b([A-D][+-])(?=in\b)", r"\1 ", text)           # "C-in" -> "C- in"
-    text = re.sub(rf"({GRADE})\s+or higher\s+in\b", r"\1 in", text)  # "C- or higher in"
+    text = re.sub(r"\b([A-D][+-])(?=in\b)", r"\1 ", text)                    # "C-in" -> "C- in"
+    text = re.sub(rf"({GRADE})\s+or\s+(?:higher|better)\s+in\b", r"\1 in", text)  # "C- or higher in"
     return text
 
 
@@ -103,6 +107,18 @@ def _parse_atom(text, grade):
             g = g.upper() if g else None
             return _collapse("any_of", [PrereqNode(kind="course", course_id=i, min_grade=g) for i in ids])
         return _other(text)             # "2 courses from ..." has no node type, keep the wording
+    m = G_FROM_RE.fullmatch(text)
+    if m:
+        inner = m.group(2)
+        ids = COURSE_RE.findall(inner)
+        leftovers = re.sub(r"[\s,]|\bor\b", "", re.sub(COURSE, "", inner))
+        if ids and not leftovers:
+            g = m.group(1).upper()
+            return _collapse("any_of", [PrereqNode(kind="course", course_id=i, min_grade=g) for i in ids])
+        return _other(text)
+    m = ONE_OF_RE.fullmatch(text)
+    if m:
+        return _parse_clause(m.group(1), grade)
     if _wrapped(text):
         return _parse_top(text[1:-1].strip())
     if COURSE_FULL.fullmatch(text):
@@ -110,14 +126,18 @@ def _parse_atom(text, grade):
     return _other(text)
 
 
-def _parse_clause(body):
+def _parse_clause(body, default_grade=None):
     original = body.strip().rstrip(".").strip()
-    if re.search(r"concurrent", original, re.I):
+    if re.search(r"concurrent|eligibility|^students who", original, re.I):        
         return _other(original)
-    grade, rest = None, original
-    m = MIN_RE.match(original)
+    grade, rest = default_grade, COMPLETED_RE.sub("", original)
+    m = MIN_RE.match(rest)
     if m:
         grade, rest = m.group(1).upper(), m.group(2)
+    else:
+        s = SUFFIX_RE.search(rest)
+        if s:
+            grade, rest = s.group(1).upper(), rest[:s.start()]
     if not COURSE_RE.search(rest):
         return _other(original)
     items, ops = _split_items(rest)
@@ -136,6 +156,8 @@ def _parse_clause(body):
 def _parse_top(text):
     groups = []
     for seg in _split_top(text, ";"):
+        if not seg.strip(" ."):
+            continue
         m = re.match(r"(and|or)\s+(.*)", seg, re.I | re.S)
         conn, body = (m.group(1).lower(), m.group(2)) if m else (None, seg)
         node = _parse_clause(body)

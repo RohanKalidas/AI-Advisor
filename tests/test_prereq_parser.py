@@ -74,3 +74,28 @@ def test_every_real_sentence_parses_without_crashing():
         assert parse_prereq(text) is not None, cid
         n += 1
     assert n > 40
+
+def test_grade_written_after_the_course_list():
+    t = parse_prereq("MATH107, MATH113, or MATH115 with a C- or better.")
+    assert shape(t) == ("any_of", [("MATH107", "C-"), ("MATH113", "C-"), ("MATH115", "C-")])
+
+def test_must_have_completed_is_a_course():
+    t = parse_prereq("Minimum grade of C- in MATH141; or must have completed MATH220.")
+    assert shape(t) == ("any_of", [("MATH141", "C-"), ("MATH220", None)])
+
+def test_one_of_parenthesized_list_is_any_of():
+    t = parse_prereq("Minimum grade of C- in MATH241 and one of (MATH240 or MATH461).")
+    assert shape(t) == ("all_of", [("MATH241", "C-"),
+                                   ("any_of", [("MATH240", "C-"), ("MATH461", "C-")])])
+
+def test_minimum_grade_from_a_single_course():
+    t = parse_prereq("Minimum grade of C- in STAT400; and a minimum grade of C- from (MATH410).")
+    assert shape(t) == ("all_of", [("STAT400", "C-"), ("MATH410", "C-")])
+
+def test_stray_semicolon_period_does_not_break_the_parse():
+    t = parse_prereq("1 course with a minimum grade of C- from (MATH120, MATH136, or MATH140);.")
+    assert shape(t) == ("any_of", [("MATH120", "C-"), ("MATH136", "C-"), ("MATH140", "C-")])
+
+def test_math_eligibility_clause_is_one_other():
+    t = parse_prereq("Must have math eligibility of MATH107 or higher and math eligibility is based on Math Placement Exam.")
+    assert t.kind == "other" and "MATH107" in t.text
