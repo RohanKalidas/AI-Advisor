@@ -5,6 +5,7 @@ import contract
 from pydantic import ValidationError
 
 DATA_DIR = ROOT / "pod2_requirements" / "data"
+CS_DIR = DATA_DIR / "computer_science_major"
 
 
 # Returns a list of the (filename, record) of every record in the requirement pod data folder
@@ -52,5 +53,32 @@ def test_requirement_ids_are_unique():
         else:
             seen[rid] = name
     assert not dupes, "\n".join(dupes)
+
+
+def test_overlap_records_come_before_consuming_records():
+    files = sorted(CS_DIR.glob("*.json"))
+    assert files, f"No track files under {CS_DIR}"
+    bad = []
+    for path in files:
+        consumer = None # the first record in this file that uses courses up
+        for rec in json.loads(path.read_text()):
+            if rec.get("allow_overlap") is True:
+                if consumer is not None:
+                    bad.append(f"{path.name}: {rec['requirement_id']} allows overlap but comes after "
+                               f"{consumer}, which uses courses up")
+            elif rec["rule"]["kind"] not in ("text", "dynamic_ulc"):
+                if consumer is None:
+                    consumer = rec["requirement_id"]
+    assert not bad, "\n".join(bad)
+
+
+def test_verified_requirements_have_dates():
+    for name, rec in load_records():
+        if rec["verified"] == True:
+            assert "verified_on" in rec, f"Verified record {name} : {rec["requirement_id"]} does not have a date"
+
+
+
+
 
 
