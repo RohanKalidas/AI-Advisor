@@ -76,10 +76,10 @@ class RequirementMatcher:
 
     @classmethod
     def from_dir(cls, data_dir: Path = REQ_DATA_DIR) -> "RequirementMatcher":
-        """Build from every pod2_requirements/data/*.json (each a list of requirements)."""
+        """Build from every JSON file under pod2_requirements/data."""
         names: dict[str, str] = {}
-        for path in sorted(Path(data_dir).glob("*.json")):
-            for rec in json.loads(path.read_text()):
+        for path in sorted(Path(data_dir).rglob("*.json")):
+            for rec in json.loads(path.read_text(encoding="utf-8")):
                 names[rec["requirement_id"]] = rec["name"]
         return cls(names)
 
