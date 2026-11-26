@@ -10,7 +10,15 @@ Course.semesters_offered. Requirements apply when their program is in profile.pr
 from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, PlannedCourse, PlannedSemester,
                       Requirement, StudentProfile, TakenCourse)
 from reference.prereq import ReferenceEvaluator, GRADES, grade_meets
+from pod1_data_graph.evaluator import _rank
 
+def _best_attempts(taken):
+    """One TakenCourse per course id: the best attempt, ranked the same way as PrereqEvaluatorImpl."""
+    best = {}
+    for t in taken:
+        if t.course_id not in best or _rank(t) > _rank(best[t.course_id]):
+            best[t.course_id] = t
+    return best
 
 def _rule_state(rule, available: set, credits_map: dict, grades: dict = None) -> tuple[str, set]:
     grades = grades or {}
@@ -214,10 +222,11 @@ class Planner:
             assumed += [TakenCourse(course_id=pc.course_id, grade="A+", credits=pc.credits) for pc in fixed]
             out.append(sem.model_copy(update={"courses": fixed}))
 
-        grades = {t.course_id: t.grade for t in assumed}
+        best = _best_attempts(assumed)
+        grades = {cid: t.grade for cid, t in best.items()}
         have = set(grades)
         credit_map = {}
-        for t in assumed:
+        for t in best.values():
             cat = self.courses.get(t.course_id)
             if t.credits is not None:
                 credit_map[t.course_id] = t.credits        # what the student actually recorded
@@ -254,7 +263,7 @@ class Planner:
         assumed = [t.model_copy(update={"status": "completed",
                                         "grade": "A+" if t.status == "in_progress" else t.grade})
                    for t in profile.courses]
-        have = {t.course_id: t.grade for t in assumed}
+        have = {cid: t.grade for cid, t in _best_attempts(assumed).items()}
         terms = _terms_between(req.start_term, req.effective_graduation_term)
 
         def plannable(cid):

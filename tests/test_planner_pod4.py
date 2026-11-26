@@ -281,3 +281,20 @@ def test_generate_picks_the_schedulable_branch_of_an_or_prerequisite():
     plan = _gen_chain(courses, c.RuleNode(kind="course", course_id="DEMO103"))
     assert _placed(plan) == {"DEMO102": 202608, "DEMO103": 202701}
     assert plan.status == "verified"
+
+def test_best_attempt_counts_when_the_better_grade_comes_first():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    taken = [c.TakenCourse(course_id="DEMO101", grade="B"), c.TakenCourse(course_id="DEMO101", grade="D")]
+    assert _status(rule, taken, [_mk_course("DEMO101")]) == "satisfied"
+
+
+def test_best_attempt_counts_when_the_better_grade_comes_last():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    taken = [c.TakenCourse(course_id="DEMO101", grade="D"), c.TakenCourse(course_id="DEMO101", grade="B")]
+    assert _status(rule, taken, [_mk_course("DEMO101")]) == "satisfied"
+
+
+def test_generate_does_not_replan_a_course_when_a_better_attempt_exists():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    taken = [c.TakenCourse(course_id="DEMO101", grade="B"), c.TakenCourse(course_id="DEMO101", grade="D")]
+    assert _placed(_gen_inline(taken, rule)) == {}
