@@ -298,3 +298,13 @@ def test_generate_does_not_replan_a_course_when_a_better_attempt_exists():
     rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
     taken = [c.TakenCourse(course_id="DEMO101", grade="B"), c.TakenCourse(course_id="DEMO101", grade="D")]
     assert _placed(_gen_inline(taken, rule)) == {}
+
+def test_validate_accepts_a_cross_listed_prerequisite():
+    c101 = c.Course(course_id="DEMO101", name="DEMO101", dept_id="DEMO", credits_min=3, credits_max=3,
+                    prereq_tree=c.PrereqNode.no_prerequisites(), cross_listed_ids=["DEMO111"],
+                    semesters_offered=[202608])
+    c102 = _chain_course("DEMO102", prereq="DEMO101")
+    taken = [c.TakenCourse(course_id="DEMO111", grade="B", credits=3)]   # the cross-listed equivalent
+    result = Planner([c101, c102], []).validate(c.StudentProfile(courses=taken),
+                                                 _plan_with_credits("DEMO102", 3))
+    assert not any(i.code == "PREREQ_UNMET" for i in result.issues)

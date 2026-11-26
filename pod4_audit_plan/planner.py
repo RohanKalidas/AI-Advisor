@@ -9,8 +9,7 @@ Course.semesters_offered. Requirements apply when their program is in profile.pr
 
 from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, PlannedCourse, PlannedSemester,
                       Requirement, StudentProfile, TakenCourse)
-from reference.prereq import ReferenceEvaluator, GRADES, grade_meets
-from pod1_data_graph.evaluator import _rank
+from pod1_data_graph.evaluator import PrereqEvaluatorImpl, GRADES, grade_meets, _rank
 
 def _best_attempts(taken):
     """One TakenCourse per course id: the best attempt, ranked the same way as PrereqEvaluatorImpl."""
@@ -179,7 +178,7 @@ class Planner:
     def __init__(self, courses: list[Course], requirements: list[Requirement]):
         self.courses = {c.course_id: c for c in courses}
         self.requirements = requirements
-        self.evaluator = ReferenceEvaluator(courses)
+        self.evaluator = PrereqEvaluatorImpl(courses)
 
     def validate(self, profile: StudentProfile, plan: Plan, max_credits: float = 18) -> Plan:
         issues, out = [], []
