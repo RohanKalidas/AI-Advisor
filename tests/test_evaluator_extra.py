@@ -51,3 +51,12 @@ def test_nested_tree():
     ev = PrereqEvaluatorImpl([course("DEMO300", tree)])
     assert ev.check("DEMO300", profile(took("DEMO101"), took("DEMO250"))).status == "eligible"
     assert ev.check("DEMO300", profile(took("DEMO101"))).status == "not_eligible"
+
+def test_restrictions_are_passed_as_notes():
+    cr = c.Course(course_id="DEMO300", name="x", dept_id="DEMO", credits_min=3, credits_max=3,
+                  prereq_tree=leaf("DEMO101"),
+                  raw=c.RawRelationships(restrictions="Restricted to DEMO majors."))
+    ev = PrereqEvaluatorImpl([cr, course("DEMO101")])
+    r = ev.check("DEMO300", profile(took("DEMO101")))
+    assert r.status == "eligible"
+    assert "Restricted to DEMO majors." in r.notes

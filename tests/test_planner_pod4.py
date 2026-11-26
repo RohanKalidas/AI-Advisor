@@ -17,7 +17,7 @@ def test_dynamic_ulc_rule_is_unverified_not_a_crash():
     req = c.Requirement(
         requirement_id="demo-ulc", name="Upper-level credits", category="major",
         source_url="https://example.com", verified=True, verified_on=date(2026, 11, 1),
-        rule=c.RuleNode(kind="dynamic_ulc", min_credits=12),
+        rule=c.RuleNode(kind="dynamic_ulc", min_credits=12, min_level=300, exclude_depts=[]),
     )
     plan = c.Plan(semesters=[c.PlannedSemester(
         term=202608, label="Fall 2026",

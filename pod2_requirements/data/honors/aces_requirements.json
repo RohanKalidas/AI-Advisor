@@ -1,0 +1,270 @@
+[
+  {
+    "requirement_id": "aces-llp-foundations",
+    "name": "ACES citation: foundation sequence",
+    "category": "program",
+    "program": "ACES",
+    "catalog_year": null,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "HACS100",
+          "min_grade": "C-",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HACS101",
+          "min_grade": "C-",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HACS200",
+          "min_grade": "C-",
+          "children": []
+        }
+      ]
+    },
+    "source_url": "https://aces.umd.edu/living-learning/policies",
+    "verified": true,
+    "verified_on": "2026-11-03"
+  },
+  {
+    "requirement_id": "aces-llp-seminars",
+    "name": "ACES citation: two seminars / six credits",
+    "category": "program",
+    "program": "ACES",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Complete two 3-credit HACS208 cybersecurity seminars, with C- or better. Listed topics: HACS208A HACS208C HACS208E HACS208I HACS208N HACS208P HACS208Z. Preserve topic identity and approved repeat rules; v0.7 cannot safely represent repeated generic HACS208 attempts."
+    },
+    "source_url": "https://aces.umd.edu/living-learning/llp-courses",
+    "verified": true,
+    "verified_on": "2026-11-03"
+  },
+  {
+    "requirement_id": "aces-llp-experiential",
+    "name": "ACES citation: experiential learning",
+    "category": "program",
+    "program": "ACES",
+    "catalog_year": null,
+    "rule": {
+      "kind": "credits_of",
+      "credits": 3,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "HACS287",
+          "min_grade": "C-",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HACS297",
+          "min_grade": "C-",
+          "children": []
+        }
+      ]
+    },
+    "source_url": "https://aces.umd.edu/living-learning/policies",
+    "verified": true,
+    "verified_on": "2026-11-03"
+  },
+  {
+    "requirement_id": "aces-llp-citation-policy",
+    "name": "ACES citation: total credits, GPA, progression and residence",
+    "category": "program",
+    "program": "ACES",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Earn 15 ACES credits, all C- or better. Citation needs cumulative GPA >=3.2; an otherwise completed citation can be awarded later if GPA rises to 3.2. Take HACS100, HACS101, HACS200 sequentially during the first three LLP semesters. Maintain satisfactory progress; unresolved progress/probation exceptions need staff review. Live in Prince Frederick Hall while completing the LLP (normally two years); early completion permits remaining through sophomore year. Good standing normally requires cumulative GPA >=3.0; below that, meet the Associate Director. Honors/UMD conduct rules and reinstatement/repeat decisions need staff review. The foundation sequence totals 6 credits. A grade below C- in an ACES course triggers dismissal under program policy. Failure to attend the required meeting after falling below 3.0 also triggers dismissal. After reaching the third year without adequate completion attempts, a two-semester probation period applies; staff communication and any exception require review."
+    },
+    "source_url": "https://aces.umd.edu/living-learning/policies",
+    "verified": true,
+    "verified_on": "2026-11-03"
+  },
+  {
+    "requirement_id": "aces-minor-colloquium",
+    "name": "ACES minor: professional colloquium",
+    "category": "minor",
+    "program": "ACES-minor",
+    "catalog_year": null,
+    "rule": {
+      "kind": "credits_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "HACS318",
+          "min_grade": "C-",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HACS318A",
+          "min_grade": "C-",
+          "children": []
+        }
+      ],
+      "credits": 1
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/undergraduate-studies/advanced-cybersecurity-experience-students-minor/advanced-cybersecurity-experience-students-minor.pdf",
+    "verified": true,
+    "verified_on": "2026-11-03"
+  },
+  {
+    "requirement_id": "aces-minor-pathway",
+    "name": "ACES minor: background-dependent foundation and elective allocation",
+    "category": "minor",
+    "program": "ACES-minor",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Select by prior preparation. CMSC216 pathway: HACS202=3, colloquium=1, electives=9, experience=3 (16 total). Completed HACS100/HACS101/HACS200 pathway: colloquium=1, electives=12, experience=3 (16 total). Other backgrounds: HACS201=1, HACS202=3, colloquium=1, electives=9, experience=3 (17 total). Colloquium means HACS318/HACS318A; these allocations compose the total."
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/undergraduate-studies/advanced-cybersecurity-experience-students-minor/advanced-cybersecurity-experience-students-minor.pdf",
+    "verified": true,
+    "verified_on": "2026-11-03"
+  },
+  {
+    "requirement_id": "aces-minor-electives",
+    "name": "ACES minor: seminars and approved substitutions",
+    "category": "minor",
+    "program": "ACES-minor",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Pathway requires 9/12 elective credits: HACS408 seminars or approved substitutions (one/two), including BUDT758D CCJS318I CMSC412 CMSC414 CMSC417 CMSC456 ENEE447 ENEE456 ENEE457 ENEE459B ENME442 INST464 INST467 PLCY388C. Retain topic/repeat/approval evidence. Major/minor overlap: maximum two courses. C- minimum; cumulative GPA >=3.2. The department course page also lists MATH456 as the cross-listed alternative to CMSC456 (https://aces.umd.edu/minor/courses); confirm the approved substitution and count cross-listed aliases as one course. The two-course major/minor overlap cap is not unrestricted permission to reuse courses. Department substitution limit: two courses or up to 6 credits; retain approval evidence."
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/undergraduate-studies/advanced-cybersecurity-experience-students-minor/advanced-cybersecurity-experience-students-minor.pdf",
+    "verified": true,
+    "verified_on": "2026-11-03"
+  },
+  {
+    "requirement_id": "aces-minor-experiential",
+    "name": "ACES minor: experiential learning",
+    "category": "minor",
+    "program": "ACES-minor",
+    "catalog_year": null,
+    "rule": {
+      "kind": "credits_of",
+      "credits": 3,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "HACS479",
+          "min_grade": "C-",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HACS497",
+          "min_grade": "C-",
+          "children": []
+        },
+        {
+          "kind": "course",
+          "course_id": "HACS498",
+          "min_grade": "C-",
+          "children": []
+        }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/undergraduate-studies/advanced-cybersecurity-experience-students-minor/advanced-cybersecurity-experience-students-minor.pdf",
+    "verified": true,
+    "verified_on": "2026-11-03"
+  },
+  {
+    "requirement_id": "aces-minor-timing-policy",
+    "name": "ACES minor: first-year completion and experience prerequisites",
+    "category": "minor",
+    "program": "ACES-minor",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Finish all pathway-required foundations in the first minor year and before experiential learning. Department policy names HACS201/HACS202/HACS318A and HACS479/HACS497/HACS498; apply background waivers from the catalog rather than making every foundation unconditional. All minor courses need C- or better. Completion and the graduation award require cumulative GPA >=3.2; a 3.0 standing threshold does not satisfy this award condition. Department good-standing policy uses 3.0 with an Associate Director meeting below it; catalog says 3.2 to remain in good standing. The standing discrepancy remains separate from the 3.2 completion requirement and needs program review. Repeat, leave, withdrawal/reentry and integrity cases require program review."
+    },
+    "source_url": "https://aces.umd.edu/minor/policies-aces-minor",
+    "verified": false
+  },
+  {
+    "requirement_id": "aces-minor-entry",
+    "name": "ACES minor: admission eligibility (not automatic admission)",
+    "category": "minor",
+    "program": "ACES-minor",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "Application eligibility: 30 completed university credits including transfer, excluding AP/IB/dual-enrollment; cumulative GPA >=3.2; at least three semesters remaining. Meeting these thresholds does not establish admission; confirm program enrollment."
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/undergraduate-studies/advanced-cybersecurity-experience-students-minor/advanced-cybersecurity-experience-students-minor.pdf",
+    "verified": true,
+    "verified_on": "2026-11-03"
+  },
+  {
+    "requirement_id": "aces-minor-experience-conditions",
+    "name": "ACES minor: experience evidence and credit exclusions",
+    "category": "minor",
+    "program": "ACES-minor",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "HACS497 requires an approved cybersecurity-related practical experience of at least 135 hours to take the course, and is unavailable to students who have already taken HACS297. Require evidence of experience approval and hours; course enrollment alone is insufficient. This remains an unresolved manual condition: department guidance requires completed hours, while the course catalog permits concurrent enrollment with the internship (https://academiccatalog.umd.edu/undergraduate/approved-courses/hacs/). Program staff must resolve the applicable timing before enrollment is certified. HACS479 requires research approval; repeat credit and HACS498 project permission require attempt-level evidence. Listed HACS408 topics are C E L M O P T V; confirm the actual topic and any substitution approval."
+    },
+    "source_url": "https://aces.umd.edu/minor/courses",
+    "verified": false
+  },
+  {
+    "requirement_id": "aces-llp-experience-conditions",
+    "name": "ACES citation: HACS297 experience prerequisite",
+    "category": "program",
+    "program": "ACES",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "children": [],
+      "text": "For the HACS297 route, document 135 completed hours of cybersecurity practical experience; enrollment and experience evidence require review."
+    },
+    "source_url": "https://aces.umd.edu/living-learning/llp-courses",
+    "verified": true,
+    "verified_on": "2026-11-03"
+  },
+  {
+    "requirement_id": "aces-minor-university-policy",
+    "name": "ACES minor: university credit, GPA, residency and overlap conditions",
+    "category": "minor",
+    "program": "ACES-minor",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "text": "Apply university minor rules unless an approved exception applies: at least 9 upper-division credits; at least 6 upper-division credits completed at UMD; no more than 6 credits (or 2 courses) from another institution; minimum 2.00 GPA across courses used for the minor and C- or better in each. No course may satisfy more than one minor. Major/minor overlap is limited to 6 credits (or 2 courses); ACES also states a maximum of 2 courses. These limits require allocation and exception review. The ACES cumulative 3.2 award requirement is separate from the minor-course GPA. The allow_overlap boolean cannot express these selective limits; do not interpret its default as unrestricted double-counting. Declare the minor no later than one full academic year before expected graduation; it is posted only upon completion of the bachelor's degree."
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/registration-academic-requirements-regulations/degree-information/",
+    "verified": true,
+    "verified_on": "2026-11-03"
+  },
+  {
+    "requirement_id": "aces-minor-course-credit-policy",
+    "name": "ACES minor: course credit exclusions and experiential permissions",
+    "category": "minor",
+    "program": "ACES-minor",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "text": "Credit is granted for only one of HACS201 and CMSC216, and only one of HACS297 and HACS497. HACS497 requires ACES minor enrollment, no prior HACS297, and an approved cybersecurity experience of at least 135 hours. The catalog permits enrollment during or after the internship, but that wording does not resolve the completed-hours requirement on the department page. Apply the unresolved manual approval, hours and timing condition in aces-minor-experience-conditions; do not certify HACS497 eligibility from concurrent enrollment alone. HACS479 requires program permission and may repeat to 6 credits only when content differs. HACS498 requires program permission and a project contract agreed with the mentor and ACES leadership before work begins; it may repeat to 6 credits. Course availability alone does not establish acceptance as a minor requirement."
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/approved-courses/hacs/",
+    "verified": false
+  }
+]

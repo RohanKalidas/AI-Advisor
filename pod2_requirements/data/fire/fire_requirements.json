@@ -1,0 +1,73 @@
+[
+  {
+    "requirement_id": "fire-core-sequence",
+    "name": "FIRE: three-course research sequence",
+    "category": "program",
+    "program": "FIRE",
+    "catalog_year": null,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "credits_of",
+          "credits": 3,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "FIRE120"
+            }
+          ]
+        },
+        {
+          "kind": "credits_of",
+          "credits": 2,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "FIRE198"
+            }
+          ]
+        },
+        {
+          "kind": "credits_of",
+          "credits": 3,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "FIRE298"
+            }
+          ]
+        }
+      ]
+    },
+    "source_url": "https://www.fire.umd.edu/about",
+    "verified": true,
+    "verified_on": "2026-11-03"
+  },
+  {
+    "requirement_id": "fire-sequence-and-citation-policy",
+    "name": "FIRE: sequence, stream participation and citation review",
+    "category": "program",
+    "program": "FIRE",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "text": "Published timing is FIRE120 in the first fall, FIRE198 in the first spring and FIRE298 in the second fall: 8 credits total. Research-stream training begins in the second course. FIRE120 and FIRE298 carry Scholarship in Practice credit, without establishing unrestricted overlap with other programs. There is no on-campus residency requirement. Research leadership after the sequence is optional. The overview associates sequence completion with a transcript citation but does not establish minimum citation grades/GPA, grading basis, substitutions, interrupted-sequence rules or historical applicability. Confirm these unknowns with FIRE staff before certifying completion; do not infer Honors or Scholars thresholds. Course enrollment alone is not citation completion."
+    },
+    "source_url": "https://www.fire.umd.edu/about",
+    "verified": false
+  },
+  {
+    "requirement_id": "fire-course-registration-policy",
+    "name": "FIRE: course registration restrictions and prerequisite distinction",
+    "category": "program",
+    "program": "FIRE",
+    "catalog_year": null,
+    "rule": {
+      "kind": "text",
+      "text": "The current catalog restricts FIRE120 to first-semester FIRE students and FIRE198 to second-semester FIRE students. FIRE120 is recommended for FIRE198, not listed as its prerequisite. FIRE298 lists FIRE198 as a prerequisite and is repeatable to 3 credits; do not treat repeated FIRE298 enrollment as additional sequence slots. Program-semester status and actual stream/section identity require review; generic course IDs alone do not establish those conditions. Confirm any interrupted sequence or approved exception with FIRE staff. Current catalog information does not establish applicability to all historical cohorts."
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/approved-courses/fire/",
+    "verified": false
+  }
+]
