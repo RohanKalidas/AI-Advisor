@@ -10,24 +10,70 @@ from contract import (REQUIRED_CHECKS, Course, Issue, Plan, Requirement, Student
 from reference.prereq import ReferenceEvaluator
 
 
-def _rule_state(rule, have, credits):
-    k = rule.kind
-    if k == "text":
-        return "unverified"
+def _rule_state(rule, available: set, credits_map: dict) -> tuple[str, set]:
+    k = getattr(rule, "kind", None)
+    if k in ("text", "dynamic_ulc"):
+        return "unverified", set()
+    
     if k == "course":
-        return "satisfied" if rule.course_id in have else "unsatisfied"
-    kids = [_rule_state(ch, have, credits) for ch in rule.children]
+        if rule.course_id in available:
+            return "satisfied", {rule.course_id}
+        return "unsatisfied", set()
+
+    curr_avail = available.copy()
+    total_consumed = set()
+    
     if k == "all_of":
-        return "unsatisfied" if "unsatisfied" in kids else "unverified" if "unverified" in kids else "satisfied"
+        statuses = []
+        for ch in getattr(rule, "children", []):
+            st, cons = _rule_state(ch, curr_avail, credits_map)
+            statuses.append(st)
+            if st == "unsatisfied":
+                return "unsatisfied", set()
+            curr_avail -= cons
+            total_consumed |= cons
+        return ("unverified" if "unverified" in statuses else "satisfied"), total_consumed
+
     if k == "any_of":
-        return "satisfied" if "satisfied" in kids else "unverified" if "unverified" in kids else "unsatisfied"
+        statuses = []
+        for ch in getattr(rule, "children", []):
+            st, cons = _rule_state(ch, available, credits_map)
+            if st == "satisfied":
+                return "satisfied", cons
+            statuses.append(st)
+        return ("unverified" if "unverified" in statuses else "unsatisfied"), set()
+
     if k == "n_of":
-        got = kids.count("satisfied")
-        return "satisfied" if got >= rule.n else "unverified" if got + kids.count("unverified") >= rule.n else "unsatisfied"
-    # credits_of: sum the credits of satisfied course children
-    got = sum(credits.get(ch.course_id, 0) for ch, st in zip(rule.children, kids) if st == "satisfied" and ch.kind == "course")
-    maybe = sum(credits.get(ch.course_id, 0) for ch, st in zip(rule.children, kids) if st != "unsatisfied" and ch.kind == "course")
-    return "satisfied" if got >= rule.credits else "unverified" if maybe >= rule.credits else "unsatisfied"
+        sat_count, unver_count = 0, 0
+        for ch in getattr(rule, "children", []):
+            st, cons = _rule_state(ch, curr_avail, credits_map)
+            if st == "satisfied":
+                sat_count += 1
+                curr_avail -= cons
+                total_consumed |= cons
+            elif st == "unverified":
+                unver_count += 1
+            if sat_count >= getattr(rule, "n", 0):
+                return "satisfied", total_consumed
+        if sat_count + unver_count >= getattr(rule, "n", 0):
+            return "unverified", total_consumed
+        return "unsatisfied", set()
+        
+    got, maybe = 0.0, 0.0
+    for ch in getattr(rule, "children", []):
+        st, cons = _rule_state(ch, curr_avail, credits_map)
+        if st == "satisfied" and getattr(ch, "kind", None) == "course":
+            c_cr = credits_map.get(ch.course_id, 0)
+            got += c_cr
+            maybe += c_cr
+            curr_avail -= cons
+            total_consumed |= cons
+        elif st != "unsatisfied" and getattr(ch, "kind", None) == "course":
+            maybe += credits_map.get(ch.course_id, 0)
+        if got >= getattr(rule, "credits", 0):
+            return "satisfied", total_consumed
+            
+    return ("unverified" if maybe >= getattr(rule, "credits", 0) else "unsatisfied"), set()
 
 
 class Planner:
@@ -73,15 +119,25 @@ class Planner:
         have = {t.course_id for t in assumed}
         credit_map = {cid: c.credits_max for cid, c in self.courses.items()}
         status = {}
+        
         for req in self.requirements:
             if req.program is not None and req.program not in profile.programs:
                 continue
-            st = "unverified" if not req.verified else _rule_state(req.rule, have, credit_map)
+                
+            if not req.verified:
+                st = "unverified"
+            else:
+                st, consumed = _rule_state(req.rule, have, credit_map)
+                if st == "satisfied" and not getattr(req, "allow_overlap", False):
+                    have -= consumed
+                    
             status[req.requirement_id] = st
+            
             if st == "unverified":
                 issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", requirement_id=req.requirement_id,
                                     message=f"{req.name} is not verified or not fully encoded"))
             elif st == "unsatisfied":
                 issues.append(Issue(severity="error", code="REQUIREMENT_UNMET", requirement_id=req.requirement_id,
                                     message=f"{req.name} is not satisfied by this plan"))
+                                    
         return Plan(semesters=out, requirement_status=status, issues=issues, checks_run=list(REQUIRED_CHECKS))

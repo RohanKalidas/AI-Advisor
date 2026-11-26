@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UMD Advisor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #faf9f5;
+    --sidebar: #f5f4ed;
+    --surface: #ffffff;
+    --text: #141413;
+    --text-2: #3d3d3a;
+    --muted: #73726c;
+    --faint: #a3a29c;
+    --border: rgba(31, 30, 29, 0.15);
+    --border-soft: rgba(31, 30, 29, 0.08);
+    --hover: rgba(31, 30, 29, 0.05);
+    --user-bubble: #f0eee6;
+    --accent: #d01c33;
+    --accent-hover: #b5172b;
+    --accent-soft: rgba(208, 28, 51, 0.09);
+    --error: #c8283d;
+    --green: #3f7d4e;
+    --composer-shadow: 0 4px 20px rgba(0, 0, 0, 0.035), 0 0 0 0.5px rgba(31, 30, 29, 0.15);
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #262624;
+      --sidebar: #1f1e1d;
+      --surface: #30302e;
+      --text: #faf9f5;
+      --text-2: #e5e4df;
+      --muted: #a6a39b;
+      --faint: #6f6d66;
+      --border: rgba(222, 220, 209, 0.15);
+      --border-soft: rgba(222, 220, 209, 0.08);
+      --hover: rgba(222, 220, 209, 0.06);
+      --user-bubble: #141413;
+      --accent: #e3354a;
+      --accent-hover: #e21833;
+      --accent-soft: rgba(227, 53, 74, 0.15);
+      --error: #ffffff;
+      --green: #7bbf8a;
+      --composer-shadow: 0 4px 20px rgba(0, 0, 0, 0.2), 0 0 0 0.5px rgba(222, 220, 209, 0.15);
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  html, body { height: 100%; }
+  body {
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 14px; line-height: 1.5; color: var(--text); background: var(--bg);
+    -webkit-font-smoothing: antialiased; overflow: hidden;
+  }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  button { cursor: pointer; background: none; border: 0; }
+  svg { display: block; flex-shrink: 0; }
+  .serif { font-family: "Source Serif 4", Georgia, serif; }
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 8px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+
+  .app { display: grid; grid-template-columns: 288px 1fr; height: 100vh; transition: grid-template-columns .25s cubic-bezier(.2,.8,.2,1); }
+  .app.collapsed { grid-template-columns: 0px 1fr; }
+  .app.collapsed .sidebar { border-right-color: transparent; }
+  .app.collapsed.settled .sidebar { visibility: hidden; }
+
+  /* panel toggle buttons */
+  .panel-btn {
+    width: 32px; height: 32px; border-radius: 8px; display: grid; place-items: center;
+    color: var(--muted); transition: background .12s, color .12s;
+  }
+  .panel-btn:hover { background: var(--hover); color: var(--text); }
+  #openSidebar, #newChatTop { display: none; }
+  #newChatTop { margin-right: 8px; }
+  .app.collapsed #openSidebar, .app.collapsed #newChatTop { display: grid; }
+  .topbar { gap: 2px; }
+  .main.empty .topbar { z-index: 1; }
+
+  @media (max-width: 860px) {
+    .app, .app.collapsed { grid-template-columns: 1fr; }
+    .sidebar { position: fixed; top: 0; bottom: 0; left: 0; width: 288px; z-index: 20; box-shadow: 0 0 40px rgba(0,0,0,.18); transition: transform .25s cubic-bezier(.2,.8,.2,1); }
+    .app.collapsed .sidebar { transform: translateX(-100%); box-shadow: none; }
+    .scrim { position: fixed; inset: 0; z-index: 15; background: rgba(0,0,0,.25); }
+    .app.collapsed .scrim { display: none; }
+  }
+  @media (min-width: 861px) { .scrim { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .app, .sidebar { transition: none !important; } }
+
+  /* ---------------- sidebar ---------------- */
+  .sidebar {
+    background: var(--sidebar); border-right: 0.5px solid var(--border);
+    display: flex; flex-direction: column; min-height: 0; min-width: 0; overflow: hidden;
+  }
+  .sidebar > * { min-width: 288px; }
+  .sb-top { padding: 14px 12px 8px; }
+  .wordmark { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 0 10px 8px; }
+  .wordmark span { font-family: "Source Serif 4", Georgia, serif; font-size: 21px; font-weight: 500; letter-spacing: -0.02em; }
+  .new-chat {
+    display: flex; align-items: center; gap: 10px; width: 100%; padding: 7px 8px; border-radius: 8px;
+    font-size: 14px; font-weight: 500; color: var(--text); text-align: left; transition: background .12s;
+  }
+  .new-chat:hover { background: var(--hover); }
+  .new-chat .plus { width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; }
+
+  .sb-scroll { flex: 1; overflow-y: auto; padding: 4px 12px 16px; }
+  .sb-label { font-size: 12px; font-weight: 500; color: var(--muted); padding: 14px 8px 6px; display: flex; justify-content: space-between; align-items: center; }
+  .sb-label button { font-size: 12px; color: var(--muted); padding: 0 2px; }
+  .sb-label button:hover { color: var(--text); }
+
+  .drop {
+    display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 10px; cursor: pointer;
+    border: 1px dashed var(--border); transition: background .12s, border-color .12s;
+  }
+  .drop:hover, .drop.drag { background: var(--hover); border-color: var(--muted); }
+  .drop.has-file { border-style: solid; background: var(--surface); }
+  .drop .ico { width: 32px; height: 32px; border-radius: 8px; background: var(--hover); display: grid; place-items: center; color: var(--muted); }
+  .drop.has-file .ico { background: var(--accent-soft); color: var(--accent); }
+  .drop-text { min-width: 0; }
+  .drop-title { font-size: 13px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .drop-sub { font-size: 12px; color: var(--muted); }
+
+  .btn {
+    width: 100%; margin-top: 8px; height: 34px; border-radius: 8px; font-size: 13px; font-weight: 500;
+    background: var(--text); color: var(--bg); transition: opacity .12s;
+  }
+  .btn:hover:not(:disabled) { opacity: .88; }
+  .btn:disabled { opacity: .35; cursor: default; }
+  .err { font-size: 12px; color: var(--error); padding: 8px 8px 0; }
+
+  .item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 8px; border-radius: 8px; font-size: 13px; color: var(--text-2); }
+  .item:hover { background: var(--hover); }
+  .item .v { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
+  .item .sub { font-size: 11.5px; color: var(--muted); }
+  .item .code { font-weight: 500; color: var(--text); }
+  .tick { color: var(--green); display: inline-block; vertical-align: -1px; margin-right: 3px; }
+  .warn-item { color: var(--muted); font-size: 12px; padding: 4px 8px; }
+
+  .field-row { padding: 4px 8px 10px; }
+  .field-row label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 5px; }
+  .input {
+    width: 100%; height: 34px; padding: 0 10px; border-radius: 8px; font-size: 13px;
+    background: var(--surface); border: 0.5px solid var(--border); outline: none; transition: border-color .12s, box-shadow .12s;
+  }
+  .input:focus { border-color: var(--muted); }
+  .input::placeholder { color: var(--faint); }
+  select.input { appearance: none; cursor: pointer; padding-right: 28px;
+    background: var(--surface) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none' stroke='%2373726c' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='m1 1 4 4 4-4'/></svg>") no-repeat right 10px center; }
+
+  .sb-foot { border-top: 0.5px solid var(--border-soft); padding: 10px 12px; }
+  .profile { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 8px; }
+  .avatar { width: 30px; height: 30px; border-radius: 50%; background: var(--text); color: var(--bg); display: grid; place-items: center; font-size: 12px; font-weight: 600; }
+  .profile .n { font-size: 13px; font-weight: 500; }
+  .profile .s { font-size: 12px; color: var(--muted); }
+
+  /* ---------------- main ---------------- */
+  .main { position: relative; display: flex; flex-direction: column; min-height: 0; min-width: 0; }
+  .topbar { height: 52px; display: flex; align-items: center; padding: 0 20px; flex-shrink: 0; }
+  .topbar .title { font-size: 14px; color: var(--text-2); }
+
+  .log { flex: 1; overflow-y: auto; }
+  .thread { max-width: 768px; margin: 0 auto; padding: 16px 24px 32px; }
+
+  .hero { display: none; text-align: center; margin-bottom: 28px; }
+  .hero h1 { font-family: "Source Serif 4", Georgia, serif; font-weight: 300; font-size: 40px; letter-spacing: -0.02em; line-height: 1.15; color: var(--text-2); display: inline-flex; align-items: center; gap: 14px; }
+  .hero .mark { color: var(--accent); }
+
+  .main.empty { justify-content: center; }
+  .main.empty .log { display: none; }
+  .main.empty .hero { display: block; }
+  .main.empty .topbar { position: absolute; top: 0; left: 0; right: 0; }
+  .main.empty .composer { padding-bottom: 12vh; }
+  .main.empty .disclaimer { display: none; }
+  .main:not(.empty) .suggest { display: none; }
+
+  /* messages */
+  .turn { margin-top: 24px; animation: in .25s ease-out backwards; }
+  @keyframes in { from { opacity: 0; transform: translateY(3px); } }
+  .turn.user { display: flex; justify-content: flex-end; }
+  .user-bubble { background: var(--user-bubble); border-radius: 16px; padding: 10px 16px; max-width: 85%; font-size: 15px; line-height: 1.5; white-space: pre-wrap; word-wrap: break-word; color: var(--text); }
+  .turn.bot { display: flex; gap: 0; }
+  .bot-body { font-family: "Source Serif 4", Georgia, serif; font-size: 16.5px; line-height: 1.65; color: var(--text); white-space: pre-wrap; word-wrap: break-word; max-width: 100%; }
+  .turn.bot.err .bot-body { color: var(--error); }
+
+  .sources { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .source {
+    display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px; border-radius: 6px;
+    font-size: 12px; color: var(--text-2); background: var(--hover); border: 0.5px solid var(--border-soft); text-decoration: none; transition: background .12s;
+  }
+  a.source:hover { background: var(--border-soft); }
+  .source b { font-weight: 600; }
+  .source .d { color: var(--muted); }
+  .flag { display: inline-flex; align-items: center; gap: 6px; font-family: Inter, sans-serif; font-size: 12px; color: var(--muted); margin-top: 10px; }
+
+  .thinking { display: flex; align-items: center; height: 28px; color: var(--accent); }
+  .thinking svg { animation: spin 2.4s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .turn, .thinking svg { animation: none; } }
+
+  /* composer */
+  .composer { padding: 0 24px 8px; flex-shrink: 0; }
+  .composer-inner { max-width: 768px; margin: 0 auto; }
+  .box {
+    background: var(--surface); border-radius: 20px; box-shadow: var(--composer-shadow);
+    padding: 14px 14px 10px 16px; transition: box-shadow .15s;
+  }
+  .box:focus-within { box-shadow: 0 4px 20px rgba(0,0,0,.05), 0 0 0 0.5px var(--muted); }
+  .box textarea {
+    width: 100%; border: 0; outline: none; background: transparent; resize: none;
+    font-size: 15px; line-height: 1.5; min-height: 24px; max-height: 220px; display: block; color: var(--text);
+  }
+  .box textarea::placeholder { color: var(--faint); }
+  .box-row { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+  .tool {
+    width: 32px; height: 32px; border-radius: 8px; border: 0.5px solid var(--border);
+    display: grid; place-items: center; color: var(--muted); cursor: pointer; transition: background .12s, color .12s;
+  }
+  .tool:hover { background: var(--hover); color: var(--text); }
+  .audit-pill { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 10px; border-radius: 8px; font-size: 12.5px; color: var(--text-2); background: var(--hover); max-width: 220px; }
+  .audit-pill span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .spacer { flex: 1; }
+  .model { font-size: 13px; color: var(--muted); padding: 0 6px; }
+  .count { font-size: 11.5px; color: var(--faint); font-variant-numeric: tabular-nums; }
+  .send {
+    width: 32px; height: 32px; border-radius: 8px; background: var(--accent); color: #fff;
+    display: grid; place-items: center; transition: background .12s, opacity .12s;
+  }
+  .send:hover:not(:disabled) { background: var(--accent-hover); }
+  .box.empty .send, .send:disabled { opacity: .45; cursor: default; }
+  .disclaimer { text-align: center; font-size: 12px; color: var(--muted); padding: 10px 0 4px; }
+
+  .suggest { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 16px; }
+  .suggest button {
+    display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 12px; border-radius: 8px;
+    font-size: 13.5px; color: var(--text-2); border: 0.5px solid var(--border); background: var(--bg); transition: background .12s;
+  }
+  .suggest button:hover { background: var(--hover); }
+  .suggest svg { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="auditCard">
+    <div class="sb-top">
+      <div class="wordmark">
+        <span>UMD Advisor</span>
+        <button id="closeSidebar" type="button" class="panel-btn" title="Close sidebar" aria-label="Close sidebar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg>
+        </button>
+      </div>
+      <button id="resetChat" type="button" class="new-chat">
+        <span class="plus"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 1.5v9M1.5 6h9"/></svg></span>
+        New chat
+      </button>
+    </div>
+
+    <div class="sb-scroll">
+      <div class="sb-label"><span>Degree audit</span><button id="clearBtn" type="button">Clear</button></div>
+      <label for="file" id="drop" class="drop">
+        <span class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>
+        <span class="drop-text">
+          <div id="fileName" class="drop-title">Upload your audit</div>
+          <div id="fileSub" class="drop-sub">PDF or .txt</div>
+        </span>
+      </label>
+      <button id="parseBtn" class="btn" disabled>Read audit</button>
+      <div id="auditErr" class="err" hidden></div>
+
+      <div id="auditOut" hidden></div>
+
+      <div class="sb-label"><span>Goals</span></div>
+      <div class="field-row">
+        <label for="grad">Target graduation</label>
+        <select id="grad" class="input"><option value="">Not set</option></select>
+      </div>
+      <div class="field-row">
+        <label for="interests">Interests</label>
+        <input type="text" id="interests" class="input" placeholder="machine learning, security" autocomplete="off">
+      </div>
+    </div>
+
+    <div class="sb-foot">
+      <div class="profile">
+        <div class="avatar">T</div>
+        <div><div class="n">Terp</div><div class="s">Computer Science</div></div>
+      </div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <input type="file" id="file" accept=".pdf,.txt,application/pdf,text/plain" hidden>
+
+  <!-- MAIN -->
+  <main class="main empty" id="chatCard">
+    <div class="topbar">
+      <button id="openSidebar" type="button" class="panel-btn" title="Open sidebar" aria-label="Open sidebar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg>
+      </button>
+      <button id="newChatTop" type="button" class="panel-btn" title="New chat" aria-label="New chat">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+      <span class="title" id="chatTitle"></span>
+    </div>
+
+    <div class="log" id="logScroll"><div class="thread" id="log" aria-live="polite"></div></div>
+
+    <div class="composer">
+      <div class="composer-inner">
+        <div class="hero">
+          <h1>
+            <svg class="mark" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 4 2 9l10 5 10-5-10-5Z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5" stroke-linecap="round"/><path d="M22 9v5" stroke-linecap="round"/></svg>
+            <span id="greeting">Good evening, Terp</span>
+          </h1>
+        </div>
+
+        <form id="form">
+          <div class="box empty" id="field">
+            <textarea id="q" rows="1" maxlength="2000" placeholder="How can I help you today?"></textarea>
+            <div class="box-row">
+              <label for="file" class="tool" title="Attach degree audit">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </label>
+              <span class="audit-pill" id="auditPill" hidden>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg>
+                <span id="auditPillText"></span>
+              </span>
+              <span class="spacer"></span>
+              <span class="count" id="countWrap" hidden><span id="count">0</span>/2000</span>
+              <span class="model">UMD Catalog</span>
+              <button id="send" type="submit" class="send" aria-label="Send">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <div id="suggest" class="suggest"></div>
+        <p class="disclaimer">Advisor can make mistakes. Please double-check with your academic advisor.</p>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script>
+const MAX_HISTORY = 10, MAX_MSG = 4000, MAX_Q = 2000;
+const state = { parsed: null, history: [], busy: false, file: null };
+const $ = id => document.getElementById(id);
+
+const ICONS = {
+  book: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2Zm0 0A2 2 0 0 0 6 22h14"/></svg>',
+  check: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>',
+  spark: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg>',
+  info: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M12 11v5"/></svg>',
+  tick: '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>',
+  link: '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>'
+};
+
+(function fillTerms() {
+  const names = { "01": "Spring", "08": "Fall", "12": "Winter" };
+  for (let y = 2026; y <= 2030; y++) for (const m of ["01", "08", "12"]) {
+    const o = document.createElement("option");
+    o.value = y + m; o.textContent = names[m] + " " + y; $("grad").appendChild(o);
+  }
+})();
+
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+function termName(t) { if (!t) return ""; const m = { 1: "Spring", 5: "Summer", 8: "Fall", 12: "Winter" }[t % 100]; return m ? m + " " + Math.floor(t / 100) : String(t); }
+function scrollLog() { const s = $("logScroll"); s.scrollTop = s.scrollHeight; }
+function setEmpty(empty) {
+  $("chatCard").classList.toggle("empty", empty);
+  $("q").placeholder = empty ? "How can I help you today?" : "Reply to Advisor…";
+}
+
+/* ---------- chat ---------- */
+function addMsg(role, text, opts = {}) {
+  setEmpty(false);
+  let turn;
+  if (role === "user") {
+    turn = el("div", "turn user");
+    turn.appendChild(el("div", "user-bubble", text));
+  } else {
+    turn = el("div", "turn bot" + (opts.err ? " err" : ""));
+    const body = el("div");
+    if (opts.thinking) {
+      const t = el("div", "thinking"); t.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M5.6 5.6l3.5 3.5M14.9 14.9l3.5 3.5M5.6 18.4l3.5-3.5M14.9 9.1l3.5-3.5"/></svg>';
+      body.appendChild(t);
+    } else {
+      body.appendChild(el("div", "bot-body", text));
+    }
+    if (opts.answer) {
+      const a = opts.answer;
+      if (a.status === "insufficient_evidence" || a.status === "off_topic") {
+        const f = el("div", "flag"); f.innerHTML = ICONS.info;
+        f.appendChild(document.createTextNode(a.status === "off_topic" ? "Outside what this advisor covers" : "Not enough evidence in the catalog"));
+        body.appendChild(f);
+      }
+      if ((a.citations || []).length) {
+        const s = el("div", "sources");
+        for (const c of a.citations) {
+          const chip = el(c.source_url ? "a" : "span", "source");
+          if (c.source_url) { chip.href = c.source_url; chip.target = "_blank"; chip.rel = "noopener"; }
+          chip.appendChild(el("b", "", c.source_id));
+          const rest = [c.detail, c.as_of].filter(Boolean).join(" · ");
+          if (rest) chip.appendChild(el("span", "d", rest));
+          if (c.source_url) { const i = el("span", "d"); i.innerHTML = ICONS.link; chip.appendChild(i); }
+          s.appendChild(chip);
+        }
+        body.appendChild(s);
+      }
+    }
+    turn.appendChild(body);
+  }
+  $("log").appendChild(turn);
+  scrollLog();
+  return turn;
+}
+
+function buildProfile() {
+  const grad = $("grad").value ? Number($("grad").value) : null;
+  const interests = $("interests").value.split(",").map(s => s.trim().slice(0, 60)).filter(Boolean).slice(0, 10);
+  if (!state.parsed && !grad && !interests.length) return null;
+  const base = state.parsed || { courses: [], programs: [], catalog_year: null, unreadable: [] };
+  return { ...base, target_graduation_term: grad || base.target_graduation_term || null, interests };
+}
+
+async function ask(question) {
+  if (state.busy || !question.trim()) return;
+  state.busy = true; $("send").disabled = true;
+  if (!state.history.length) $("chatTitle").textContent = question.length > 60 ? question.slice(0, 57) + "…" : question;
+  addMsg("user", question);
+  const thinking = addMsg("bot", "", { thinking: true });
+  const history = state.history.slice(-MAX_HISTORY).map(m => ({ role: m.role, text: m.text.slice(0, MAX_MSG) }));
+  const body = { question: question.slice(0, MAX_Q), history };
+  const profile = buildProfile(); if (profile) body.profile = profile;
+
+  try {
+    const r = await fetch("/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    thinking.remove();
+    if (!r.ok) { addMsg("bot", r.status === 422 ? "The server rejected that request (it may be too long or malformed)." : "Server error (" + r.status + "). Try again.", { err: true }); }
+    else {
+      const a = await r.json();
+      addMsg("bot", a.text, { answer: a });
+      state.history.push({ role: "user", text: question }, { role: "assistant", text: a.text });
+    }
+  } catch (e) {
+    thinking.remove(); addMsg("bot", "Can't reach the server. Is it running?", { err: true });
+  }
+  state.busy = false; $("send").disabled = false; $("q").focus();
+}
+
+function syncField() {
+  const q = $("q"), n = q.value.length;
+  q.style.height = "auto"; q.style.height = Math.min(q.scrollHeight, 220) + "px";
+  $("count").textContent = n;
+  $("countWrap").hidden = n < 1500;
+  $("field").classList.toggle("empty", !q.value.trim());
+}
+$("form").addEventListener("submit", e => { e.preventDefault(); const q = $("q").value; $("q").value = ""; syncField(); ask(q); });
+$("q").addEventListener("input", syncField);
+$("q").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); $("form").requestSubmit(); } });
+function newChat() { state.history = []; $("log").replaceChildren(); $("chatTitle").textContent = ""; showSuggestions(); greet(); $("q").focus(); }
+$("resetChat").addEventListener("click", newChat);
+
+function showSuggestions() {
+  const s = $("suggest"); s.hidden = false; s.replaceChildren();
+  const items = [
+    [ICONS.book, "Prerequisites", "What are the prerequisites for CMSC216?"],
+    [ICONS.check, "Eligibility", "Can I take CMSC351?"],
+    [ICONS.spark, "Explore", "Which CMSC courses cover machine learning?"]
+  ];
+  for (const [icon, label, q] of items) {
+    const b = el("button"); b.type = "button"; b.title = q;
+    b.innerHTML = icon; b.appendChild(document.createTextNode(label));
+    b.addEventListener("click", () => ask(q)); s.appendChild(b);
+  }
+}
+function greet() {
+  const h = new Date().getHours();
+  $("greeting").textContent = (h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening") + ", Terp";
+  setEmpty(true);
+}
+
+/* ---------- audit ---------- */
+function setFileLabel(f) {
+  $("drop").classList.toggle("has-file", !!f);
+  $("fileName").textContent = f ? f.name : "Upload your audit";
+  $("fileSub").textContent = f ? (f.size ? Math.max(1, Math.round(f.size / 1024)) + " KB" : "Ready to read") : "PDF or .txt";
+  $("auditPill").hidden = !f; if (f) $("auditPillText").textContent = f.name;
+}
+function pickFile(f) {
+  state.file = null; hideAuditErr(); setFileLabel(f);
+  if (!f) { $("parseBtn").disabled = true; return; }
+  if (/\.(pdf|txt|text)$/i.test(f.name)) { state.file = f; $("parseBtn").disabled = false; }
+  else { showAuditErr("Upload a PDF or .txt audit."); $("parseBtn").disabled = true; }
+}
+$("file").addEventListener("change", e => pickFile(e.target.files[0]));
+
+const drop = $("drop");
+["dragenter", "dragover"].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add("drag"); }));
+["dragleave", "drop"].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove("drag"); }));
+drop.addEventListener("drop", e => { const f = e.dataTransfer.files[0]; if (f) pickFile(f); });
+
+$("clearBtn").addEventListener("click", () => { $("file").value = ""; state.file = null; state.parsed = null; setFileLabel(null); $("auditOut").hidden = true; hideAuditErr(); $("parseBtn").disabled = true; });
+function showAuditErr(t) { $("auditErr").textContent = t; $("auditErr").hidden = false; }
+function hideAuditErr() { $("auditErr").hidden = true; }
+
+$("parseBtn").addEventListener("click", async () => {
+  if (!state.file) { showAuditErr("Upload an audit file first."); return; }
+  hideAuditErr(); $("parseBtn").disabled = true; $("parseBtn").textContent = "Reading…";
+  try {
+    const fd = new FormData(); fd.append("file", state.file);
+    const r = await fetch("/audit/parse-file", { method: "POST", body: fd });
+    if (!r.ok) { let d = ""; try { d = (await r.json()).detail; } catch (_) {} throw new Error(typeof d === "string" && d ? d : "status " + r.status); }
+    state.parsed = await r.json(); renderAudit(state.parsed);
+  } catch (e) { state.parsed = null; $("auditOut").hidden = true; showAuditErr("Couldn't read that audit: " + e.message); }
+  $("parseBtn").textContent = "Read audit"; $("parseBtn").disabled = false;
+});
+
+function renderAudit(p) {
+  const out = $("auditOut"); out.replaceChildren(); out.hidden = false;
+
+  const sum = el("div", "sb-label"); sum.appendChild(el("span", "", "Summary")); out.appendChild(sum);
+  const kv = (k, v) => { const i = el("div", "item"); i.appendChild(el("span", "", k)); i.appendChild(el("span", "v", v)); return i; };
+  out.appendChild(kv("Courses read", String(p.courses.length)));
+  if (p.catalog_year) out.appendChild(kv("Catalog year", String(p.catalog_year)));
+  for (const x of p.programs) out.appendChild(kv(x, ""));
+
+  if (p.courses.length) {
+    const h = el("div", "sb-label"); h.appendChild(el("span", "", "Courses")); out.appendChild(h);
+    for (const c of p.courses) {
+      const i = el("div", "item");
+      const left = el("div");
+      left.appendChild(el("div", "code", c.course_id));
+      const sub = el("div", "sub");
+      if (c.status === "completed") { const t = el("span", "tick"); t.innerHTML = ICONS.tick; sub.appendChild(t); }
+      const status = c.status === "transfer" ? "Transfer" : c.status.replace("_", " ").replace(/^./, s => s.toUpperCase());
+      sub.appendChild(document.createTextNode([status, termName(c.term)].filter(Boolean).join(" · ")));
+      left.appendChild(sub);
+      i.appendChild(left);
+      i.appendChild(el("span", "v", c.grade || "—"));
+      out.appendChild(i);
+    }
+  }
+
+  if (p.unreadable.length) {
+    const h = el("div", "sb-label"); h.appendChild(el("span", "", "Couldn't read")); out.appendChild(h);
+    for (const u of p.unreadable) out.appendChild(el("div", "warn-item", u));
+  }
+
+  if (p.target_graduation_term && !$("grad").value) $("grad").value = String(p.target_graduation_term);
+}
+
+/* ---------- collapsible sidebar ---------- */
+const app = document.querySelector(".app");
+const isNarrow = () => matchMedia("(max-width: 860px)").matches;
+function setSidebar(open, remember = true) {
+  app.classList.remove("settled");
+  app.classList.toggle("collapsed", !open);
+  $("auditCard").inert = !open;
+  if (!open) setTimeout(() => { if (app.classList.contains("collapsed")) app.classList.add("settled"); }, 260);
+  if (remember && !isNarrow()) { try { localStorage.setItem("sidebarOpen", open ? "1" : "0"); } catch (_) {} }
+}
+$("closeSidebar").addEventListener("click", () => setSidebar(false));
+$("openSidebar").addEventListener("click", () => setSidebar(true));
+$("scrim").addEventListener("click", () => setSidebar(false));
+$("newChatTop").addEventListener("click", newChat);
+document.addEventListener("keydown", e => {
+  if ((e.ctrlKey || e.metaKey) && e.key === ".") { e.preventDefault(); setSidebar(app.classList.contains("collapsed")); }
+  if (e.key === "Escape" && isNarrow() && !app.classList.contains("collapsed")) setSidebar(false);
+});
+(function initSidebar() {
+  let saved = null; try { saved = localStorage.getItem("sidebarOpen"); } catch (_) {}
+  app.style.transition = "none";
+  setSidebar(isNarrow() ? false : saved !== "0", false);
+  requestAnimationFrame(() => requestAnimationFrame(() => { app.style.transition = ""; }));
+})();
+
+showSuggestions(); greet();
+</script>
+</body>
+</html>

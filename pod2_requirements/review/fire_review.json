@@ -1,9 +1,9 @@
 {
   "artifact_type": "review_notes_not_requirement_data",
   "reviewed_on": "2026-11-02",
-  "review_type": "AI-assisted source review; independent teammate review pending",
-  "file": "pod2_requirements/data/fire_requirements.json",
-  "status": "Ready for teammate review as an unverified draft; incomplete policy details remain explicit.",
+  "review_type": "AI-assisted source review with independent review of the core sequence",
+  "file": "pod2_requirements/data/fire/fire_requirements.json",
+  "status": "The core sequence was verified on November 3, 2026. The two policy records still have unresolved conditions.",
   "scope": "Shared three-course FIRE sequence only. No research-stream-specific qualification, historical-cohort certification or automatic citation award.",
   "record_checks": [
     {
@@ -47,7 +47,7 @@
   "reviewer_checklist": [
     "Check each record against its source URL, including restrictions and recommended-versus-prerequisite wording.",
     "Confirm course IDs, individual credits and all-of grouping; do not approve only the 8-credit sum.",
-    "Keep all three records unverified until independently checked; records with unresolved conditions remain unverified under the agreed workflow.",
+    "Keep the two policy records unverified until their unresolved conditions are addressed and independently checked.",
     "Confirm program ID FIRE and catalog-year handling with consumers. Null means applicability unknown, not universally applicable.",
     "Do not certify an award based only on the core sequence; the text conditions must be considered.",
     "Record reviewer, actual review date, source sections and per-record findings in the PR. Text rules remain manual even after source review."

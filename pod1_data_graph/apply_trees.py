@@ -1,10 +1,13 @@
 """Fill in prereq_tree and coreq_ids on the pulled courses, using the Pod 1 parser.
 
 Run from the repo root, with the venv active:
-    python -m pod1_data_graph.apply_trees --dept CMSC
+    python -m pod1_data_graph.apply_trees --dept CMSC --semester 202608
 
-Reads   pod1_data_graph/data/courses_CMSC.json          (from pull_courses; never modified)
-Writes  pod1_data_graph/data/courses_CMSC_parsed.json   (safe to re-run; it re-reads the pull)
+    --dept XXXX - replace XXXX with department code
+    --semester XXXX0Y - replace XXXX with year and Y with 8 for fall semester and 1 for spring
+
+Reads   pod1_data_graph/data/courses_CMSC_202608.json          (from pull_courses; never modified)
+Writes  pod1_data_graph/data/courses_CMSC_202608_parsed.json   (safe to re-run; it re-reads the pull)
 Prints a report of every course whose tree contains an 'other' node for handchecking.
 """
 
@@ -33,6 +36,38 @@ def parse_coreqs(text):
     return [], False
 
 
+def repair_prereq_text(raw):
+    """Return the prerequisite text to parse. Normally just raw["prereqs"].
+
+    umd.io splits some sentences at the first period of "e.g." / "i.e.": prereqs then ends at "(e."
+    and the rest ("g., MATLAB, R) is required.") is somewhere in additional_info. If the pieces match
+    exactly, join them; otherwise return prereqs unchanged. Only a copy is returned, raw is never edited.
+    """
+    prereqs = raw.get("prereqs") or ""
+    extra = raw.get("additional_info") or ""
+    m = re.search(r"\(([ei])\.\s*$", prereqs)
+    if not m:
+        return prereqs
+    second_half = "g." if m.group(1) == "e" else "e."
+    start = re.search(rf"(?<![\w.]){re.escape(second_half)},", extra)
+    if not start:
+        return prereqs
+    depth, closed, end = 1, False, len(extra)
+    for i in range(start.start(), len(extra)):
+        ch = extra[i]
+        if ch == "(":
+            depth += 1
+        elif ch == ")":
+            depth -= 1
+            closed = closed or depth == 0
+        elif ch == "." and closed and depth == 0:
+            end = i + 1   # the period that ends the sentence after the closing parenthesis
+            break
+    if not closed:
+        return prereqs
+    return prereqs.rstrip() + extra[start.start():end].rstrip()
+
+
 def other_texts(node):
     """Wording of every 'other' node inside a tree (as a plain dict from model_dump)."""
     if node["kind"] == "other":
@@ -46,17 +81,21 @@ def other_texts(node):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dept", type=str, default=None, help="department code, e.g. CMSC")
+    ap.add_argument("--semester", type=str, default="202608", help="term code YYYYMM, must match the pull")
     args = ap.parse_args()
     dept = args.dept.upper() if args.dept else None
-    stem = "courses" + (f"_{dept}" if dept else "")
+    stem = "courses" + (f"_{dept}" if dept else "") + f"_{args.semester}"
     src, dst = DATA / f"{stem}.json", DATA / f"{stem}_parsed.json"
 
     records = json.loads(src.read_text(encoding="utf-8"))
-    out, failed, with_other, coreq_unparsed = [], [], [], []
+    out, failed, with_other, coreq_unparsed, repaired = [], [], [], [], []
     for rec in records:
         raw = rec.get("raw") or {}
         rec = dict(rec)
-        tree = parse_prereq(raw.get("prereqs")).model_dump(mode="json")
+        prereq_text = repair_prereq_text(raw)
+        if prereq_text != (raw.get("prereqs") or ""):
+            repaired.append((rec["course_id"], prereq_text))
+        tree = parse_prereq(prereq_text).model_dump(mode="json")
         rec["prereq_tree"] = tree
         ids, ok = parse_coreqs(raw.get("coreqs"))
         rec["coreq_ids"] = ids
@@ -80,6 +119,9 @@ def main():
         print("  ", cid, others)
     print(f"coreq text left unparsed: {len(coreq_unparsed)}")
     for cid, text in coreq_unparsed:
+        print("  ", cid, text)
+    print(f"cut-off prerequisite text repaired: {len(repaired)}")
+    for cid, text in repaired:
         print("  ", cid, text)
 
 

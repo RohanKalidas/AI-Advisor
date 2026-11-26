@@ -8,7 +8,13 @@
     "rule": {
       "kind": "all_of",
       "children": [
-        { "kind": "course", "course_id": "CMSC131", "min_grade": "C-" },
+        {
+          "kind": "any_of",
+          "children": [
+            { "kind": "course", "course_id": "CMSC131", "min_grade": "C-" },
+            { "kind": "course", "course_id": "CMSC133", "min_grade": "C-" }
+          ]
+        },
         { "kind": "course", "course_id": "CMSC132", "min_grade": "C-" },
         { "kind": "course", "course_id": "CMSC216", "min_grade": "C-" },
         { "kind": "course", "course_id": "CMSC250", "min_grade": "C-" },
@@ -16,13 +22,14 @@
         { "kind": "course", "course_id": "CMSC351", "min_grade": "C-" }
       ]
     },
-    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
+    "source_url": "https://undergrad.cs.umd.edu/degree-requirements-cs-major",
     "verified": false
   },
   {
     "requirement_id": "cs-math",
     "name": "CS required calculus",
     "category": "major",
+    "allow_overlap": true,
     "program": "CS-major",
     "catalog_year": 2026,
     "rule": {
@@ -36,6 +43,19 @@
     "verified": false
   },
   {
+    "requirement_id": "cs-upper-math",
+    "name": "CS additional MATH, AMSC, or STAT course",
+    "category": "major",
+    "program": "CS-major",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "text": "One MATH/AMSC/STAT course (3-4 credits). This course must have prerequisite of MATH141 or higher; cannot be cross-listed with CMSC. Minimum grade C-."
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
+    "verified": false
+  },
+  {
     "requirement_id": "cs-stat",
     "name": "CS upper level statistics",
     "category": "major",
@@ -44,8 +64,8 @@
     "rule": {
         "kind": "any_of",
         "children": [
-            { "kind": "course", "course_id": "STAT400", "min_grade": "C-"},
-            { "kind": "course", "course_id": "STAT410", "min_grade": "C-"}
+            { "kind": "course", "course_id": "STAT400", "min_grade": "C-" },
+            { "kind": "course", "course_id": "STAT410", "min_grade": "C-" }
         ]
     },
     "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
