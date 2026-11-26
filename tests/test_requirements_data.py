@@ -9,15 +9,24 @@ CS_DIR = DATA_DIR / "computer_science_major"
 
 
 # Returns a list of the (filename, record) of every record in the requirement pod data folder
-def load_records():
-    files = sorted(DATA_DIR.rglob("*.json")) # Array of every JSON file under the data folder
-    assert files, f"No JSON files under {DATA_DIR}"
+def load_records(dir=DATA_DIR):
+    files = sorted(dir.rglob("*.json")) # Array of every JSON file under the data folder
+    assert files, f"No JSON files under {dir}"
     out = []
     for path in files:
         data = json.loads(path.read_text())
         for rec in data:
             out.append((path.name, rec))
     return out
+
+def iter_courses(node):
+    """Gets every leaf in a Rule tree"""
+    kind = node.get("kind")
+    if kind == "course":
+        yield node
+    elif kind in ("all of", "any_of", "n_of"):
+        for child in node.get("Children", []):
+            yield from iter_courses(child)       
 
 
 def test_fire_file_is_a_list():
@@ -78,6 +87,20 @@ def test_verified_requirements_have_dates():
             assert "verified_on" in rec, f"Verified record {name} : {rec["requirement_id"]} does not have a date"
 
 
+def test_cs_course_must_get_a_grade_above_D():
+    errors = []
+    for name, rec in load_records(CS_DIR):
+        req_id = rec["requirement_id"]
+        if not req_id.startswith("cs-"):
+            errors.append(f"{name} / {req_id} is missing the cs- prefix")
+        for course in iter_courses(rec["rule"]):
+            if course.get("min_grade") != "C-":
+                errors.append(
+                    f"{name} / {req_id} / {course.get('course_id')} "
+                    f"has min_grade {course.get('min_grade')!r}"
+                )
+    assert not errors, "\n".join(errors)
+            
 
 
 
