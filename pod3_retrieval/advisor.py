@@ -106,7 +106,7 @@ class PodThreeAdvisor:
         return cls(
             store=store,
             evaluator=PrereqEvaluatorImpl(courses),
-            retriever=PineconeRetriever(create_index_connection()),
+            retriever=PineconeRetriever( index=create_index_connection(), store=store,),
             llm=GeminiClient(),
             matcher=RequirementMatcher.from_dir(),
         )
@@ -145,7 +145,12 @@ class PodThreeAdvisor:
             return Answer(text=OFF_TOPIC_TEXT, status="off_topic")
 
         query = normalize_course_ids(routed["rewritten_query"])
-        evidence = self._fetch(route, query, profile)
+        
+        try:
+            evidence = self._fetch(route, query, profile)
+        except Exception:
+            return unavailable()
+        
         return generate_answer(query, evidence, self.llm)
 
     def _fetch(

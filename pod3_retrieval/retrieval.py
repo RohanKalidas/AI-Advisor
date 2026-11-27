@@ -116,19 +116,26 @@ def hit_to_course(hit) -> Course:
 
 
 class PineconeRetriever(Retriever):
-    """Retrieve and validate courses from the Pinecone index."""
+    """Retrieve relevant courses from Pinecone using Pod 1's course store."""
 
     def __init__(
         self,
         index=None,
+        store=None,
         min_score: Optional[float] = SIMILARITY_THRESHOLD,
     ):
         self.index = index if index is not None else create_index_connection()
+        self.store = store
         self.min_score = min_score
 
     def retrieve_with_scores(self, question: str, k: int = TOP_K):
         """
         Retrieve courses and their similarity scores.
+
+        Pinecone identifies semantically relevant courses.
+        Pod 1's store supplies the authoritative Course records.
+        Pinecone metadata is used as a fallback when a course
+        is not present in the store.
 
         Returns:
             A tuple containing:
@@ -167,7 +174,17 @@ class PineconeRetriever(Retriever):
                 continue
 
             try:
-                course = hit_to_course(hit)
+                # Prefer the authoritative course record from Pod 1.
+                course = (
+                    self.store.get_course(course_id)
+                    if self.store is not None
+                    else None
+                )
+
+                # Fall back to Pinecone metadata if the store
+                # does not contain this course.
+                if course is None:
+                    course = hit_to_course(hit)
 
                 courses.append(course)
                 scores[course.course_id] = hit.score

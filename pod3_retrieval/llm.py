@@ -99,6 +99,8 @@ class GeminiClient:
                     continue
                 raise LLMUnavailable("Couldn't reach the model service; try again later.") from e
 
+            break 
+
         if resp.candidates and str(resp.candidates[0].finish_reason).endswith("MAX_TOKENS"):
             raise LLMTruncated("The answer was cut off at the token limit; try again.")
         return resp.text or ""
