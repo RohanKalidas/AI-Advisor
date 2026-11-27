@@ -72,6 +72,71 @@ def test_render_rule_text_only():
     assert render_rule(RuleNode(kind="text", text="Ask advisor.")) == ("", ["Ask advisor."])
 
 
+def _c(cid):
+    return RuleNode(kind="course", course_id=cid)
+
+
+def test_render_rule_n_of():
+    node = RuleNode(kind="n_of", n=2, children=[_c("CMSC131"), _c("CMSC132"), _c("CMSC216")])
+    assert render_rule(node) == ("2 of (CMSC131, CMSC132, CMSC216)", [])
+
+
+def test_render_rule_credits_of():
+    node = RuleNode(kind="credits_of", credits=6, children=[_c("CMSC421"), _c("CMSC422")])
+    assert render_rule(node) == ("6 credits from (CMSC421, CMSC422)", [])
+
+
+def test_render_rule_shows_min_grade():
+    node = RuleNode(kind="credits_of", credits=1, children=[
+        RuleNode(kind="course", course_id="GEMS102", min_grade="C-"), _c("GEMS103")])
+    assert render_rule(node) == ("1 credit from (GEMS102 (min C-), GEMS103)", [])
+
+
+def test_render_rule_nested_all_of_inside_n_of_is_grouped():
+    node = RuleNode(kind="n_of", n=1, children=[
+        RuleNode(kind="all_of", children=[_c("MATH140"), _c("MATH141")]), _c("MATH130")])
+    assert render_rule(node) == ("1 of (all of (MATH140, MATH141), MATH130)", [])
+
+
+def test_render_rule_n_of_with_text_child_becomes_unverified_whole():
+    # "2 of (CMSC131)" would be wrong, so the whole node goes out as unverified text.
+    node = RuleNode(kind="all_of", children=[
+        _c("MATH140"),
+        RuleNode(kind="n_of", n=2, children=[
+            _c("CMSC131"), RuleNode(kind="text", text="an approved elective")]),
+    ])
+    assert render_rule(node) == ("MATH140", ['2 of (CMSC131, "an approved elective")'])
+
+
+def test_render_rule_any_of_option_with_text_inside_all_of_falls_back():
+    node = RuleNode(kind="any_of", children=[
+        RuleNode(kind="all_of", children=[_c("CMSC131"), RuleNode(kind="text", text="a lab")]),
+        _c("CMSC133")])
+    assert render_rule(node) == ("", ['one of (all of (CMSC131, "a lab") or CMSC133)'])
+
+
+def test_render_rule_dynamic_ulc_is_unverified_text():
+    node = RuleNode(kind="dynamic_ulc", min_credits=12, min_level=300,
+                    exclude_depts=["CMSC", "HONR"], equivalent_depts=[["MATH", "STAT"]])
+    structured, texts = render_rule(node)
+    assert structured == ""
+    assert texts == ["at least 12 credits of courses numbered 300 or above, all in a single "
+                     "department; courses in CMSC, HONR don't count; MATH/STAT count as one department"]
+
+
+def test_dynamic_ulc_requirement_gets_unverified_fact():
+    from pod3_retrieval.evidence import EvidenceBuilder
+    req = Requirement(
+        requirement_id="cs-ulc", name="Upper Level Concentration", category="major",
+        rule=RuleNode(kind="dynamic_ulc", min_credits=12, min_level=300, exclude_depts=["CMSC"]),
+        source_url="https://undergrad.cs.umd.edu/upper-level-concentration",
+        verified=True, verified_on=date(2026, 10, 25))
+    b = EvidenceBuilder("course_lookup", today=TODAY)
+    facts = b.add_requirement(req)
+    assert len(facts) == 1 and not facts[0].verified
+    assert "at least 12 credits" in facts[0].text
+
+
 # -------------------------- fetch_lookup: courses ----------------------------------
 
 def test_lookup_course_found():
@@ -353,3 +418,10 @@ def test_partly_done_and_group_inside_or():
     by_id = missing("CMSC132", "CMSC133")
     assert _unmet_phrase(tree, by_id, set()) == (
         f"one of {ph(by_id, 'CMSC132')} or {ph(by_id, 'CMSC133')}")
+
+def test_check_includes_requirement_facts():
+    store = FakeStore([CMSC351_P], [CORE])
+    ev = fetch_check(store, FakeEvaluator(EligibilityResult(course_id="CMSC351", status="eligible")),
+                     [], PROFILE, today=TODAY, requirement_ids=["cs-major-core", "made-up"])
+    assert any("CS Major Core" in f.text for f in ev.facts)
+    assert ("not_found", "made-up") in [(w.code, w.source_id) for w in ev.warnings]

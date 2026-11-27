@@ -134,3 +134,21 @@ def test_default_raises_when_api_key_missing(monkeypatch, key):
     monkeypatch.delenv(key)
     with pytest.raises(RuntimeError, match=key):
         PodThreeAdvisor.default()
+
+
+def test_profile_programs_feed_requirement_lookup():
+    from contract import StudentProfile
+    seen = []
+
+    class SpyStore(FakeStore):
+        def get_requirement(self, rid):
+            seen.append(rid)
+            return None
+
+    adv = PodThreeAdvisor(SpyStore(), FakeEvaluator(), FakeRetriever(), FakeLLM(),
+                          RequirementMatcher({"ml-req": "CS ML required courses"},
+                                             programs={"ml-req": "CS-machine-learning"}),
+                          router=router_for("check", rewritten="What requirements do I still need?"),
+                          today=TODAY)
+    adv.answer("what do i need?", profile=StudentProfile(programs=["CS-machine-learning"]))
+    assert seen == ["ml-req"]

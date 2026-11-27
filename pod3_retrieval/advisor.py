@@ -5,9 +5,13 @@ Pod 3's contract.Advisor: question in, cited Answer out.
     normalize -> rewrite_and_route -> extract_ids -> one fetcher per route -> generate_answer
 
     lookup    -> fetch_lookup(store, course_ids, requirement_ids)
-    check     -> fetch_check(store, evaluator, course_ids, profile)   (Pod 1's evaluator decides)
+    check     -> fetch_check(store, evaluator, course_ids, profile, requirement_ids=...)
+                 (Pod 1's evaluator decides eligibility)
     search    -> fetch_search(retriever, rewritten_query)
     off_topic -> Answer(status="off_topic"), no answer LLM call
+
+Requirement questions with no named requirement fall back to the requirements of
+profile.programs (see ids.extract_ids).
 
 Every dependency is injected so tests can pass fakes; `PodThreeAdvisor.default()`
 wires up the real ones (Pod 1 courses + evaluator, Pod 2 requirements, Pinecone, Gemini).
@@ -150,7 +154,8 @@ class PodThreeAdvisor:
         query: str,
         profile: Optional[StudentProfile],
     ) -> Evidence:
-        course_ids, requirement_ids = extract_ids(query, self.matcher)
+        programs = profile.programs if profile is not None else ()
+        course_ids, requirement_ids = extract_ids(query, self.matcher, programs)
 
         if route == "lookup":
             return fetch_lookup(
@@ -159,7 +164,8 @@ class PodThreeAdvisor:
 
         if route == "check":
             return fetch_check(
-                self.store, self.evaluator, course_ids, profile, today=self.today
+                self.store, self.evaluator, course_ids, profile, today=self.today,
+                requirement_ids=requirement_ids,
             )
 
         if route == "search":

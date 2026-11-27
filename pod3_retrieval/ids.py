@@ -1,7 +1,8 @@
 """
 Gets full course and requirement IDs out of a question for fetchers.py
 Course IDs come from COURSE_ID_PATTERN, Requirement IDs come from a phrase mapping
-built using Pod 2's requirement names + hand-written aliases.  A matcher can only
+built using Pod 2's requirement names + hand-written aliases (per requirement and per
+program/track), plus the student's own programs for requirement questions.  A matcher can only
 return IDs that exist in Pod 2's data, never invented ones.
 Strict alternative to using an LLM to extract IDs, but prevents fabrication.
 """
@@ -10,7 +11,7 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
-from typing import Iterable, Mapping
+from typing import Iterable, Mapping, Optional
 
 COURSE_ID_PATTERN = re.compile(
     r"(?<![A-Za-z0-9])"
@@ -22,15 +23,88 @@ COURSE_ID_PATTERN = re.compile(
 
 REQ_DATA_DIR = Path(__file__).resolve().parents[1] / "pod2_requirements" / "data"
 
-# Extra ways students refer to a requirement, beyond its official name.
-# Keep phrases to 2+ words so common words like "core" don't over-match.
-# Aliases for IDs that aren't in Pod 2's data are ignored.
+# Extra ways students refer to ONE requirement, beyond its official name.
+# Keep phrases to 2+ words (or a distinctive acronym like "ulc") so common words like
+# "core" don't over-match. A phrase may be listed under several IDs; it then matches all
+# of them. Aliases for IDs that aren't in Pod 2's data are ignored.
 REQUIREMENT_ALIASES: dict[str, tuple[str, ...]] = {
-    "cs-lower-core": ("lower level core", "lower level cs", "cs core"),
-    "cs-math": ("calculus requirement", "math requirement", "required calculus", "required math"),
+    "cs-lower-core": ("lower level core", "lower level cs", "cs core", "lower division core",
+                      "lower level requirement", "intro sequence"),
+    "cs-math": ("calculus requirement", "math requirement", "required calculus", "required math",
+                "calc requirement"),
+    "cs-upper-math": ("additional math", "extra math", "math elective", "upper level math",
+                      "additional math requirement"),
     "cs-stat": ("stat requirement", "statistics requirement", "upper level statistics",
-                "upper level stat"),
+                "upper level stat", "stats requirement"),
+    **{rid: ("upper level concentration", "ulc", "concentration requirement")
+       for rid in ("cs-ulc-credits", "cs-ulc-policy", "cs-ulc-ineligible-courses",
+                   "cs-ulc-special-cases")},
+    "gen-ed-academic-writing": ("academic writing", "engl101", "first year writing"),
+    "gen-ed-professional-writing": ("professional writing", "upper level writing",
+                                    "junior writing"),
+    "gen-ed-oral-communication": ("oral communication", "oral comm", "public speaking"),
+    "gen-ed-mathematics": ("math gen ed", "fundamental math", "fundamental studies math"),
+    "gen-ed-analytic-reasoning": ("analytic reasoning", "analytical reasoning"),
+    "gen-ed-history-social-sciences": ("history and social science", "social science gen ed",
+                                       "history gen ed"),
+    "gen-ed-humanities": ("humanities gen ed", "humanities requirement"),
+    "gen-ed-natural-sciences": ("natural science", "lab science", "science lab",
+                                "natural science gen ed"),
+    "gen-ed-scholarship-in-practice": ("scholarship in practice",),
+    "gen-ed-big-question": ("big question", "i series", "iseries"),
+    "gen-ed-diversity": ("diversity requirement", "diversity gen ed", "understanding plural",
+                         "cultural competence"),
 }
+
+# Ways students refer to a whole PROGRAM (Requirement.program, or the category for
+# requirements with no program, e.g. "gen_ed"). A hit expands to every requirement in it,
+# unless the question also names a specific requirement of that program.
+PROGRAM_ALIASES: dict[str, tuple[str, ...]] = {
+    "CS-major": ("cs major", "computer science major", "cmsc major", "cs degree",
+                 "computer science degree", "major requirement", "cs requirement",
+                 "computer science requirement"),
+    "CS-general": ("general track", "general cs track", "standard track", "general cs"),
+    "CS-machine-learning": ("machine learning track", "ml track", "machine learning specialization",
+                            "ml specialization"),
+    "CS-cybersecurity": ("cybersecurity track", "cyber security track", "cyber track",
+                         "security track", "cybersecurity specialization"),
+    "CS-data-science": ("data science track", "ds track", "data science specialization"),
+    "CS-quantum-information": ("quantum information track", "quantum track", "qi track",
+                               "quantum specialization"),
+    "gen_ed": ("gen ed", "gen eds", "gened", "general education"),
+    "FIRE": ("fire program", "fire requirement", "fire citation", "first year innovation"),
+    "ACES": ("aces citation", "aces program", "aces living learning"),
+    "ACES-minor": ("aces minor",),
+    "Honors-UH": ("university honors", "uh citation"),
+    "Honors-Humanities": ("honors humanities",),
+    "Honors-IBH": ("integrated business and humanities", "ibh"),
+    "Honors-ILS": ("integrated life sciences", "ils"),
+    "DCC": ("design cultures and creativity", "design cultures", "dcc"),
+    "GEMS": ("gemstone", "gems program"),
+    "HGLO": ("honors global", "hglo"),
+}
+
+# profile.programs spellings (audit parser output) -> Pod 2's Requirement.program.
+# Matching is case-insensitive; anything not listed is used as-is.
+PROFILE_PROGRAM_ALIASES: dict[str, str] = {
+    "uh": "Honors-UH",
+    "university-honors": "Honors-UH",
+    "gemstone": "GEMS",
+    "ibh": "Honors-IBH",
+    "ils": "Honors-ILS",
+    "honors-humanities": "Honors-Humanities",
+    "aces-citation": "ACES",
+}
+
+# A question counts as a requirement question if it has one of these words/phrases
+# (after _norm, so plurals are already stripped). WEAK terms are ignored when the
+# question names a course: "what's required for CMSC351" is about prerequisites.
+_STRONG_REQ_TERMS = ("requirement", "degree", "graduate", "graduation", "track", "major",
+                     "minor", "citation", "program", "my audit", "degree audit")
+_WEAK_REQ_TERMS = ("required", "still need", "need to take", "have to take", "left to take",
+                   "have left", "remaining", "what do i need", "what else do i need")
+
+_CODE_IN_PARENS = re.compile(r"\(([A-Z]{4}(?:/[A-Z]{4})*)\)")
 
 
 def normalize_course_ids(question: str) -> str:
@@ -59,44 +133,141 @@ def _norm(text: str) -> str:
     return " " + " ".join(words) + " "
 
 
+def _has_any(t: str, phrases: Iterable[str]) -> bool:
+    return any(f" {_norm(p).strip()} " in t for p in phrases)
+
+
+def is_requirement_question(text: str, has_course_ids: bool = False) -> bool:
+    """Does `text` ask about degree/program requirements (not just one course's prereqs)?"""
+    t = _norm(text)
+    if _has_any(t, _STRONG_REQ_TERMS):
+        return True
+    return not has_course_ids and _has_any(t, _WEAK_REQ_TERMS)
+
+
+def _code_aliases(name: str) -> list[str]:
+    """Gen Ed codes in the official name: "(FSAW)" -> FSAW, "(DVUP/DVCC)" -> DVUP, DVCC."""
+    return [code for m in _CODE_IN_PARENS.finditer(name) for code in m.group(1).split("/")]
+
+
 class RequirementMatcher:
     def __init__(
         self,
         names: Mapping[str, str],
         aliases: Mapping[str, Iterable[str]] = REQUIREMENT_ALIASES,
+        programs: Optional[Mapping[str, str]] = None,
+        program_aliases: Mapping[str, Iterable[str]] = PROGRAM_ALIASES,
     ):
-        """`names` maps requirement_id -> official name (from Pod 2's data)."""
-        phrases: dict[str, str] = {}
+        """`names` maps requirement_id -> official name (from Pod 2's data).
+        `programs` maps requirement_id -> program key (Requirement.program, or its
+        category when program is None). Without it, program phrases and
+        profile programs match nothing."""
+        self._program_of: dict[str, str] = {rid: g for rid, g in (programs or {}).items()
+                                            if rid in names}
+        self._by_program: dict[str, list[str]] = {}
+        for rid in names:   # Pod 2's file order, so a program's requirements stay in order
+            g = self._program_of.get(rid)
+            if g:
+                self._by_program.setdefault(g, []).append(rid)
+
+        # phrase -> (requirement IDs, is_program_phrase)
+        phrases: dict[str, tuple[list[str], bool]] = {}
+
+        def add(phrase: str, rids: Iterable[str], is_program: bool) -> None:
+            key = _norm(phrase).strip()
+            if not key or (key in phrases and phrases[key][1] and not is_program):
+                phrases.pop(key, None)   # a requirement's own phrase beats a program's
+            if not key or (key in phrases and not phrases[key][1] and is_program):
+                return
+            ids = phrases.setdefault(key, ([], is_program))[0]
+            ids.extend(r for r in rids if r not in ids)
+
+        # Requirement phrases first, so they win over program phrases.
         for rid, name in names.items():
-            for p in (name, rid, *aliases.get(rid, ())):
-                key = _norm(p).strip()
-                if key:
-                    phrases.setdefault(key, rid)  # first ID wins if two share a phrase
-        self._phrases = list(phrases.items())
+            for p in (name, rid, *aliases.get(rid, ()), *_code_aliases(name)):
+                add(p, [rid], is_program=False)
+        for g, rids in self._by_program.items():
+            extra = list(program_aliases.get(g, ()))
+            if g.startswith("Scholars-"):
+                label = names[rids[0]].split(":", 1)[0]   # "Data Justice: curriculum"
+                extra += [f"{label} scholars", f"{label} scholar", f"scholars {label}"]
+            for p in extra:
+                add(p, rids, is_program=True)
+        self._phrases = [(k, ids, flag) for k, (ids, flag) in phrases.items()]
 
     @classmethod
     def from_dir(cls, data_dir: Path = REQ_DATA_DIR) -> "RequirementMatcher":
-        """Build from every pod2_requirements/data/*.json (each a list of requirements)."""
+        """Build from every *.json under pod2_requirements/data (each a list of
+        requirements), including subfolders."""
         names: dict[str, str] = {}
-        for path in sorted(Path(data_dir).glob("*.json")):
-            for rec in json.loads(path.read_text()):
-                names[rec["requirement_id"]] = rec["name"]
-        return cls(names)
+        programs: dict[str, str] = {}
+        for path in sorted(Path(data_dir).rglob("*.json")):
+            for rec in json.loads(path.read_text(encoding="utf-8")):
+                rid = rec["requirement_id"]
+                names[rid] = rec["name"]
+                group = rec.get("program") or rec.get("category")
+                if group:
+                    programs[rid] = group
+        return cls(names, programs=programs)
 
     def match(self, text: str) -> list[str]:
-        """Requirement IDs mentioned in `text`, in order of appearance, deduped."""
+        """Requirement IDs mentioned in `text`, in order of appearance, deduped.
+
+        A phrase inside a longer matched phrase is dropped ("humanities" inside
+        "honors humanities"). A program phrase ("ml track") expands to all of that
+        program's requirements, unless the text also names one of them specifically."""
         t = _norm(text)
-        hits = []
-        for phrase, rid in self._phrases:
-            i = t.find(f" {phrase} ")
-            if i >= 0:
-                hits.append((i, rid))
+        hits = []   # (start, end, ids, is_program)
+        for phrase, ids, is_program in self._phrases:
+            needle = f" {phrase} "
+            i = t.find(needle)
+            while i >= 0:
+                hits.append((i, i + len(needle), ids, is_program))
+                i = t.find(needle, i + 1)
+        hits = [h for h in hits
+                if not any(o[0] <= h[0] and h[1] <= o[1] and (o[1] - o[0]) > (h[1] - h[0])
+                           for o in hits)]
+
+        specific_programs = {self._program_of.get(rid)
+                             for _, _, ids, is_program in hits if not is_program for rid in ids}
         seen: dict[str, None] = {}
-        for _, rid in sorted(hits):
-            seen.setdefault(rid, None)
+        for _, _, ids, is_program in sorted(hits, key=lambda h: (h[0], h[1])):
+            if is_program and self._program_of.get(ids[0]) in specific_programs:
+                continue
+            for rid in ids:
+                seen.setdefault(rid, None)
+        return list(seen)
+
+    def program_requirements(self, programs: Iterable[str]) -> list[str]:
+        """Every requirement ID for the given profile.programs ("CS-major", "UH"...),
+        in program order. Unknown programs are skipped."""
+        lookup = {g.lower(): g for g in self._by_program}
+        seen: dict[str, None] = {}
+        for p in programs:
+            key = PROFILE_PROGRAM_ALIASES.get(p.strip().lower(), p.strip()).lower()
+            for rid in self._by_program.get(lookup.get(key, ""), ()):
+                seen.setdefault(rid, None)
         return list(seen)
 
 
-def extract_ids(query: str, matcher: RequirementMatcher) -> tuple[list[str], list[str]]:
-    """(course_ids, requirement_ids) for the fetchers. Build `matcher` once at startup."""
-    return extract_course_ids(query), matcher.match(query)
+def extract_ids(
+    query: str,
+    matcher: RequirementMatcher,
+    programs: Iterable[str] = (),
+) -> tuple[list[str], list[str]]:
+    """(course_ids, requirement_ids) for the fetchers. Build `matcher` once at startup.
+
+    `programs` is profile.programs. When the query names no requirement but is a
+    requirement question ("what do I still need for my track?"), the requirements of
+    the student's programs are returned instead."""
+    course_ids = extract_course_ids(query)
+    requirement_ids = matcher.match(query)
+    programs = list(programs)
+    if not requirement_ids and programs and is_requirement_question(query, bool(course_ids)):
+        t = _norm(query)
+        if " track " in t and not _has_any(t, ("major", "degree", "graduate", "graduation")):
+            # "my track" means the track alone, not the whole CS major
+            tracks = [p for p in programs if p.lower().startswith("cs-") and p.lower() != "cs-major"]
+            programs = tracks or programs
+        requirement_ids = matcher.program_requirements(programs)
+    return course_ids, requirement_ids

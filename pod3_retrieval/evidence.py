@@ -40,30 +40,99 @@ def credits_label(course: Course) -> str:
     return f"{_num(lo)}-{_num(hi)} credits"
 
 
+def _credits(x: float) -> str:
+    return f"{_num(x)} credit" + ("" if x == 1 else "s")
+
+
+def _list(parts: list[str], sep: str = ", ") -> str:
+    return sep.join(parts)
+
+
+def _describe_ulc(n: RuleNode) -> str:
+    s = (f"at least {n.min_credits} credits of courses numbered {n.min_level} or above, "
+         "all in a single department")
+    if n.exclude_depts:
+        s += f"; courses in {', '.join(n.exclude_depts)} don't count"
+    for group in n.equivalent_depts or []:
+        s += f"; {'/'.join(group)} count as one department"
+    if n.min_grade:
+        s += f"; minimum grade {n.min_grade}"
+    return s
+
+
+def describe_rule(n: RuleNode) -> str:
+    """Render ANY RuleNode as text, `text` nodes included (quoted).
+    Used when a node can't go in the code-checkable sentence, so the whole
+    node is passed on as one unverified fact instead of being half-dropped."""
+    if n.kind == "course":
+        return f"{n.course_id} (min {n.min_grade})" if n.min_grade else (n.course_id or "")
+    if n.kind == "text":
+        return f'"{n.text}"'
+    if n.kind == "dynamic_ulc":
+        return _describe_ulc(n)
+    parts = [describe_rule(c) for c in n.children]
+    if n.kind == "any_of":
+        return f"one of ({_list(parts, ' or ')})"
+    if n.kind == "n_of":
+        return f"{n.n} of ({_list(parts)})"
+    if n.kind == "credits_of":
+        return f"{_credits(n.credits)} from ({_list(parts)})"
+    return f"all of ({_list(parts)})"
+
+
 def render_rule(node: RuleNode) -> tuple[str, list[str]]:
     """Render a RuleNode tree as readable text.
-    Returns (structured_text, text_nodes). `text` nodes are pulled out and
-    returned separately because they're unverified; never get mixed into
-    the code-checkable sentence.
+    Returns (structured_text, texts). Anything that isn't code-checkable is
+    pulled out and returned separately as unverified text; it never gets mixed
+    into the structured sentence:
+      * `text` nodes -> their catalog wording
+      * `dynamic_ulc` -> a description of the rule
+      * any_of / n_of / credits_of with a child that can't be rendered -> the
+        whole node via describe_rule(), since dropping an option would change
+        the meaning ("2 of (A)" is not "2 of (A, <text>)").
+    Dropping a child of all_of is fine: the remaining children are still required.
       all_of[MATH140, any_of[CMSC131, CMSC133]]  ->  "MATH140, one of (CMSC131 or CMSC133)"
+      n_of(2)[CMSC131, CMSC132, CMSC216]         ->  "2 of (CMSC131, CMSC132, CMSC216)"
+      credits_of(6)[CMSC421, CMSC422]            ->  "6 credits from (CMSC421, CMSC422)"
     """
     texts: list[str] = []
- 
-    def walk(n: RuleNode) -> str:
+
+    def walk(n: RuleNode, nested: bool) -> str:
         if n.kind == "course":
-            return n.course_id or ""
+            return describe_rule(n)
         if n.kind == "text":
             if n.text:
                 texts.append(n.text)
             return ""
-        parts = [p for p in (walk(c) for c in n.children) if p]
-        if not parts:
+        if n.kind == "dynamic_ulc":
+            texts.append(describe_rule(n))
+            return ""
+        if n.kind == "all_of":
+            parts = [walk(c, nested) for c in n.children]
+            if nested and not all(parts):
+                return ""                  # inside an option: parent falls back
+            parts = [p for p in parts if p]
+            if len(parts) <= 1:
+                return parts[0] if parts else ""
+            return f"all of ({_list(parts)})" if nested else _list(parts)
+
+        # any_of / n_of / credits_of: every child must render, or none of it does.
+        mark = len(texts)
+        parts = [walk(c, True) for c in n.children]
+        if not all(parts):
+            del texts[mark:]               # replaced by the full description below
+            texts.append(describe_rule(n))
             return ""
         if n.kind == "any_of":
-            return parts[0] if len(parts) == 1 else f"one of ({' or '.join(parts)})"
-        return ", ".join(parts) if len(parts) > 1 else parts[0]   # all_of
- 
-    return walk(node), texts
+            return parts[0] if len(parts) == 1 else f"one of ({_list(parts, ' or ')})"
+        if n.kind == "n_of":
+            return f"{n.n} of ({_list(parts)})"
+        if n.kind == "credits_of":
+            return f"{_credits(n.credits)} from ({_list(parts)})"
+        texts.append(describe_rule(n))     # unknown kind
+        return ""
+
+    return walk(node, False), texts
 
 
 def render_prereq(node: PrereqNode) -> tuple[str, list[str]]:
