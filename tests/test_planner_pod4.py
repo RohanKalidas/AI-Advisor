@@ -162,7 +162,7 @@ def _placed(plan):
 
 def test_generate_places_the_missing_required_course_when_offered():
     plan = _gen("ready", 202608, 202708)
-    assert _placed(plan) == {"DEMO351": 202701}          # only offered in Spring 2027
+    assert _placed(plan)["DEMO351"] == 202701          # only offered in Spring 2027
     assert plan.requirement_status["demo-major-core"] == "satisfied"
     assert not any(i.severity == "error" for i in plan.issues)
 
@@ -171,14 +171,6 @@ def test_generate_can_produce_a_verified_plan():
     plan = _gen("minor_student", 202608, 202701)
     assert _placed(plan) == {"DEMO102": 202701}
     assert plan.status == "verified"
-
-
-def test_generate_reports_unmet_requirement_when_no_term_fits():
-    plan = _gen("minor_student", 202608, 202608)         # DEMO102 is not offered in Fall 2026
-    assert _placed(plan) == {}
-    assert plan.status == "invalid"
-    assert any(i.code == "REQUIREMENT_UNMET" and i.requirement_id == "demo-minor" for i in plan.issues)
-
 
 def test_generate_never_exceeds_the_credit_cap():
     plan = _gen("ready", 202608, 202708, cap=2)          # DEMO351 needs 3 credits
@@ -193,12 +185,6 @@ def test_uncertain_plan_is_plausible_not_verified():
     codes = {i.code for i in result.issues}
     assert {"OFFERING_UNCONFIRMED", "RULE_UNVERIFIED"} <= codes
     assert result.status == "plausible"
-
-
-def test_generate_does_not_place_courses_it_cannot_confirm():
-    plan = _gen("senior", 202708, 202708)               # the only elective candidates are uncertain
-    assert "DEMO420" not in _placed(plan)
-    assert plan.status == "plausible"                   # elective requirement stays unverified
 
 def _gen_inline(taken, rule, start=202608, grad=202608):
     profile = c.StudentProfile(courses=taken)
@@ -222,7 +208,8 @@ def test_generate_does_not_replan_a_course_that_meets_the_minimum():
 
 def test_generate_plans_a_retake_when_a_prerequisite_grade_is_too_low():
     plan = _gen("low_grade", 202608, 202708)       # DEMO250 earned a D; DEMO351 needs C-
-    assert _placed(plan) == {"DEMO250": 202608, "DEMO351": 202701}
+    placed = _placed(plan)
+    assert placed["DEMO250"] == 202608 and placed["DEMO351"] == 202701
     assert not any(i.severity == "error" for i in plan.issues)
 
 def _chain_course(cid, prereq=None, terms=(202608, 202701)):
@@ -344,8 +331,62 @@ def test_generate_places_a_course_whose_only_blocker_is_permission():
     assert any(i.code == "RULE_UNVERIFIED" and i.course_id == "DEMO301" for i in plan.issues)
     assert plan.status == "plausible"
 
-
 def test_generate_does_not_place_a_permission_course_with_a_missing_prerequisite():
     courses = [_chain_course("DEMO101", terms=()), _perm_course("DEMO301", "DEMO101")]
     plan = _gen_chain(courses, c.RuleNode(kind="course", course_id="DEMO301"), start=202701, grad=202701)
+    assert "DEMO301" not in _placed(plan)
+
+_NEED_301 = c.RuleNode(kind="course", course_id="DEMO301")
+
+
+def _offer_course(cid, terms):
+    return c.Course(course_id=cid, name=cid, dept_id="DEMO", credits_min=3, credits_max=3,
+                    prereq_tree=c.PrereqNode.no_prerequisites(), semesters_offered=list(terms))
+
+def test_generate_guesses_the_same_season_and_marks_it_unconfirmed():
+    plan = _gen_chain([_offer_course("DEMO301", (202608,))], _NEED_301, start=202708, grad=202708)
+    pcs = [pc for s in plan.semesters for pc in s.courses]
+    assert [(pc.course_id, pc.offering_confirmed) for pc in pcs] == [("DEMO301", False)]
+    assert any(i.code == "OFFERING_UNCONFIRMED" for i in plan.issues)
+    assert plan.status == "plausible"
+
+
+def test_generate_waits_for_a_confirmed_term_instead_of_guessing_earlier():
+    plan = _gen_chain([_offer_course("DEMO301", (202701,))], _NEED_301, start=202608, grad=202701)
+    assert _placed(plan) == {"DEMO301": 202701}
+    assert plan.status == "verified"
+
+
+def test_generate_gives_confirmed_courses_priority_over_guesses():
+    courses = [_offer_course("DEMO301", (202708,)), _offer_course("DEMO302", (202608,))]
+    rule = c.RuleNode(kind="all_of", children=[c.RuleNode(kind="course", course_id="DEMO301"),
+                                               c.RuleNode(kind="course", course_id="DEMO302")])
+    req = c.PlanRequest(profile=c.StudentProfile(), start_term=202708, graduation_term=202708,
+                        max_credits_per_term=3)
+    plan = Planner(courses, [_mk_req(rule)]).generate(req)
+    assert _placed(plan) == {"DEMO301": 202708}          # only room for one; the confirmed one wins
+
+
+def test_generate_places_a_course_with_no_history_as_a_last_resort():
+    plan = _gen_chain([_offer_course("DEMO301", ())], _NEED_301, start=202708, grad=202708)
+    assert _placed(plan) == {"DEMO301": 202708}
+    assert plan.status == "plausible"
+
+
+def test_generate_skips_courses_without_same_season_history_when_guessing_is_off():
+    import pod4_audit_plan.planner as planner_module
+    planner_module.PLACE_WITHOUT_SAME_SEASON_HISTORY = False
+    try:
+        plan = _gen_chain([_offer_course("DEMO301", ())], _NEED_301, start=202708, grad=202708)
+    finally:
+        planner_module.PLACE_WITHOUT_SAME_SEASON_HISTORY = True
     assert _placed(plan) == {}
+    assert plan.status == "invalid"
+
+
+def test_generate_places_an_unconfirmed_permission_course_as_a_guess():
+    plan = _gen("senior", 202708, 202708)                # DEMO420: permission rule, no offering history
+    placed = [pc for s in plan.semesters for pc in s.courses]
+    assert [(pc.course_id, pc.offering_confirmed) for pc in placed] == [("DEMO420", False)]
+    assert any(i.code == "OFFERING_UNCONFIRMED" and i.course_id == "DEMO420" for i in plan.issues)
+    assert plan.status == "plausible"

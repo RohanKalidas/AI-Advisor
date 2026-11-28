@@ -184,6 +184,22 @@ def _pick_courses(rule, have, prefer=lambda cid: True):
         return open_[:max(need, 0)]
     return []
 
+# Rohan to confirm: may generate guess a term for a course that has no history in that season?
+PLACE_WITHOUT_SAME_SEASON_HISTORY = True
+
+def _offer_rank(course, term, window):
+    """How well the catalog supports offering `course` in `term`.
+    0 = confirmed, 1 = offered in the same season before (a guess), 2 = no better evidence
+    (last resort, only if the setting above allows it), None = don't place it in this term."""
+    offered = course.semesters_offered
+    if term in offered:
+        return 0
+    if any(t in offered for t in window):
+        return None                  # it has a confirmed term in the window; wait for that one
+    if any(t % 100 == term % 100 for t in offered):
+        return 1
+    return 2 if PLACE_WITHOUT_SAME_SEASON_HISTORY else None
+
 class Planner:
     def __init__(self, courses: list[Course], requirements: list[Requirement]):
         self.courses = {c.course_id: c for c in courses}
@@ -276,7 +292,7 @@ class Planner:
             """Worth choosing: in the catalog, offered in the window, no unparsed or permission prerequisite."""
             course = self.courses.get(cid)
             return (course is not None and not _has_other(course.prereq_tree)
-                    and any(t in course.semesters_offered for t in terms))
+                    and any(_offer_rank(course, t, terms) in (0, 1) for t in terms))
 
         wanted = []
         for r in self.requirements:
@@ -303,19 +319,20 @@ class Planner:
         for term in terms:
             snapshot = StudentProfile(courses=list(assumed), programs=profile.programs)
             chosen, total = [], 0.0
-            for cid in sorted(remaining, key=lambda x: (-unlocks[x], x)):
+            ranked = sorted((_offer_rank(self.courses[cid], term, terms), -unlocks[cid], cid)
+                            for cid in remaining
+                            if _offer_rank(self.courses[cid], term, terms) is not None)
+            for rank, _, cid in ranked:
                 course = self.courses[cid]
-                if term not in course.semesters_offered:
-                    continue                                         # only confirmed offerings
                 res = self.evaluator.check(cid, snapshot)
                 only_permission = (res.status == "unknown"
                                    and all(b.kind == "permission_required" for b in res.blockers))
                 if res.status != "eligible" and not only_permission:
-                    continue                    # unknown is never eligible, except when only permission is missing                                        # unknown is never eligible
+                    continue                    # unknown is never eligible, except when only permission is missing
                 if total + course.credits_min > req.max_credits_per_term:
                     continue
                 chosen.append(PlannedCourse(course_id=cid, credits=course.credits_min,
-                                            offering_confirmed=True))
+                                            offering_confirmed=(rank == 0)))
                 total += course.credits_min
             if chosen:
                 semesters.append(PlannedSemester(term=term, label=_label(term), courses=chosen))
