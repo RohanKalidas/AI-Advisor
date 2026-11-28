@@ -260,7 +260,6 @@ def test_generate_picks_the_first_listed_option_of_an_or_prerequisite():
     plan = _gen_chain([_chain_course("DEMO101"), _chain_course("DEMO102"), c103], rule)
     assert set(_placed(plan)) == {"DEMO101", "DEMO103"}
 
-
 def test_generate_prefers_an_alternative_it_can_actually_schedule():
     rule = c.RuleNode(kind="any_of", children=[c.RuleNode(kind="course", course_id="DEMO201"),
                                                c.RuleNode(kind="course", course_id="DEMO202")])
@@ -281,6 +280,13 @@ def test_generate_picks_the_schedulable_branch_of_an_or_prerequisite():
     plan = _gen_chain(courses, c.RuleNode(kind="course", course_id="DEMO103"))
     assert _placed(plan) == {"DEMO102": 202608, "DEMO103": 202701}
     assert plan.status == "verified"
+
+def _assumed(courses):
+    """Planning assumptions: in-progress courses will be passed (A+), and AP/transfer credit counts as
+    meeting any minimum grade (the parser records it as status 'transfer' with no grade)."""
+    return [t.model_copy(update={"status": "completed",
+                                 "grade": "A+" if t.status in ("in_progress", "transfer") else t.grade})
+            for t in courses]
 
 def test_best_attempt_counts_when_the_better_grade_comes_first():
     rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
@@ -308,3 +314,38 @@ def test_validate_accepts_a_cross_listed_prerequisite():
     result = Planner([c101, c102], []).validate(c.StudentProfile(courses=taken),
                                                  _plan_with_credits("DEMO102", 3))
     assert not any(i.code == "PREREQ_UNMET" for i in result.issues)
+
+def test_transfer_credit_without_a_grade_meets_a_minimum_grade_requirement():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    taken = [c.TakenCourse(course_id="DEMO101", status="transfer", grade=None, credits=4)]
+    assert _status(rule, taken, [_mk_course("DEMO101")]) == "satisfied"
+
+
+def test_transfer_credit_without_a_grade_satisfies_a_prerequisite():
+    courses = [_chain_course("DEMO101"), _chain_course("DEMO102", prereq="DEMO101")]
+    taken = [c.TakenCourse(course_id="DEMO101", status="transfer", grade=None, credits=4)]
+    plan = _gen_chain(courses, c.RuleNode(kind="course", course_id="DEMO102"), taken, start=202608, grad=202608)
+    assert _placed(plan) == {"DEMO102": 202608}
+    assert plan.status == "verified"
+
+def _perm_course(cid, prereq, terms=(202701,)):
+    tree = c.PrereqNode(kind="all_of", children=[
+        c.PrereqNode(kind="course", course_id=prereq, min_grade="C-"),
+        c.PrereqNode(kind="other", text="Permission of the DEMO department")])
+    return c.Course(course_id=cid, name=cid, dept_id="DEMO", credits_min=3, credits_max=3,
+                    prereq_tree=tree, semesters_offered=list(terms))
+
+
+def test_generate_places_a_course_whose_only_blocker_is_permission():
+    courses = [_chain_course("DEMO101"), _perm_course("DEMO301", "DEMO101")]
+    plan = _gen_chain(courses, c.RuleNode(kind="course", course_id="DEMO301"),
+                      taken=[_took("DEMO101")], start=202701, grad=202701)
+    assert _placed(plan) == {"DEMO301": 202701}
+    assert any(i.code == "RULE_UNVERIFIED" and i.course_id == "DEMO301" for i in plan.issues)
+    assert plan.status == "plausible"
+
+
+def test_generate_does_not_place_a_permission_course_with_a_missing_prerequisite():
+    courses = [_chain_course("DEMO101", terms=()), _perm_course("DEMO301", "DEMO101")]
+    plan = _gen_chain(courses, c.RuleNode(kind="course", course_id="DEMO301"), start=202701, grad=202701)
+    assert _placed(plan) == {}

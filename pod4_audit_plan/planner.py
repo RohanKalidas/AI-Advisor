@@ -11,6 +11,13 @@ from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, Planned
                       Requirement, StudentProfile, TakenCourse)
 from pod1_data_graph.evaluator import PrereqEvaluatorImpl, GRADES, grade_meets, _rank
 
+def _assumed(courses):
+    """Planning assumptions: in-progress courses will be passed (A+), and AP/transfer credit counts as
+    meeting any minimum grade (the parser records it as status 'transfer' with no grade)."""
+    return [t.model_copy(update={"status": "completed",
+                                 "grade": "A+" if t.status in ("in_progress", "transfer") else t.grade})
+            for t in courses]
+
 def _best_attempts(taken):
     """One TakenCourse per course id: the best attempt, ranked the same way as PrereqEvaluatorImpl."""
     best = {}
@@ -129,9 +136,12 @@ def _met(course_id, min_grade, have):
 
 
 def _has_other(node):
-    """True if a prerequisite tree can't be satisfied by code alone (unparsed, or a permission-type node)."""
-    if node is None or node.kind == "other":
+    """True if a prerequisite tree has a part code can't check, other than a permission requirement
+    (those can still be planned, with a warning)."""
+    if node is None:
         return True
+    if node.kind == "other":
+        return not any(w in (node.text or "").lower() for w in ("permission", "approval"))
     return any(_has_other(ch) for ch in node.children)
 
 
@@ -183,8 +193,7 @@ class Planner:
     def validate(self, profile: StudentProfile, plan: Plan, max_credits: float = 18) -> Plan:
         issues, out = [], []
         skipped = set()    # checks that could not be fully performed
-        assumed = [t.model_copy(update={"status": "completed", "grade": "A+" if t.status == "in_progress" else t.grade})
-                   for t in profile.courses]
+        assumed = _assumed(profile.courses)
         for sem in sorted(plan.semesters, key=lambda s: s.term):
             snapshot = StudentProfile(courses=list(assumed), programs=profile.programs)
             fixed, total = [], 0.0
@@ -259,9 +268,7 @@ class Planner:
 
     def generate(self, req: PlanRequest) -> Plan:
         profile = req.profile
-        assumed = [t.model_copy(update={"status": "completed",
-                                        "grade": "A+" if t.status == "in_progress" else t.grade})
-                   for t in profile.courses]
+        assumed = _assumed(profile.courses)
         have = {cid: t.grade for cid, t in _best_attempts(assumed).items()}
         terms = _terms_between(req.start_term, req.effective_graduation_term)
 
@@ -300,8 +307,11 @@ class Planner:
                 course = self.courses[cid]
                 if term not in course.semesters_offered:
                     continue                                         # only confirmed offerings
-                if self.evaluator.check(cid, snapshot).status != "eligible":
-                    continue                                         # unknown is never eligible
+                res = self.evaluator.check(cid, snapshot)
+                only_permission = (res.status == "unknown"
+                                   and all(b.kind == "permission_required" for b in res.blockers))
+                if res.status != "eligible" and not only_permission:
+                    continue                    # unknown is never eligible, except when only permission is missing                                        # unknown is never eligible
                 if total + course.credits_min > req.max_credits_per_term:
                     continue
                 chosen.append(PlannedCourse(course_id=cid, credits=course.credits_min,
