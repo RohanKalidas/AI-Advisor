@@ -12,11 +12,16 @@ from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, Planned
 from pod1_data_graph.evaluator import PrereqEvaluatorImpl, GRADES, grade_meets, _rank
 
 def _assumed(courses):
-    """Planning assumptions: in-progress courses will be passed (A+), and AP/transfer credit counts as
-    meeting any minimum grade (the parser records it as status 'transfer' with no grade)."""
-    return [t.model_copy(update={"status": "completed",
-                                 "grade": "A+" if t.status in ("in_progress", "transfer") else t.grade})
-            for t in courses]
+    """Planning assumptions: in-progress courses will be passed (A+), and AP/transfer credit with no
+    usable letter grade counts as meeting any minimum grade (the parser records it as status
+    'transfer' with no grade). A transfer course with a real letter grade keeps it."""
+    out = []
+    for t in courses:
+        grade = t.grade
+        if t.status == "in_progress" or (t.status == "transfer" and t.grade not in GRADES):
+            grade = "A+"
+        out.append(t.model_copy(update={"status": "completed", "grade": grade}))
+    return out
 
 def _best_attempts(taken):
     """One TakenCourse per course id: the best attempt, ranked the same way as PrereqEvaluatorImpl."""

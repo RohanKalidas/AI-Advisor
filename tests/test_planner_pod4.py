@@ -390,3 +390,8 @@ def test_generate_places_an_unconfirmed_permission_course_as_a_guess():
     assert [(pc.course_id, pc.offering_confirmed) for pc in placed] == [("DEMO420", False)]
     assert any(i.code == "OFFERING_UNCONFIRMED" and i.course_id == "DEMO420" for i in plan.issues)
     assert plan.status == "plausible"
+
+def test_transfer_course_with_a_low_letter_grade_does_not_meet_the_minimum():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    taken = [c.TakenCourse(course_id="DEMO101", status="transfer", grade="D", credits=4)]
+    assert _status(rule, taken, [_mk_course("DEMO101")]) == "unsatisfied"
