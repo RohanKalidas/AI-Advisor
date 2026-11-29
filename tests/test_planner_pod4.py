@@ -1,0 +1,310 @@
+import pathlib, sys
+import json
+from datetime import date
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+import contract as c
+from pod4_audit_plan.planner import Planner
+
+
+def test_dynamic_ulc_rule_is_unverified_not_a_crash():
+    course = c.Course(
+        course_id="DEMO101", name="Intro", dept_id="DEMO",
+        credits_min=3, credits_max=3,
+        prereq_tree=c.PrereqNode.no_prerequisites(),
+        semesters_offered=[202608],
+    )
+    req = c.Requirement(
+        requirement_id="demo-ulc", name="Upper-level credits", category="major",
+        source_url="https://example.com", verified=True, verified_on=date(2026, 11, 1),
+        rule=c.RuleNode(kind="dynamic_ulc", min_credits=12, min_level=300, exclude_depts=[]),
+    )
+    plan = c.Plan(semesters=[c.PlannedSemester(
+        term=202608, label="Fall 2026",
+        courses=[c.PlannedCourse(course_id="DEMO101", credits=3)])])
+
+    result = Planner([course], [req]).validate(c.StudentProfile(), plan)
+
+    assert result.requirement_status["demo-ulc"] == "unverified"
+    assert any(i.code == "RULE_UNVERIFIED" and i.requirement_id == "demo-ulc" for i in result.issues)
+    assert result.status == "plausible"
+
+def test_unknown_course_means_checks_did_not_all_run():
+    course = c.Course(
+        course_id="DEMO101", name="Intro", dept_id="DEMO",
+        credits_min=3, credits_max=3,
+        prereq_tree=c.PrereqNode.no_prerequisites(),
+        semesters_offered=[202608],
+    )
+    plan = c.Plan(semesters=[c.PlannedSemester(
+        term=202608, label="Fall 2026",
+        courses=[c.PlannedCourse(course_id="DEMO999", credits=3)])])  # not in the catalog
+
+    result = Planner([course], []).validate(c.StudentProfile(), plan)
+
+    assert "prerequisites" not in result.checks_run
+    assert result.status != "verified"
+
+def _took(cid, credits=3, grade="A"):
+    return c.TakenCourse(course_id=cid, credits=credits, grade=grade)
+
+def _mk_course(cid, cmin=3, cmax=3):
+    return c.Course(course_id=cid, name=cid, dept_id="DEMO", credits_min=cmin, credits_max=cmax,
+                    prereq_tree=c.PrereqNode.no_prerequisites(), semesters_offered=[202608])
+
+
+def _mk_req(rule):
+    return c.Requirement(requirement_id="demo-req", name="Demo", category="major",
+                         source_url="https://example.com", verified=True,
+                         verified_on=date(2026, 11, 1), rule=rule)
+
+
+def _status(rule, taken, courses):
+    profile = c.StudentProfile(courses=taken)
+    result = Planner(courses, [_mk_req(rule)]).validate(profile, c.Plan())
+    return result.requirement_status["demo-req"]
+
+
+def test_course_below_min_grade_does_not_satisfy():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    taken = [c.TakenCourse(course_id="DEMO101", grade="D")]
+    assert _status(rule, taken, [_mk_course("DEMO101")]) == "unsatisfied"
+
+
+def test_course_meeting_min_grade_satisfies():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    taken = [c.TakenCourse(course_id="DEMO101", grade="B")]
+    assert _status(rule, taken, [_mk_course("DEMO101")]) == "satisfied"
+
+
+def test_unknown_grade_is_unverified_not_satisfied():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    taken = [c.TakenCourse(course_id="DEMO101", grade=None)]
+    assert _status(rule, taken, [_mk_course("DEMO101")]) == "unverified"
+
+def test_recorded_credits_beat_catalog_maximum():
+    course = _mk_course("DEMO101", cmin=1, cmax=4)   # variable credit: catalog says up to 4
+    rule = c.RuleNode(kind="credits_of", credits=4,
+                      children=[c.RuleNode(kind="course", course_id="DEMO101")])
+    taken = [c.TakenCourse(course_id="DEMO101", grade="A", credits=1)]  # student earned 1
+    assert _status(rule, taken, [course]) == "unsatisfied"
+
+def test_planned_variable_credit_course_counts_its_planned_credits():
+    course = _mk_course("DEMO101", cmin=1, cmax=4)   # variable credit, planned at 4
+    rule = c.RuleNode(kind="credits_of", credits=4,
+                      children=[c.RuleNode(kind="course", course_id="DEMO101")])
+    plan = c.Plan(semesters=[c.PlannedSemester(
+        term=202608, label="Fall 2026",
+        courses=[c.PlannedCourse(course_id="DEMO101", credits=4)])])
+    result = Planner([course], [_mk_req(rule)]).validate(c.StudentProfile(), plan)
+    assert result.requirement_status["demo-req"] == "satisfied"
+
+def _plan_with_credits(cid, credits):
+    return c.Plan(semesters=[c.PlannedSemester(
+        term=202608, label="Fall 2026",
+        courses=[c.PlannedCourse(course_id=cid, credits=credits)])])
+
+
+def _credits_4_rule():
+    return c.RuleNode(kind="credits_of", credits=4,
+                      children=[c.RuleNode(kind="course", course_id="DEMO101")])
+
+
+def test_planned_credits_below_the_requirement_do_not_satisfy_it():
+    course = _mk_course("DEMO101", cmin=1, cmax=4)    # variable credit, planned at only 2
+    result = Planner([course], [_mk_req(_credits_4_rule())]).validate(
+        c.StudentProfile(), _plan_with_credits("DEMO101", 2))
+    assert result.requirement_status["demo-req"] == "unsatisfied"
+    assert result.semesters[0].courses[0].credits == 2      # planned credits are preserved
+
+
+def test_planned_credits_outside_the_catalog_range_are_flagged():
+    course = _mk_course("DEMO101", cmin=1, cmax=4)
+    result = Planner([course], []).validate(c.StudentProfile(), _plan_with_credits("DEMO101", 6))
+    assert any(i.code == "CREDIT_LIMIT" and i.course_id == "DEMO101" for i in result.issues)
+    assert result.status == "invalid"
+
+def test_unknown_course_still_reports_the_credit_check():
+    plan = c.Plan(semesters=[c.PlannedSemester(
+        term=202608, label="Fall 2026",
+        courses=[c.PlannedCourse(course_id="DEMO999", credits=20)])])   # not in the catalog, over the limit
+    result = Planner([_mk_course("DEMO101")], []).validate(c.StudentProfile(), plan)
+    assert "credits" in result.checks_run
+    assert "prerequisites" not in result.checks_run
+    assert "offerings" not in result.checks_run
+    assert any(i.code == "CREDIT_LIMIT" for i in result.issues)    # the credit check really ran
+
+
+def test_requirements_check_not_reported_when_no_requirement_applies():
+    plan = c.Plan(semesters=[c.PlannedSemester(
+        term=202608, label="Fall 2026",
+        courses=[c.PlannedCourse(course_id="DEMO101", credits=3)])])
+    result = Planner([_mk_course("DEMO101")], []).validate(c.StudentProfile(), plan)
+    assert "requirements" not in result.checks_run
+    assert set(result.checks_run) == {"prerequisites", "offerings", "credits"}
+
+_F = ROOT / "fixtures"
+_load = lambda n: json.loads((_F / n).read_text())
+_courses = [c.Course.model_validate(x) for x in _load("courses.json")]
+_reqs = [c.Requirement.model_validate(x) for x in _load("requirements.json")]
+_students = {k: c.StudentProfile.model_validate(v) for k, v in _load("students.json").items()}
+
+
+def _gen(student, start, grad, cap=18):
+    req = c.PlanRequest(profile=_students[student], start_term=start,
+                        graduation_term=grad, max_credits_per_term=cap)
+    return Planner(_courses, _reqs).generate(req)
+
+
+def _placed(plan):
+    return {pc.course_id: s.term for s in plan.semesters for pc in s.courses}
+
+
+def test_generate_places_the_missing_required_course_when_offered():
+    plan = _gen("ready", 202608, 202708)
+    assert _placed(plan) == {"DEMO351": 202701}          # only offered in Spring 2027
+    assert plan.requirement_status["demo-major-core"] == "satisfied"
+    assert not any(i.severity == "error" for i in plan.issues)
+
+
+def test_generate_can_produce_a_verified_plan():
+    plan = _gen("minor_student", 202608, 202701)
+    assert _placed(plan) == {"DEMO102": 202701}
+    assert plan.status == "verified"
+
+
+def test_generate_reports_unmet_requirement_when_no_term_fits():
+    plan = _gen("minor_student", 202608, 202608)         # DEMO102 is not offered in Fall 2026
+    assert _placed(plan) == {}
+    assert plan.status == "invalid"
+    assert any(i.code == "REQUIREMENT_UNMET" and i.requirement_id == "demo-minor" for i in plan.issues)
+
+
+def test_generate_never_exceeds_the_credit_cap():
+    plan = _gen("ready", 202608, 202708, cap=2)          # DEMO351 needs 3 credits
+    assert _placed(plan) == {}
+    assert all(s.total_credits <= 2 for s in plan.semesters)
+
+def test_uncertain_plan_is_plausible_not_verified():
+    # DEMO420 has a permission rule and no confirmed offering
+    plan = c.Plan(semesters=[c.PlannedSemester(term=202708, label="Fall 2027",
+                  courses=[c.PlannedCourse(course_id="DEMO420", credits=3)])])
+    result = Planner(_courses, _reqs).validate(_students["senior"], plan)
+    codes = {i.code for i in result.issues}
+    assert {"OFFERING_UNCONFIRMED", "RULE_UNVERIFIED"} <= codes
+    assert result.status == "plausible"
+
+
+def test_generate_does_not_place_courses_it_cannot_confirm():
+    plan = _gen("senior", 202708, 202708)               # the only elective candidates are uncertain
+    assert "DEMO420" not in _placed(plan)
+    assert plan.status == "plausible"                   # elective requirement stays unverified
+
+def _gen_inline(taken, rule, start=202608, grad=202608):
+    profile = c.StudentProfile(courses=taken)
+    req = c.PlanRequest(profile=profile, start_term=start, graduation_term=grad)
+    return Planner([_mk_course("DEMO101")], [_mk_req(rule)]).generate(req)
+
+
+def test_generate_plans_a_retake_when_the_grade_is_below_the_minimum():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    plan = _gen_inline([c.TakenCourse(course_id="DEMO101", grade="D")], rule)
+    assert _placed(plan) == {"DEMO101": 202608}
+    assert plan.requirement_status["demo-req"] == "satisfied"
+
+
+def test_generate_does_not_replan_a_course_that_meets_the_minimum():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    plan = _gen_inline([c.TakenCourse(course_id="DEMO101", grade="B")], rule)
+    assert _placed(plan) == {}
+    assert plan.requirement_status["demo-req"] == "satisfied"
+
+
+def test_generate_plans_a_retake_when_a_prerequisite_grade_is_too_low():
+    plan = _gen("low_grade", 202608, 202708)       # DEMO250 earned a D; DEMO351 needs C-
+    assert _placed(plan) == {"DEMO250": 202608, "DEMO351": 202701}
+    assert not any(i.severity == "error" for i in plan.issues)
+
+def _chain_course(cid, prereq=None, terms=(202608, 202701)):
+    tree = (c.PrereqNode.no_prerequisites() if prereq is None
+            else c.PrereqNode(kind="course", course_id=prereq, min_grade="C-"))
+    return c.Course(course_id=cid, name=cid, dept_id="DEMO", credits_min=3, credits_max=3,
+                    prereq_tree=tree, semesters_offered=list(terms))
+
+def _gen_chain(courses, rule, taken=(), start=202608, grad=202701):
+    req = c.PlanRequest(profile=c.StudentProfile(courses=list(taken)), start_term=start, graduation_term=grad)
+    return Planner(courses, [_mk_req(rule)]).generate(req)
+
+
+def test_generate_adds_a_prerequisite_that_no_requirement_lists():
+    rule = c.RuleNode(kind="course", course_id="DEMO102")
+    plan = _gen_chain([_chain_course("DEMO101"), _chain_course("DEMO102", prereq="DEMO101")], rule)
+    assert _placed(plan) == {"DEMO101": 202608, "DEMO102": 202701}
+    assert plan.status == "verified"
+
+
+def test_generate_does_not_add_a_prerequisite_the_student_already_has():
+    rule = c.RuleNode(kind="course", course_id="DEMO102")
+    plan = _gen_chain([_chain_course("DEMO101"), _chain_course("DEMO102", prereq="DEMO101")], rule,
+                      taken=[_took("DEMO101")])
+    assert _placed(plan) == {"DEMO102": 202608}
+
+
+def test_generate_picks_the_first_listed_option_of_an_or_prerequisite():
+    anyof = c.PrereqNode(kind="any_of", children=[
+        c.PrereqNode(kind="course", course_id="DEMO101", min_grade="C-"),
+        c.PrereqNode(kind="course", course_id="DEMO102", min_grade="C-")])
+    c103 = c.Course(course_id="DEMO103", name="DEMO103", dept_id="DEMO", credits_min=3, credits_max=3,
+                    prereq_tree=anyof, semesters_offered=[202608, 202701])
+    rule = c.RuleNode(kind="course", course_id="DEMO103")
+    plan = _gen_chain([_chain_course("DEMO101"), _chain_course("DEMO102"), c103], rule)
+    assert set(_placed(plan)) == {"DEMO101", "DEMO103"}
+
+
+def test_generate_prefers_an_alternative_it_can_actually_schedule():
+    rule = c.RuleNode(kind="any_of", children=[c.RuleNode(kind="course", course_id="DEMO201"),
+                                               c.RuleNode(kind="course", course_id="DEMO202")])
+    courses = [_chain_course("DEMO201", terms=()), _chain_course("DEMO202", terms=(202608,))]
+    plan = _gen_chain(courses, rule, grad=202608)
+    assert _placed(plan) == {"DEMO202": 202608}
+    assert plan.requirement_status["demo-req"] == "satisfied"
+
+def test_generate_picks_the_schedulable_branch_of_an_or_prerequisite():
+    anyof = c.PrereqNode(kind="any_of", children=[
+        c.PrereqNode(kind="course", course_id="DEMO101", min_grade="C-"),
+        c.PrereqNode(kind="course", course_id="DEMO102", min_grade="C-")])
+    c103 = c.Course(course_id="DEMO103", name="DEMO103", dept_id="DEMO", credits_min=3, credits_max=3,
+                    prereq_tree=anyof, semesters_offered=[202701])
+    courses = [_chain_course("DEMO101", terms=()),            # first option is never offered
+               _chain_course("DEMO102", terms=(202608,)),     # second option is
+               c103]
+    plan = _gen_chain(courses, c.RuleNode(kind="course", course_id="DEMO103"))
+    assert _placed(plan) == {"DEMO102": 202608, "DEMO103": 202701}
+    assert plan.status == "verified"
+
+def test_best_attempt_counts_when_the_better_grade_comes_first():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    taken = [c.TakenCourse(course_id="DEMO101", grade="B"), c.TakenCourse(course_id="DEMO101", grade="D")]
+    assert _status(rule, taken, [_mk_course("DEMO101")]) == "satisfied"
+
+
+def test_best_attempt_counts_when_the_better_grade_comes_last():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    taken = [c.TakenCourse(course_id="DEMO101", grade="D"), c.TakenCourse(course_id="DEMO101", grade="B")]
+    assert _status(rule, taken, [_mk_course("DEMO101")]) == "satisfied"
+
+
+def test_generate_does_not_replan_a_course_when_a_better_attempt_exists():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    taken = [c.TakenCourse(course_id="DEMO101", grade="B"), c.TakenCourse(course_id="DEMO101", grade="D")]
+    assert _placed(_gen_inline(taken, rule)) == {}
+
+def test_validate_accepts_a_cross_listed_prerequisite():
+    c101 = c.Course(course_id="DEMO101", name="DEMO101", dept_id="DEMO", credits_min=3, credits_max=3,
+                    prereq_tree=c.PrereqNode.no_prerequisites(), cross_listed_ids=["DEMO111"],
+                    semesters_offered=[202608])
+    c102 = _chain_course("DEMO102", prereq="DEMO101")
+    taken = [c.TakenCourse(course_id="DEMO111", grade="B", credits=3)]   # the cross-listed equivalent
+    result = Planner([c101, c102], []).validate(c.StudentProfile(courses=taken),
+                                                 _plan_with_credits("DEMO102", 3))
+    assert not any(i.code == "PREREQ_UNMET" for i in result.issues)
