@@ -1,9 +1,9 @@
 {
   "artifact_type": "source_comparison_and_manual_review_checklist",
-  "reviewed_on": "2026-11-28",
+  "reviewed_on": "2026-11-29",
   "review_type": "AI-assisted author review; independent human source verification pending",
-  "status": "JSON corrections prepared. Policy, evaluator and peer-review gates remain open.",
-  "base_commit": "3cdc6d6e73ec56e27709c5c792222fc9799ecbcf",
+  "status": "PR #19 merged. ULC project GPA resolved to 1.7 with manual advisor entry. Ayden owns ML count removal and test updates; advising credit/Quantum clarification and peer review remain pending.",
+  "base_commit": "dfbd2705d03596cb6131306f2e9504992dfd826c",
   "partner_json_source": {
     "branch": "origin/pod2/tests-and-cstrack-review",
     "commit": "4e575fd6f3f327352aebaaa6d2456dc8438f662b",
@@ -54,16 +54,17 @@
   "changes": [
     "Preserved Ayden CMSC431/CMSC471 additions, check-first ordering, General breadth/count split and Quantum breadth sharing.",
     "Replaced closed core STAT400/410 list with open eligibility text; Data Science STAT400 remains required.",
-    "Restored overlapping ML five-area count per lead instructions; added CMSC431 and grouped AMSC numerical-analysis aliases as alternatives.",
     "Split Quantum overlapping linear algebra from consuming CMSC457/PHYS467 requirements.",
     "Added common manual allocation conditions, Quantum source conflict, ULC source conflicts, current University Honors terminology and Computational Finance conditions.",
-    "No contract, implementation, test, non-CS dataset or independent verification metadata changes."
+    "No contract, implementation, test, non-CS dataset or independent verification metadata changes.",
+    "Apply lead-confirmed project ULC GPA 1.7 and mandatory manual advisor entry; preserve unresolved credit limits.",
+    "Scope common five-course policy to General; record ML three-area/no-five-count project decision. Separate ML record removal remains assigned to Ayden."
   ],
   "open_questions": [
     {
-      "id": "ULC-SOURCE-CONFLICT",
+      "id": "ULC-CREDIT-LIMITS",
       "owner": "Lead and CS advising",
-      "issue": "Catalog says GPA 2.0, >=3 credits per course, one special-topic/independent-study course. Department ULC says GPA 1.7, D grades possible, <=3 independent/experience credits; department core page says one independent/experience course. Confirm applicable cohort policy."
+      "issue": "Project GPA is resolved to 1.7. Confirm transfer cap, independent-study/experiential credits versus course count, per-course minimum credit and special-topics restrictions with CS advising."
     },
     {
       "id": "QUANTUM-SOURCE-CONFLICT",
@@ -88,12 +89,17 @@
     {
       "id": "GRADE-EVALUATION",
       "owner": "Pod 4",
-      "issue": "Main ignores course-rule grades. Open PR #15 fixes checked C-/D/F/missing-grade cases. Review/integrate that work rather than duplicate it."
+      "issue": "PR #15 is merged into main. Previously checked C-/D/F/missing-grade cases are covered; use the merged planner for Ayden track tests."
     },
     {
       "id": "GROUPED-DISCOVERY",
       "owner": "Pod 3",
-      "issue": "RequirementMatcher.from_dir uses top-level glob; grouped CS lower level core returns no matches. CatalogStore already loads recursively."
+      "issue": "Lead reports Pod 3 has fixed recursive matching on an unmerged branch. Track their PR and integration instead of implementing another fix."
+    },
+    {
+      "id": "ML-REMOVAL-AND-TESTS",
+      "owner": "Ayden",
+      "issue": "Delete cs-machine-learning-five-area-courses per latest lead decision, retain three-area breadth, resolve General/ML/Quantum conflicts in favor of merged JSON except this explicit ML deletion, then update expected statuses and test runner. This branch does not edit the assigned ML file."
     }
   ],
   "validation": {
@@ -105,9 +111,9 @@
     "independently_verified_records_preserved": 67,
     "existing_project_suite": {
       "command": "python -B tests/run_all.py",
-      "passed": 69,
-      "total": 69,
-      "limitation": "Does not include the partner branch CS tests or certify source policies."
+      "passed": 106,
+      "total": 106,
+      "limitation": "Main suite includes merged Pod 4 planner fixes. Ayden track tests remain on his separate branch and require his updates."
     },
     "partner_assertions": {
       "branch_baseline": {
@@ -122,10 +128,11 @@
       "needed_updates": [
         "Expect cs-stat as unverified text; include new common allocation and ULC conflict statuses.",
         "Include Quantum overlapping math and unresolved allocation policy statuses.",
-        "Restore ML five-area count. Old positive fixture has only four area courses (421/422/411/430); MATH401 and CMSC473 are not area courses. Add a fifth area course to positive case, preserve old case as negative regression.",
         "grade_above_D checks metadata only; add actual planner grade cases.",
-        "Coordinate pytest dependency/runner: root tests/run_all.py calls every test function without arguments."
-      ]
+        "Coordinate pytest dependency/runner: root tests/run_all.py calls every test function without arguments.",
+        "Latest lead decision supersedes the previous ML floor recommendation: remove that record and its expected status; retain three-area breadth tests. Re-run against current main and the ULC follow-up."
+      ],
+      "checked_on": "2026-11-28"
     },
     "grade_probes": {
       "main": {
@@ -144,19 +151,23 @@
     },
     "ml_floor_probes": {
       "four_area_courses_plus_MATH401_and_CMSC473": "unsatisfied",
-      "same_plus_CMSC451": "satisfied"
+      "same_plus_CMSC451": "satisfied",
+      "interpretation": "Historical implementation probes only. They do not justify the retired five-area requirement; latest lead decision removes it."
     },
     "requirement_matcher_probe": {
       "question": "CS lower level core",
       "matches": []
     },
-    "source_limitations": "Official department pages reread 2026-11-28. Direct catalog fetch timed out; official indexed catalog content included footnotes. Applicable cohort and source conflicts need independent confirmation."
+    "source_limitations": "Official department pages reread 2026-11-28. Direct catalog fetch timed out; official indexed catalog content included footnotes. Applicable cohort and source conflicts need independent confirmation.",
+    "previous_validation_date": "2026-11-28",
+    "validated_on": "2026-11-29",
+    "ml_file_unchanged_this_follow_up": true
   },
   "ulc_manual_review": [
     "Verify 300/400-level eligibility, approved discipline and official cross-list/credit exclusions.",
     "Check actual allocation against CS major use and the FSPW exclusion, preserving permitted minor sharing.",
     "Check transfer origin and the experience-credit limit with supporting evidence.",
-    "Resolve GPA policy and exceptional P grades by term before approving credits.",
+    "Check the project 1.7 GPA and exceptional P grades by term, and require advisor approval before accepting credits.",
     "Require declaration and advisor evidence for conditional mixed-discipline or restricted-minor routes.",
     "Review prior-degree substitutions, unusual equivalencies and exceptions with the assigned advisor."
   ],
@@ -465,5 +476,13 @@
       "reproduction_method": "Temporary in-memory calls to the existing planner bypassed the unverified-data gate solely to expose allocation and grade behavior. The findings do not establish that the current app certifies these unverified records.",
       "source_limitation": "Catalog direct fetches timed out or failed certificate validation. The catalog rules above were checked through indexed official catalog content. Confirm the live applicable catalog during human review."
     }
+  },
+  "lead_policy_update": {
+    "recorded_on": "2026-11-29",
+    "provenance": "User supplied Drazah message reporting findings from his own uAchieve audit. No private audit was accessed or stored.",
+    "ulc": "Project requires 12 eligible credits and 1.7 GPA; advisor manually enters approved courses. GPA choice is resolved for the project, not an assertion that all catalog cohorts were independently reconciled.",
+    "machine_learning": "Lead supersedes earlier five-area count instruction: breadth across three areas, no separate five-area-course minimum. Ayden removes cs-machine-learning-five-area-courses while merging main; leave his assigned file untouched here.",
+    "pod3_matcher": "Lead reports recursive matcher fixed on Pod 3 branch but not merged; no duplicate implementation needed.",
+    "verification": "Ayden reviews after merge while updating tests. No dataset verification flags promoted by this policy update."
   }
 }
