@@ -36,6 +36,13 @@ REQUIREMENT_ALIASES: dict[str, tuple[str, ...]] = {
                       "additional math requirement"),
     "cs-stat": ("stat requirement", "statistics requirement", "upper level statistics",
                 "upper level stat", "stats requirement"),
+    # Generic "upper level CS" phrases: the upper-level CMSC course lists live in each
+    # track's file (not under CS-major), so point them at every track's main list.
+    **{rid: ("upper level requirement", "upper level cs", "upper level cmsc",
+             "cs upper level", "upper level elective")
+       for rid in ("cs-general-upper-five", "cs-general-upper-electives-two",
+                   "cs-machine-learning-five-area-courses", "cs-cybersecurity-choose-four",
+                   "cs-data-science-choose-two", "cs-quantum-information-choose-four")},
     **{rid: ("upper level concentration", "ulc", "concentration requirement")
        for rid in ("cs-ulc-credits", "cs-ulc-policy", "cs-ulc-ineligible-courses",
                    "cs-ulc-special-cases")},
@@ -82,6 +89,13 @@ PROGRAM_ALIASES: dict[str, tuple[str, ...]] = {
     "DCC": ("design cultures and creativity", "design cultures", "dcc"),
     "GEMS": ("gemstone", "gems program"),
     "HGLO": ("honors global", "hglo"),
+}
+
+# Programs that are part of a larger one: a hit on a CS track's requirement answers a
+# "CS major" phrase, so the whole CS-major program isn't expanded on top of it.
+PROGRAM_PARENTS: dict[str, str] = {
+    t: "CS-major" for t in ("CS-general", "CS-machine-learning", "CS-cybersecurity",
+                            "CS-data-science", "CS-quantum-information")
 }
 
 # profile.programs spellings (audit parser output) -> Pod 2's Requirement.program.
@@ -228,8 +242,20 @@ class RequirementMatcher:
                 if not any(o[0] <= h[0] and h[1] <= o[1] and (o[1] - o[0]) > (h[1] - h[0])
                            for o in hits)]
 
+        # A requirement phrase shared by several programs ("upper level requirement") is
+        # narrowed to the programs the text names ("general track"), if it names any.
+        named = {self._program_of.get(ids[0]) for _, _, ids, is_program in hits if is_program}
+        narrowed = []
+        for s, e, ids, is_program in hits:
+            if not is_program:
+                keep = [r for r in ids if self._program_of.get(r) in named]
+                ids = keep or ids
+            narrowed.append((s, e, ids, is_program))
+        hits = narrowed
+
         specific_programs = {self._program_of.get(rid)
                              for _, _, ids, is_program in hits if not is_program for rid in ids}
+        specific_programs |= {PROGRAM_PARENTS[p] for p in specific_programs if p in PROGRAM_PARENTS}
         seen: dict[str, None] = {}
         for _, _, ids, is_program in sorted(hits, key=lambda h: (h[0], h[1])):
             if is_program and self._program_of.get(ids[0]) in specific_programs:

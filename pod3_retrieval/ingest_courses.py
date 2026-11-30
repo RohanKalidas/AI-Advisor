@@ -1,25 +1,19 @@
 
 import json
 import os
-from pathlib import Path
 
-from dotenv import load_dotenv
 from pinecone import Pinecone
-from pydantic import ValidationError
 
 from contract import Course
+from pod3_retrieval.config import INDEX_NAME, NAMESPACE, load_env
+from pod3_retrieval.courses import COURSES_DATA_DIR, load_catalog_courses, parsed_course_files
 
 
-# Project paths
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = PROJECT_ROOT / "pod1_data_graph" / "data"
-ENV_PATH = PROJECT_ROOT / "pod3_retrieval" / "api.env"
+DATA_DIR = COURSES_DATA_DIR
 
-load_dotenv(ENV_PATH)
+load_env()
 
 API_KEY = os.getenv("PINECONE_API_KEY")
-INDEX_NAME = "umd-courses"
-NAMESPACE = "courses"
 
 if not API_KEY:
     raise RuntimeError(
@@ -71,88 +65,57 @@ def build_course_text(course: Course) -> str:
     )
 
 
-def load_courses():
-    """Load, validate, normalize, and deduplicate courses across all parsed files."""
+def course_to_record(course: Course) -> dict:
+    """Pinecone record for one course. Nested structures are JSON-serialized
+    because Pinecone metadata only holds flat values."""
+    metadata = {
+        "_id": course.course_id,
+        "text": build_course_text(course),
 
-    parsed_files = sorted(DATA_DIR.glob("courses_*_parsed.json"))
+        "course_id": course.course_id,
+        "name": course.name,
+        "dept_id": course.dept_id,
+        "credits_min": course.credits_min,
+        "credits_max": course.credits_max,
+        "description": course.description,
+        "gen_ed": json.dumps(course.gen_ed),
+        "core": course.core,
+        "semesters_offered": [
+            str(term) for term in course.semesters_offered
+        ],
+        "raw": json.dumps(course.raw.model_dump()),
+        "coreq_ids": [
+            str(cid) for cid in course.coreq_ids
+        ],
+        "cross_listed_ids": [
+            str(cid) for cid in course.cross_listed_ids
+        ],
+    }
 
-    if not parsed_files:
-        raise FileNotFoundError(
-            f"No parsed course files found in {DATA_DIR}"
+    # Only include prereq_tree when it exists.
+    if course.prereq_tree is not None:
+        metadata["prereq_tree"] = json.dumps(
+            course.prereq_tree.model_dump(mode="json")
         )
 
-    unique_courses = {}
+    # Only include fetched_on when it exists.
+    if course.fetched_on is not None:
+        metadata["fetched_on"] = course.fetched_on.isoformat()
 
-    for file_path in parsed_files:
-        print(f"Loading {file_path.name}...")
+    return metadata
 
-        with file_path.open("r", encoding="utf-8") as file:
-            raw_courses = json.load(file)
 
-        if not isinstance(raw_courses, list):
-            raise ValueError(
-                f"Expected {file_path.name} to contain a list of courses."
-            )
-
-        for record in raw_courses:
-            try:
-                course = Course.model_validate(record)
-            except ValidationError as exc:
-                print(f"Skipping invalid course record: {exc}")
-                continue
-
-            course_id = course.course_id.strip().upper()
-            name = course.name.strip()
-
-            if not course_id or not name:
-                print(f"Skipping incomplete course: {record}")
-                continue
-
-            # Serialize nested structures for Pinecone metadata.
-            metadata = {
-                "_id": course_id,
-                "text": build_course_text(course),
-
-                "course_id": course_id,
-                "name": name,
-                "dept_id": course.dept_id,
-                "credits_min": course.credits_min,
-                "credits_max": course.credits_max,
-                "description": course.description,
-                "gen_ed": json.dumps(course.gen_ed),
-                "core": course.core,
-                "semesters_offered": [
-                    str(term) for term in course.semesters_offered
-                ],
-                "raw": json.dumps(course.raw.model_dump()),
-                "coreq_ids": [
-                    str(cid) for cid in course.coreq_ids
-                ],
-                "cross_listed_ids": [
-                    str(cid) for cid in course.cross_listed_ids
-                ],
-            }
-
-            # Only include prereq_tree when it exists.
-            if course.prereq_tree is not None:
-                metadata["prereq_tree"] = json.dumps(
-                    course.prereq_tree.model_dump(mode="json")
-                )
-
-            # Only include fetched_on when it exists.
-            if course.fetched_on is not None:
-                metadata["fetched_on"] = course.fetched_on.isoformat()
-
-            # Deduplicate across all files using course_id.
-            unique_courses[course_id] = metadata
-
-    print(f"Discovered {len(parsed_files)} parsed course files.")
-
-    return list(unique_courses.values())
+def load_course_records(data_dir=DATA_DIR) -> list[dict]:
+    """Pinecone records for every course the shared loader returns. Uses the same
+    loader as CatalogStore and PodThreeAdvisor.default(), so Pinecone never holds a
+    course that lookup and eligibility checks can't find."""
+    for path in parsed_course_files(data_dir):
+        print(f"Loading {path.name}...")
+    return [course_to_record(c) for c in load_catalog_courses(data_dir)]
 
 
 def main():
-    courses = load_courses()
+    courses = load_course_records()
 
     if not courses:
         raise RuntimeError(

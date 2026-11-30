@@ -17,7 +17,27 @@ def evidence(route="lookup"):
 
 def test_system_prompt_has_marker_and_rules():
     assert INSUFFICIENT_MARKER in SYSTEM_PROMPT
-    assert "[S1]" in SYSTEM_PROMPT and "UNVERIFIED" in SYSTEM_PROMPT
+    assert "[S1]" in SYSTEM_PROMPT
+
+
+def test_system_prompt_prefers_partial_answers():
+    assert "last resort" in SYSTEM_PROMPT
+    assert "answer that part" in SYSTEM_PROMPT
+    assert "not a reason to" in SYSTEM_PROMPT
+    assert "never add a tag just so a reply has one" in SYSTEM_PROMPT
+
+
+def test_code_enforced_rules_left_the_system_prompt():
+    # restriction notes, unverified caveats and gap-only replies are handled in answer.py
+    assert "RESTRICTION NOTE" not in SYSTEM_PROMPT
+    assert "UNVERIFIED" not in SYSTEM_PROMPT
+    assert "eligib" not in SYSTEM_PROMPT
+
+
+def test_check_note_carries_eligibility_rules():
+    _, user = build_prompt("Can I take CMSC351?", evidence("check"))
+    assert "Never decide eligibility yourself" in user
+    assert "still give the prerequisites" in user
 
 
 def test_user_prompt_contains_facts_then_question():
@@ -36,7 +56,7 @@ def test_check_route_adds_note():
 
 def test_search_route_adds_note():
     _, user = build_prompt("algorithms courses", evidence("search"))
-    assert "search results" in user
+    assert "search results" in user and "If even one result is relevant" in user
 
 
 def test_lookup_route_has_no_note():

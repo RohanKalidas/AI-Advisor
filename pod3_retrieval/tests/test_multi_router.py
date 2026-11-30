@@ -1,7 +1,6 @@
 # Multi-route router tests, to ensure that queries with multiple intents are handled correctly.
 
 import json
-from types import SimpleNamespace
 
 import pytest
 
@@ -9,19 +8,20 @@ from pod3_retrieval.router import rewrite_and_route
 
 
 class FakeClient:
+    """Stands in for llm.LLMClient."""
+
     def __init__(self, text=None, exc=None):
         self.calls = []
         self._text = text
         self._exc = exc
-        self.models = self
 
-    def generate_content(self, **kwargs):
-        self.calls.append(kwargs)
+    def generate(self, system, prompt):
+        self.calls.append({"system": system, "prompt": prompt})
 
         if self._exc:
             raise self._exc
 
-        return SimpleNamespace(text=self._text)
+        return self._text or ""
 
 
 @pytest.mark.parametrize(

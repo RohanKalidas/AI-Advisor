@@ -1,22 +1,22 @@
 # tests testing single-route functionality of the router
 import sys
-from types import SimpleNamespace
 
 from pod3_retrieval import ids, router
 from pod3_retrieval.router import build_prompt, normalize_course_ids, rewrite_and_route
 
 
 class FakeClient:
+    """Stands in for llm.LLMClient."""
+
     def __init__(self, text=None, exc=None):
         self.calls = []
         self._text, self._exc = text, exc
-        self.models = self
 
-    def generate_content(self, **kwargs):
-        self.calls.append(kwargs)
+    def generate(self, system, prompt):
+        self.calls.append({"system": system, "prompt": prompt})
         if self._exc:
             raise self._exc
-        return SimpleNamespace(text=self._text)
+        return self._text or ""
 
 
 def test_router_reuses_ids_normalization():
@@ -46,7 +46,7 @@ def test_happy_path():
         "routes": ["lookup"],
         "fallback_reason": None,
     }
-    assert "user: CMSC351" in client.calls[0]["contents"]
+    assert "user: CMSC351" in client.calls[0]["prompt"]
 
 
 def test_empty_question_skips_llm():

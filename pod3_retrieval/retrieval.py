@@ -1,23 +1,16 @@
 
 import json
 import os
-from pathlib import Path
 from typing import Optional
 
-from dotenv import load_dotenv
 from pinecone import Pinecone
 from pydantic import ValidationError
 
 from contract import Course, Retriever, RetrievalResult
+from pod3_retrieval.config import INDEX_NAME, NAMESPACE, load_env
 
 
 # Configuration
-POD3_DIR = Path(__file__).resolve().parent
-ENV_PATH = POD3_DIR / "api.env"
-
-INDEX_NAME = "umd-courses"
-NAMESPACE = "courses"
-
 TOP_K = 5
 SIMILARITY_THRESHOLD: Optional[float] = 0.30
 
@@ -39,7 +32,7 @@ COURSE_FIELDS = [
     "fetched_on",
 ]
 
-load_dotenv(ENV_PATH)
+load_env()
 
 
 def create_index_connection():

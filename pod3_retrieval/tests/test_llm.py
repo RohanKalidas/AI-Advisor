@@ -48,6 +48,23 @@ def test_returns_text_and_sends_system_prompt():
     assert config.thinking_config is None   # unknown model: no override
 
 
+def test_success_calls_model_exactly_once():
+    c, models = make(FakeResp("CMSC351 is Algorithms."))
+    assert c.generate("s", "p") == "CMSC351 is Algorithms."
+    assert len(models.calls) == 1
+
+
+def test_no_system_prompt_and_json_mode():
+    c = GeminiClient(api_key="k", model="test-model", response_mime_type="application/json")
+    models = FakeModels(FakeResp('{"a": 1}'))
+    c._client = FakeSDK(models)
+    assert c.generate("", "PROMPT") == '{"a": 1}'
+    _, contents, config = models.calls[0]
+    assert contents == "PROMPT"
+    assert config.system_instruction is None
+    assert config.response_mime_type == "application/json"
+
+
 def test_empty_response_returns_empty_string():
     c, _ = make(FakeResp(None))
     assert c.generate("s", "p") == ""

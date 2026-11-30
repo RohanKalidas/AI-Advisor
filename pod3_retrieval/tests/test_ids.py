@@ -1,6 +1,6 @@
 import json
 import pytest
-from pod3_retrieval.ids import RequirementMatcher, extract_course_ids, extract_ids
+from pod3_retrieval.ids import RequirementMatcher, extract_course_ids, extract_ids, normalize_course_ids
 
 NAMES = {
     "cs-lower-core": "CS lower level core",
@@ -53,6 +53,28 @@ def test_from_dir_loads_every_json_file(tmp_path):
         {"requirement_id": "math-core", "name": "Math major core"}]))
     m = RequirementMatcher.from_dir(tmp_path)
     assert m.match("math major core and required calculus") == ["math-core", "cs-math"]
+
+
+def test_from_dir_loads_nested_requirement_files(tmp_path):
+    nested = tmp_path / "semester" / "requirements"
+    nested.mkdir(parents=True)
+    (nested / "requirements.json").write_text(json.dumps([
+        {"requirement_id": "test-requirement", "name": "Advanced Computing Requirement"}]))
+    m = RequirementMatcher.from_dir(tmp_path)
+    assert m.match("I need the Advanced Computing Requirement") == ["test-requirement"]
+
+
+@pytest.mark.parametrize("question, expected", [
+    ("what is cmsc251?", "what is CMSC251?"),
+    ("Can I take cmsc 251?", "Can I take CMSC251?"),
+    ("Tell me about cMsC216", "Tell me about CMSC216"),
+    ("Tell me about math 141h", "Tell me about MATH141H"),
+    ("cmsc 250 or MATH241 or stat 400", "CMSC250 or MATH241 or STAT400"),
+    ("What classes cover machine learning?", "What classes cover machine learning?"),
+    ("abcCMSC251xyz", "abcCMSC251xyz"),   # no match inside a larger word
+])
+def test_normalize_course_ids(question, expected):
+    assert normalize_course_ids(question) == expected
 
 
 def test_extract_ids_returns_both():
@@ -168,3 +190,21 @@ def test_real_pod2_data_loads():
     m = RequirementMatcher.from_dir()
     assert "cs-stat" in m.match("statistics requirement")
     assert m.program_requirements(["CS-machine-learning"])
+
+
+def test_upper_level_cs_phrase_maps_to_track_lists_not_whole_major():
+    m = RequirementMatcher.from_dir()
+    _, rids = extract_ids("Does CMSC420 count toward the CS major upper-level requirement?", m)
+    assert "cs-general-upper-five" in rids
+    assert not any(r.startswith("cs-ulc") for r in rids)   # ULC excludes CMSC: misleading
+
+
+def test_upper_level_phrase_narrowed_to_named_track():
+    m = RequirementMatcher.from_dir()
+    rids = m.match("Does CMSC420 count toward the general track upper level requirement?")
+    assert rids == ["cs-general-upper-five", "cs-general-upper-electives-two"]
+
+
+def test_cs_major_phrase_alone_still_expands_major():
+    m = RequirementMatcher.from_dir()
+    assert "cs-ulc-credits" in m.match("What are the CS major requirements?")

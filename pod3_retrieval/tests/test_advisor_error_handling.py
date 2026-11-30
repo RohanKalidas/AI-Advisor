@@ -59,7 +59,7 @@ def make_advisor(store, retriever):
         matcher=RequirementMatcher({}),
         router=lambda question, history: {
             "rewritten_query": question,
-            "route": "lookup",
+            "routes": ["lookup"],
             "fallback_reason": None,
         },
         today=TODAY,
@@ -81,7 +81,7 @@ def test_retriever_failure_returns_try_again_answer():
     # Use the search route so the retriever is called.
     advisor.router = lambda question, history: {
         "rewritten_query": question,
-        "route": "search",
+        "routes": ["search"],
         "fallback_reason": None,
     }
 

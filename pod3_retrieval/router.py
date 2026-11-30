@@ -16,21 +16,15 @@ import logging
 import os
 import re
 from typing import Optional, TypedDict
-from pathlib import Path
 
-from dotenv import load_dotenv
-from google import genai
-
+from pod3_retrieval.config import load_env
 from pod3_retrieval.ids import (
     COURSE_ID_PATTERN,
     normalize_course_ids,
 )
+from pod3_retrieval.llm import GeminiClient, LLMClient
 
-# Load Pod 3 environment variables
-POD3_DIR = Path(__file__).resolve().parent
-ENV_PATH = POD3_DIR / "api.env"
-
-load_dotenv(ENV_PATH)
+load_env()   # before reading GEMINI_MODEL below
 
 logger = logging.getLogger(__name__)
 
@@ -504,15 +498,13 @@ def build_prompt(
     )
 
 
-def _default_client():
-    """Create a Gemini client if an API key is available."""
+def _default_client() -> Optional[LLMClient]:
+    """Create a JSON-mode GeminiClient (shared retry/timeout handling) if an API key is available."""
 
-    api_key = os.getenv("LLM_API_KEY")
-
-    if not api_key:
+    if not os.getenv("LLM_API_KEY"):
         return None
 
-    return genai.Client(api_key=api_key)
+    return GeminiClient(model=DEFAULT_MODEL, response_mime_type="application/json")
 
 
 def _fallback(
@@ -531,7 +523,7 @@ def _fallback(
 def rewrite_and_route(
     question: str,
     history: Optional[list] = None,
-    client=None,
+    client: Optional[LLMClient] = None,
 ) -> RouteResult:
     """
     Rewrite and classify a user's question.
@@ -564,15 +556,8 @@ def rewrite_and_route(
     prompt = build_prompt(question, history)
 
     try:
-        response = client.models.generate_content(
-            model=DEFAULT_MODEL,
-            contents=prompt,
-            config={
-                "response_mime_type": "application/json",
-            },
-        )
-
-        response_text = response.text
+        # The whole routing prompt goes in `prompt`; there is no separate system prompt.
+        response_text = client.generate("", prompt)
 
         if not response_text:
             raise ValueError("Router returned an empty response.")

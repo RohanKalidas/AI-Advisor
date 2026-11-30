@@ -129,7 +129,7 @@ def fetch_check(store: RecordStore, evaluator: PrereqEvaluator, course_ids: Iter
 
         if result.status == "eligible":
             b.add_course_fact(course, f"{label}: the student meets the prerequisites for {cid}.",
-                              "eligibility: eligible")
+                              "eligibility: eligible", kind="eligibility")
 
         elif result.status == "not_eligible":
             by_id = {bl.course_id: bl for bl in result.blockers if bl.course_id}
@@ -140,6 +140,7 @@ def fetch_check(store: RecordStore, evaluator: PrereqEvaluator, course_ids: Iter
                 course,
                 f"{label}: the student does NOT yet meet the prerequisites for {cid}. Still needed: {summary}.",
                 f"eligibility: not eligible ({summary})",
+                kind="eligibility",
             )
 
         else:  # unknown
@@ -151,12 +152,12 @@ def fetch_check(store: RecordStore, evaluator: PrereqEvaluator, course_ids: Iter
                 msg += (f" Items code found not yet completed: {'; '.join(known)}. "
                         "Some may be alternatives; don't say whether the student is eligible.")
                 detail += f" ({'; '.join(known)})"
-            b.add_course_fact(course, msg, detail)
+            b.add_course_fact(course, msg, detail, kind="eligibility")
             for bl in result.blockers:
                 if bl.kind in ("permission_required", "restriction") and bl.text:
                     b.add_course_fact(
                         course, f"{cid} {bl.kind.replace('_', ' ')} (catalog text): {bl.text}",
-                        bl.text, verified=False)
+                        bl.text, verified=False, kind="restriction")
                     shown.add(_norm(bl.text))
                 elif bl.kind == "unparsed":
                     if course.prereq_tree is not None and bl.text:
@@ -179,7 +180,7 @@ def fetch_check(store: RecordStore, evaluator: PrereqEvaluator, course_ids: Iter
                 continue
             b.add_course_fact(
                 course, f"{cid} restriction (RESTRICTION NOTE, not checked by code): {note}",
-                note, verified=False)
+                note, verified=False, kind="restriction")
             shown.add(_norm(note))
 
     # Requirement rules the question is about (e.g. the student's own track), same facts

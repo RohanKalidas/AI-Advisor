@@ -11,7 +11,7 @@ Design:
 """
 
 from __future__ import annotations
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date
 from typing import Literal, Optional, Iterable
 from contract import Answer, Citation, Course, Requirement, RuleNode, PrereqNode
@@ -176,6 +176,7 @@ class TaggedFact:
     source_url: Optional[str] = None
     as_of: Optional[date] = None
     verified: bool = True       # False = catalog text nobody checked in code
+    kind: Optional[str] = None  # "eligibility" / "restriction"; drives code-added caveats
 
 
 @dataclass(frozen=True)
@@ -194,6 +195,11 @@ class Evidence:
     @property
     def is_empty(self) -> bool:
         return not self.facts
+
+    @property
+    def routes(self) -> list[str]:
+        """The route(s) this evidence came from; merged evidence joins them with '+'."""
+        return self.route.split("+")
  
     def by_tag(self) -> dict[str, TaggedFact]:
         return {f.tag: f for f in self.facts}
@@ -238,6 +244,27 @@ class Evidence:
             for e in merged.values()
         ]
 
+
+def merge_evidence(parts: list[Evidence]) -> Evidence:
+    """Combine per-route Evidence into one, in route order.
+    Each fetcher tags from S1, so facts are re-tagged S1, S2, ... across the merge.
+    A fact fetched by more than one route (same source and text) keeps one tag."""
+    if len(parts) == 1:
+        return parts[0]
+    merged = Evidence(route="+".join(p.route for p in parts))
+    seen: set[tuple[str, str, str]] = set()
+    for part in parts:
+        for fact in part.facts:
+            key = (fact.source_type, fact.source_id, fact.text)
+            if key in seen:
+                continue
+            seen.add(key)
+            merged.facts.append(replace(fact, tag=f"S{len(merged.facts) + 1}"))
+        for note in part.warnings:
+            if note not in merged.warnings:
+                merged.warnings.append(note)
+    return merged
+
 #--------------------------------------------------------------------------
 
 class EvidenceBuilder:
@@ -258,6 +285,7 @@ class EvidenceBuilder:
         source_url: Optional[str] = None,
         as_of: Optional[date] = None,
         verified: bool = True,
+        kind: Optional[str] = None,
     ) -> Optional[TaggedFact]:
         key = (source_type, source_id, text)
         if key in self._seen:          # same fact fetched twice -> one tag
@@ -272,6 +300,7 @@ class EvidenceBuilder:
             source_url=source_url,
             as_of=as_of,
             verified=verified,
+            kind=kind,
         )
         self._ev.facts.append(fact)
         self._check_stale(fact)
@@ -297,11 +326,13 @@ class EvidenceBuilder:
         )
  
     def add_course_fact(self, course: Course, text: str, detail: str = "",
-                        *, verified: bool = True) -> Optional[TaggedFact]:
+                        *, verified: bool = True,
+                        kind: Optional[str] = None) -> Optional[TaggedFact]:
         """Any extra fact about a course (eligibility result, raw prereq text...)."""
         return self.add(
             "course", course.course_id, text, detail,
             source_url=course_url(course), as_of=course.fetched_on, verified=verified,
+            kind=kind,
         )
 
     def add_requirement_fact(self, req: Requirement, text: str, detail: str = "",
