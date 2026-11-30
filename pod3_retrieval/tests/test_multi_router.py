@@ -111,3 +111,72 @@ def test_single_route_query_still_works():
 
     assert result["routes"] == ["search"]
     assert result["fallback_reason"] is None
+@pytest.mark.parametrize(
+    "question, routes",
+    [
+        (
+            "What are the prerequisites for CMSC216? Also tell me a joke.",
+            ["lookup"],
+        ),
+        (
+            "Am I eligible for CMSC351? What's the weather?",
+            ["check"],
+        ),
+        (
+            "Find AI-related UMD courses and tell me a joke.",
+            ["search"],
+        ),
+        (
+            "Tell me a joke.",
+            ["off_topic"],
+        ),
+    ],
+)
+def test_off_topic_mixed_with_academic_query(question, routes):
+    """Academic intent takes priority over unrelated requests."""
+
+    response = {
+        "rewritten_query": question,
+        "routes": routes,
+    }
+
+    client = FakeClient(text=json.dumps(response))
+
+    result = rewrite_and_route(
+        question,
+        client=client,
+        history=[],
+    )
+
+    assert result["routes"] == routes
+    assert result["fallback_reason"] is None
+
+
+@pytest.mark.parametrize(
+    "routes_value, expected",
+    [
+        (["lookup", "off_topic"], ["lookup"]),
+        (["off_topic", "check"], ["check"]),
+        (["search", "off_topic"], ["search"]),
+        (["check", "lookup", "off_topic"], ["check", "lookup"]),
+        (["off_topic"], ["off_topic"]),
+    ],
+)
+def test_off_topic_is_filtered_from_academic_routes(routes_value, expected):
+    """off_topic is removed whenever an academic route is present."""
+
+    response = {
+        "rewritten_query": "Test query",
+        "routes": routes_value,
+    }
+
+    client = FakeClient(text=json.dumps(response))
+
+    result = rewrite_and_route(
+        "Test query",
+        client=client,
+        history=[],
+    )
+
+    assert result["routes"] == expected
+    assert result["fallback_reason"] is None

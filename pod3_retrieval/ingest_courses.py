@@ -1,3 +1,4 @@
+
 import json
 import os
 from pathlib import Path
@@ -11,12 +12,7 @@ from contract import Course
 
 # Project paths
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DATA_PATH = (
-    PROJECT_ROOT
-    / "pod1_data_graph"
-    / "data"
-    / "courses_CMSC_parsed.json"
-)
+DATA_DIR = PROJECT_ROOT / "pod1_data_graph" / "data"
 ENV_PATH = PROJECT_ROOT / "pod3_retrieval" / "api.env"
 
 load_dotenv(ENV_PATH)
@@ -76,68 +72,81 @@ def build_course_text(course: Course) -> str:
 
 
 def load_courses():
-    """Load, validate, normalize, and deduplicate course records."""
+    """Load, validate, normalize, and deduplicate courses across all parsed files."""
 
-    with DATA_PATH.open("r", encoding="utf-8") as file:
-        raw_courses = json.load(file)
+    parsed_files = sorted(DATA_DIR.glob("courses_*_parsed.json"))
 
-    if not isinstance(raw_courses, list):
-        raise ValueError(
-            "Expected the JSON file to contain a list of courses."
+    if not parsed_files:
+        raise FileNotFoundError(
+            f"No parsed course files found in {DATA_DIR}"
         )
 
     unique_courses = {}
 
-    for record in raw_courses:
-        try:
-            course = Course.model_validate(record)
-        except ValidationError as exc:
-            print(f"Skipping invalid course record: {exc}")
-            continue
+    for file_path in parsed_files:
+        print(f"Loading {file_path.name}...")
 
-        course_id = course.course_id.strip().upper()
-        name = course.name.strip()
+        with file_path.open("r", encoding="utf-8") as file:
+            raw_courses = json.load(file)
 
-        if not course_id or not name:
-            print(f"Skipping incomplete course: {record}")
-            continue
-
-        # Serialize nested structures for Pinecone metadata.
-        metadata = {
-            "_id": course_id,
-            "text": build_course_text(course),
-
-            "course_id": course_id,
-            "name": name,
-            "dept_id": course.dept_id,
-            "credits_min": course.credits_min,
-            "credits_max": course.credits_max,
-            "description": course.description,
-            "gen_ed": json.dumps(course.gen_ed),
-            "core": course.core,
-            "semesters_offered": [
-                str(term) for term in course.semesters_offered
-            ],
-            "raw": json.dumps(course.raw.model_dump()),
-            "coreq_ids": [
-                str(course_id) for course_id in course.coreq_ids
-            ],
-            "cross_listed_ids": [
-                str(course_id) for course_id in course.cross_listed_ids
-            ],
-        }
-
-        # Only include prereq_tree when it exists.
-        if course.prereq_tree is not None:
-            metadata["prereq_tree"] = json.dumps(
-                course.prereq_tree.model_dump(mode="json")
+        if not isinstance(raw_courses, list):
+            raise ValueError(
+                f"Expected {file_path.name} to contain a list of courses."
             )
 
-        # Only include fetched_on when it exists.
-        if course.fetched_on is not None:
-            metadata["fetched_on"] = course.fetched_on.isoformat()
+        for record in raw_courses:
+            try:
+                course = Course.model_validate(record)
+            except ValidationError as exc:
+                print(f"Skipping invalid course record: {exc}")
+                continue
 
-        unique_courses[course_id] = metadata
+            course_id = course.course_id.strip().upper()
+            name = course.name.strip()
+
+            if not course_id or not name:
+                print(f"Skipping incomplete course: {record}")
+                continue
+
+            # Serialize nested structures for Pinecone metadata.
+            metadata = {
+                "_id": course_id,
+                "text": build_course_text(course),
+
+                "course_id": course_id,
+                "name": name,
+                "dept_id": course.dept_id,
+                "credits_min": course.credits_min,
+                "credits_max": course.credits_max,
+                "description": course.description,
+                "gen_ed": json.dumps(course.gen_ed),
+                "core": course.core,
+                "semesters_offered": [
+                    str(term) for term in course.semesters_offered
+                ],
+                "raw": json.dumps(course.raw.model_dump()),
+                "coreq_ids": [
+                    str(cid) for cid in course.coreq_ids
+                ],
+                "cross_listed_ids": [
+                    str(cid) for cid in course.cross_listed_ids
+                ],
+            }
+
+            # Only include prereq_tree when it exists.
+            if course.prereq_tree is not None:
+                metadata["prereq_tree"] = json.dumps(
+                    course.prereq_tree.model_dump(mode="json")
+                )
+
+            # Only include fetched_on when it exists.
+            if course.fetched_on is not None:
+                metadata["fetched_on"] = course.fetched_on.isoformat()
+
+            # Deduplicate across all files using course_id.
+            unique_courses[course_id] = metadata
+
+    print(f"Discovered {len(parsed_files)} parsed course files.")
 
     return list(unique_courses.values())
 
@@ -147,10 +156,12 @@ def main():
 
     if not courses:
         raise RuntimeError(
-            f"No valid courses found in {DATA_PATH}"
+            f"No valid courses found in {DATA_DIR}"
         )
 
-    print(f"Loaded {len(courses)} unique CMSC courses.")
+    print(
+        f"Loaded {len(courses)} unique courses across all departments."
+    )
 
     pc = Pinecone(api_key=API_KEY)
     existing_indexes = pc.list_indexes().names()
@@ -184,7 +195,7 @@ def main():
         uploaded = min(start + len(batch), len(courses))
         print(f"Uploaded {uploaded}/{len(courses)}")
 
-    print("CMSC course ingestion complete.")
+    print("Course ingestion complete.")
 
 
 if __name__ == "__main__":

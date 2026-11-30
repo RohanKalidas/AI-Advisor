@@ -59,7 +59,12 @@ You must return valid JSON with exactly these keys:
 
 The "routes" value must be a JSON array containing one or two unique routes.
 Each route must be exactly one of: "lookup", "check", "search", "off_topic".
-"off_topic" must always be the only route.
+
+If the question contains both an academic request and an unrelated
+request, route ONLY the academic portion.
+
+When at least one academic route applies, do NOT include "off_topic".
+Use "off_topic" only when no academic route applies to the question.
 
 Do not include explanations or markdown.
 
@@ -218,16 +223,22 @@ Classify according to what is being compared and why.
 
 4. off_topic
 
-Use off_topic for questions unrelated to UMD courses,
-academic requirements, or academic planning.
+Use off_topic only when the user's question has no relevant
+connection to UMD courses, academic requirements, or academic planning.
 
 Examples:
 - What is the weather today?
 - Tell me a joke.
 - Who won the football game?
 
-Do not classify an academic question as off_topic merely because
-it is phrased informally or lacks a course ID.
+IMPORTANT:
+- If a question contains both an academic request and an unrelated
+  request, classify the academic request normally.
+- Ignore the unrelated portion for routing purposes.
+- Do NOT include off_topic alongside lookup, check, or search.
+- If the question contains only unrelated requests, use off_topic.
+- Do not classify an academic question as off_topic merely because
+  it is phrased informally or lacks a course ID.
 
 
 COMPOUND QUERY EXAMPLES
@@ -273,6 +284,37 @@ Routes:
 Reasoning:
 The user wants a personal eligibility evaluation and course
 recommendations as an alternative if they do not qualify.
+
+MIXED ACADEMIC AND UNRELATED QUERY EXAMPLES
+
+User:
+"What are the prerequisites for CMSC216? Also tell me a joke."
+
+Routes:
+["lookup"]
+
+User:
+"Am I eligible for CMSC351? What's the weather?"
+
+Routes:
+["check"]
+
+User:
+"Find courses related to artificial intelligence and tell me
+who won the football game."
+
+Routes:
+["search"]
+
+User:
+"Tell me a joke."
+
+Routes:
+["off_topic"]
+
+In mixed queries, answer the academic portion and ignore the
+unrelated request during routing. Do not add off_topic when an
+academic route applies.
 
 IMPORTANT SINGLE-ROUTE CONTRASTS:
 
@@ -568,7 +610,7 @@ def rewrite_and_route(
     routes = []
     routes_are_valid = (
         isinstance(routes_value, list)
-        and 1 <= len(routes_value) <= 2
+        and len(routes_value) >= 1
     )
 
     if routes_are_valid:
@@ -585,9 +627,19 @@ def rewrite_and_route(
 
             routes.append(route)
 
-    # off_topic is a standalone route and cannot be combined with
-    # an academic workflow.
-    if routes_are_valid and "off_topic" in routes and len(routes) != 1:
+    # If an academic route exists, discard off_topic.
+    # The academic portion of a mixed query should still be answered.
+    if routes_are_valid and "off_topic" in routes:
+        academic_routes = [
+            route for route in routes
+            if route != "off_topic"
+        ]
+
+        if academic_routes:
+            routes = academic_routes
+
+    # Enforce the one-or-two-route limit after filtering.
+    if routes_are_valid and not (1 <= len(routes) <= 2):
         routes_are_valid = False
 
     if not routes_are_valid:
