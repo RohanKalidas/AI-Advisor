@@ -11,6 +11,10 @@ from google import genai
 from google.genai import errors, types
 import time
 
+from pod3_retrieval.config import load_env
+
+load_env()   # the GEMINI_* settings below are read at import time
+
 DEFAULT_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")   # fallback set, GEMINI_MODEL in .env
 DEFAULT_TIMEOUT_MS = int(os.getenv("GEMINI_TIMEOUT_MS", "20000"))   # 20 seconds given
 RETRYABLE = {429, 500, 503}
@@ -54,6 +58,7 @@ class GeminiClient:
         temperature: float = 0.2,
         max_output_tokens: int = 2048,   # Looser than 2000 to prevent answers from cutting off mid-sentence
         timeout_ms: int = DEFAULT_TIMEOUT_MS,
+        response_mime_type: Optional[str] = None,   # e.g. "application/json" for the router
     ):
         key = api_key if api_key is not None else os.getenv("LLM_API_KEY")
         if not key:
@@ -65,6 +70,8 @@ class GeminiClient:
             max_output_tokens=max_output_tokens,
             thinking_config=thinking_config_for(self.model),
         )
+        if response_mime_type:
+            self._config["response_mime_type"] = response_mime_type
 
 
     def generate(self, system: str, prompt: str) -> str:
@@ -79,7 +86,8 @@ class GeminiClient:
                 resp = self._client.models.generate_content(
                     model=self.model,
                     contents=prompt,
-                    config=types.GenerateContentConfig(system_instruction=system, **self._config),
+                    # An empty system prompt (the router puts everything in `prompt`) is sent as none.
+                    config=types.GenerateContentConfig(system_instruction=system or None, **self._config),
                 )
             except errors.ClientError as e:
                 if e.code in RETRYABLE and attempt < MAX_ATTEMPTS - 1:
