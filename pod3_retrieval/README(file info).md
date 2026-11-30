@@ -9,11 +9,15 @@ This folder contains the Pod 3 implementation for the UMD AI Advisor project. It
 | File | Purpose |
 |---|---|
 | `.gitignore` | Excludes virtual environments, Python cache files, and environment files containing API credentials from Git. |
-| `pod1_data_graph/data/courses_CMSC.json` | Contains the CMSC course dataset used as the source for ingestion into Pinecone. |
-| `pod3_retrieval/models.py` | Defines Pydantic data models, including the `Course` model, used to validate and structure course records. |
-| `pod3_retrieval/ingest_courses.py` | Loads course data from the JSON file, validates and processes records, generates the required metadata, and upserts course vectors into Pinecone. |
+| `pod1_data_graph/data/courses_*_parsed.json` | Pod 1's parsed course datasets (currently CMSC only), the source for ingestion into Pinecone. |
+| `pod3_retrieval/config.py` | Shared settings: the `api.env` path, `load_env()`, and the Pinecone index name and namespace used by both ingestion and retrieval. |
+| `pod3_retrieval/courses.py` | The one course loader: reads and validates every parsed course file, so Pinecone and course lookups see the same courses. |
+| `pod3_retrieval/ingest_courses.py` | Loads course data through `courses.py`, generates the required metadata, and upserts course vectors into Pinecone. |
 | `pod3_retrieval/retrieval.py` | Connects to Pinecone and retrieves relevant course records based on semantic similarity to a query. |
-| `pod3_retrieval/streamlit_app_query_to_routing.py` | Implements query normalization, rewriting, and routing using Gemini. Provides a Streamlit interface for testing the query-processing pipeline. |
+| `pod3_retrieval/router.py` | Query rewriting and routing: one Gemini call (through `llm.py`) returns a standalone query and one or two routes. |
+| `pod3_retrieval/streamlit_app_query_to_routing.py` | Streamlit interface for testing normalization, rewriting, and routing. The logic lives in `router.py` and `ids.py`. |
+
+See `README_DETAILED.md` for the full file reference.
 
 ## Setup
 
@@ -47,6 +51,8 @@ LLM_API_KEY=your_gemini_api_key
 GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
+Every module loads this file itself through `config.load_env()`, so there's no need to export the variables.
+
 **Important:** Do not commit or push `api.env`. Each developer should configure their own API credentials.
 
 ## Running the Files
@@ -59,10 +65,10 @@ Run commands from the project root directory.
 py -m pod3_retrieval.ingest_courses
 ```
 
-This reads `pod1_data_graph/data/courses_CMSC.json`, validates the records, and uploads them to the Pinecone index.
+This reads every `pod1_data_graph/data/courses_*_parsed.json`, validates the records, and uploads them to the Pinecone index.
 
-- Index: `umd-courses`
-- Namespace: `courses`
+- Index: `umd-courses` (set in `config.py`)
+- Namespace: `courses` (set in `config.py`)
 - Embedding model: `llama-text-embed-v2`
 
 Run ingestion when the source data or ingestion logic changes, or when the index needs to be populated.
