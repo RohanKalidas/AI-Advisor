@@ -1,75 +1,21 @@
 [
     {
-        "requirement_id": "cs-quantum-information-required",
-        "name": "CS Quantum Information Required Courses",
+        "requirement_id": "cs-quantum-information-math",
+        "name": "CS Quantum Information linear algebra",
         "category": "major",
         "program": "CS-quantum-information",
         "catalog_year": 2026,
         "rule": {
-            "kind": "all_of",
+            "kind": "any_of",
             "children": [
-                {
-                    "kind": "any_of",
-                    "children": [
-                        { "kind": "course", "course_id": "MATH240", "min_grade": "C-" },
-                        { "kind": "course", "course_id": "MATH461", "min_grade": "C-" },
-                        { "kind": "course", "course_id": "MATH341", "min_grade": "C-" }
-                    ]
-                },
-                { "kind": "course", "course_id": "CMSC457", "min_grade": "C-" },
-                { "kind": "course", "course_id": "PHYS467", "min_grade": "C-" }
+                { "kind": "course", "course_id": "MATH240", "min_grade": "C-" },
+                { "kind": "course", "course_id": "MATH461", "min_grade": "C-" },
+                { "kind": "course", "course_id": "MATH341", "min_grade": "C-" }
             ]
         },
         "source_url": "https://undergrad.cs.umd.edu/quantum-information-degree-requirements",
-        "verified": false
-    },
-    {
-        "requirement_id": "cs-quantum-information-choose-four",
-        "name": "CS Quantum Information choose 4 upper level classes",
-        "category": "major",
-        "program": "CS-quantum-information",
-        "catalog_year": 2026,
-        "rule": {
-            "kind": "n_of",
-            "n": 4,
-            "children": [
-                { "kind": "course", "course_id": "CMSC411", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC412", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC414", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC416", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC417", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC420", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC421", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC422", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC423", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC424", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC426", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC427", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC430", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC431", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC433", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC434", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC435", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC436", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC451", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC452", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC454", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC456", "min_grade": "C-" },
-                {
-                    "kind": "any_of",
-                    "children": [
-                        { "kind": "course", "course_id": "CMSC460", "min_grade": "C-" },
-                        { "kind": "course", "course_id": "CMSC466", "min_grade": "C-" }
-                    ]
-                },
-                { "kind": "course", "course_id": "CMSC470", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC471", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC472", "min_grade": "C-" },
-                { "kind": "course", "course_id": "CMSC474", "min_grade": "C-" }
-            ]
-        },
-        "source_url": "https://undergrad.cs.umd.edu/quantum-information-degree-requirements",
-        "verified": false
+        "verified": false,
+        "allow_overlap": true
     },
     {
         "requirement_id": "cs-quantum-information-two-areas",
@@ -124,7 +70,9 @@
                             "kind": "any_of",
                             "children": [
                                 { "kind": "course", "course_id": "CMSC460", "min_grade": "C-" },
-                                { "kind": "course", "course_id": "CMSC466", "min_grade": "C-" }
+                                { "kind": "course", "course_id": "CMSC466", "min_grade": "C-" },
+                                { "kind": "course", "course_id": "AMSC460", "min_grade": "C-" },
+                                { "kind": "course", "course_id": "AMSC466", "min_grade": "C-" }
                             ]
                         }
                     ]
@@ -173,11 +121,80 @@
                             "kind": "any_of",
                             "children": [
                                 { "kind": "course", "course_id": "CMSC460", "min_grade": "C-" },
-                                { "kind": "course", "course_id": "CMSC466", "min_grade": "C-" }
+                                { "kind": "course", "course_id": "CMSC466", "min_grade": "C-" },
+                                { "kind": "course", "course_id": "AMSC460", "min_grade": "C-" },
+                                { "kind": "course", "course_id": "AMSC466", "min_grade": "C-" }
                             ]
                         }
                     ]
                 }
+            ]
+        },
+        "source_url": "https://undergrad.cs.umd.edu/quantum-information-degree-requirements",
+        "verified": false,
+        "allow_overlap": true
+    },
+    {
+        "requirement_id": "cs-quantum-information-required",
+        "name": "CS Quantum Information Required Courses",
+        "category": "major",
+        "program": "CS-quantum-information",
+        "catalog_year": 2026,
+        "rule": {
+            "kind": "all_of",
+            "children": [
+                { "kind": "course", "course_id": "CMSC457", "min_grade": "C-" },
+                { "kind": "course", "course_id": "PHYS467", "min_grade": "C-" }
+            ]
+        },
+        "source_url": "https://undergrad.cs.umd.edu/quantum-information-degree-requirements",
+        "verified": false
+    },
+    {
+        "requirement_id": "cs-quantum-information-choose-four",
+        "name": "CS Quantum Information choose 4 upper level classes",
+        "category": "major",
+        "program": "CS-quantum-information",
+        "catalog_year": 2026,
+        "rule": {
+            "kind": "n_of",
+            "n": 4,
+            "children": [
+                { "kind": "course", "course_id": "CMSC411", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC412", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC414", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC416", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC417", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC420", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC421", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC422", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC423", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC424", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC426", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC427", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC430", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC431", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC433", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC434", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC435", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC436", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC451", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC452", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC454", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC456", "min_grade": "C-" },
+                {
+                    "kind": "any_of",
+                    "children": [
+                        { "kind": "course", "course_id": "CMSC460", "min_grade": "C-" },
+                        { "kind": "course", "course_id": "CMSC466", "min_grade": "C-" },
+                        { "kind": "course", "course_id": "AMSC460", "min_grade": "C-" },
+                        { "kind": "course", "course_id": "AMSC466", "min_grade": "C-" }
+                    ]
+                },
+                { "kind": "course", "course_id": "CMSC470", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC471", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC472", "min_grade": "C-" },
+                { "kind": "course", "course_id": "CMSC474", "min_grade": "C-" }
             ]
         },
         "source_url": "https://undergrad.cs.umd.edu/quantum-information-degree-requirements",
@@ -195,5 +212,19 @@
         },
         "source_url": "https://undergrad.cs.umd.edu/quantum-information-degree-requirements",
         "verified": false
+    },
+    {
+        "requirement_id": "cs-quantum-information-allocation-policy",
+        "name": "CS Quantum Information upper level course count and area allocation",
+        "category": "major",
+        "program": "CS-quantum-information",
+        "catalog_year": 2026,
+        "rule": {
+            "kind": "text",
+            "text": "Quantum Information upper-level coursework requires seven courses overall, including at least five approved distributive-area courses spanning at least three areas. Required CMSC457 supplies Area 4; the selected coursework must also cover two distinct areas outside Area 4. The four-course selection is not restricted entirely to non-Area-4 courses. Count CMSC457 once toward the required quantum slot and the five-course area total, not again as one of the four additional courses. Assign a dual-area course such as CMSC471 to only one area in an allocation. Apply the common area cap and distinct-credit rules. Complete required PHYS467 and the separate three-credit upper-level elective requirement as listed in the track records; PHYS467 does not itself establish an additional CMSC distributive area. Manually check the seven-course total, the five-area-course total, approved offerings, actual elective credits and a consistent shared allocation. CS Undergraduate Advising clarified the Quantum interpretation in the response supplied by the student; JSON source review remains pending."
+        },
+        "source_url": "https://undergrad.cs.umd.edu/quantum-information-degree-requirements",
+        "verified": false,
+        "allow_overlap": false
     }
 ]

@@ -1,0 +1,583 @@
+{
+  "artifact_type": "source_comparison_and_manual_review_checklist",
+  "reviewed_on": "2026-11-30",
+  "review_type": "AI-assisted author review; independent human source verification pending",
+  "status": "PRs #19 and #22 merged. Advising clarified Quantum 7/5/3 allocation and ULC transfer/experience caps. Remaining catalog subconditions, possible ML scope conflict, peer review and Ayden PR #24 integration remain open.",
+  "base_commit": "9ca41c08e7e56ca4ac73f47f41fa27c6cc76c159",
+  "partner_json_source": {
+    "branch": "origin/pod2/tests-and-cstrack-review",
+    "commit": "4e575fd6f3f327352aebaaa6d2456dc8438f662b",
+    "scope": "Latest six CS JSON files preserved as starting point; Ayden confirmed permission to edit them. Test code remains on his branch."
+  },
+  "sources": {
+    "core": "https://undergrad.cs.umd.edu/degree-requirements-cs-major",
+    "catalog": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
+    "areas": "https://undergrad.cs.umd.edu/general-track-degree-requirements-distributive-areas-all-tracks",
+    "cybersecurity": "https://undergrad.cs.umd.edu/cybersecurity-degree-requirements",
+    "data_science": "https://undergrad.cs.umd.edu/data-science-degree-requirements",
+    "machine_learning": "https://undergrad.cs.umd.edu/machine-learning-degree-requirements",
+    "quantum": "https://undergrad.cs.umd.edu/quantum-information-degree-requirements",
+    "ulc": "https://undergrad.cs.umd.edu/upper-level-concentration",
+    "course_aliases": "https://academiccatalog.umd.edu/undergraduate/approved-courses/cmsc/cmsc.pdf",
+    "degree_policy": "https://academiccatalog.umd.edu/undergraduate/registration-academic-requirements-regulations/degree-information/"
+  },
+  "coverage": [
+    {
+      "file": "cs_cybersecurity_track.json",
+      "records": 4
+    },
+    {
+      "file": "cs_data_science_track.json",
+      "records": 5
+    },
+    {
+      "file": "cs_general_track.json",
+      "records": 3
+    },
+    {
+      "file": "cs_machine_learning_track.json",
+      "records": 6
+    },
+    {
+      "file": "cs_major.json",
+      "records": 5
+    },
+    {
+      "file": "cs_quantum_information_track.json",
+      "records": 6
+    },
+    {
+      "file": "cs_upper_level_concentration.json",
+      "records": 5
+    }
+  ],
+  "changes": [
+    "Preserved Ayden CMSC431/CMSC471 additions, check-first ordering, General breadth/count split and Quantum breadth sharing.",
+    "Replaced closed core STAT400/410 list with open eligibility text; Data Science STAT400 remains required.",
+    "Split Quantum overlapping linear algebra from consuming CMSC457/PHYS467 requirements.",
+    "Added common manual allocation conditions, Quantum source conflict, ULC source conflicts, current University Honors terminology and Computational Finance conditions.",
+    "No contract, implementation, test, non-CS dataset or independent verification metadata changes.",
+    "Apply lead-confirmed project ULC GPA 1.7 and mandatory manual advisor entry; preserve unresolved credit limits.",
+    "Scope common five-course policy to General; record ML three-area/no-five-count project decision. Separate ML record removal remains assigned to Ayden.",
+    "Apply advising-confirmed Quantum seven-course total, five area courses and three areas in the existing manual allocation record; preserve the structured course pools and shared breadth flags.",
+    "Apply advising-confirmed ULC transfer <=6 and independent-study/experience <=3 credit caps within the 12-credit allocation; leave remaining catalog subconditions explicit."
+  ],
+  "open_questions": [
+    {
+      "id": "ULC-REMAINING-CATALOG-CONDITIONS",
+      "owner": "Lead and CS advising",
+      "issue": "Transfer <=6 credits and independent-study/experiential <=3 credits within 12 confirmed by advising. The reply does not explicitly address catalog >=3 credits per course or one special-topics/independent-study course. Ask for explicit clarification before closing those conditions."
+    },
+    {
+      "id": "ALLOCATION-AND-TOPICS",
+      "owner": "Ayden, Pod 4 and source reviewer",
+      "issue": "Ordering is a workaround, not global allocation. Area caps, consistent dual-area assignment, selective sharing, earned elective credits, approved topics, aliases and repeat-credit exclusions need manual review. Regular-course pools are not exhaustive; an unlisted approved offering needs human review rather than definitive graduation denial."
+    },
+    {
+      "id": "ULC-EXCEPTIONS",
+      "owner": "Advisor and Pod 4",
+      "issue": "dynamic_ulc only handles minimum credits/level, excluded departments, equivalence groups and optional grade. Manually enforce 300-400 levels, course exclusions, GPA, transfer/experience caps, term-specific P grades, declaration/admission and advisor exceptions. Do not add blanket C- to ULC."
+    },
+    {
+      "id": "LOWER-CORE-EXEMPTIONS",
+      "owner": "CS advising and source reviewer",
+      "issue": "Proficiency-exam waivers for CMSC131/132/216/250 are not represented by course-presence rules. Record approved waivers manually without inventing credit."
+    },
+    {
+      "id": "GRADE-EVALUATION",
+      "owner": "Pod 4",
+      "issue": "PR #15 is merged into main. Previously checked C-/D/F/missing-grade cases are covered; use the merged planner for Ayden track tests."
+    },
+    {
+      "id": "GROUPED-DISCOVERY",
+      "owner": "Pod 3",
+      "issue": "Confirmed origin/pod3_shared at 64a5c92 uses recursive rglob in RequirementMatcher.from_dir. Not merged into main; await owner PR rather than duplicate their fix."
+    },
+    {
+      "id": "ML-REMOVAL-AND-TESTS",
+      "owner": "Ayden",
+      "issue": "Ayden owns PR #24 tests and CS branch conflict resolution. The lead assigned the separate ML floor deletion, but advising now refers to five area courses as a basic CS requirement in its Quantum answer. Flag this scope question to the lead before finalizing ML policy/test expectations. This follow-up does not edit the ML file or change the prior project decision."
+    },
+    {
+      "id": "ML-ADVISING-SCOPE",
+      "owner": "Lead, Ayden and CS advising",
+      "issue": "Does the advising basic-CS five-area-course statement apply to ML too, or specifically clarify Quantum here? It may conflict with the lead-reported ML uAchieve decision. Do not silently reinstate or remove the ML floor based on an inferred answer."
+    }
+  ],
+  "validation": {
+    "data_files": 16,
+    "requirement_records": 129,
+    "cs_core_track_ulc_records": 34,
+    "schema_errors": 0,
+    "duplicate_requirement_ids": 0,
+    "independently_verified_records_preserved": 67,
+    "existing_project_suite": {
+      "command": "python -B tests/run_all.py",
+      "passed": 112,
+      "total": 112,
+      "limitation": "Current main suite passed; Ayden PR #24 tests remain on his separate branch and need integration/updated expectations."
+    },
+    "partner_assertions": {
+      "branch_baseline": {
+        "passed": 12,
+        "total": 12
+      },
+      "updated_json": {
+        "passed": 7,
+        "total": 12
+      },
+      "method": "pytest unavailable. Executed unchanged assertion bodies in memory, removing only collection decorator/import, and explicitly calling all five parameter cases. No test file added or modified.",
+      "needed_updates": [
+        "Expect cs-stat as unverified text; include new common allocation and ULC conflict statuses.",
+        "Include Quantum overlapping math and unresolved allocation policy statuses.",
+        "grade_above_D checks metadata only; add actual planner grade cases.",
+        "Coordinate pytest dependency/runner: root tests/run_all.py calls every test function without arguments.",
+        "Latest lead decision supersedes the previous ML floor recommendation: remove that record and its expected status; retain three-area breadth tests. Re-run against current main and the ULC follow-up.",
+        "For the advising follow-up, preserve Quantum pools/breadth and manually check 7 upper-level courses, >=5 area courses and >=3 areas. Check ULC caps as credits within 12. Confirm ML scope with the lead before finalizing its count regression."
+      ],
+      "checked_on": "2026-11-28"
+    },
+    "grade_probes": {
+      "main": {
+        "C-": "satisfied",
+        "D": "satisfied",
+        "F": "satisfied",
+        "missing": "satisfied"
+      },
+      "open_pr_15": {
+        "C-": "satisfied",
+        "D": "unsatisfied",
+        "F": "unsatisfied",
+        "missing": "unverified"
+      },
+      "method": "Temporarily marked only lower-core requirement verified in memory; no JSON flags changed.",
+      "checked_on": "2026-11-28",
+      "current_status": "Historical comparison; PR #15 is now merged into main."
+    },
+    "ml_floor_probes": {
+      "four_area_courses_plus_MATH401_and_CMSC473": "unsatisfied",
+      "same_plus_CMSC451": "satisfied",
+      "interpretation": "Historical implementation probes only. They do not justify the retired five-area requirement; latest lead decision removes it."
+    },
+    "requirement_matcher_probe": {
+      "question": "CS lower level core",
+      "matches": [],
+      "checked_on": "2026-11-28"
+    },
+    "source_limitations": "Official department pages reread 2026-11-28. Direct catalog fetch timed out; official indexed catalog content included footnotes. Applicable cohort and source conflicts need independent confirmation.",
+    "previous_validation_date": "2026-11-29",
+    "validated_on": "2026-11-30",
+    "ml_file_unchanged_this_follow_up": true,
+    "advising_follow_up_quantum_probes": {
+      "checked_on": "2026-11-30",
+      "method": "Temporary synthetic profiles with structured Quantum requirements marked verified only in memory. Text conditions and real file flags stay unverified. No tests or implementation files added.",
+      "base_courses": [
+        "MATH240",
+        "CMSC457",
+        "PHYS467",
+        "CMSC335"
+      ],
+      "cases": [
+        {
+          "selected": [
+            "CMSC411",
+            "CMSC420",
+            "CMSC451",
+            "CMSC452"
+          ],
+          "observation": "Structured required, math, choose-four and breadth checks satisfied. Area 4 is allowed among additional selections; text checks remain unverified."
+        },
+        {
+          "selected": [
+            "CMSC411",
+            "CMSC420",
+            "CMSC451"
+          ],
+          "observation": "choose-four unsatisfied."
+        },
+        {
+          "selected": [
+            "CMSC411",
+            "CMSC412",
+            "CMSC414",
+            "CMSC416"
+          ],
+          "observation": "Two non-Area-4-area breadth check unsatisfied."
+        },
+        {
+          "selected": [
+            "CMSC471",
+            "CMSC451",
+            "CMSC452",
+            "CMSC456"
+          ],
+          "observation": "Two non-Area-4-area breadth check unsatisfied; one dual-area course cannot establish both areas."
+        }
+      ]
+    }
+  },
+  "ulc_manual_review": [
+    "Verify 300/400-level eligibility, approved discipline and official cross-list/credit exclusions.",
+    "Check actual allocation against CS major use and the FSPW exclusion, preserving permitted minor sharing.",
+    "Check transfer origin and the experience-credit limit with supporting evidence.",
+    "Check the project 1.7 GPA and exceptional P grades by term, and require advisor approval before accepting credits.",
+    "Require declaration and advisor evidence for conditional mixed-discipline or restricted-minor routes.",
+    "Review prior-degree substitutions, unusual equivalencies and exceptions with the assigned advisor."
+  ],
+  "initial_review_2026_11_19": {
+    "artifact_type": "source_comparison_and_manual_review_checklist",
+    "reviewed_on": "2026-11-19",
+    "reviewed_commit": "5ccd2e5e3a8db8c3bf9bd567110e3417eee843b5",
+    "review_type": "AI-assisted review for Nihal; independent human verification pending",
+    "status": "Review completed for the common core, all five tracks and ULC. Findings require author fixes and independent recheck.",
+    "data_directory": "pod2_requirements/data/computer_science_major",
+    "coordination": {
+      "nihal": "Source comparison, JSON policy review and manual-review conditions",
+      "ayden": "Track tests, contract validation and evaluator overlap/dynamic ULC checks",
+      "before_shared_edits": "Tell affected owners which files will change before applying fixes. Coordinate evaluator findings with Pod 4 and the requirement matcher finding with Pod 3.",
+      "review_gate": "All 29 CS/core/ULC records are currently unverified. Source-reviewed text and dynamic ULC rules still require manual evaluation in the current planner."
+    },
+    "sources": {
+      "core": "https://undergrad.cs.umd.edu/degree-requirements-cs-major",
+      "catalog": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
+      "areas": "https://undergrad.cs.umd.edu/general-track-degree-requirements-distributive-areas-all-tracks",
+      "cybersecurity": "https://undergrad.cs.umd.edu/cybersecurity-degree-requirements",
+      "data_science": "https://undergrad.cs.umd.edu/data-science-degree-requirements",
+      "machine_learning": "https://undergrad.cs.umd.edu/machine-learning-degree-requirements",
+      "quantum": "https://undergrad.cs.umd.edu/quantum-information-degree-requirements",
+      "ulc": "https://undergrad.cs.umd.edu/upper-level-concentration",
+      "course_aliases": "https://academiccatalog.umd.edu/undergraduate/approved-courses/cmsc/cmsc.pdf",
+      "degree_policy": "https://academiccatalog.umd.edu/undergraduate/registration-academic-requirements-regulations/degree-information/"
+    },
+    "coverage": [
+      {
+        "file": "cs_major.json",
+        "records": 4,
+        "finding": "The CMSC131/CMSC133 alternative and required calculus are represented. The statistics list remains too narrow. Common core and ULC must be selected alongside the student's one track."
+      },
+      {
+        "file": "cs_general_track.json",
+        "records": 2,
+        "finding": "The six-credit elective text is present. The area pool lacks CMSC431 and term-approved topics. The nested count and breadth checks consume the same five-course evidence twice in the current planner."
+      },
+      {
+        "file": "cs_cybersecurity_track.json",
+        "records": 4,
+        "finding": "Required CMSC414/CMSC456, the four-course selection and three-credit elective are represented. CMSC431 is absent from both relevant lists. The third-area overlap flag and check-first ordering are present."
+      },
+      {
+        "file": "cs_data_science_track.json",
+        "records": 5,
+        "finding": "Required statistics/linear algebra, CMSC320/422/424 and both choose-one pools match the department list. The choose-two pool lacks CMSC431 and CMSC471. Shared math/stat checks remain vulnerable to core-first evaluation."
+      },
+      {
+        "file": "cs_machine_learning_track.json",
+        "records": 6,
+        "finding": "Required CMSC320/421/422, linear algebra, the choose-two alternatives and six-credit elective text are represented. The separate five-area minimum is present. CMSC431 and approved topic eligibility are incomplete in the area checks. AMSC cross-listed alternatives require equivalency review."
+      },
+      {
+        "file": "cs_quantum_information_track.json",
+        "records": 4,
+        "finding": "Linear algebra, CMSC457, PHYS467, the four-course pool and three-credit elective text are represented. Breadth must check the chosen courses. Its default consumption requires extra evidence, and the grouped math requirement lacks selective core sharing."
+      },
+      {
+        "file": "cs_upper_level_concentration.json",
+        "records": 4,
+        "finding": "The dynamic shape and three companion text records preserve many exceptions. Dynamic ULC currently returns unverified. Current source terminology and the catalog/department policy conflict still need attention."
+      }
+    ],
+    "findings": [
+      {
+        "id": "CORE-STAT",
+        "priority": "high",
+        "requirement_ids": [
+          "cs-stat"
+        ],
+        "finding": "The JSON accepts only STAT400/410. The sourced eligibility rule covers qualifying STAT4xx courses with the prerequisite and cross-list restrictions.",
+        "action": "Use an eligibility text condition or a demonstrably complete, cohort-specific pool. Retain the stricter Data Science STAT400 requirement.",
+        "source_keys": [
+          "core",
+          "catalog"
+        ]
+      },
+      {
+        "id": "GENERAL-ALLOCATION",
+        "priority": "high",
+        "requirement_ids": [
+          "cs-general-upper-five"
+        ],
+        "finding": "The all_of contains a five-course check followed by a three-area check. The evaluator removes courses between these children, so a valid five-course allocation fails. A top-level allow_overlap flag cannot change consumption inside this all_of.",
+        "action": "Use one shared allocation for count, breadth and area caps. Coordinate the representation with Ayden and Pod 4, or retain the unsupported allocation as manual text.",
+        "source_keys": [
+          "areas"
+        ]
+      },
+      {
+        "id": "AREA-POOLS",
+        "priority": "high",
+        "requirement_ids": [
+          "cs-general-upper-five",
+          "cs-cybersecurity-choose-four",
+          "cs-cybersecurity-third-area",
+          "cs-data-science-choose-two",
+          "cs-machine-learning-two-more-areas",
+          "cs-machine-learning-five-area-courses"
+        ],
+        "finding": "CMSC431 is absent from each listed requirement even though the relevant department pages include it. Data Science also omits CMSC471. General and ML closed area pools omit approved topic offerings.",
+        "action": "Add the regular courses after notification. Preserve semester/topic approvals through manual conditions until course-attempt eligibility is supported. Assign a dual-area course to one area per allocation.",
+        "source_keys": [
+          "areas",
+          "cybersecurity",
+          "data_science",
+          "machine_learning"
+        ]
+      },
+      {
+        "id": "QUANTUM-ALLOCATION",
+        "priority": "high",
+        "requirement_ids": [
+          "cs-quantum-information-required",
+          "cs-quantum-information-choose-four",
+          "cs-quantum-information-two-areas"
+        ],
+        "finding": "The choose-four record consumes its courses before the breadth record, whose overlap flag also defaults to false. Required linear algebra is grouped with CMSC457/PHYS467 and can be consumed before its common-math use.",
+        "action": "Let breadth inspect the same selected four, using two distinct non-theory areas. Separate the shared linear-algebra check from course-consuming requirements. Cover different record orders in Ayden's tests.",
+        "source_keys": [
+          "quantum",
+          "core"
+        ]
+      },
+      {
+        "id": "CROSS-FILE-OVERLAP",
+        "priority": "high",
+        "requirement_ids": [
+          "cs-stat",
+          "cs-upper-math",
+          "cs-data-science-stat-math",
+          "cs-machine-learning-math"
+        ],
+        "finding": "An overlap record cannot recover a course already consumed by a prior record. The current sorted loader happens to put Data Science and ML before cs_major.json, which masks the shared-math order dependency. A core-first synthetic run rejects the shared STAT400 check, while track-first succeeds.",
+        "action": "Ayden and Pod 4 must agree order-independent allocation or an explicit supported evaluation order. Sharing a prerequisite check must not authorize reuse between unrelated elective or ULC slots.",
+        "source_keys": [
+          "data_science",
+          "machine_learning"
+        ]
+      },
+      {
+        "id": "GRADES-AND-ATTEMPTS",
+        "priority": "high",
+        "requirement_ids": [
+          "cs-stat",
+          "cs-lower-core"
+        ],
+        "finding": "All 286 encoded CS course leaves specify C-. The current planner checks course-ID membership and ignores the grade. A synthetic D in STAT400 passes the rule when the verification gate is bypassed in memory. It also includes planned and in-progress coursework as assumed passes.",
+        "action": "Ayden's tests should distinguish final completion from planning assumptions, include below-minimum and unknown grades, and check repeated/cross-listed attempts. Coordinate evaluator fixes with Pod 4.",
+        "source_keys": [
+          "catalog",
+          "course_aliases"
+        ]
+      },
+      {
+        "id": "CREDITS-AND-ALIASES",
+        "priority": "medium",
+        "requirement_ids": [
+          "cs-general-upper-electives-two",
+          "cs-machine-learning-electives",
+          "cs-cybersecurity-elective",
+          "cs-quantum-information-elective",
+          "cs-machine-learning-choose-two"
+        ],
+        "finding": "The elective records use text to preserve six credits for General/ML and three for Cybersecurity/Quantum. Variable-credit topics, STIC combinations, aliases and one-capstone limits need one consistent allocation. ML's source explicitly includes AMSC460/466, while the JSON uses only CMSC IDs.",
+        "action": "Review actual earned credits, unique course identities and approved alternatives. Exercise MATH401 and non-area electives without counting them as distributive courses.",
+        "source_keys": [
+          "core",
+          "machine_learning",
+          "cybersecurity",
+          "quantum",
+          "course_aliases"
+        ]
+      },
+      {
+        "id": "ULC-SHAPE",
+        "priority": "high",
+        "requirement_ids": [
+          "cs-ulc-credits"
+        ],
+        "finding": "The node has a minimum level but no maximum level, per-course exclusion list, cumulative GPA condition, transfer/experience caps or advisor approval. Department-prefix exclusions do not cover every cross-list or Scholars prefix. Setting a blanket C- minimum would contradict the department's GPA-based D allowance.",
+        "action": "Keep the companion manual conditions attached to every ULC result. Candidate bucket credits alone cannot certify concentration completion.",
+        "source_keys": [
+          "ulc",
+          "catalog"
+        ]
+      },
+      {
+        "id": "ULC-SOURCE-CONFLICT",
+        "priority": "high",
+        "requirement_ids": [
+          "cs-ulc-policy"
+        ],
+        "finding": "The department gives a 1.7 ULC GPA and a three-credit experience cap. Catalog footnote 5 gives 2.0, minimum three credits per course, and one special-topics/independent-study course. The JSON states only the department thresholds.",
+        "action": "Flag the conflict explicitly and obtain the applicable policy for the cohort before certifying a result.",
+        "source_keys": [
+          "ulc",
+          "catalog"
+        ]
+      },
+      {
+        "id": "ULC-SOURCE-DRIFT",
+        "priority": "medium",
+        "requirement_ids": [
+          "cs-ulc-ineligible-courses",
+          "cs-ulc-special-cases"
+        ],
+        "finding": "The current source names University Honors in its ineligible-discipline list, where the JSON says Honors generally. It also adds Computational Finance guidance absent from the JSON.",
+        "action": "Review the exact affected program and refresh conditional guidance. Avoid treating every Honors program as one ineligible discipline.",
+        "source_keys": [
+          "ulc"
+        ]
+      },
+      {
+        "id": "PROGRAM-COMPOSITION",
+        "priority": "medium",
+        "requirement_ids": [],
+        "finding": "Track records use distinct program IDs. A profile containing only a track ID skips common CS-major records. app/uachieve.py currently supplies both IDs, but alternate callers need the same composition.",
+        "action": "Test all five profiles with CS-major plus exactly one track and preserve unknown-track/manual-review handling.",
+        "source_keys": [
+          "core"
+        ]
+      },
+      {
+        "id": "GROUPED-DISCOVERY",
+        "priority": "medium",
+        "requirement_ids": [],
+        "finding": "The CatalogStore recursively loads all 124 records. RequirementMatcher.from_dir still scans only the top-level data folder, which now has no JSON files. Matching the exact requirement name CS lower level core returns an empty list.",
+        "action": "Notify Pod 3 to align matcher discovery with the grouped loader and cover an actual nested requirement in its tests.",
+        "source_keys": []
+      }
+    ],
+    "ulc_manual_review": [
+      "Verify 300/400-level eligibility, approved discipline and official cross-list/credit exclusions.",
+      "Check actual allocation against CS major use and the FSPW exclusion, preserving permitted minor sharing.",
+      "Check transfer origin and the experience-credit limit with supporting evidence.",
+      "Resolve GPA policy and exceptional P grades by term before approving credits.",
+      "Require declaration and advisor evidence for conditional mixed-discipline or restricted-minor routes.",
+      "Review prior-degree substitutions, unusual equivalencies and exceptions with the assigned advisor."
+    ],
+    "temporary_reproductions": [
+      {
+        "name": "General valid five-course allocation",
+        "courses": [
+          "CMSC411",
+          "CMSC420",
+          "CMSC430",
+          "CMSC451",
+          "CMSC457"
+        ],
+        "observed": "cs-general-upper-five returns unsatisfied after its first child consumes all five courses."
+      },
+      {
+        "name": "Quantum breadth shares selected four",
+        "courses": [
+          "CMSC411",
+          "CMSC420",
+          "CMSC451",
+          "CMSC452"
+        ],
+        "observed": "choose-four is satisfied and two-areas is unsatisfied."
+      },
+      {
+        "name": "Cybersecurity missing eligible course",
+        "courses": [
+          "CMSC411",
+          "CMSC412",
+          "CMSC417",
+          "CMSC431"
+        ],
+        "observed": "choose-four is unsatisfied."
+      },
+      {
+        "name": "Data Science missing eligible courses",
+        "courses": [
+          "CMSC431",
+          "CMSC471"
+        ],
+        "observed": "choose-two is unsatisfied."
+      },
+      {
+        "name": "Shared statistics order",
+        "courses": [
+          "STAT400",
+          "MATH240"
+        ],
+        "observed": "Core-first fails the Data Science math record. Track-first satisfies both checks."
+      },
+      {
+        "name": "Below-minimum final grade",
+        "courses": [
+          "STAT400"
+        ],
+        "grade": "D",
+        "observed": "cs-stat returns satisfied when its verification flag is bypassed in memory."
+      }
+    ],
+    "validation": {
+      "requirement_records": 124,
+      "cs_core_track_ulc_records": 29,
+      "cs_course_leaf_count": 286,
+      "course_leaves_missing_c_minus": 0,
+      "schema": "All 124 actual records validate against the current contract with unique IDs and no unknown top-level fields.",
+      "reproduction_method": "Temporary in-memory calls to the existing planner bypassed the unverified-data gate solely to expose allocation and grade behavior. The findings do not establish that the current app certifies these unverified records.",
+      "source_limitation": "Catalog direct fetches timed out or failed certificate validation. The catalog rules above were checked through indexed official catalog content. Confirm the live applicable catalog during human review."
+    }
+  },
+  "lead_policy_update": {
+    "recorded_on": "2026-11-29",
+    "provenance": "User supplied Drazah message reporting findings from his own uAchieve audit. No private audit was accessed or stored.",
+    "ulc": "Project requires 12 eligible credits and 1.7 GPA; advisor manually enters approved courses. GPA choice is resolved for the project, not an assertion that all catalog cohorts were independently reconciled.",
+    "machine_learning": "Lead supersedes earlier five-area count instruction: breadth across three areas, no separate five-area-course minimum. Ayden removes cs-machine-learning-five-area-courses while merging main; leave his assigned file untouched here.",
+    "pod3_matcher": "Lead reports recursive matcher fixed on Pod 3 branch but not merged; no duplicate implementation needed.",
+    "verification": "Ayden reviews after merge while updating tests. No dataset verification flags promoted by this policy update."
+  },
+  "advising_clarification": {
+    "recorded_on": "2026-11-30",
+    "provenance": "CS Undergraduate Advising response supplied by Nihal in chat. The email was not independently fetched; no student audit, grades, UID or private mailbox content stored.",
+    "quantum": {
+      "upper_level_courses": 7,
+      "minimum_distributive_area_courses": 5,
+      "minimum_areas": 3,
+      "required_course_area": {
+        "CMSC457": 4
+      },
+      "interpretation": "Required CMSC457 supplies Area 4; selected coursework must supply two other distinct areas. Do not interpret the four-course pool as entirely excluding Area 4."
+    },
+    "ulc": {
+      "credits": 12,
+      "levels": [
+        300,
+        400
+      ],
+      "outside_dept": "CMSC",
+      "max_transfer_credits": 6,
+      "max_independent_study_experiential_credits": 3,
+      "evaluation": "Caps apply within the same 12 eligible credits and remain manual because the contract has no corresponding cap fields."
+    },
+    "not_answered_explicitly": [
+      "Catalog minimum 3 credits per ULC course.",
+      "Catalog maximum one special-topics/independent-study course.",
+      "Whether the basic-CS five-area-course statement changes the lead-reported ML no-five-count decision."
+    ],
+    "verification": "Policy clarification is not an independent review of these JSON records. Keep all existing verification metadata unchanged."
+  },
+  "resolved_policy_questions": [
+    {
+      "id": "QUANTUM-AREA-INTERPRETATION",
+      "status": "Advising clarification received; JSON reviewer recheck pending.",
+      "resolution": "Seven upper-level courses, at least five area courses and three areas; CMSC457 supplies Area 4, requiring two other areas."
+    },
+    {
+      "id": "ULC-TRANSFER-EXPERIENCE-CAPS",
+      "status": "Advising clarification received; manual evaluator check and JSON reviewer recheck pending.",
+      "resolution": "No more than six transfer credits or three independent-study/experiential credits within the twelve-credit allocation."
+    }
+  ]
+}
