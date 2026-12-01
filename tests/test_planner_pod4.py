@@ -395,3 +395,40 @@ def test_transfer_course_with_a_low_letter_grade_does_not_meet_the_minimum():
     rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
     taken = [c.TakenCourse(course_id="DEMO101", status="transfer", grade="D", credits=4)]
     assert _status(rule, taken, [_mk_course("DEMO101")]) == "unsatisfied"
+
+def test_generate_guesses_a_later_same_season_once_the_confirmed_term_has_passed():
+    # DEMO301 is only confirmed for Fall 2026, but its prerequisite isn't done until after that term
+    courses = [_chain_course("DEMO201", terms=(202608, 202701, 202708)),
+               _chain_course("DEMO301", prereq="DEMO201", terms=(202608,))]
+    plan = _gen_chain(courses, c.RuleNode(kind="course", course_id="DEMO301"), start=202608, grad=202801)
+    assert _placed(plan) == {"DEMO201": 202608, "DEMO301": 202708}      # Fall 2027 is the same-season guess
+    pc = [p for s in plan.semesters for p in s.courses if p.course_id == "DEMO301"][0]
+    assert pc.offering_confirmed is False
+    assert plan.status == "plausible"
+
+def test_withdrawn_course_does_not_satisfy_a_requirement():
+    rule = c.RuleNode(kind="course", course_id="DEMO101")
+    taken = [c.TakenCourse(course_id="DEMO101", grade="W", credits=4)]
+    assert _status(rule, taken, [_mk_course("DEMO101")]) == "unsatisfied"
+
+
+def test_incomplete_and_failed_courses_do_not_satisfy_a_requirement():
+    rule = c.RuleNode(kind="course", course_id="DEMO101")
+    for grade in ("I", "F"):
+        taken = [c.TakenCourse(course_id="DEMO101", grade=grade, credits=4)]
+        assert _status(rule, taken, [_mk_course("DEMO101")]) == "unsatisfied", grade
+
+
+def test_generate_schedules_a_course_the_student_withdrew_from():
+    rule = c.RuleNode(kind="course", course_id="DEMO101")
+    taken = [c.TakenCourse(course_id="DEMO101", grade="W", credits=4)]
+    plan = _gen_inline(taken, rule)
+    assert _placed(plan) == {"DEMO101": 202608}
+    assert plan.requirement_status["demo-req"] == "satisfied"
+
+
+def test_a_passing_retake_after_a_withdrawal_counts():
+    rule = c.RuleNode(kind="course", course_id="DEMO101", min_grade="C")
+    taken = [c.TakenCourse(course_id="DEMO101", grade="W", credits=4),
+             c.TakenCourse(course_id="DEMO101", grade="B", credits=4)]
+    assert _status(rule, taken, [_mk_course("DEMO101")]) == "satisfied"

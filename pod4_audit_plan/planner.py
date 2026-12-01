@@ -11,12 +11,16 @@ from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, Planned
                       Requirement, StudentProfile, TakenCourse)
 from pod1_data_graph.evaluator import PrereqEvaluatorImpl, GRADES, grade_meets, _rank
 
+NOT_TAKEN_GRADES = {"W", "I", "F"}     # withdrawn, incomplete, failed: no credit, treated as not taken
+
 def _assumed(courses):
-    """Planning assumptions: in-progress courses will be passed (A+), and AP/transfer credit with no
-    usable letter grade counts as meeting any minimum grade (the parser records it as status
-    'transfer' with no grade). A transfer course with a real letter grade keeps it."""
+    """Planning assumptions. Rows with a W, I, or F grade are dropped (not taken). In-progress
+    courses will be passed (A+). AP/transfer credit with no usable letter grade counts as meeting
+    any minimum grade; a transfer course with a real letter grade keeps it."""
     out = []
     for t in courses:
+        if (t.grade or "").strip().upper() in NOT_TAKEN_GRADES:
+            continue
         grade = t.grade
         if t.status == "in_progress" or (t.status == "transfer" and t.grade not in GRADES):
             grade = "A+"
@@ -192,18 +196,29 @@ def _pick_courses(rule, have, prefer=lambda cid: True):
 # Rohan to confirm: may generate guess a term for a course that has no history in that season?
 PLACE_WITHOUT_SAME_SEASON_HISTORY = True
 
-def _offer_rank(course, term, window):
-    """How well the catalog supports offering `course` in `term`.
-    0 = confirmed, 1 = offered in the same season before (a guess), 2 = no better evidence
-    (last resort, only if the setting above allows it), None = don't place it in this term."""
+def _base_rank(course, term):
+    """0 = confirmed, 1 = offered in the same season before (a guess), 2 = no better evidence
+    (last resort, only if the setting allows it), None = not allowed."""
     offered = course.semesters_offered
     if term in offered:
         return 0
-    if any(t in offered for t in window):
-        return None                  # it has a confirmed term in the window; wait for that one
     if any(t % 100 == term % 100 for t in offered):
         return 1
     return 2 if PLACE_WITHOUT_SAME_SEASON_HISTORY else None
+
+
+def _offer_rank(course, term, window):
+    """The rank for placing `course` in `term`, or None to skip this term. A term is skipped
+    only if a term with better evidence is still ahead in the window."""
+    rank = _base_rank(course, term)
+    if rank is None:
+        return None
+    for later in window:
+        if later > term:
+            better = _base_rank(course, later)
+            if better is not None and better < rank:
+                return None
+    return rank
 
 class Planner:
     def __init__(self, courses: list[Course], requirements: list[Requirement]):
@@ -345,3 +360,5 @@ class Planner:
                 remaining = [cid for cid in remaining if cid not in placed]
                 assumed += [TakenCourse(course_id=pc.course_id, grade="A+", credits=pc.credits) for pc in chosen]
         return self.validate(profile, Plan(semesters=semesters), max_credits=req.max_credits_per_term)
+
+
