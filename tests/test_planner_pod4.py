@@ -432,3 +432,10 @@ def test_a_passing_retake_after_a_withdrawal_counts():
     taken = [c.TakenCourse(course_id="DEMO101", grade="W", credits=4),
              c.TakenCourse(course_id="DEMO101", grade="B", credits=4)]
     assert _status(rule, taken, [_mk_course("DEMO101")]) == "satisfied"
+
+def test_generate_prefers_courses_that_have_run_before_for_an_n_of_choice():
+    rule = c.RuleNode(kind="n_of", n=1, children=[c.RuleNode(kind="course", course_id="DEMO201"),
+                                                  c.RuleNode(kind="course", course_id="DEMO202")])
+    courses = [_offer_course("DEMO201", ()), _offer_course("DEMO202", (202608,))]
+    plan = _gen_chain(courses, rule, start=202708, grad=202708)
+    assert _placed(plan) == {"DEMO202": 202708}

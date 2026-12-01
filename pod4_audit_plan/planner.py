@@ -193,7 +193,6 @@ def _pick_courses(rule, have, prefer=lambda cid: True):
         return open_[:max(need, 0)]
     return []
 
-# Rohan to confirm: may generate guess a term for a course that has no history in that season?
 PLACE_WITHOUT_SAME_SEASON_HISTORY = True
 
 def _base_rank(course, term):
@@ -205,7 +204,6 @@ def _base_rank(course, term):
     if any(t % 100 == term % 100 for t in offered):
         return 1
     return 2 if PLACE_WITHOUT_SAME_SEASON_HISTORY else None
-
 
 def _offer_rank(course, term, window):
     """The rank for placing `course` in `term`, or None to skip this term. A term is skipped
