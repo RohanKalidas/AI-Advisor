@@ -2,8 +2,8 @@
   "artifact_type": "source_comparison_and_manual_review_checklist",
   "reviewed_on": "2026-11-30",
   "review_type": "AI-assisted author review; independent human source verification pending",
-  "status": "PRs #19 and #22 merged. Advising clarified Quantum 7/5/3 allocation and ULC transfer/experience caps. Remaining catalog subconditions, possible ML scope conflict, peer review and Ayden PR #24 integration remain open.",
-  "base_commit": "9ca41c08e7e56ca4ac73f47f41fa27c6cc76c159",
+  "status": "PR #25 merged. Common policy corrected to seven upper-level CMSC courses with at least five area courses across at least three areas and no more than three counted from one area. Keep ML five-area count pending explicit advising confirmation; source review and test integration remain pending.",
+  "base_commit": "4a4a812b884994ad2b2d8342ca5be67bf8f3214d",
   "partner_json_source": {
     "branch": "origin/pod2/tests-and-cstrack-review",
     "commit": "4e575fd6f3f327352aebaaa6d2456dc8438f662b",
@@ -58,9 +58,9 @@
     "Added common manual allocation conditions, Quantum source conflict, ULC source conflicts, current University Honors terminology and Computational Finance conditions.",
     "No contract, implementation, test, non-CS dataset or independent verification metadata changes.",
     "Apply lead-confirmed project ULC GPA 1.7 and mandatory manual advisor entry; preserve unresolved credit limits.",
-    "Scope common five-course policy to General; record ML three-area/no-five-count project decision. Separate ML record removal remains assigned to Ayden.",
     "Apply advising-confirmed Quantum seven-course total, five area courses and three areas in the existing manual allocation record; preserve the structured course pools and shared breadth flags.",
-    "Apply advising-confirmed ULC transfer <=6 and independent-study/experience <=3 credit caps within the 12-credit allocation; leave remaining catalog subconditions explicit."
+    "Apply advising-confirmed ULC transfer <=6 and independent-study/experience <=3 credit caps within the 12-credit allocation; leave remaining catalog subconditions explicit.",
+    "Replace the obsolete ML no-five-count statement with the corrected shared distribution rule and retain the existing overlapping ML five-course check pending advising confirmation."
   ],
   "open_questions": [
     {
@@ -94,14 +94,19 @@
       "issue": "Confirmed origin/pod3_shared at 64a5c92 uses recursive rglob in RequirementMatcher.from_dir. Not merged into main; await owner PR rather than duplicate their fix."
     },
     {
-      "id": "ML-REMOVAL-AND-TESTS",
+      "id": "ML-RETENTION-AND-TESTS",
       "owner": "Ayden",
-      "issue": "Ayden owns PR #24 tests and CS branch conflict resolution. The lead assigned the separate ML floor deletion, but advising now refers to five area courses as a basic CS requirement in its Quantum answer. Flag this scope question to the lead before finalizing ML policy/test expectations. This follow-up does not edit the ML file or change the prior project decision."
+      "issue": "Ayden owns PR #24 tests and branch conflict resolution. Latest lead instruction is to KEEP the ML five-area-course record, allow_overlap true and three-area breadth pending direct advising confirmation. Update expected statuses and preserve merged JSON; do not use the earlier deletion instruction."
     },
     {
       "id": "ML-ADVISING-SCOPE",
       "owner": "Lead, Ayden and CS advising",
-      "issue": "Does the advising basic-CS five-area-course statement apply to ML too, or specifically clarify Quantum here? It may conflict with the lead-reported ML uAchieve decision. Do not silently reinstate or remove the ML floor based on an inferred answer."
+      "issue": "Department common page explicitly describes the five-area-course requirement for all specializations; advising used basic-CS wording in its Quantum answer. Obtain the requested direct ML-specific answer to reconcile the audit display. Keep the ML count in place meanwhile."
+    },
+    {
+      "id": "QUANTUM-UPPER-LEVEL-TOTAL",
+      "owner": "Lead and CS advising",
+      "issue": "Common clarification says seven upper-level CMSC courses, while the official Quantum template lists six CMSC courses plus required PHYS467. Confirm track substitution/counting before applying a new extra-course requirement. Existing track records and manual count check remain in place."
     }
   ],
   "validation": {
@@ -113,9 +118,9 @@
     "independently_verified_records_preserved": 67,
     "existing_project_suite": {
       "command": "python -B tests/run_all.py",
-      "passed": 112,
-      "total": 112,
-      "limitation": "Current main suite passed; Ayden PR #24 tests remain on his separate branch and need integration/updated expectations."
+      "passed": 119,
+      "total": 119,
+      "limitation": "Current main suite passed; Ayden PR #24 track tests remain a separate integration task. Shared area caps and full allocation are still text/manual checks."
     },
     "partner_assertions": {
       "branch_baseline": {
@@ -132,8 +137,9 @@
         "Include Quantum overlapping math and unresolved allocation policy statuses.",
         "grade_above_D checks metadata only; add actual planner grade cases.",
         "Coordinate pytest dependency/runner: root tests/run_all.py calls every test function without arguments.",
-        "Latest lead decision supersedes the previous ML floor recommendation: remove that record and its expected status; retain three-area breadth tests. Re-run against current main and the ULC follow-up.",
-        "For the advising follow-up, preserve Quantum pools/breadth and manually check 7 upper-level courses, >=5 area courses and >=3 areas. Check ULC caps as credits within 12. Confirm ML scope with the lead before finalizing its count regression."
+        "Latest instruction: retain the ML five-area-course status and separate three-area breadth status. A fixture with MATH401/CMSC473 but only four area courses is not a passing five-area-course case.",
+        "Cover 3+1+1 and 2+2+1 allocations; reject five from one area and 4+1 as the only five-course allocation. Include dual-area assignment and manual cap checks.",
+        "Manual total/credit substitutions, including Quantum PHYS467, must remain unverified until their allocation is reviewed; do not add extra courses from an assumed interpretation."
       ],
       "checked_on": "2026-11-28"
     },
@@ -157,7 +163,7 @@
     "ml_floor_probes": {
       "four_area_courses_plus_MATH401_and_CMSC473": "unsatisfied",
       "same_plus_CMSC451": "satisfied",
-      "interpretation": "Historical implementation probes only. They do not justify the retired five-area requirement; latest lead decision removes it."
+      "interpretation": "Historical synthetic probes of the existing five-course check. Latest instruction retains that check pending direct ML-specific advising confirmation."
     },
     "requirement_matcher_probe": {
       "question": "CS lower level core",
@@ -214,6 +220,74 @@
           "observation": "Two non-Area-4-area breadth check unsatisfied; one dual-area course cannot establish both areas."
         }
       ]
+    },
+    "distribution_clarification_probes": {
+      "checked_on": "2026-11-30",
+      "method": "Synthetic General-track course sets evaluated with existing count/breadth requirements temporarily marked verified in memory. Real file flags unchanged; no test file or implementation added.",
+      "cases": [
+        {
+          "distribution": [
+            3,
+            1,
+            1
+          ],
+          "courses": [
+            "CMSC411",
+            "CMSC412",
+            "CMSC414",
+            "CMSC420",
+            "CMSC451"
+          ],
+          "count": "satisfied",
+          "breadth": "satisfied"
+        },
+        {
+          "distribution": [
+            2,
+            2,
+            1
+          ],
+          "courses": [
+            "CMSC411",
+            "CMSC412",
+            "CMSC420",
+            "CMSC421",
+            "CMSC451"
+          ],
+          "count": "satisfied",
+          "breadth": "satisfied"
+        },
+        {
+          "distribution": [
+            5
+          ],
+          "courses": [
+            "CMSC411",
+            "CMSC412",
+            "CMSC414",
+            "CMSC416",
+            "CMSC417"
+          ],
+          "count": "satisfied",
+          "breadth": "unsatisfied"
+        },
+        {
+          "distribution": [
+            4,
+            1
+          ],
+          "courses": [
+            "CMSC411",
+            "CMSC412",
+            "CMSC414",
+            "CMSC416",
+            "CMSC420"
+          ],
+          "count": "satisfied",
+          "breadth": "unsatisfied"
+        }
+      ],
+      "limitation": "These examples verify existing count/breadth behavior. They do not prove a globally consistent allocation or automatic area-cap enforcement for transcripts with additional courses."
     }
   },
   "ulc_manual_review": [
@@ -534,9 +608,11 @@
     "recorded_on": "2026-11-29",
     "provenance": "User supplied Drazah message reporting findings from his own uAchieve audit. No private audit was accessed or stored.",
     "ulc": "Project requires 12 eligible credits and 1.7 GPA; advisor manually enters approved courses. GPA choice is resolved for the project, not an assertion that all catalog cohorts were independently reconciled.",
-    "machine_learning": "Lead supersedes earlier five-area count instruction: breadth across three areas, no separate five-area-course minimum. Ayden removes cs-machine-learning-five-area-courses while merging main; leave his assigned file untouched here.",
+    "machine_learning": "Superseding instruction: retain cs-machine-learning-five-area-courses while advising confirms whether the basic five-area-course count applies to ML. Do not remove it merely because the audit shows a three-area breadth line.",
     "pod3_matcher": "Lead reports recursive matcher fixed on Pod 3 branch but not merged; no duplicate implementation needed.",
-    "verification": "Ayden reviews after merge while updating tests. No dataset verification flags promoted by this policy update."
+    "verification": "Ayden reviews after merge while updating tests. No dataset verification flags promoted by this policy update.",
+    "updated_on": "2026-11-30",
+    "machine_learning_previous_decision": "Lead supersedes earlier five-area count instruction: breadth across three areas, no separate five-area-course minimum. Ayden removes cs-machine-learning-five-area-courses while merging main; leave his assigned file untouched here."
   },
   "advising_clarification": {
     "recorded_on": "2026-11-30",
@@ -579,5 +655,40 @@
       "status": "Advising clarification received; manual evaluator check and JSON reviewer recheck pending.",
       "resolution": "No more than six transfer credits or three independent-study/experiential credits within the twelve-credit allocation."
     }
-  ]
+  ],
+  "distribution_policy_update": {
+    "recorded_on": "2026-11-30",
+    "provenance": "Latest user-supplied clarification and lead instruction to retain the ML check, checked against official department common/area requirement pages. Direct ML-specific advising answer remains pending.",
+    "common_rule": {
+      "upper_level_CMSC_courses": 7,
+      "minimum_area_courses": 5,
+      "minimum_distinct_areas": 3,
+      "maximum_counted_from_one_area": 3
+    },
+    "interpretation": "Select a consistent five-course allocation. Each selected course belongs to only one area for this allocation; at least three different areas must each contribute a course. Cap applies to counted courses, not all courses a student has ever taken.",
+    "valid_distributions": [
+      [
+        3,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        1
+      ]
+    ],
+    "invalid_distributions": [
+      [
+        5
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "machine_learning": "Retain the existing n_of 5 record and allow_overlap true, plus the separate non-Area-2 breadth check. Never require three courses in each area.",
+    "manual_checks": "One shared allocation must satisfy count, breadth, area caps, grades, aliases and separate elective credit. The planner has no global allocation/area-cap operation; do not describe text checks as automatically implemented.",
+    "quantum_count_caution": "Official Quantum template lists CMSC457, PHYS467, four other CMSC area courses and one CMSC elective. How PHYS467 is counted in a seven-CMSC baseline remains a manual track-substitution question; do not silently add an eighth track course."
+  }
 }
