@@ -98,3 +98,12 @@ def test_default_store_on_real_data():
     # the two made-up IDs should be not_found.
     assert sum(w.code == "not_found" for w in ev.warnings) == 2
     assert ev.facts
+
+@pytest.mark.integration
+def test_default_store_loads_merged_math_courses():
+    store = CatalogStore.default()
+
+    math240 = store.get_course("MATH240")
+
+    assert math240 is not None
+    assert math240.course_id == "MATH240"

@@ -23,7 +23,7 @@ from pod3_retrieval.store import CatalogStore
 def two_dept_dir(tmp_path):
     """A data dir with CMSC and MATH files, using a real record as the template so
     the shape always matches contract.Course."""
-    real = json.loads((COURSES_DATA_DIR / "courses_CMSC_parsed.json").read_text(encoding="utf-8"))
+    real = json.loads(parsed_course_files()[0].read_text(encoding="utf-8"))
     template = real[0]
 
     def rec(cid, name="Some Course"):
@@ -77,3 +77,13 @@ def test_real_data_loads_every_course_id():
     loaded = [c.course_id for c in load_catalog_courses()]
     assert set(loaded) == expected
     assert not [cid for cid, n in Counter(loaded).items() if n > 1]
+
+@pytest.mark.integration
+def test_real_merged_catalog_contains_all_departments():
+    courses = load_catalog_courses()
+    ids = {course.course_id for course in courses}
+
+    assert any(cid.startswith("CMSC") for cid in ids)
+    assert any(cid.startswith("MATH") for cid in ids)
+    assert any(cid.startswith("STAT") for cid in ids)
+    assert "MATH240" in ids
