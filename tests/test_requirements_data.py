@@ -3,7 +3,6 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 import contract
 from pydantic import ValidationError
-import pytest
 from pod4_audit_plan.planner import Planner
 
 DATA_DIR = ROOT / "pod2_requirements" / "data"
@@ -28,7 +27,7 @@ def iter_courses(node):
         yield node
     elif kind in ("all_of", "any_of", "n_of"):
         for child in node.get("children", []):
-            yield from iter_courses(child)       
+            yield from iter_courses(child)
 
 
 def test_fire_file_is_a_list():
@@ -104,48 +103,7 @@ def test_cs_course_must_get_a_grade_above_D():
     assert not errors, "\n".join(errors)
 
 
-@pytest.mark.parametrize(
-    ("track", "courses", "remove", "fails", "satisfied", "unverified"),
-    [
-        (
-            "general",
-            "CMSC411 CMSC417 CMSC420 CMSC430 CMSC451 CMSC335 CMSC425",
-            "CMSC417", "upper-five",
-            ("upper-areas", "upper-five"),
-            ("upper-electives-two",),
-        ),
-        (
-            "cybersecurity",
-            "CMSC414 CMSC456 CMSC411 CMSC412 CMSC417 CMSC430 CMSC335",
-            "CMSC417", "choose-four",
-            ("third-area", "required", "choose-four"),
-            ("elective",),
-        ),
-        (
-            "data-science",
-            "CMSC320 CMSC422 CMSC424 CMSC420 CMSC451 CMSC411 CMSC430",
-            "CMSC430", "choose-two",
-            ("stat-math", "required", "choose-one-first", "choose-one-second", "choose-two"),
-            (),
-        ),
-        (
-            "machine-learning",
-            "CMSC320 CMSC421 CMSC422 MATH401 CMSC473 CMSC411 CMSC430",
-            "CMSC473", "choose-two",
-            ("math", "two-more-areas", "required", "choose-two"),
-            ("electives",),
-        ),
-        (
-            "quantum-information",
-            "CMSC457 PHYS467 CMSC411 CMSC420 CMSC430 CMSC451 CMSC335",
-            "CMSC451", "choose-four",
-            ("two-areas", "required", "choose-four"),
-            ("elective",),
-        ),
-    ],
-)
-
-def test_cs_track_requirements(track, courses, remove, fails, satisfied, unverified):
+def _assert_cs_track_requirements(track, courses, remove, fails, satisfied, unverified):
     requirements = []
     for _, record in load_records(CS_DIR):
         requirement = contract.Requirement.model_validate(record)
@@ -170,12 +128,14 @@ def test_cs_track_requirements(track, courses, remove, fails, satisfied, unverif
     expected = {
         "cs-math": "satisfied",
         "cs-lower-core": "satisfied",
-        "cs-stat": "satisfied",
+        "cs-stat": "unverified",
+        "cs-upper-level-allocation-policy": "unverified",
         "cs-upper-math": "unverified",
         "cs-ulc-credits": "unverified",
         "cs-ulc-policy": "unverified",
         "cs-ulc-ineligible-courses": "unverified",
         "cs-ulc-special-cases": "unverified",
+        "cs-ulc-source-conflicts": "unverified",
         **{f"cs-{track}-{rule}": "satisfied" for rule in satisfied},
         **{f"cs-{track}-{rule}": "unverified" for rule in unverified},
     }
@@ -194,10 +154,69 @@ def test_cs_track_requirements(track, courses, remove, fails, satisfied, unverif
         failed_requirement: "unsatisfied",
     }
     assert incomplete.status == "invalid"
-    
 
 
+def test_cs_general_requirements():
+    _assert_cs_track_requirements(
+        "general",
+        "CMSC411 CMSC417 CMSC420 CMSC430 CMSC451 CMSC335 CMSC425",
+        "CMSC417",
+        "upper-five",
+        ("upper-areas", "upper-five"),
+        ("upper-electives-two",),
+    )
 
 
+def test_cs_cybersecurity_requirements():
+    _assert_cs_track_requirements(
+        "cybersecurity",
+        "CMSC414 CMSC456 CMSC411 CMSC412 CMSC417 CMSC430 CMSC335",
+        "CMSC417",
+        "choose-four",
+        ("third-area", "required", "choose-four"),
+        ("elective",),
+    )
 
 
+def test_cs_data_science_requirements():
+    _assert_cs_track_requirements(
+        "data-science",
+        "CMSC320 CMSC422 CMSC424 CMSC420 CMSC451 CMSC411 CMSC430",
+        "CMSC430",
+        "choose-two",
+        ("stat-math", "required", "choose-one-first", "choose-one-second", "choose-two"),
+        (),
+    )
+
+
+def test_cs_machine_learning_requirements():
+    _assert_cs_track_requirements(
+        "machine-learning",
+        "CMSC320 CMSC421 CMSC422 MATH401 CMSC473 CMSC411 CMSC430 CMSC420",
+        "CMSC473",
+        "choose-two",
+        ("math", "two-more-areas", "five-area-courses", "required", "choose-two"),
+        ("electives",),
+    )
+
+
+def test_cs_machine_learning_requires_five_area_courses():
+    _assert_cs_track_requirements(
+        "machine-learning",
+        "CMSC320 CMSC421 CMSC422 MATH401 CMSC473 CMSC411 CMSC430 CMSC420",
+        "CMSC420",
+        "five-area-courses",
+        ("math", "two-more-areas", "five-area-courses", "required", "choose-two"),
+        ("electives",),
+    )
+
+
+def test_cs_quantum_information_requirements():
+    _assert_cs_track_requirements(
+        "quantum-information",
+        "CMSC457 PHYS467 CMSC411 CMSC420 CMSC430 CMSC451 CMSC335",
+        "CMSC451",
+        "choose-four",
+        ("math", "two-areas", "required", "choose-four"),
+        ("elective", "allocation-policy"),
+    )
