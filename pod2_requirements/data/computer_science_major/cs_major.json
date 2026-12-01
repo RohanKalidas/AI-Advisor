@@ -1,5 +1,22 @@
 [
   {
+    "requirement_id": "cs-math",
+    "name": "CS required calculus",
+    "category": "major",
+    "allow_overlap": true,
+    "program": "CS-major",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        { "kind": "course", "course_id": "MATH140", "min_grade": "C-" },
+        { "kind": "course", "course_id": "MATH141", "min_grade": "C-" }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
+    "verified": false
+  },
+  {
     "requirement_id": "cs-lower-core",
     "name": "CS lower level core",
     "category": "major",
@@ -26,23 +43,6 @@
     "verified": false
   },
   {
-    "requirement_id": "cs-math",
-    "name": "CS required calculus",
-    "category": "major",
-    "allow_overlap": true,
-    "program": "CS-major",
-    "catalog_year": 2026,
-    "rule": {
-      "kind": "all_of",
-      "children": [
-        { "kind": "course", "course_id": "MATH140", "min_grade": "C-" },
-        { "kind": "course", "course_id": "MATH141", "min_grade": "C-" }
-      ]
-    },
-    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
-    "verified": false
-  },
-  {
     "requirement_id": "cs-upper-math",
     "name": "CS additional MATH, AMSC, or STAT course",
     "category": "major",
@@ -62,13 +62,24 @@
     "program": "CS-major",
     "catalog_year": 2026,
     "rule": {
-        "kind": "any_of",
-        "children": [
-            { "kind": "course", "course_id": "STAT400", "min_grade": "C-" },
-            { "kind": "course", "course_id": "STAT410", "min_grade": "C-" }
-        ]
+      "kind": "text",
+      "text": "Complete one 400-level STAT course of at least 3 credits whose prerequisite is MATH141 or higher and which is not cross-listed with CMSC. Minimum grade C-. STAT400 and STAT410 are examples, not a complete eligibility list. Check the actual course prerequisites and cross-listing. Data Science separately requires STAT400. This course and the additional MATH/AMSC/STAT requirement need distinct courses; neither allocation may also satisfy the ULC."
     },
     "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
     "verified": false
+  },
+  {
+    "requirement_id": "cs-upper-level-allocation-policy",
+    "name": "CS upper level allocation and manual eligibility review",
+    "category": "major",
+    "program": "CS-major",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "text": "Manual review: the General Track requires five distinct approved 400-level distributive-area courses across at least three areas, with at most three assigned to any one area. Apply the selected specialization course counts rather than imposing the General Track five-course count on every specialization. For Machine Learning, require breadth across at least three areas without a separate five-area-course minimum, following the lead-reported uAchieve policy decision. A dual-area course such as CMSC471 contributes to only one area in that allocation. Apply the selected track requirements and its separate elective-credit total; breadth/count checks may inspect the same courses without awarding duplicate credit. Term-specific topics need their exact offering and topic checked against the current department list; the structured regular-course pools are not exhaustive. Former numbers, cross-listed aliases, credit-only equivalents, repeated attempts and variable-credit/STIC courses require earned-credit and equivalency review. CMSC460/466 alternatives represent one credit-bearing choice. Do not reuse an allocated track course as additional elective credit. Minimum grade C-. Check the common core together with exactly one track and ULC; allow_overlap alone does not implement a global allocation."
+    },
+    "source_url": "https://undergrad.cs.umd.edu/general-track-degree-requirements-distributive-areas-all-tracks",
+    "verified": false,
+    "allow_overlap": false
   }
 ]
