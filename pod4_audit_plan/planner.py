@@ -11,6 +11,22 @@ from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, Planned
                       Requirement, StudentProfile, TakenCourse)
 from pod1_data_graph.evaluator import PrereqEvaluatorImpl, GRADES, grade_meets, _rank
 
+NOT_TAKEN_GRADES = {"W", "I", "F"}     # withdrawn, incomplete, failed: no credit, treated as not taken
+
+def _assumed(courses):
+    """Planning assumptions. Rows with a W, I, or F grade are dropped (not taken). In-progress
+    courses will be passed (A+). AP/transfer credit with no usable letter grade counts as meeting
+    any minimum grade; a transfer course with a real letter grade keeps it."""
+    out = []
+    for t in courses:
+        if (t.grade or "").strip().upper() in NOT_TAKEN_GRADES:
+            continue
+        grade = t.grade
+        if t.status == "in_progress" or (t.status == "transfer" and t.grade not in GRADES):
+            grade = "A+"
+        out.append(t.model_copy(update={"status": "completed", "grade": grade}))
+    return out
+
 def _best_attempts(taken):
     """One TakenCourse per course id: the best attempt, ranked the same way as PrereqEvaluatorImpl."""
     best = {}
@@ -129,9 +145,12 @@ def _met(course_id, min_grade, have):
 
 
 def _has_other(node):
-    """True if a prerequisite tree can't be satisfied by code alone (unparsed, or a permission-type node)."""
-    if node is None or node.kind == "other":
+    """True if a prerequisite tree has a part code can't check, other than a permission requirement
+    (those can still be planned, with a warning)."""
+    if node is None:
         return True
+    if node.kind == "other":
+        return not any(w in (node.text or "").lower() for w in ("permission", "approval"))
     return any(_has_other(ch) for ch in node.children)
 
 
@@ -174,6 +193,31 @@ def _pick_courses(rule, have, prefer=lambda cid: True):
         return open_[:max(need, 0)]
     return []
 
+PLACE_WITHOUT_SAME_SEASON_HISTORY = True
+
+def _base_rank(course, term):
+    """0 = confirmed, 1 = offered in the same season before (a guess), 2 = no better evidence
+    (last resort, only if the setting allows it), None = not allowed."""
+    offered = course.semesters_offered
+    if term in offered:
+        return 0
+    if any(t % 100 == term % 100 for t in offered):
+        return 1
+    return 2 if PLACE_WITHOUT_SAME_SEASON_HISTORY else None
+
+def _offer_rank(course, term, window):
+    """The rank for placing `course` in `term`, or None to skip this term. A term is skipped
+    only if a term with better evidence is still ahead in the window."""
+    rank = _base_rank(course, term)
+    if rank is None:
+        return None
+    for later in window:
+        if later > term:
+            better = _base_rank(course, later)
+            if better is not None and better < rank:
+                return None
+    return rank
+
 class Planner:
     def __init__(self, courses: list[Course], requirements: list[Requirement]):
         self.courses = {c.course_id: c for c in courses}
@@ -183,8 +227,7 @@ class Planner:
     def validate(self, profile: StudentProfile, plan: Plan, max_credits: float = 18) -> Plan:
         issues, out = [], []
         skipped = set()    # checks that could not be fully performed
-        assumed = [t.model_copy(update={"status": "completed", "grade": "A+" if t.status == "in_progress" else t.grade})
-                   for t in profile.courses]
+        assumed = _assumed(profile.courses)
         for sem in sorted(plan.semesters, key=lambda s: s.term):
             snapshot = StudentProfile(courses=list(assumed), programs=profile.programs)
             fixed, total = [], 0.0
@@ -259,9 +302,7 @@ class Planner:
 
     def generate(self, req: PlanRequest) -> Plan:
         profile = req.profile
-        assumed = [t.model_copy(update={"status": "completed",
-                                        "grade": "A+" if t.status == "in_progress" else t.grade})
-                   for t in profile.courses]
+        assumed = _assumed(profile.courses)
         have = {cid: t.grade for cid, t in _best_attempts(assumed).items()}
         terms = _terms_between(req.start_term, req.effective_graduation_term)
 
@@ -269,7 +310,7 @@ class Planner:
             """Worth choosing: in the catalog, offered in the window, no unparsed or permission prerequisite."""
             course = self.courses.get(cid)
             return (course is not None and not _has_other(course.prereq_tree)
-                    and any(t in course.semesters_offered for t in terms))
+                    and any(_offer_rank(course, t, terms) in (0, 1) for t in terms))
 
         wanted = []
         for r in self.requirements:
@@ -296,16 +337,20 @@ class Planner:
         for term in terms:
             snapshot = StudentProfile(courses=list(assumed), programs=profile.programs)
             chosen, total = [], 0.0
-            for cid in sorted(remaining, key=lambda x: (-unlocks[x], x)):
+            ranked = sorted((_offer_rank(self.courses[cid], term, terms), -unlocks[cid], cid)
+                            for cid in remaining
+                            if _offer_rank(self.courses[cid], term, terms) is not None)
+            for rank, _, cid in ranked:
                 course = self.courses[cid]
-                if term not in course.semesters_offered:
-                    continue                                         # only confirmed offerings
-                if self.evaluator.check(cid, snapshot).status != "eligible":
-                    continue                                         # unknown is never eligible
+                res = self.evaluator.check(cid, snapshot)
+                only_permission = (res.status == "unknown"
+                                   and all(b.kind == "permission_required" for b in res.blockers))
+                if res.status != "eligible" and not only_permission:
+                    continue                    # unknown is never eligible, except when only permission is missing
                 if total + course.credits_min > req.max_credits_per_term:
                     continue
                 chosen.append(PlannedCourse(course_id=cid, credits=course.credits_min,
-                                            offering_confirmed=True))
+                                            offering_confirmed=(rank == 0)))
                 total += course.credits_min
             if chosen:
                 semesters.append(PlannedSemester(term=term, label=_label(term), courses=chosen))
@@ -313,3 +358,5 @@ class Planner:
                 remaining = [cid for cid in remaining if cid not in placed]
                 assumed += [TakenCourse(course_id=pc.course_id, grade="A+", credits=pc.credits) for pc in chosen]
         return self.validate(profile, Plan(semesters=semesters), max_credits=req.max_credits_per_term)
+
+
