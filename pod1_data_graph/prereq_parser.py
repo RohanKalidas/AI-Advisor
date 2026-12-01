@@ -118,7 +118,8 @@ def _parse_atom(text, grade):
         return _other(text)
     m = ONE_OF_RE.fullmatch(text)
     if m:
-        return _parse_clause(m.group(1), grade)
+        items, _ = _split_items(m.group(1))
+        return _collapse("any_of", [_parse_atom(i, grade) for i in items])
     if _wrapped(text):
         return _parse_top(text[1:-1].strip())
     if COURSE_FULL.fullmatch(text):

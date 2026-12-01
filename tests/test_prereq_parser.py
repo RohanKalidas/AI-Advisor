@@ -99,3 +99,11 @@ def test_stray_semicolon_period_does_not_break_the_parse():
 def test_math_eligibility_clause_is_one_other():
     t = parse_prereq("Must have math eligibility of MATH107 or higher and math eligibility is based on Math Placement Exam.")
     assert t.kind == "other" and "MATH107" in t.text
+
+def test_one_of_with_plain_commas_is_any_of():
+    t = parse_prereq("Minimum grade of C- in MATH241 and one of (MATH240, MATH461).")
+    assert shape(t) == ("all_of", [("MATH241", "C-"),
+                                   ("any_of", [("MATH240", "C-"), ("MATH461", "C-")])])
+    t = parse_prereq("MATH246 and one of (MATH240, MATH341, or MATH461).")
+    assert shape(t) == ("all_of", [("MATH246", None),
+                                   ("any_of", [("MATH240", None), ("MATH341", None), ("MATH461", None)])])
