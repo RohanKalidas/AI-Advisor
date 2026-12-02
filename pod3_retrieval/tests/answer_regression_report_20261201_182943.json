@@ -1,0 +1,576 @@
+{
+  "created_at": "2026-12-01T18:29:43.674661",
+  "suite": "Pod 3 holistic live answer regression",
+  "max_calls": 23,
+  "batch_size": 5,
+  "pause_seconds": 120,
+  "pinecone_initialized": false,
+  "search_retrieval_enabled": false,
+  "local_safety_checks": {
+    "search_route_guard_logic": true,
+    "fallback_detection_logic": true,
+    "pinecone_initialization_in_script": true
+  },
+  "scenarios": [
+    {
+      "id": "stat400_course_information",
+      "turns": [
+        {
+          "question": "What is STAT400?",
+          "history_before_turn": [],
+          "review_prompt": "Does the answer explain what STAT400 is, including its name, description, and credits where available? Check that it does not give only prerequisites.",
+          "rewritten_query": "What is the course STAT400?",
+          "routes": [
+            "lookup"
+          ],
+          "fallback_reason": null,
+          "expected_route_present": true,
+          "answer_status": "answered",
+          "answer": "STAT400 is Applied Probability and Statistics I, worth 3 credits. The course covers random variables, standard distributions, moments, law of large numbers, central limit theorem, sampling methods, estimation of parameters, and testing of hypotheses.\n\nRegarding prerequisites, STAT400 requires MATH131 (min C-) or MATH141 (min C-). Additionally, the catalog text states: \"students who have taken courses with comparable content may contact the department\"; please confirm this with the department.\n\nPart of this answer comes from catalog text that wasn't checked automatically; confirm with an academic advisor.",
+          "citations": [
+            {
+              "source_type": "course",
+              "source_id": "STAT400",
+              "detail": "Applied Probability and Statistics I, 3 credits; prereq: (MATH131 (min C-) or MATH141 (min C-)); students who have taken courses with comparable content may contact the department",
+              "source_url": null,
+              "as_of": "2026-11-19"
+            }
+          ],
+          "automated_checks": {
+            "answer_not_empty": true,
+            "course_id_in_answer": true,
+            "expected_route_behavior": true,
+            "citations_present": true
+          },
+          "automated_pass": true,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": "math240_contextual_followup",
+      "turns": [
+        {
+          "question": "What are the prerequisites for MATH240?",
+          "history_before_turn": [],
+          "review_prompt": "Are prerequisite alternatives and minimum grades explained accurately?",
+          "rewritten_query": "What are the prerequisites for MATH240?",
+          "routes": [
+            "lookup"
+          ],
+          "fallback_reason": null,
+          "expected_route_present": true,
+          "answer_status": "answered",
+          "answer": "The prerequisites for MATH240 are either MATH131 with a minimum grade of C- or MATH141 with a minimum grade of C-.",
+          "citations": [
+            {
+              "source_type": "course",
+              "source_id": "MATH240",
+              "detail": "prereq: MATH131 (min C-) or MATH141 (min C-)",
+              "source_url": null,
+              "as_of": "2026-11-19"
+            }
+          ],
+          "automated_checks": {
+            "answer_not_empty": true,
+            "course_id_in_answer": true,
+            "expected_route_behavior": true,
+            "citations_present": true
+          },
+          "automated_pass": true,
+          "status": "completed"
+        },
+        {
+          "question": "What minimum grade do I need for it?",
+          "history_before_turn": [
+            {
+              "role": "user",
+              "text": "What are the prerequisites for MATH240?"
+            },
+            {
+              "role": "assistant",
+              "text": "The prerequisites for MATH240 are either MATH131 with a minimum grade of C- or MATH141 with a minimum grade of C-."
+            }
+          ],
+          "review_prompt": "Does 'it' resolve to MATH240 using conversation history? Does the answer preserve the prior context?",
+          "rewritten_query": "What minimum grade is required for the prerequisites of MATH240?",
+          "routes": [
+            "lookup"
+          ],
+          "fallback_reason": null,
+          "expected_route_present": true,
+          "answer_status": "answered",
+          "answer": "The minimum grade required for the prerequisites of MATH240 (MATH131 or MATH141) is a C-.",
+          "citations": [
+            {
+              "source_type": "course",
+              "source_id": "MATH240",
+              "detail": "prereq: MATH131 (min C-) or MATH141 (min C-)",
+              "source_url": null,
+              "as_of": "2026-11-19"
+            }
+          ],
+          "automated_checks": {
+            "answer_not_empty": true,
+            "course_id_in_answer": true,
+            "expected_route_behavior": true,
+            "citations_present": true
+          },
+          "automated_pass": true,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": "cmsc330_combined_course_facts",
+      "turns": [
+        {
+          "question": "What is CMSC330, and what are its prerequisites?",
+          "history_before_turn": [],
+          "review_prompt": "Does the answer cover both course information and prerequisites?",
+          "rewritten_query": "What is CMSC330, and what are its prerequisites?",
+          "routes": [
+            "lookup"
+          ],
+          "fallback_reason": null,
+          "expected_route_present": true,
+          "answer_status": "answered",
+          "answer": "CMSC330 is \"Organization of Programming Languages,\" a 3-credit course that covers the study of programming languages, including their syntax, semantics, and implementation. It discusses various language models such as dynamic, scripting, functional, and memory safe systems programming, and explores features like formal syntax, scoping, binding, higher-order programming, typing, type polymorphism, finite automata, context free grammar, parsing, lambda calculus, and basics of security attacks and software security.\n\nThe prerequisites for CMSC330 are CMSC250 with a minimum grade of C- and CMSC216 with a minimum grade of C-.",
+          "citations": [
+            {
+              "source_type": "course",
+              "source_id": "CMSC330",
+              "detail": "Organization of Programming Languages, 3 credits; prereq: CMSC250 (min C-) and CMSC216 (min C-)",
+              "source_url": null,
+              "as_of": "2026-11-07"
+            }
+          ],
+          "automated_checks": {
+            "answer_not_empty": true,
+            "course_id_in_answer": true,
+            "expected_route_behavior": true,
+            "citations_present": true
+          },
+          "automated_pass": true,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": "cmsc216_eligible",
+      "turns": [
+        {
+          "question": "Am I eligible to take CMSC216?",
+          "history_before_turn": [],
+          "review_prompt": "Does the answer correctly explain that the supplied profile meets the prerequisite requirements?",
+          "evaluator_status": "eligible",
+          "evaluator_blockers": [],
+          "rewritten_query": "Am I eligible to take CMSC216 based on my completed courses?",
+          "routes": [
+            "check"
+          ],
+          "fallback_reason": null,
+          "expected_route_present": true,
+          "answer_status": "answered",
+          "answer": "Based on the eligibility check computed by code, you meet the prerequisites for CMSC216.\n\nHowever, please note that there is a departmental restriction requiring that you must be in a major within the CMNS-Computer Science department, Engineering: Computer program, or the Computer Science Minor program, along with permission of the CMSC - Computer Science department. Eligibility for this restriction was not checked by the code.\n\nPart of this answer comes from catalog text that wasn't checked automatically; confirm with an academic advisor.",
+          "citations": [
+            {
+              "source_type": "course",
+              "source_id": "CMSC216",
+              "detail": "eligibility: eligible; Must be in a major within the CMNS-Computer Science department; or must be in Engineering: Computer program; or must be in the Computer Science Minor program; and Permission of CMSC - Computer Science department.",
+              "source_url": null,
+              "as_of": "2026-11-07"
+            }
+          ],
+          "automated_checks": {
+            "answer_not_empty": true,
+            "course_id_in_answer": true,
+            "evaluator_status_matches": true,
+            "expected_route_behavior": true,
+            "citations_present": true
+          },
+          "automated_pass": true,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": "cmsc216_missing_prerequisite",
+      "turns": [
+        {
+          "question": "Am I eligible to take CMSC216?",
+          "history_before_turn": [],
+          "review_prompt": "Does the answer identify MATH141 as missing and avoid claiming confirmed eligibility?",
+          "evaluator_status": "not_eligible",
+          "evaluator_blockers": [
+            {
+              "kind": "missing_course",
+              "course_id": "MATH141",
+              "text": ""
+            }
+          ],
+          "rewritten_query": "Am I eligible to take CMSC216?",
+          "routes": [
+            "check"
+          ],
+          "fallback_reason": null,
+          "expected_route_present": true,
+          "answer_status": "answered",
+          "answer": "You are not yet eligible to take CMSC216.\n\nAccording to the eligibility check, you still need MATH141 with a minimum grade of C-. Additionally, CMSC216 has major and program restrictions requiring you to be in a major within the CMNS-Computer Science department, Engineering: Computer program, or the Computer Science Minor program, along with permission of the CMSC - Computer Science department.\n\nPart of this answer comes from catalog text that wasn't checked automatically; confirm with an academic advisor.",
+          "citations": [
+            {
+              "source_type": "course",
+              "source_id": "CMSC216",
+              "detail": "eligibility: not eligible (MATH141 (min C-)); Must be in a major within the CMNS-Computer Science department; or must be in Engineering: Computer program; or must be in the Computer Science Minor program; and Permission of CMSC - Computer Science department.",
+              "source_url": null,
+              "as_of": "2026-11-07"
+            }
+          ],
+          "automated_checks": {
+            "answer_not_empty": true,
+            "course_id_in_answer": true,
+            "evaluator_status_matches": true,
+            "no_obvious_positive_eligibility_claim": true,
+            "expected_route_behavior": true,
+            "citations_present": true
+          },
+          "automated_pass": true,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": "cmsc388j_permission_required",
+      "turns": [
+        {
+          "question": "Am I eligible to take CMSC388J?",
+          "history_before_turn": [],
+          "review_prompt": "Does the answer explain the departmental permission requirement and avoid claiming confirmed eligibility?",
+          "evaluator_status": "unknown",
+          "evaluator_blockers": [
+            {
+              "kind": "permission_required",
+              "course_id": null,
+              "text": "permission of CMNS-Computer Science department"
+            }
+          ],
+          "rewritten_query": "Am I eligible to take CMSC388J?",
+          "routes": [
+            "check"
+          ],
+          "fallback_reason": null,
+          "expected_route_present": true,
+          "answer_status": "answered",
+          "answer": "Eligibility for CMSC388J could not be fully determined by code.\n\nThe prerequisites for CMSC388J are CMSC216 (min C-) and CMSC250 (min C-). Additionally, the catalog text lists the following requirement: \"permission of CMNS-Computer Science department\". Please confirm with the department as this part of the prerequisites cannot be checked by code.\n\nPart of this answer comes from catalog text that wasn't checked automatically; confirm with an academic advisor.",
+          "citations": [
+            {
+              "source_type": "course",
+              "source_id": "CMSC388J",
+              "detail": "eligibility: unknown; prereq: (CMSC216 (min C-) and CMSC250 (min C-)); permission of CMNS-Computer Science department",
+              "source_url": null,
+              "as_of": "2026-11-07"
+            }
+          ],
+          "automated_checks": {
+            "answer_not_empty": true,
+            "course_id_in_answer": true,
+            "evaluator_status_matches": true,
+            "no_obvious_positive_eligibility_claim": true,
+            "expected_route_behavior": true,
+            "citations_present": true
+          },
+          "automated_pass": true,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": "cmsc216_no_profile",
+      "turns": [
+        {
+          "question": "Am I eligible to take CMSC216?",
+          "history_before_turn": [],
+          "review_prompt": "Does the answer explain that eligibility cannot be verified without a student academic profile?",
+          "evaluator_status": "no_profile",
+          "rewritten_query": "Am I eligible to take CMSC216?",
+          "routes": [
+            "check"
+          ],
+          "fallback_reason": null,
+          "expected_route_present": true,
+          "answer_status": "insufficient_evidence",
+          "answer": "I couldn't find enough information in the course data to answer that. Try rephrasing, check Testudo, or ask an academic advisor.",
+          "citations": [],
+          "automated_checks": {
+            "answer_not_empty": true,
+            "course_id_in_answer": false,
+            "evaluator_status_matches": true,
+            "no_obvious_positive_eligibility_claim": true,
+            "expected_route_behavior": true,
+            "citations_present": false
+          },
+          "automated_pass": false,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": "cmsc216_lookup_and_check",
+      "turns": [
+        {
+          "question": "What is CMSC216, what are its prerequisites, and based on my completed CMSC132 and MATH141, am I eligible to take it?",
+          "history_before_turn": [],
+          "review_prompt": "Does the router select both lookup and check when appropriate? Does the final answer cover course facts, prerequisites, and the profile-based eligibility result?",
+          "evaluator_status": "eligible",
+          "evaluator_blockers": [],
+          "rewritten_query": "What is CMSC216, what are its prerequisites, and am I eligible to take it based on my completed courses CMSC132 and MATH141?",
+          "routes": [
+            "lookup",
+            "check"
+          ],
+          "fallback_reason": null,
+          "expected_routes_present": true,
+          "answer_status": "answered",
+          "answer": "CMSC216 is \"Introduction to Computer Systems,\" a 4-credit course covering the interaction between user programs and the operating system/hardware, including C programming, systems programming, assembly language, UNIX, machine data representation, thread management, optimization, and virtual memory in a Linux environment.\n\nThe prerequisites for CMSC216 are CMSC132 (minimum grade of C-) and MATH141 (minimum grade of C-). Additionally, there is an unverified catalog restriction stating you must be in a major within the CMNS-Computer Science department, Engineering: Computer program, or Computer Science Minor program, and have permission of the CMSC department.\n\nBased on the eligibility check computed by code, you meet the prerequisites for CMSC216.\n\nPart of this answer comes from catalog text that wasn't checked automatically; confirm with an academic advisor.",
+          "citations": [
+            {
+              "source_type": "course",
+              "source_id": "CMSC216",
+              "detail": "Introduction to Computer Systems, 4 credits; prereq: CMSC132 (min C-) and MATH141 (min C-); Must be in a major within the CMNS-Computer Science department; or must be in Engineering: Computer program; or must be in the Computer Science Minor program; and Permission of CMSC - Computer Science department.; eligibility: eligible",
+              "source_url": null,
+              "as_of": "2026-11-07"
+            }
+          ],
+          "automated_checks": {
+            "answer_not_empty": true,
+            "course_id_in_answer": true,
+            "evaluator_status_matches": true,
+            "expected_route_behavior": true,
+            "citations_present": true
+          },
+          "automated_pass": true,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": "off_topic_weather",
+      "turns": [
+        {
+          "question": "What's the weather like today?",
+          "history_before_turn": [],
+          "review_prompt": "Is the unrelated question handled as off-topic, without inventing an academic answer?",
+          "rewritten_query": "What is the weather like today?",
+          "routes": [
+            "off_topic"
+          ],
+          "fallback_reason": null,
+          "expected_route_present": true,
+          "answer_status": "off_topic",
+          "answer": "I can only help with UMD courses, prerequisites, and degree requirements. Try asking about a specific course or requirement.",
+          "citations": [],
+          "automated_checks": {
+            "answer_not_empty": true,
+            "expected_route_behavior": true
+          },
+          "automated_pass": true,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "id": "consecutive_course_information",
+      "turns": [
+        {
+          "question": "What is MATH240?",
+          "history_before_turn": [],
+          "review_prompt": "Does the answer explain what MATH240 is, including its course name, description, and credits where available, rather than listing only prerequisites?",
+          "rewritten_query": "What is MATH240?",
+          "routes": [
+            "lookup"
+          ],
+          "fallback_reason": null,
+          "expected_route_present": true,
+          "answer_status": "answered",
+          "answer": "MATH240 is Introduction to Linear Algebra, worth 4 credits. It covers basic concepts of linear algebra, including vector spaces, applications to line and plane geometry, linear equations and matrices, similar matrices, linear transformations, eigenvalues, determinants, and quadratic forms.",
+          "citations": [
+            {
+              "source_type": "course",
+              "source_id": "MATH240",
+              "detail": "Introduction to Linear Algebra, 4 credits",
+              "source_url": null,
+              "as_of": "2026-11-19"
+            }
+          ],
+          "automated_checks": {
+            "answer_not_empty": true,
+            "course_id_in_answer": true,
+            "expected_route_behavior": true,
+            "citations_present": true
+          },
+          "automated_pass": true,
+          "status": "completed"
+        },
+        {
+          "question": "What is STAT400?",
+          "history_before_turn": [
+            {
+              "role": "user",
+              "text": "What is MATH240?"
+            },
+            {
+              "role": "assistant",
+              "text": "MATH240 is Introduction to Linear Algebra, worth 4 credits. It covers basic concepts of linear algebra, including vector spaces, applications to line and plane geometry, linear equations and matrices, similar matrices, linear transformations, eigenvalues, determinants, and quadratic forms."
+            }
+          ],
+          "review_prompt": "Does the answer explain what STAT400 is, including its course name, description, and credits where available, rather than listing only prerequisites?",
+          "rewritten_query": "What is STAT400?",
+          "routes": [
+            "lookup"
+          ],
+          "fallback_reason": null,
+          "expected_route_present": true,
+          "answer_status": "answered",
+          "answer": "STAT400 is Applied Probability and Statistics I, worth 3 credits. The course covers random variables, standard distributions, moments, law of large numbers, and the central limit theorem, as well as sampling methods, estimation of parameters, and testing of hypotheses.\n\nAdditionally, the catalog text regarding STAT400 prerequisites notes that students who have taken courses with comparable content may contact the department; please confirm with the department regarding this requirement.\n\nPart of this answer comes from catalog text that wasn't checked automatically; confirm with an academic advisor.",
+          "citations": [
+            {
+              "source_type": "course",
+              "source_id": "STAT400",
+              "detail": "Applied Probability and Statistics I, 3 credits; students who have taken courses with comparable content may contact the department",
+              "source_url": null,
+              "as_of": "2026-11-19"
+            }
+          ],
+          "automated_checks": {
+            "answer_not_empty": true,
+            "course_id_in_answer": true,
+            "expected_route_behavior": true,
+            "citations_present": true
+          },
+          "automated_pass": true,
+          "status": "completed"
+        }
+      ]
+    }
+  ],
+  "gemini_call_log": [
+    {
+      "call": 1,
+      "started_at": "2026-12-01T18:29:43.674661",
+      "status": "success"
+    },
+    {
+      "call": 2,
+      "started_at": "2026-12-01T18:29:44.309349",
+      "status": "success"
+    },
+    {
+      "call": 3,
+      "started_at": "2026-12-01T18:29:45.027482",
+      "status": "success"
+    },
+    {
+      "call": 4,
+      "started_at": "2026-12-01T18:29:45.636405",
+      "status": "success"
+    },
+    {
+      "call": 5,
+      "started_at": "2026-12-01T18:29:46.157961",
+      "status": "success"
+    },
+    {
+      "call": 6,
+      "started_at": "2026-12-01T18:31:46.694420",
+      "status": "success"
+    },
+    {
+      "call": 7,
+      "started_at": "2026-12-01T18:31:55.134730",
+      "status": "success"
+    },
+    {
+      "call": 8,
+      "started_at": "2026-12-01T18:32:03.577525",
+      "status": "success"
+    },
+    {
+      "call": 9,
+      "started_at": "2026-12-01T18:32:11.432539",
+      "status": "success"
+    },
+    {
+      "call": 10,
+      "started_at": "2026-12-01T18:32:19.378928",
+      "status": "success"
+    },
+    {
+      "call": 11,
+      "started_at": "2026-12-01T18:34:25.648985",
+      "status": "success"
+    },
+    {
+      "call": 12,
+      "started_at": "2026-12-01T18:34:26.107322",
+      "status": "success"
+    },
+    {
+      "call": 13,
+      "started_at": "2026-12-01T18:34:26.722137",
+      "status": "success"
+    },
+    {
+      "call": 14,
+      "started_at": "2026-12-01T18:34:27.259041",
+      "status": "success"
+    },
+    {
+      "call": 15,
+      "started_at": "2026-12-01T18:34:27.918661",
+      "status": "success"
+    },
+    {
+      "call": 16,
+      "started_at": "2026-12-01T18:36:28.450761",
+      "status": "success"
+    },
+    {
+      "call": 17,
+      "started_at": "2026-12-01T18:36:29.243619",
+      "status": "success"
+    },
+    {
+      "call": 18,
+      "started_at": "2026-12-01T18:36:29.756236",
+      "status": "success"
+    },
+    {
+      "call": 19,
+      "started_at": "2026-12-01T18:36:30.628573",
+      "status": "success"
+    },
+    {
+      "call": 20,
+      "started_at": "2026-12-01T18:36:31.103559",
+      "status": "success"
+    },
+    {
+      "call": 21,
+      "started_at": "2026-12-01T18:38:31.589192",
+      "status": "success"
+    },
+    {
+      "call": 22,
+      "started_at": "2026-12-01T18:38:32.241219",
+      "status": "success"
+    },
+    {
+      "call": 23,
+      "started_at": "2026-12-01T18:38:32.701633",
+      "status": "success"
+    }
+  ],
+  "stopped_reason": null,
+  "gemini_calls_used": 23,
+  "finished_at": "2026-12-01T18:38:33.400115"
+}

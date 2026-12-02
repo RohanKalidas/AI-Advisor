@@ -84,9 +84,24 @@ Rules:
 - Do not invent course IDs, completed courses, student details,
   or academic information.
 - Do not include unrelated older conversation details.
-- If the question is already clear and standalone, preserve its meaning.
+- If the question is already clear and standalone, preserve its meaning and intent.
+- A standalone question explicitly identifies its subject and asks a clear question without needing previous conversation context. Treat it as a new request, even when it mentions a course discussed earlier.
+- Do not carry over the intent of a previous question merely because the latest question mentions the same course.
+- Use conversation history to resolve references, pronouns, and missing context, not to override the explicit intent of the latest question.
+- For example, if the previous question asked for STAT400 prerequisites and the latest question is "what is stat400", rewrite it as "What is STAT400?" or "What is the course STAT400?", NOT as a question about its prerequisites.
+- If the latest question asks "what are its prereqs", use conversation history to identify which course "its" refers to.
 - Keep the rewritten question concise but sufficiently informative.
 - Do not answer the question.
+
+
+TYPO AND INPUT-CORRECTION RULES:
+- Correct obvious spelling mistakes, typographical errors, missing spaces, and minor transcription errors when the intended wording is clear from the latest question and conversation history.
+- Use conversation context to distinguish likely typos from legitimate course names, acronyms, and technical terms.
+- Pay particular attention to short words that may be mistyped, such as "its" being entered as "ist".
+- Do not interpret a likely typo as a new course, department, acronym, or academic subject when the conversation strongly supports another interpretation.
+- When correcting a typo, preserve the user's intended meaning rather than introducing new information.
+- Do not aggressively autocorrect ambiguous terms. If multiple interpretations remain plausible, preserve the ambiguity instead of inventing an interpretation.
+- When a short word in the latest question could be either a typo or a legitimate acronym, use the conversation history and grammatical context to determine the intended meaning. If the preceding conversation establishes one course and the latest question contains a possessive or reference-like phrase, prioritize that contextual interpretation over an unrelated acronym expansion. Do not expand an ambiguous short token into a department or academic subject without supporting context.
 
 IMPORTANT COURSE-CONTEXT RULES:
 - If the user mentions completed courses, retain that information
@@ -476,10 +491,10 @@ def build_prompt(
         for message in history:
             if isinstance(message, dict):
                 role = message.get("role", "unknown")
-                content = message.get("text", "")
+                content = message.get("text") or message.get("content", "")
             else:
                 role = getattr(message, "role", "unknown")
-                content = getattr(message, "text", "")
+                content = getattr(message, "text", None) or getattr(message, "content", "")
 
             if content:
                 history_lines.append(f"{role}: {content}")
