@@ -1,7 +1,9 @@
 """
 The real RecordStore behind fetchers.py: courses from Pod 1, requirements from Pod 2.
 
-* Courses: Pod 1's InMemoryCourseGraph (load_courses on courses_CMSC_parsed.json, the output of apply_trees.py).
+* Courses: Pod 1's InMemoryCourseGraph over every courses_*_parsed.json (the output
+  of apply_trees.py), loaded by courses.load_catalog_courses, the same loader
+  ingest_courses.py uses for Pinecone.
 * Requirements: Pod 2 has no store class yet, only JSON files, so this module
   loads pod2_requirements/data/*.json into a plain id -> Requirement dict.
   This is NOT the RequirementStore from contract.py; that's Pod 2's to build.
@@ -18,11 +20,9 @@ from pathlib import Path
 from typing import Iterable, Optional, Protocol, Union
 
 from contract import Course, Requirement
-from pod1_data_graph.course_graph import InMemoryCourseGraph, load_courses
+from pod1_data_graph.course_graph import InMemoryCourseGraph
+from pod3_retrieval.courses import COURSES_DATA_DIR, load_catalog_courses
 from pod3_retrieval.ids import REQ_DATA_DIR
-
-ROOT = Path(__file__).resolve().parents[1]
-COURSES_PATH = ROOT / "pod1_data_graph" / "data" / "courses_CMSC_parsed.json"
 
 PathLike = Union[str, Path]
 
@@ -66,10 +66,10 @@ class CatalogStore:
             self.requirements[r.requirement_id] = r
 
     @classmethod
-    def default(cls, courses_path: PathLike = COURSES_PATH,
+    def default(cls, courses_source: PathLike = COURSES_DATA_DIR,
                 requirements_dir: PathLike = REQ_DATA_DIR) -> "CatalogStore":
-        """Pod 1's CMSC courses + all of Pod 2's requirement files."""
-        return cls(InMemoryCourseGraph(load_courses(courses_path)),
+        """All of Pod 1's parsed course files + all of Pod 2's requirement files."""
+        return cls(InMemoryCourseGraph(load_catalog_courses(courses_source)),
                    load_requirements(requirements_dir))
 
     def get_course(self, course_id: str) -> Optional[Course]:

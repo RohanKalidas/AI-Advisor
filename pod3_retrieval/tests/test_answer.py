@@ -11,7 +11,7 @@ from datetime import date
 import pytest
 from contract import Course
 from pod3_retrieval.answer import (
-    INSUFFICIENT_TEXT, MAX_ANSWER_CHARS, assemble, generate_answer, parse_tags, strip_tags,
+    INSUFFICIENT_TEXT, MAX_ANSWER_CHARS, UNVERIFIED_CAVEAT, assemble, generate_answer, parse_tags, strip_tags,
 )
 from pod3_retrieval.evidence import EvidenceBuilder
 from pod3_retrieval.llm import LLMUnavailable
@@ -54,6 +54,11 @@ def test_strip_tags_cleans_punctuation():
         "It is 3 credits. No prereqs."
 
 
+def test_strip_tags_removes_warnings_tag():
+    raw = "Eligibility can't be checked [WARNINGS]. Prereqs are CMSC250 [S2][warning]."
+    assert strip_tags(raw) == "Eligibility can't be checked. Prereqs are CMSC250."
+
+
 # ---- assembly ------------------------------------------------------------------
 
 def test_answered_has_citations_and_no_tags():
@@ -79,6 +84,47 @@ def test_uncited_answer_is_insufficient():
 
 def test_marker_is_insufficient():
     assert assemble(INSUFFICIENT_MARKER, ev()).status == "insufficient_evidence"
+
+
+def test_marker_with_text_but_no_tags_is_insufficient():
+    assert assemble(f"{INSUFFICIENT_MARKER} sorry.", ev()).status == "insufficient_evidence"
+
+
+def test_stray_marker_in_cited_answer_is_dropped():
+    a = assemble(f"CMSC351 is 3 credits [S1]. {INSUFFICIENT_MARKER}", ev())
+    assert a.status == "answered" and a.citations
+    assert INSUFFICIENT_MARKER not in a.text
+
+
+@pytest.mark.parametrize("reply", [
+    "The facts don't include who teaches CMSC351 [S1].",
+    "The provided facts do not mention the instructor [S1]. They also don't say the room [S1].",
+    "Unfortunately, the facts don't cover the schedule [S1].",
+    "There is no information about the instructor [S2].",
+    "The information provided does not specify a section [S1].",
+    "None of the facts mention the instructor [S1].",
+])
+def test_reply_that_only_states_gaps_is_insufficient_even_with_tags(reply):
+    a = assemble(reply, ev())
+    assert a.status == "insufficient_evidence" and a.citations == []
+
+
+def test_partial_answer_with_gap_sentence_is_answered():
+    a = assemble("CMSC351 is 3 credits [S1]. The facts don't include who teaches it.", ev())
+    assert a.status == "answered"
+    assert "3 credits" in a.text
+
+
+def test_answer_with_negation_about_course_is_not_a_gap():
+    # "doesn't" about the course itself is a real answer, not a statement about the facts
+    a = assemble("CMSC351 doesn't have any prerequisites [S2].", ev())
+    assert a.status == "answered"
+
+
+def test_pronoun_gap_sentence_alone_is_an_answer():
+    # "It" here is the course, not the facts, so it must not be read as an abstention
+    a = assemble("It doesn't include a lab [S1].", ev())
+    assert a.status == "answered"
 
 
 def test_empty_reply_is_insufficient():
@@ -134,3 +180,61 @@ def test_pipeline_never_logs_or_prints_question_or_prompt(llm, caplog, capsys):
     out = capsys.readouterr()
     assert caplog.records == []
     assert "SECRET-QUESTION-8431" not in out.out + out.err
+
+
+# ---- caveats code adds so the prompt doesn't have to ask for them ----------
+
+RESTRICTION = "Permission of CMSC department."
+
+
+def check_ev(eligibility=True, restriction=True, unverified_prereq=False):
+    b = EvidenceBuilder("check", today=TODAY)
+    b.add_course(CMSC351)                                                     # S1
+    if eligibility:
+        b.add_course_fact(CMSC351, "Eligibility check (computed by code): the student "
+                          "meets the prerequisites for CMSC351.", "eligibility: eligible",
+                          kind="eligibility")
+    if restriction:
+        b.add_course_fact(CMSC351, f"CMSC351 restriction (RESTRICTION NOTE, not checked "
+                          f"by code): {RESTRICTION}", RESTRICTION, verified=False,
+                          kind="restriction")
+    if unverified_prereq:
+        b.add_course_fact(CMSC351, "CMSC351 prerequisite (catalog text): junior standing",
+                          "junior standing", verified=False)
+    return b.build()
+
+
+def tag_of(evidence, kind):
+    return next(f.tag for f in evidence.facts if f.kind == kind)
+
+
+def test_uncited_restriction_is_appended_when_eligibility_present():
+    e = check_ev()
+    a = assemble(f"You meet the prerequisites. [{tag_of(e, 'eligibility')}]", e)
+    assert a.status == "answered"
+    assert f'CMSC351 also lists a restriction that wasn\'t checked: "{RESTRICTION}"' in a.text
+
+
+def test_cited_restriction_is_not_repeated_but_gets_confirm_line():
+    e = check_ev()
+    a = assemble(f"You meet the prerequisites [{tag_of(e, 'eligibility')}], but it needs "
+                 f"department permission. [{tag_of(e, 'restriction')}]", e)
+    assert "also lists a restriction" not in a.text
+    assert UNVERIFIED_CAVEAT in a.text
+
+
+def test_no_restriction_caveat_without_eligibility_fact():
+    e = check_ev(eligibility=False)
+    a = assemble("CMSC351 is Algorithms. [S1]", e)
+    assert "also lists a restriction" not in a.text
+
+
+def test_unverified_caveat_only_when_unverified_fact_cited():
+    e = check_ev(eligibility=False, restriction=False, unverified_prereq=True)
+    assert UNVERIFIED_CAVEAT not in assemble("CMSC351 is Algorithms. [S1]", e).text
+    assert UNVERIFIED_CAVEAT in assemble("It needs junior standing. [S2]", e).text
+
+
+def test_strip_tags_removes_urls():
+    out = strip_tags("See https://app.testudo.umd.edu/soc/CMSC351. It is 3 credits. [S1]")
+    assert "http" not in out and "It is 3 credits." in out

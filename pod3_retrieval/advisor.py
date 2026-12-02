@@ -2,12 +2,20 @@
 """
 Pod 3's contract.Advisor: question in, cited Answer out.
 
-    normalize -> rewrite_and_route -> extract_ids -> one fetcher per route -> generate_answer
+    normalize -> rewrite_and_route -> extract_ids -> one fetcher per route
+        -> merge_evidence -> one generate_answer call
+
+The router returns one or two routes (e.g. ["check", "search"]); each runs its fetcher
+and the facts are merged and re-tagged before a single answer call.
 
     lookup    -> fetch_lookup(store, course_ids, requirement_ids)
-    check     -> fetch_check(store, evaluator, course_ids, profile)   (Pod 1's evaluator decides)
+    check     -> fetch_check(store, evaluator, course_ids, profile, requirement_ids=...)
+                 (Pod 1's evaluator decides eligibility)
     search    -> fetch_search(retriever, rewritten_query)
     off_topic -> Answer(status="off_topic"), no answer LLM call
+
+Requirement questions with no named requirement fall back to the requirements of
+profile.programs (see ids.extract_ids).
 
 Every dependency is injected so tests can pass fakes; `PodThreeAdvisor.default()`
 wires up the real ones (Pod 1 courses + evaluator, Pod 2 requirements, Pinecone, Gemini).
@@ -21,7 +29,7 @@ from typing import Callable, Optional
 
 from contract import Answer, Message, PrereqEvaluator, Retriever, StudentProfile
 from pod3_retrieval.answer import generate_answer
-from pod3_retrieval.evidence import Evidence
+from pod3_retrieval.evidence import Evidence, merge_evidence
 from pod3_retrieval.fetchers import RecordStore, fetch_check, fetch_lookup, fetch_search
 from pod3_retrieval.ids import RequirementMatcher, extract_ids, normalize_course_ids
 from pod3_retrieval.llm import LLMClient, LLMUnavailable
@@ -90,19 +98,22 @@ class PodThreeAdvisor:
             )
 
         # Imported here so tests and the module import don't need Pinecone/Pod 1 data.
-        from pod1_data_graph.course_graph import InMemoryCourseGraph, load_courses
+        from pod1_data_graph.course_graph import InMemoryCourseGraph
         from pod1_data_graph.evaluator import PrereqEvaluatorImpl
+        from pod3_retrieval.courses import load_catalog_courses
         from pod3_retrieval.llm import GeminiClient
         from pod3_retrieval.retrieval import PineconeRetriever, create_index_connection
-        from pod3_retrieval.store import COURSES_PATH, CatalogStore, load_requirements
+        from pod3_retrieval.store import CatalogStore, load_requirements
 
-        courses = load_courses(COURSES_PATH)
+        # Same loader as ingest_courses.py, so every course in Pinecone is also in
+        # the store (lookup) and the evaluator (eligibility).
+        courses = load_catalog_courses()
         store = CatalogStore(InMemoryCourseGraph(courses), load_requirements())
 
         return cls(
             store=store,
             evaluator=PrereqEvaluatorImpl(courses),
-            retriever=PineconeRetriever(create_index_connection()),
+            retriever=PineconeRetriever( index=create_index_connection(), store=store,),
             llm=GeminiClient(),
             matcher=RequirementMatcher.from_dir(),
         )
@@ -136,22 +147,41 @@ class PodThreeAdvisor:
             # The router only sets a reason when its LLM call failed; its "off_topic" is a guess.
             raise LLMUnavailable(routed["fallback_reason"])
 
-        route = routed["route"]
-        if route == "off_topic":
+        routes = list(dict.fromkeys(routed.get("routes") or []))   # dedupe, keep order
+        if not routes or "off_topic" in routes:
             return Answer(text=OFF_TOPIC_TEXT, status="off_topic")
 
         query = normalize_course_ids(routed["rewritten_query"])
-        evidence = self._fetch(route, query, profile)
+
+        try:
+            evidence = self._fetch_all(routes, query, profile)
+        except Exception:
+            return unavailable()
+
         return generate_answer(query, evidence, self.llm)
+
+    def _fetch_all(
+        self,
+        routes: list[str],
+        query: str,
+        profile: Optional[StudentProfile],
+    ) -> Evidence:
+        """Run each route's fetcher (IDs extracted once) and merge the results."""
+        programs = profile.programs if profile is not None else ()
+        course_ids, requirement_ids = extract_ids(query, self.matcher, programs)
+        return merge_evidence([
+            self._fetch(route, query, profile, course_ids, requirement_ids)
+            for route in routes
+        ])
 
     def _fetch(
         self,
         route: str,
         query: str,
         profile: Optional[StudentProfile],
+        course_ids: list[str],
+        requirement_ids: list[str],
     ) -> Evidence:
-        course_ids, requirement_ids = extract_ids(query, self.matcher)
-
         if route == "lookup":
             return fetch_lookup(
                 self.store, course_ids, requirement_ids, today=self.today
@@ -159,7 +189,8 @@ class PodThreeAdvisor:
 
         if route == "check":
             return fetch_check(
-                self.store, self.evaluator, course_ids, profile, today=self.today
+                self.store, self.evaluator, course_ids, profile, today=self.today,
+                requirement_ids=requirement_ids,
             )
 
         if route == "search":

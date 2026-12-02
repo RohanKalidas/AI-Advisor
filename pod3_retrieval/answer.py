@@ -19,6 +19,29 @@ MAX_ANSWER_CHARS = 3500   # contract caps history messages at 4000; leave margin
 # [S1], [s1], [S1, S3], [S1; S3] — one bracket group, one or more tags
 _TAG_GROUP = re.compile(r"\[\s*[Ss]\d+(?:\s*[,;]\s*[Ss]\d+)*\s*\]")
 _TAG = re.compile(r"[Ss](\d+)")
+# The model sometimes "cites" the WARNINGS section; it isn't a source, so it's removed from the text
+_WARNINGS_TAG = re.compile(r"\[\s*WARNINGS?\s*\]", re.IGNORECASE)
+# Trailing punctuation is left out so "see https://x.edu." keeps its period
+_URL = re.compile(r"https?://[^\s)\]]*[^\s)\].,;:!?]")
+# A sentence that only says what the facts lack ("The facts don't include X."). A reply made only
+# of these is an abstention in disguise, even when tagged, so it's treated as insufficient.
+_NEG = r"(?:do(?:es)?\s*n[o']t|do(?:es)?\s+not|lacks?|fails?\s+to|never)"
+_VERB = r"(?:include|cover|mention|say|state|specify|list|contain|provide|address|show|indicate|give|describe)s?"
+_OPENER = r"^\s*(?:however,?\s+|but\s+|unfortunately,?\s+|also,?\s+)?"
+_TAIL = r"(?:\s+also)?\s+(?:" + _NEG + r"\s+(?:also\s+)?" + _VERB + r"|(?:is|are)\s+silent)"
+_GAP_SENTENCE = re.compile(
+    _OPENER + r"(?:"
+    r"(?:the\s+)?(?:provided\s+|available\s+|given\s+)?(?:facts?|sources?|information|data|evidence|records?)"
+    r"(?:\s+(?:provided|given|available|here|above))?" + _TAIL +
+    r"|(?:there\s+(?:is|are)\s+)?no\s+(?:facts?|sources?|information|data|evidence|details?)\s+"
+    r"(?:" + _VERB + r"|about|on|regarding|for|(?:is|are)\s+(?:provided|given|available|included))"
+    r"|(?:none\s+of\s+the\s+(?:facts|sources))\s+" + _VERB +
+    r")\b",
+    re.IGNORECASE,
+)
+# "They also don't say X." only counts as a gap after a sentence that already named the facts
+_GAP_FOLLOWUP = re.compile(_OPENER + r"(?:they|it|these)" + _TAIL + r"\b", re.IGNORECASE)
+_SENTENCE_SPLIT = re.compile(r"(?<=[.!?])\s+")
 
 INSUFFICIENT_TEXT = (
     "I couldn't find enough information in the course data to answer that. "
@@ -32,6 +55,10 @@ CAVEATS = {
     "prereqs_unparsed": "Some prerequisites couldn't be checked automatically, so confirm with an advisor or Testudo.",
     "profile_unreadable": "Part of your degree audit couldn't be read, so this check may be incomplete.",
 }
+UNVERIFIED_CAVEAT = (
+    "Part of this answer comes from catalog text that wasn't checked automatically; "
+    "confirm with an academic advisor."
+)
 
 
 def generate_answer(question: str, evidence: Evidence, llm: LLMClient) -> Answer:
@@ -44,24 +71,34 @@ def generate_answer(question: str, evidence: Evidence, llm: LLMClient) -> Answer
 
 def assemble(raw: str, evidence: Evidence) -> Answer:
     raw = (raw or "").strip()
-    if not raw or INSUFFICIENT_MARKER in raw:
+    tags = parse_tags(raw)
+    # A stray marker inside a cited answer is dropped; a marker with no tags means abstain.
+    if INSUFFICIENT_MARKER in raw:
+        if not tags:
+            return insufficient(evidence)
+        raw = raw.replace(INSUFFICIENT_MARKER, "").strip()
+    if not raw:
         return insufficient(evidence)
 
-    tags = parse_tags(raw)
     citations = evidence.citations_for(tags)   # drops unknown tags, merges same record
     if not citations:
         return insufficient(evidence)
 
-    caveats = _caveats(evidence)
+    stripped = strip_tags(raw)
+    if only_states_gaps(stripped):
+        return insufficient(evidence)
+
+    caveats = _caveats(evidence, tags)
     room = MAX_ANSWER_CHARS - sum(len(c) + 1 for c in caveats) - (2 if caveats else 0)
-    text = truncate(strip_tags(raw), room)
+    text = truncate(stripped, room)
     if caveats:
         text = f"{text}\n\n{' '.join(caveats)}"
     return Answer(text=text, status="answered", citations=citations)
 
 
 def insufficient(evidence: Evidence) -> Answer:
-    """Returns insufficient_evidence when the model returns the marker, nothing, or cites no valid tags"""
+    """Returns insufficient_evidence when the model returns the marker, nothing, cites no valid
+    tags, or only says what the facts don't include"""
     missing = [w.message for w in evidence.warnings if w.code == "not_found"]
     text = " ".join([INSUFFICIENT_TEXT, *missing])
     return Answer(text=text, status="insufficient_evidence", citations=[])
@@ -78,9 +115,19 @@ def parse_tags(raw: str) -> list[str]:
     return seen
 
 
+def only_states_gaps(text: str) -> bool:
+    """True when every sentence just says the facts don't include something (no actual answer)."""
+    sentences = [s for s in _SENTENCE_SPLIT.split(text.strip()) if s.strip()]
+    if not sentences or not _GAP_SENTENCE.match(sentences[0]):
+        return False
+    return all(_GAP_SENTENCE.match(s) or _GAP_FOLLOWUP.match(s) for s in sentences[1:])
+
+
 def strip_tags(raw: str) -> str:
     """Tags are stripped from the text, and leftover spacing before punctuation is cleaned up."""
     text = _TAG_GROUP.sub("", raw)
+    text = _WARNINGS_TAG.sub("", text)
+    text = _URL.sub("", text)   # links come from Citations, never from model text
     text = re.sub(r"[ \t]+([.,;:!?)])", r"\1", text)   # "3 credits ." -> "3 credits."
     text = re.sub(r"[ \t]{2,}", " ", text)
     return "\n".join(line.rstrip() for line in text.splitlines()).strip()
@@ -96,10 +143,29 @@ def truncate(text: str, limit: int) -> str:
     return cut.rstrip() + "…"
 
 
-def _caveats(evidence: Evidence) -> list[str]:
+def _caveats(evidence: Evidence, cited: list[str]) -> list[str]:
+    """Sentences code guarantees, so the prompt doesn't have to ask for them:
+    * warning-code caveats (CAVEATS)
+    * every restriction note the model didn't cite, for a course with an eligibility result
+      (a passing check doesn't mean the student can register)
+    * one 'confirm with an advisor' line when any cited fact is unverified catalog text
+    """
     out: list[str] = []
     for w in evidence.warnings:
         c = CAVEATS.get(w.code)
         if c and c not in out:
             out.append(c)
+
+    cited_set = set(cited)
+    checked = {f.source_id for f in evidence.facts if f.kind == "eligibility"}
+    for f in evidence.facts:
+        if f.kind == "restriction" and f.source_id in checked and f.tag not in cited_set:
+            out.append(
+                f'{f.source_id} also lists a restriction that wasn\'t checked: "{f.detail}". '
+                "Even if you meet the prerequisites, confirm with the department or an "
+                "academic advisor before registering."
+            )
+
+    if any(not f.verified for f in evidence.facts if f.tag in cited_set):
+        out.append(UNVERIFIED_CAVEAT)
     return out

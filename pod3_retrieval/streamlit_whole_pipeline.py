@@ -1,13 +1,9 @@
 import streamlit as st
-from pathlib import Path
-from dotenv import load_dotenv
+from pod3_retrieval.config import load_env
 
 
 # Load API keys BEFORE initializing the Advisor.
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-ENV_PATH = Path(__file__).resolve().parent / "api.env"
-
-load_dotenv(ENV_PATH)
+load_env()
 
 
 # Import the Advisor after loading environment variables.

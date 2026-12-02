@@ -1,21 +1,22 @@
+# tests testing single-route functionality of the router
 import sys
-from types import SimpleNamespace
 
 from pod3_retrieval import ids, router
 from pod3_retrieval.router import build_prompt, normalize_course_ids, rewrite_and_route
 
 
 class FakeClient:
+    """Stands in for llm.LLMClient."""
+
     def __init__(self, text=None, exc=None):
         self.calls = []
         self._text, self._exc = text, exc
-        self.models = self
 
-    def generate_content(self, **kwargs):
-        self.calls.append(kwargs)
+    def generate(self, system, prompt):
+        self.calls.append({"system": system, "prompt": prompt})
         if self._exc:
             raise self._exc
-        return SimpleNamespace(text=self._text)
+        return self._text or ""
 
 
 def test_router_reuses_ids_normalization():
@@ -31,45 +32,61 @@ def test_router_does_not_import_streamlit():
 
 
 def test_happy_path():
-    client = FakeClient('{"rewritten_query": " What are the prerequisites for CMSC351? ", "route": "Lookup"}')
-    out = rewrite_and_route("prereqs for it?", [{"role": "user", "text": "CMSC351"}], client=client)
+    client = FakeClient(
+        '{"rewritten_query": " What are the prerequisites for CMSC351? ", '
+        '"routes": ["Lookup"]}'
+    )
+    out = rewrite_and_route(
+        "prereqs for it?",
+        [{"role": "user", "text": "CMSC351"}],
+        client=client,
+    )
     assert out == {
         "rewritten_query": "What are the prerequisites for CMSC351?",
-        "route": "lookup",
+        "routes": ["lookup"],
         "fallback_reason": None,
     }
-    assert "user: CMSC351" in client.calls[0]["contents"]
+    assert "user: CMSC351" in client.calls[0]["prompt"]
 
 
 def test_empty_question_skips_llm():
     client = FakeClient("{}")
     out = rewrite_and_route("   ", client=client)
-    assert out["route"] == "off_topic" and out["fallback_reason"] is None
+    assert out["routes"] == ["off_topic"] and out["fallback_reason"] is None
     assert client.calls == []
 
 
 def test_invalid_route_and_blank_rewrite_fall_back_per_field():
-    out = rewrite_and_route("hi", client=FakeClient('{"rewritten_query": "", "route": "weather"}'))
-    assert out == {"rewritten_query": "hi", "route": "off_topic", "fallback_reason": None}
+    out = rewrite_and_route(
+        "hi",
+        client=FakeClient(
+            '{"rewritten_query": "", "routes": ["weather"]}'
+        ),
+    )
+    assert out == {
+        "rewritten_query": "hi",
+        "routes": ["off_topic"],
+        "fallback_reason": None,
+    }
 
 
 def test_llm_error_falls_back_with_reason():
     out = rewrite_and_route("q", client=FakeClient(exc=RuntimeError("boom")))
-    assert out["rewritten_query"] == "q" and out["route"] == "off_topic"
+    assert out["rewritten_query"] == "q" and out["routes"] == ["off_topic"]
     assert out["fallback_reason"]
 
 
 def test_non_json_or_non_object_falls_back_with_reason():
     for text in ("not json", "[1, 2]", None):
         out = rewrite_and_route("q", client=FakeClient(text))
-        assert out["route"] == "off_topic" and out["fallback_reason"]
+        assert out["routes"] == ["off_topic"] and out["fallback_reason"]
 
 
 def test_missing_api_key(monkeypatch):
     monkeypatch.setattr(router, "_default_client", None)
     monkeypatch.delenv("LLM_API_KEY", raising=False)
     out = rewrite_and_route("q")
-    assert out["route"] == "off_topic" and "LLM_API_KEY" in out["fallback_reason"]
+    assert out["routes"] == ["off_topic"] and "LLM_API_KEY" in out["fallback_reason"]
 
 
 def test_build_prompt_empty_history():

@@ -52,11 +52,13 @@ class FakeLLM:
 
 
 def router_for(route, rewritten=None, reason=None):
+    """`route` is one route name or a list of them (the router returns one or two)."""
     calls = []
+    routes = [route] if isinstance(route, str) else list(route)
 
     def router(question, history):
         calls.append((question, history))
-        return {"rewritten_query": rewritten or question, "route": route, "fallback_reason": reason}
+        return {"rewritten_query": rewritten or question, "routes": routes, "fallback_reason": reason}
     router.calls = calls
     return router
 
@@ -134,3 +136,54 @@ def test_default_raises_when_api_key_missing(monkeypatch, key):
     monkeypatch.delenv(key)
     with pytest.raises(RuntimeError, match=key):
         PodThreeAdvisor.default()
+
+
+def test_profile_programs_feed_requirement_lookup():
+    from contract import StudentProfile
+    seen = []
+
+    class SpyStore(FakeStore):
+        def get_requirement(self, rid):
+            seen.append(rid)
+            return None
+
+    adv = PodThreeAdvisor(SpyStore(), FakeEvaluator(), FakeRetriever(), FakeLLM(),
+                          RequirementMatcher({"ml-req": "CS ML required courses"},
+                                             programs={"ml-req": "CS-machine-learning"}),
+                          router=router_for("check", rewritten="What requirements do I still need?"),
+                          today=TODAY)
+    adv.answer("what do i need?", profile=StudentProfile(programs=["CS-machine-learning"]))
+    assert seen == ["ml-req"]
+
+
+# ---------- multi-route ----------
+
+def test_two_routes_run_both_fetchers_and_one_answer_call():
+    from contract import StudentProfile
+    llm = FakeLLM(reply="You are eligible [S2]. CMSC351 is Algorithms [S1].")
+    adv, _ = make(["check", "search"], llm=llm)
+    profile = StudentProfile()
+    ans = adv.answer("can I take CMSC351 and what's similar?", profile=profile)
+    assert adv.evaluator.calls == ["CMSC351"]
+    assert len(adv.retriever.calls) == 1
+    assert len(llm.calls) == 1                      # one answer call for both routes
+    assert ans.status == "answered"
+
+
+def test_merged_prompt_has_unique_tags_and_both_route_notes():
+    from contract import StudentProfile
+    llm = FakeLLM()
+    adv, _ = make(["check", "search"], llm=llm)
+    adv.answer("can I take CMSC351?", profile=StudentProfile())
+    prompt = llm.calls[0]
+    tags = [line.split("]")[0] for line in prompt.splitlines() if line.startswith("[S")]
+    assert len(tags) == len(set(tags))
+    assert tags == [f"[S{i}" for i in range(1, len(tags) + 1)]
+    assert "eligibility result" in prompt and "search results" in prompt
+
+
+def test_off_topic_anywhere_in_routes_is_off_topic():
+    llm = FakeLLM()
+    adv, _ = make(["off_topic"], llm=llm)
+    assert adv.answer("weather?").text == OFF_TOPIC_TEXT
+    assert llm.calls == []
