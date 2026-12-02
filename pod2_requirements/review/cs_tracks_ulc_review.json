@@ -2,7 +2,7 @@
   "artifact_type": "source_comparison_and_manual_review_checklist",
   "reviewed_on": "2026-12-01",
   "review_type": "AI-assisted author review; independent human source verification pending",
-  "status": "All three advising policy questions resolved. ML has no five-area-course minimum; ULC has no per-course three-credit minimum and permits one independent-study/experiential course with <=3 applicable credits; PHYS467 counts within Quantum seven. Independent JSON review, two partner test updates and integration acceptance remain pending.",
+  "status": "Advising policy corrections and Ayden ML tests are in PR #29. Six Cybersecurity/Data Science records passed independent source review on December 1. Three records in those tracks need source reconciliation; review of the other CS records is pending.",
   "base_commit": "b25488747953243cced6cf83a875bd268bdf0525",
   "partner_json_source": {
     "branch": "origin/pod2/tests-and-cstrack-review",
@@ -75,19 +75,14 @@
       "issue": "Proficiency-exam waivers for CMSC131/132/216/250 are not represented by course-presence rules. Record approved waivers manually without inventing credit."
     },
     {
-      "id": "GROUPED-DISCOVERY",
-      "owner": "Pod 3",
-      "issue": "Confirmed origin/pod3_shared at 64a5c92 uses recursive rglob in RequirementMatcher.from_dir. Not merged into main; await owner PR rather than duplicate their fix."
-    },
-    {
-      "id": "TRACK-TEST-INTEGRATION",
-      "owner": "Ayden",
-      "issue": "PR #24 at f634eb8 is conflict-free and passed 13/13 unchanged assertions before final policy clarification; after JSON update 11/13 pass. Remove five-area expected status and unnecessary CMSC420 from the ML positive fixture. Replace obsolete minimum-five regression with four-area/three-area acceptance and insufficient-area rejection."
-    },
-    {
       "id": "SECOND-PERSON-JSON-REVIEW",
       "owner": "Ayden, Nihal or another independent human reviewer",
-      "issue": "Latest JSON review pending. Authors do not substitute their own recheck for a second-person source check. Update only approved record IDs with actual reviewer/date; text checks remain computationally unverified."
+      "issue": "Ayden approved six records; another 27 CS records are still unverified, including three with reported source differences. Record only exact approved IDs and the actual second-person review date."
+    },
+    {
+      "id": "CYBERSECURITY-DATA-SCIENCE-SOURCE-CONFLICTS",
+      "owner": "CS advising and review owners",
+      "issue": "See independent_source_review. Confirm which Cybersecurity and Data Science source rules apply to Fall 2026 before approving the held records."
     }
   ],
   "validation": {
@@ -750,5 +745,51 @@
       "source_url": "https://undergrad.cs.umd.edu/quantum-information-degree-requirements"
     },
     "source_reconciliation": "Generic common-page five-area wording remains online, but the ML-specific page and direct ML-specific advising answer establish the specialization exception. For ULC, use the direct clarification instead of historical catalog per-course minimum/combined special-topics shorthand. Ordinary special-topics eligibility remains manual advisor/course-content review."
-  }
+  },
+  "independent_source_review": {
+    "reviewer": "Ayden Barrios",
+    "reviewed_on": "2026-12-01",
+    "approved_batches": [
+      {
+        "track": "Cybersecurity",
+        "comment_url": "https://github.com/RohanKalidas/AI-Advisor/pull/29#issuecomment-7335315847",
+        "requirement_ids": [
+          "cs-cybersecurity-required",
+          "cs-cybersecurity-elective",
+          "cs-cybersecurity-third-area"
+        ]
+      },
+      {
+        "track": "Data Science",
+        "comment_url": "https://github.com/RohanKalidas/AI-Advisor/pull/29#issuecomment-7335688861",
+        "requirement_ids": [
+          "cs-data-science-required",
+          "cs-data-science-choose-one-first",
+          "cs-data-science-choose-one-second"
+        ]
+      }
+    ],
+    "held_records": [
+      {
+        "requirement_id": "cs-cybersecurity-choose-four",
+        "comment_url": "https://github.com/RohanKalidas/AI-Advisor/pull/29#issuecomment-7335315847",
+        "reason": "The department includes CMSC431 in the choose-four options and lists it in Area 3; the catalog lists neither entry.",
+        "status": "Unverified pending reconciliation."
+      },
+      {
+        "requirement_id": "cs-data-science-stat-math",
+        "comment_url": "https://github.com/RohanKalidas/AI-Advisor/pull/29#issuecomment-7335688861",
+        "reason": "The department Required section lists STAT400 and the three linear-algebra options. Ayden reports the curriculum sheet allows a qualifying STAT4XX, while the catalog lists STAT400 and names only MATH240.",
+        "status": "Unverified pending reconciliation."
+      },
+      {
+        "requirement_id": "cs-data-science-choose-two",
+        "comment_url": "https://github.com/RohanKalidas/AI-Advisor/pull/29#issuecomment-7335688861",
+        "reason": "The department choose-two options include CMSC431 and CMSC471; the catalog choose-two options omit both.",
+        "status": "Unverified pending reconciliation."
+      }
+    ],
+    "manual_text_status": "The Cybersecurity elective text was independently confirmed against its source. Its planner status remains unverified until the evaluator can check that text condition."
+  },
+  "verification_followup_base": "0feeed441ebc41c2e12611b87bbcc8b6613ef714"
 }
