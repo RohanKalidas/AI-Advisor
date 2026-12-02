@@ -1,9 +1,9 @@
 {
   "artifact_type": "source_comparison_and_manual_review_checklist",
-  "reviewed_on": "2026-11-30",
+  "reviewed_on": "2026-12-01",
   "review_type": "AI-assisted author review; independent human source verification pending",
-  "status": "PR #25 merged. Common policy corrected to seven upper-level CMSC courses with at least five area courses across at least three areas and no more than three counted from one area. Keep ML five-area count pending explicit advising confirmation; source review and test integration remain pending.",
-  "base_commit": "4a4a812b884994ad2b2d8342ca5be67bf8f3214d",
+  "status": "Advising policy corrections and Ayden ML tests are in PR #29. Six Cybersecurity/Data Science records passed independent source review on December 1. Three records in those tracks need source reconciliation; review of the other CS records is pending.",
+  "base_commit": "b25488747953243cced6cf83a875bd268bdf0525",
   "partner_json_source": {
     "branch": "origin/pod2/tests-and-cstrack-review",
     "commit": "4e575fd6f3f327352aebaaa6d2456dc8438f662b",
@@ -36,7 +36,7 @@
     },
     {
       "file": "cs_machine_learning_track.json",
-      "records": 6
+      "records": 5
     },
     {
       "file": "cs_major.json",
@@ -52,22 +52,13 @@
     }
   ],
   "changes": [
-    "Preserved Ayden CMSC431/CMSC471 additions, check-first ordering, General breadth/count split and Quantum breadth sharing.",
-    "Replaced closed core STAT400/410 list with open eligibility text; Data Science STAT400 remains required.",
-    "Split Quantum overlapping linear algebra from consuming CMSC457/PHYS467 requirements.",
-    "Added common manual allocation conditions, Quantum source conflict, ULC source conflicts, current University Honors terminology and Computational Finance conditions.",
-    "No contract, implementation, test, non-CS dataset or independent verification metadata changes.",
-    "Apply lead-confirmed project ULC GPA 1.7 and mandatory manual advisor entry; preserve unresolved credit limits.",
-    "Apply advising-confirmed Quantum seven-course total, five area courses and three areas in the existing manual allocation record; preserve the structured course pools and shared breadth flags.",
-    "Apply advising-confirmed ULC transfer <=6 and independent-study/experience <=3 credit caps within the 12-credit allocation; leave remaining catalog subconditions explicit.",
-    "Replace the obsolete ML no-five-count statement with the corrected shared distribution rule and retain the existing overlapping ML five-course check pending advising confirmation."
+    "Remove cs-machine-learning-five-area-courses; retain three-area breadth, elective area contributions, required/choose-two courses, math sharing and six elective credits.",
+    "Correct common text: General distribution does not impose a five-area-course minimum on ML or seven CMSC-prefixed courses in addition to Quantum PHYS467.",
+    "ULC: preserve 12 eligible 300/400-level credits, GPA 1.7, transfer cap six and manual advisor entry. No per-course three-credit minimum; at most one independent-study/experiential course contributes <=3 credits.",
+    "Quantum: seven track courses include CMSC457, PHYS467, four additional area courses and one three-credit CMSC elective; no eighth course.",
+    "Preserve minimum grades, alternatives, overlap flags and all remaining human verification metadata. No contract, implementation or test file changes."
   ],
   "open_questions": [
-    {
-      "id": "ULC-REMAINING-CATALOG-CONDITIONS",
-      "owner": "Lead and CS advising",
-      "issue": "Transfer <=6 credits and independent-study/experiential <=3 credits within 12 confirmed by advising. The reply does not explicitly address catalog >=3 credits per course or one special-topics/independent-study course. Ask for explicit clarification before closing those conditions."
-    },
     {
       "id": "ALLOCATION-AND-TOPICS",
       "owner": "Ayden, Pod 4 and source reviewer",
@@ -84,64 +75,51 @@
       "issue": "Proficiency-exam waivers for CMSC131/132/216/250 are not represented by course-presence rules. Record approved waivers manually without inventing credit."
     },
     {
-      "id": "GRADE-EVALUATION",
-      "owner": "Pod 4",
-      "issue": "PR #15 is merged into main. Previously checked C-/D/F/missing-grade cases are covered; use the merged planner for Ayden track tests."
+      "id": "SECOND-PERSON-JSON-REVIEW",
+      "owner": "Ayden, Nihal or another independent human reviewer",
+      "issue": "Ayden approved six records; another 27 CS records are still unverified, including three with reported source differences. Record only exact approved IDs and the actual second-person review date."
     },
     {
-      "id": "GROUPED-DISCOVERY",
-      "owner": "Pod 3",
-      "issue": "Confirmed origin/pod3_shared at 64a5c92 uses recursive rglob in RequirementMatcher.from_dir. Not merged into main; await owner PR rather than duplicate their fix."
-    },
-    {
-      "id": "ML-RETENTION-AND-TESTS",
-      "owner": "Ayden",
-      "issue": "Ayden owns PR #24 tests and branch conflict resolution. Latest lead instruction is to KEEP the ML five-area-course record, allow_overlap true and three-area breadth pending direct advising confirmation. Update expected statuses and preserve merged JSON; do not use the earlier deletion instruction."
-    },
-    {
-      "id": "ML-ADVISING-SCOPE",
-      "owner": "Lead, Ayden and CS advising",
-      "issue": "Department common page explicitly describes the five-area-course requirement for all specializations; advising used basic-CS wording in its Quantum answer. Obtain the requested direct ML-specific answer to reconcile the audit display. Keep the ML count in place meanwhile."
-    },
-    {
-      "id": "QUANTUM-UPPER-LEVEL-TOTAL",
-      "owner": "Lead and CS advising",
-      "issue": "Common clarification says seven upper-level CMSC courses, while the official Quantum template lists six CMSC courses plus required PHYS467. Confirm track substitution/counting before applying a new extra-course requirement. Existing track records and manual count check remain in place."
+      "id": "CYBERSECURITY-DATA-SCIENCE-SOURCE-CONFLICTS",
+      "owner": "CS advising and review owners",
+      "issue": "See independent_source_review. Confirm which Cybersecurity and Data Science source rules apply to Fall 2026 before approving the held records."
     }
   ],
   "validation": {
     "data_files": 16,
-    "requirement_records": 129,
-    "cs_core_track_ulc_records": 34,
+    "requirement_records": 128,
+    "cs_core_track_ulc_records": 33,
     "schema_errors": 0,
     "duplicate_requirement_ids": 0,
     "independently_verified_records_preserved": 67,
     "existing_project_suite": {
       "command": "python -B tests/run_all.py",
-      "passed": 119,
-      "total": 119,
-      "limitation": "Current main suite passed; Ayden PR #24 track tests remain a separate integration task. Shared area caps and full allocation are still text/manual checks."
+      "passed": 134,
+      "total": 134,
+      "limitation": "Main suite passes. Ayden PR #24 test file remains separate; two ML expectations must reflect final advising policy."
     },
     "partner_assertions": {
-      "branch_baseline": {
-        "passed": 12,
-        "total": 12
+      "checked_on": "2026-12-01",
+      "branch": "origin/pod2/tests-and-cstrack-review",
+      "head": "f634eb848ee4eb8ea498fdb54bda3acba78c31b2",
+      "before_final_policy_update": {
+        "passed": 13,
+        "total": 13
       },
-      "updated_json": {
-        "passed": 7,
-        "total": 12
+      "after_final_policy_update": {
+        "passed": 11,
+        "total": 13
       },
-      "method": "pytest unavailable. Executed unchanged assertion bodies in memory, removing only collection decorator/import, and explicitly calling all five parameter cases. No test file added or modified.",
-      "needed_updates": [
-        "Expect cs-stat as unverified text; include new common allocation and ULC conflict statuses.",
-        "Include Quantum overlapping math and unresolved allocation policy statuses.",
-        "grade_above_D checks metadata only; add actual planner grade cases.",
-        "Coordinate pytest dependency/runner: root tests/run_all.py calls every test function without arguments.",
-        "Latest instruction: retain the ML five-area-course status and separate three-area breadth status. A fixture with MATH401/CMSC473 but only four area courses is not a passing five-area-course case.",
-        "Cover 3+1+1 and 2+2+1 allocations; reject five from one area and 4+1 as the only five-course allocation. Include dual-area assignment and manual cap checks.",
-        "Manual total/credit substitutions, including Quantum PHYS467, must remain unverified until their allocation is reviewed; do not add extra courses from an assumed interpretation."
+      "method": "Executed unchanged partner module in memory against local datasets. No decorator/import workaround needed after Ayden runner fix; no test file added or edited.",
+      "needs_policy_update": [
+        "test_cs_machine_learning_requirements",
+        "test_cs_machine_learning_requires_five_area_courses"
       ],
-      "checked_on": "2026-11-28"
+      "needed_updates": [
+        "Remove five-area-courses expected status.",
+        "Positive fixture: CMSC320 CMSC421 CMSC422 MATH401 CMSC473 CMSC411 CMSC430; no extra CMSC420 needed.",
+        "Replace obsolete minimum-five test with acceptance of four area courses covering three areas and rejection of only two areas."
+      ]
     },
     "grade_probes": {
       "main": {
@@ -163,7 +141,7 @@
     "ml_floor_probes": {
       "four_area_courses_plus_MATH401_and_CMSC473": "unsatisfied",
       "same_plus_CMSC451": "satisfied",
-      "interpretation": "Historical synthetic probes of the existing five-course check. Latest instruction retains that check pending direct ML-specific advising confirmation."
+      "interpretation": "Historical test of a removed requirement; superseded by direct ML-specific advising answer recorded 2026-12-01."
     },
     "requirement_matcher_probe": {
       "question": "CS lower level core",
@@ -171,8 +149,8 @@
       "checked_on": "2026-11-28"
     },
     "source_limitations": "Official department pages reread 2026-11-28. Direct catalog fetch timed out; official indexed catalog content included footnotes. Applicable cohort and source conflicts need independent confirmation.",
-    "previous_validation_date": "2026-11-29",
-    "validated_on": "2026-11-30",
+    "previous_validation_date": "2026-11-30",
+    "validated_on": "2026-12-01",
     "ml_file_unchanged_this_follow_up": true,
     "advising_follow_up_quantum_probes": {
       "checked_on": "2026-11-30",
@@ -288,7 +266,42 @@
         }
       ],
       "limitation": "These examples verify existing count/breadth behavior. They do not prove a globally consistent allocation or automatic area-cap enforcement for transcripts with additional courses."
-    }
+    },
+    "historical_partner_assertions_2026_11_28": {
+      "branch_baseline": {
+        "passed": 12,
+        "total": 12
+      },
+      "updated_json": {
+        "passed": 7,
+        "total": 12
+      },
+      "method": "pytest unavailable. Executed unchanged assertion bodies in memory, removing only collection decorator/import, and explicitly calling all five parameter cases. No test file added or modified.",
+      "needed_updates": [
+        "Expect cs-stat as unverified text; include new common allocation and ULC conflict statuses.",
+        "Include Quantum overlapping math and unresolved allocation policy statuses.",
+        "grade_above_D checks metadata only; add actual planner grade cases.",
+        "Coordinate pytest dependency/runner: root tests/run_all.py calls every test function without arguments.",
+        "Latest instruction: retain the ML five-area-course status and separate three-area breadth status. A fixture with MATH401/CMSC473 but only four area courses is not a passing five-area-course case.",
+        "Cover 3+1+1 and 2+2+1 allocations; reject five from one area and 4+1 as the only five-course allocation. Include dual-area assignment and manual cap checks.",
+        "Manual total/credit substitutions, including Quantum PHYS467, must remain unverified until their allocation is reviewed; do not add extra courses from an assumed interpretation."
+      ],
+      "checked_on": "2026-11-28"
+    },
+    "latest_policy_probes": [
+      {
+        "case": "ML four area courses covering three areas with listed requirements",
+        "result": "All structured rules satisfied; overall plausible due manual conditions."
+      },
+      {
+        "case": "ML only two areas",
+        "result": "cs-machine-learning-two-more-areas unsatisfied; overall invalid."
+      },
+      {
+        "case": "Quantum exactly seven track courses including PHYS467",
+        "result": "All structured rules satisfied without eighth course; manual conditions unverified."
+      }
+    ]
   },
   "ulc_manual_review": [
     "Verify 300/400-level eligibility, approved discipline and official cross-list/credit exclusions.",
@@ -612,7 +625,8 @@
     "pod3_matcher": "Lead reports recursive matcher fixed on Pod 3 branch but not merged; no duplicate implementation needed.",
     "verification": "Ayden reviews after merge while updating tests. No dataset verification flags promoted by this policy update.",
     "updated_on": "2026-11-30",
-    "machine_learning_previous_decision": "Lead supersedes earlier five-area count instruction: breadth across three areas, no separate five-area-course minimum. Ayden removes cs-machine-learning-five-area-courses while merging main; leave his assigned file untouched here."
+    "machine_learning_previous_decision": "Lead supersedes earlier five-area count instruction: breadth across three areas, no separate five-area-course minimum. Ayden removes cs-machine-learning-five-area-courses while merging main; leave his assigned file untouched here.",
+    "superseded_by": "latest_advising_clarification recorded 2026-12-01; retain-ML-five instruction no longer current."
   },
   "advising_clarification": {
     "recorded_on": "2026-11-30",
@@ -646,14 +660,16 @@
   },
   "resolved_policy_questions": [
     {
-      "id": "QUANTUM-AREA-INTERPRETATION",
-      "status": "Advising clarification received; JSON reviewer recheck pending.",
-      "resolution": "Seven upper-level courses, at least five area courses and three areas; CMSC457 supplies Area 4, requiring two other areas."
+      "id": "ML-ADVISING-SCOPE",
+      "resolution": "No separate five-area-course minimum. Listed ML requirements/electives and three-area breadth apply, with electives allowed to supply areas."
     },
     {
-      "id": "ULC-TRANSFER-EXPERIENCE-CAPS",
-      "status": "Advising clarification received; manual evaluator check and JSON reviewer recheck pending.",
-      "resolution": "No more than six transfer credits or three independent-study/experiential credits within the twelve-credit allocation."
+      "id": "ULC-REMAINING-CATALOG-CONDITIONS",
+      "resolution": "No minimum three credits per ULC course; at most one independent-study/experiential course contributes <=3 applicable credits. Earlier six-transfer-credit cap persists."
+    },
+    {
+      "id": "QUANTUM-UPPER-LEVEL-TOTAL",
+      "resolution": "PHYS467 is within the seven track courses; no extra eighth course."
     }
   ],
   "distribution_policy_update": {
@@ -689,6 +705,91 @@
     ],
     "machine_learning": "Retain the existing n_of 5 record and allow_overlap true, plus the separate non-Area-2 breadth check. Never require three courses in each area.",
     "manual_checks": "One shared allocation must satisfy count, breadth, area caps, grades, aliases and separate elective credit. The planner has no global allocation/area-cap operation; do not describe text checks as automatically implemented.",
-    "quantum_count_caution": "Official Quantum template lists CMSC457, PHYS467, four other CMSC area courses and one CMSC elective. How PHYS467 is counted in a seven-CMSC baseline remains a manual track-substitution question; do not silently add an eighth track course."
-  }
+    "quantum_count_caution": "Official Quantum template lists CMSC457, PHYS467, four other CMSC area courses and one CMSC elective. How PHYS467 is counted in a seven-CMSC baseline remains a manual track-substitution question; do not silently add an eighth track course.",
+    "superseded_for_ML_and_Quantum_total_by": "latest_advising_clarification recorded 2026-12-01"
+  },
+  "latest_advising_clarification": {
+    "recorded_on": "2026-12-01",
+    "provenance": "Direct CS Undergraduate Advising reply supplied by Nihal in chat; no private audit or mailbox content accessed/stored. Policy clarification is not second-person JSON approval.",
+    "machine_learning": {
+      "minimum_area_courses": null,
+      "minimum_distinct_areas": 3,
+      "electives_may_supply_areas": true,
+      "four_area_courses_across_three_areas": "Sufficient for breadth if listed specialization and elective requirements are complete.",
+      "action": "Remove separate five-area-course record.",
+      "source_url": "https://undergrad.cs.umd.edu/machine-learning-degree-requirements"
+    },
+    "ulc": {
+      "credits": 12,
+      "levels": [
+        300,
+        400
+      ],
+      "minimum_credits_per_individual_course": null,
+      "max_independent_study_experiential_courses": 1,
+      "max_applicable_credits_from_that_course": 3,
+      "prior_transfer_cap_preserved": 6,
+      "prior_project_GPA_preserved": 1.7,
+      "evaluation": "Manual advisor approval and audit entry; contract lacks these cumulative GPA, credit-cap and course-count fields.",
+      "source_url": "https://undergrad.cs.umd.edu/degree-requirements-cs-major"
+    },
+    "quantum": {
+      "upper_level_course_total": 7,
+      "components": [
+        "CMSC457",
+        "PHYS467",
+        "four additional area courses",
+        "one three-credit upper-level CMSC elective"
+      ],
+      "PHYS467_included_in_seven": true,
+      "source_url": "https://undergrad.cs.umd.edu/quantum-information-degree-requirements"
+    },
+    "source_reconciliation": "Generic common-page five-area wording remains online, but the ML-specific page and direct ML-specific advising answer establish the specialization exception. For ULC, use the direct clarification instead of historical catalog per-course minimum/combined special-topics shorthand. Ordinary special-topics eligibility remains manual advisor/course-content review."
+  },
+  "independent_source_review": {
+    "reviewer": "Ayden Barrios",
+    "reviewed_on": "2026-12-01",
+    "approved_batches": [
+      {
+        "track": "Cybersecurity",
+        "comment_url": "https://github.com/RohanKalidas/AI-Advisor/pull/29#issuecomment-7335315847",
+        "requirement_ids": [
+          "cs-cybersecurity-required",
+          "cs-cybersecurity-elective",
+          "cs-cybersecurity-third-area"
+        ]
+      },
+      {
+        "track": "Data Science",
+        "comment_url": "https://github.com/RohanKalidas/AI-Advisor/pull/29#issuecomment-7335688861",
+        "requirement_ids": [
+          "cs-data-science-required",
+          "cs-data-science-choose-one-first",
+          "cs-data-science-choose-one-second"
+        ]
+      }
+    ],
+    "held_records": [
+      {
+        "requirement_id": "cs-cybersecurity-choose-four",
+        "comment_url": "https://github.com/RohanKalidas/AI-Advisor/pull/29#issuecomment-7335315847",
+        "reason": "The department includes CMSC431 in the choose-four options and lists it in Area 3; the catalog lists neither entry.",
+        "status": "Unverified pending reconciliation."
+      },
+      {
+        "requirement_id": "cs-data-science-stat-math",
+        "comment_url": "https://github.com/RohanKalidas/AI-Advisor/pull/29#issuecomment-7335688861",
+        "reason": "The department Required section lists STAT400 and the three linear-algebra options. Ayden reports the curriculum sheet allows a qualifying STAT4XX, while the catalog lists STAT400 and names only MATH240.",
+        "status": "Unverified pending reconciliation."
+      },
+      {
+        "requirement_id": "cs-data-science-choose-two",
+        "comment_url": "https://github.com/RohanKalidas/AI-Advisor/pull/29#issuecomment-7335688861",
+        "reason": "The department choose-two options include CMSC431 and CMSC471; the catalog choose-two options omit both.",
+        "status": "Unverified pending reconciliation."
+      }
+    ],
+    "manual_text_status": "The Cybersecurity elective text was independently confirmed against its source. Its planner status remains unverified until the evaluator can check that text condition."
+  },
+  "verification_followup_base": "0feeed441ebc41c2e12611b87bbcc8b6613ef714"
 }
