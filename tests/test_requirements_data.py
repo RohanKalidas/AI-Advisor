@@ -192,21 +192,21 @@ def test_cs_data_science_requirements():
 def test_cs_machine_learning_requirements():
     _assert_cs_track_requirements(
         "machine-learning",
-        "CMSC320 CMSC421 CMSC422 MATH401 CMSC473 CMSC411 CMSC430 CMSC420",
+        "CMSC320 CMSC421 CMSC422 MATH401 CMSC473 CMSC411 CMSC430",
         "CMSC473",
         "choose-two",
-        ("math", "two-more-areas", "five-area-courses", "required", "choose-two"),
+        ("math", "two-more-areas", "required", "choose-two"),
         ("electives",),
     )
 
 
-def test_cs_machine_learning_requires_five_area_courses():
+def test_cs_machine_learning_requires_three_distinct_areas():
     _assert_cs_track_requirements(
         "machine-learning",
-        "CMSC320 CMSC421 CMSC422 MATH401 CMSC473 CMSC411 CMSC430 CMSC420",
-        "CMSC420",
-        "five-area-courses",
-        ("math", "two-more-areas", "five-area-courses", "required", "choose-two"),
+        "CMSC320 CMSC421 CMSC422 MATH401 CMSC473 CMSC411 CMSC430",
+        "CMSC430",
+        "two-more-areas",
+        ("math", "two-more-areas", "required", "choose-two"),
         ("electives",),
     )
 
