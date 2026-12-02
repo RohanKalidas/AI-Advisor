@@ -13,7 +13,6 @@ import os
 from contextlib import asynccontextmanager
 from pathlib import Path
 
-from dotenv import load_dotenv
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
@@ -21,9 +20,10 @@ from fastapi.staticfiles import StaticFiles
 from app.uachieve import looks_like_uachieve, parse_uachieve, pdf_to_text
 from contract import (Answer, AskRequest, AuditParseRequest, Citation, Plan, StudentProfile,
                       ValidatePlanRequest)
+from pod3_retrieval.config import load_env
 
 ROOT = Path(__file__).resolve().parents[1]
-load_dotenv(ROOT / "pod3_retrieval" / "api.env")   # LLM_API_KEY, PINECONE_API_KEY
+load_env()   # LLM_API_KEY, PINECONE_API_KEY
 
 
 class FakeAdvisor:

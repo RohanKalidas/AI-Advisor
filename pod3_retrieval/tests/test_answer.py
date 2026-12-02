@@ -11,7 +11,7 @@ from datetime import date
 import pytest
 from contract import Course
 from pod3_retrieval.answer import (
-    INSUFFICIENT_TEXT, MAX_ANSWER_CHARS, UNVERIFIED_CAVEAT, assemble, generate_answer, parse_tags, strip_tags,
+    dept_permission_caveat, INSUFFICIENT_TEXT, MAX_ANSWER_CHARS, UNVERIFIED_CAVEAT, assemble, generate_answer, parse_tags, strip_tags,
 )
 from pod3_retrieval.evidence import EvidenceBuilder
 from pod3_retrieval.llm import LLMUnavailable
@@ -215,11 +215,52 @@ def test_uncited_restriction_is_appended_when_eligibility_present():
     assert f'CMSC351 also lists a restriction that wasn\'t checked: "{RESTRICTION}"' in a.text
 
 
-def test_cited_restriction_is_not_repeated_but_gets_confirm_line():
+def test_cited_dept_permission_gets_short_line_not_generic_caveat():
     e = check_ev()
     a = assemble(f"You meet the prerequisites [{tag_of(e, 'eligibility')}], but it needs "
                  f"department permission. [{tag_of(e, 'restriction')}]", e)
     assert "also lists a restriction" not in a.text
+    assert "CMSC351 also requires department permission." in a.text
+    assert UNVERIFIED_CAVEAT not in a.text
+
+
+@pytest.mark.parametrize("text", [
+    "Permission of CMSC department.",
+    "Or permission of the department.",
+    "Departmental permission required.",
+])
+def test_dept_permission_prereq_only_gets_short_line(text):
+    b = EvidenceBuilder("lookup", today=TODAY)
+    b.add_course(CMSC351)
+    b.add_course_fact(CMSC351, f"CMSC351 prerequisite (catalog text): {text}", text,
+                      verified=False)
+    a = assemble("CMSC351 needs department permission. [S2]", b.build())
+    assert a.text.endswith("CMSC351 also requires department permission.")
+    assert UNVERIFIED_CAVEAT not in a.text
+
+
+def test_dept_permission_caveat_names_each_course_once():
+    assert dept_permission_caveat(["CMSC351", "CMSC351"]) == \
+        "CMSC351 also requires department permission."
+    assert dept_permission_caveat(["CMSC351", "CMSC420"]) == \
+        "CMSC351 and CMSC420 also require department permission."
+    assert dept_permission_caveat(["CMSC351", "CMSC420", "MATH410"]) == \
+        "CMSC351, CMSC420, and MATH410 also require department permission."
+
+
+def test_dept_permission_plus_other_unverified_keeps_generic_caveat():
+    e = check_ev(eligibility=False, unverified_prereq=True)
+    a = assemble("It needs department permission [S2] and junior standing. [S3]", e)
+    assert UNVERIFIED_CAVEAT in a.text
+    assert "also requires department permission" not in a.text
+
+
+def test_instructor_permission_keeps_generic_caveat():
+    b = EvidenceBuilder("lookup", today=TODAY)
+    b.add_course(CMSC351)
+    b.add_course_fact(CMSC351, "CMSC351 prerequisite (catalog text): Or permission of "
+                      "instructor.", "Or permission of instructor.", verified=False)
+    a = assemble("It needs instructor permission. [S2]", b.build())
     assert UNVERIFIED_CAVEAT in a.text
 
 

@@ -59,6 +59,14 @@ UNVERIFIED_CAVEAT = (
     "Part of this answer comes from catalog text that wasn't checked automatically; "
     "confirm with an academic advisor."
 )
+# Used instead of UNVERIFIED_CAVEAT when every unverified fact cited is a department-permission note
+DEPT_PERMISSION_CAVEAT = "{courses} also {verb} department permission."
+# "Permission of CMSC department", "permission of the department", "departmental permission"
+_DEPT_PERMISSION = re.compile(
+    r"permission\s+of\s+(?:the\s+)?(?:[A-Z]{2,5}\s+|[\w&]+\s+)?department"
+    r"|department(?:al)?\s+permission",
+    re.IGNORECASE,
+)
 
 
 def generate_answer(question: str, evidence: Evidence, llm: LLMClient) -> Answer:
@@ -143,12 +151,26 @@ def truncate(text: str, limit: int) -> str:
     return cut.rstrip() + "…"
 
 
+def dept_permission_caveat(course_ids: list[str]) -> str:
+    """'CMSC351 also requires…' / 'CMSC351 and CMSC420 also require…' / 'A, B, and C also require…'"""
+    ids = list(dict.fromkeys(course_ids))
+    if len(ids) == 1:
+        courses = ids[0]
+    elif len(ids) == 2:
+        courses = f"{ids[0]} and {ids[1]}"
+    else:
+        courses = f"{', '.join(ids[:-1])}, and {ids[-1]}"
+    return DEPT_PERMISSION_CAVEAT.format(
+        courses=courses, verb="requires" if len(ids) == 1 else "require")
+
+
 def _caveats(evidence: Evidence, cited: list[str]) -> list[str]:
     """Sentences code guarantees, so the prompt doesn't have to ask for them:
     * warning-code caveats (CAVEATS)
     * every restriction note the model didn't cite, for a course with an eligibility result
       (a passing check doesn't mean the student can register)
-    * one 'confirm with an advisor' line when any cited fact is unverified catalog text
+    * one 'confirm with an advisor' line when any cited fact is unverified catalog text,
+      or a short 'requires department permission' line when those are all it is
     """
     out: list[str] = []
     for w in evidence.warnings:
@@ -166,6 +188,10 @@ def _caveats(evidence: Evidence, cited: list[str]) -> list[str]:
                 "academic advisor before registering."
             )
 
-    if any(not f.verified for f in evidence.facts if f.tag in cited_set):
-        out.append(UNVERIFIED_CAVEAT)
+    unverified = [f for f in evidence.facts if f.tag in cited_set and not f.verified]
+    if unverified:
+        if all(_DEPT_PERMISSION.search(f.detail or f.text) for f in unverified):
+            out.append(dept_permission_caveat([f.source_id for f in unverified]))
+        else:
+            out.append(UNVERIFIED_CAVEAT)
     return out
