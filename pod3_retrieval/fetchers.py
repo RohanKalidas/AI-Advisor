@@ -37,14 +37,17 @@ def fetch_lookup(store: RecordStore, course_ids: Iterable[str] = (),
         b.add_course(course)
         b.add_prereqs(course)
 
+    _add_requirements(b, store, requirement_ids)
+    return b.build()
+
+
+def _add_requirements(b: EvidenceBuilder, store: RecordStore, requirement_ids: Iterable[str]) -> None:
     for rid in requirement_ids:
         req = store.get_requirement(rid)
         if req is None:
             b.warn("not_found", f"No requirement record found for {rid}.", rid)
             continue
         b.add_requirement(req)
-    
-    return b.build()
 
 
 def _blocker_phrase(bl: Blocker, in_progress: set[str]) -> str:
@@ -85,7 +88,8 @@ def _norm(text: str) -> str:
 
 
 def fetch_check(store: RecordStore, evaluator: PrereqEvaluator, course_ids: Iterable[str],
-    profile: Optional[StudentProfile], *, today: Optional[date] = None) -> Evidence:
+    profile: Optional[StudentProfile], *, today: Optional[date] = None,
+    requirement_ids: Iterable[str] = ()) -> Evidence:
     """Eligibility facts for the `check` route. Pod 1's evaluator decides while this reports.
     Always includes the course + prereq facts so the answer can explain the rule.
     * no profile        -> `no_profile` warning, prereq facts only (nothing to check against)
@@ -125,7 +129,7 @@ def fetch_check(store: RecordStore, evaluator: PrereqEvaluator, course_ids: Iter
 
         if result.status == "eligible":
             b.add_course_fact(course, f"{label}: the student meets the prerequisites for {cid}.",
-                              "eligibility: eligible")
+                              "eligibility: eligible", kind="eligibility")
 
         elif result.status == "not_eligible":
             by_id = {bl.course_id: bl for bl in result.blockers if bl.course_id}
@@ -136,6 +140,7 @@ def fetch_check(store: RecordStore, evaluator: PrereqEvaluator, course_ids: Iter
                 course,
                 f"{label}: the student does NOT yet meet the prerequisites for {cid}. Still needed: {summary}.",
                 f"eligibility: not eligible ({summary})",
+                kind="eligibility",
             )
 
         else:  # unknown
@@ -147,12 +152,12 @@ def fetch_check(store: RecordStore, evaluator: PrereqEvaluator, course_ids: Iter
                 msg += (f" Items code found not yet completed: {'; '.join(known)}. "
                         "Some may be alternatives; don't say whether the student is eligible.")
                 detail += f" ({'; '.join(known)})"
-            b.add_course_fact(course, msg, detail)
+            b.add_course_fact(course, msg, detail, kind="eligibility")
             for bl in result.blockers:
                 if bl.kind in ("permission_required", "restriction") and bl.text:
                     b.add_course_fact(
                         course, f"{cid} {bl.kind.replace('_', ' ')} (catalog text): {bl.text}",
-                        bl.text, verified=False)
+                        bl.text, verified=False, kind="restriction")
                     shown.add(_norm(bl.text))
                 elif bl.kind == "unparsed":
                     if course.prereq_tree is not None and bl.text:
@@ -167,7 +172,20 @@ def fetch_check(store: RecordStore, evaluator: PrereqEvaluator, course_ids: Iter
                         b.warn("prereqs_unparsed",
                             f"Prerequisites for {cid} haven't been loaded; don't state whether "
                             "the student is eligible — suggest checking Testudo.", cid)
-                        
+
+        # Any status: restrictions the evaluator didn't check (major-only, dept permission...)
+        for note in [course.raw.restrictions, *result.notes]:
+            note = (note or "").strip()
+            if not note or _norm(note) in shown:
+                continue
+            b.add_course_fact(
+                course, f"{cid} restriction (RESTRICTION NOTE, not checked by code): {note}",
+                note, verified=False, kind="restriction")
+            shown.add(_norm(note))
+
+    # Requirement rules the question is about (e.g. the student's own track), same facts
+    # as lookup. Whether the student has met them is Pod 4's audit, not decided here.
+    _add_requirements(b, store, requirement_ids)
     return b.build()
 
 
