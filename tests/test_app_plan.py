@@ -130,7 +130,7 @@ def test_ml_plan_covers_every_ml_requirement():
     ids = _planned(plan)
     upper = [cid for cid in ids if cid[4] == "4"]
     assert {"CMSC320", "CMSC421", "CMSC422"} <= set(ids)
-    assert len(upper) >= 8               # 421, 422, 2 track choices, 2 more areas, 2 electives
+    assert len(upper) >= 6               # 421, 422, 2 track choices, 2 electives that also cover 2 more areas
     assert plan["status"] != "invalid"
     assert all(s["courses"] and sum(pc["credits"] for pc in s["courses"]) <= 15 for s in plan["semesters"])
 
@@ -171,3 +171,25 @@ def test_more_cs_courses_only_when_needed_to_graduate_on_time():
     per_term = _cs_per_term(plan)
     assert max(per_term) == 3
     assert sum(n > 2 for n in per_term) <= 2
+
+
+def test_honors_course_counts_as_the_regular_course():
+    profile = c.StudentProfile(programs=ML, courses=[
+        c.TakenCourse(course_id="MATH140", status="transfer", credits=4),
+        c.TakenCourse(course_id="MATH141H", grade="A", credits=4)])
+    with TestClient(m.app) as client:
+        evaluator = PrereqEvaluatorImpl(list(m.app.state.planner.courses.values()))
+        assert evaluator.check("MATH241", profile).status == "eligible"
+        plan = client.post("/plan/generate", json={
+            "profile": profile.model_dump(), "start_term": 202701, "graduation_term": 203001}).json()
+        assert "MATH141" not in _planned(plan)
+
+
+def test_no_credit_ap_row_is_not_reported_as_unreadable():
+    from pod4_audit_plan.uachieve_parser import parse_uachieve
+    text = ("Prepared On 11/11/2026 Program Code 0701F Catalog Year Fall 2025\nuAchieve\n"
+            "Fa25 CMSC131 4.00 B+ OBJECT-ORIENTED PROG I\n"
+            "Sp25 XPHYS CELM2 0.00 TNC tna PHYSICS C-ELM/SCR 2\n")
+    profile = parse_uachieve(text)
+    assert not any("unrecognized format" in u for u in profile.unreadable)
+    assert [t.course_id for t in profile.courses] == ["CMSC131"]
