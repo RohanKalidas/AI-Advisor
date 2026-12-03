@@ -1,0 +1,111 @@
+"""Plan generation through the app: /plan/generate, /courses/{id}, planning questions in /ask,
+and AP/transfer credit meeting minimum grades in eligibility checks.
+
+Runs in ADVISOR_FAKE mode, so no API keys are needed (the planner only uses local data).
+"""
+import os
+import pathlib
+import sys
+from datetime import date
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+os.environ["ADVISOR_FAKE"] = "1"
+
+from fastapi.testclient import TestClient  # noqa: E402
+
+import app.main as m  # noqa: E402
+import contract as c  # noqa: E402
+from pod1_data_graph.evaluator import PrereqEvaluatorImpl  # noqa: E402
+
+ML = ["CS-major", "CS-machine-learning"]
+
+
+def _profile(*courses):
+    return c.StudentProfile(programs=ML, courses=[
+        c.TakenCourse(course_id=cid, grade="A", credits=3) for cid in courses])
+
+
+SOPHOMORE = _profile("CMSC131", "CMSC132", "CMSC216", "CMSC250", "MATH140", "MATH141")
+
+
+def test_planning_questions_are_detected():
+    assert m.is_planning_question("What should I take next semester?")
+    assert m.is_planning_question("what classes should i take")
+    assert m.is_planning_question("Can you plan my next semester?")
+
+
+def test_questions_naming_a_course_stay_with_the_advisor():
+    assert not m.is_planning_question("Can I take CMSC421 next semester?")
+    assert not m.is_planning_question("What are the prerequisites for MATH240?")
+
+
+def test_next_term():
+    assert m.next_term(date(2026, 12, 2)) == 202701   # fall semester -> next spring
+    assert m.next_term(date(2027, 3, 1)) == 202708    # spring semester -> this fall
+    assert m.next_term(date(2027, 8, 20)) == 202801
+
+
+def test_default_plan_request_fixes_a_past_graduation_term():
+    p = SOPHOMORE.model_copy(update={"target_graduation_term": 202601})
+    req = m.default_plan_request(p, today=date(2026, 12, 2))
+    assert req.start_term == 202701 and req.effective_graduation_term == 203001
+
+
+def test_generate_endpoint_returns_a_plan():
+    with TestClient(m.app) as client:
+        r = client.post("/plan/generate", json={
+            "profile": SOPHOMORE.model_dump(mode="json"), "start_term": 202701, "graduation_term": 202812})
+        assert r.status_code == 200
+        plan = r.json()
+        placed = [pc["course_id"] for s in plan["semesters"] for pc in s["courses"]]
+        assert placed and "CMSC330" in placed
+        assert plan["status"] in ("verified", "plausible", "invalid")
+
+
+def test_generate_endpoint_rejects_graduation_before_start():
+    with TestClient(m.app) as client:
+        r = client.post("/plan/generate", json={
+            "profile": SOPHOMORE.model_dump(mode="json"), "start_term": 202701, "graduation_term": 202608})
+        assert r.status_code == 422
+
+
+def test_course_lookup():
+    with TestClient(m.app) as client:
+        assert client.get("/courses/CMSC421").json()["course_id"] == "CMSC421"
+        assert client.get("/courses/cmsc421").status_code == 200
+        assert client.get("/courses/XXXX999").status_code == 404
+
+
+def test_planning_question_with_audit_is_answered_by_the_planner():
+    with TestClient(m.app) as client:
+        r = client.post("/ask", json={"question": "What should I take next semester?",
+                                      "profile": SOPHOMORE.model_dump(mode="json")}).json()
+        assert r["status"] == "answered"
+        assert r["citations"]
+        assert "suggest" in r["text"]
+        assert len(r["text"]) <= c.MAX_HISTORY_CHARS
+
+
+def test_planning_question_without_audit_asks_for_one():
+    with TestClient(m.app) as client:
+        r = client.post("/ask", json={"question": "What should I take next semester?"}).json()
+        assert r["status"] == "insufficient_evidence"
+        assert "audit" in r["text"].lower()
+
+
+def _ev():
+    from pod3_retrieval.courses import load_catalog_courses
+    return PrereqEvaluatorImpl(load_catalog_courses())
+
+
+def test_ap_credit_meets_a_minimum_grade_prerequisite():
+    ev = _ev()
+    ap = c.StudentProfile(courses=[c.TakenCourse(course_id="MATH140", status="transfer", grade=None)])
+    assert ev.check("MATH141", ap).status == "eligible"
+
+
+def test_transfer_with_a_low_letter_grade_still_fails():
+    ev = _ev()
+    low = c.StudentProfile(courses=[c.TakenCourse(course_id="MATH140", status="transfer", grade="D")])
+    assert ev.check("MATH141", low).status == "not_eligible"
