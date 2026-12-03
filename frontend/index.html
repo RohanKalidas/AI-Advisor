@@ -694,7 +694,7 @@ async function generatePlan() {
   try {
     const r = await fetch("/plan/generate", {
       method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ profile: { ...profile, target_graduation_term: grad }, start_term: start, graduation_term: grad })
+      body: JSON.stringify({ profile: { ...profile, target_graduation_term: grad }, start_term: start, graduation_term: grad, max_credits_per_term: 15 })
     });
     if (!r.ok) { let d = ""; try { d = (await r.json()).detail; } catch (_) {} throw new Error(typeof d === "string" && d ? d : "status " + r.status); }
     const plan = await r.json();
