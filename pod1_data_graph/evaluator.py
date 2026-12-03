@@ -40,8 +40,8 @@ class PrereqEvaluatorImpl:
         self.courses = {c.course_id: c for c in courses}
 
     def _find(self, taken: dict, course_id: str):
-        """Best attempt at this course or any cross-listed equivalent."""
-        ids = [course_id]
+        """Best attempt at this course, its honors version, or any cross-listed equivalent."""
+        ids = [course_id, course_id + "H"]      # the honors version (MATH141H) counts as MATH141
         course = self.courses.get(course_id)
         if course:
             ids += course.cross_listed_ids
