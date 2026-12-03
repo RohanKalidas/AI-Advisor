@@ -7,6 +7,8 @@ Course.semesters_offered. Requirements apply when their program is in profile.pr
 (or they have no program).
 """
 
+import re
+
 from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, PlannedCourse, PlannedSemester,
                       Requirement, StudentProfile, TakenCourse)
 from pod1_data_graph.evaluator import PrereqEvaluatorImpl, GRADES, grade_meets, _rank
@@ -175,23 +177,78 @@ def _prereq_courses(node, have, courses, prefer=lambda cid: True):
     return []
 
 
-def _pick_courses(rule, have, prefer=lambda cid: True):
-    """Courses to add so this rule can be met. First version handles plain course lists only;
-    text, dynamic_ulc and credits_of rules add nothing, and validate reports them."""
+def _rule_met(rule, have):
+    """True if the courses on record already meet this rule (course lists only)."""
+    k = rule.kind
+    if k == "course":
+        return _met(rule.course_id, rule.min_grade, have)
+    if k == "all_of":
+        return all(_rule_met(ch, have) for ch in rule.children)
+    if k == "any_of":
+        return any(_rule_met(ch, have) for ch in rule.children)
+    if k == "n_of":
+        return sum(_rule_met(ch, have) for ch in rule.children) >= rule.n
+    return False
+
+
+def _pick_courses(rule, have, prefer=lambda cid: True, extra=lambda cid: 0):
+    """Courses to add so this rule can be met. Handles course lists, including groups inside
+    groups (for example "two of these four areas"). Text, dynamic_ulc and credits_of rules add
+    nothing here; validate reports them. extra(cid) is how many more courses cid's prerequisites
+    would add."""
     k = rule.kind
     if k == "course":
         return [] if _met(rule.course_id, rule.min_grade, have) else [rule.course_id]
     if k == "all_of":
-        return [cid for ch in rule.children for cid in _pick_courses(ch, have, prefer)]
-    kids = [ch for ch in rule.children if ch.kind == "course"]
-    open_ = [ch.course_id for ch in kids if not _met(ch.course_id, ch.min_grade, have)]
-    open_.sort(key=lambda cid: not prefer(cid))      # schedulable options first, listed order otherwise
-    if k == "any_of":
-        return [] if not kids or len(open_) < len(kids) else [open_[0]]
-    if k == "n_of":
-        need = rule.n - (len(kids) - len(open_))
-        return open_[:max(need, 0)]
-    return []
+        return [cid for ch in rule.children for cid in _pick_courses(ch, have, prefer, extra)]
+    if k not in ("any_of", "n_of"):
+        return []
+    need = 1 if k == "any_of" else rule.n
+    need -= sum(_rule_met(ch, have) for ch in rule.children)
+    if need <= 0:
+        return []
+    options = []                                     # (not schedulable, size, listed order, courses)
+    for i, ch in enumerate(rule.children):
+        if _rule_met(ch, have):
+            continue
+        picks = _pick_courses(ch, have, prefer, extra)
+        if picks:
+            options.append((not all(prefer(c) for c in picks), len(picks) + sum(extra(c) for c in picks), i, picks))
+    options.sort(key=lambda o: o[:3])                # schedulable first, then fewest courses (counting missing
+                                                     # prerequisites), then listed order
+    out = []
+    for *_, picks in options[:need]:
+        out += [c for c in picks if c not in out]
+    return out
+
+
+ELECTIVE_RE = re.compile(r"\b(\w+) credits from CMSC3XX or CMSC4XX(?: excluding ([A-Z]{4}\d{3}[A-Z]?(?:(?:,| and|, and) [A-Z]{4}\d{3}[A-Z]?)*))?", re.I)
+NUMBER_WORDS = {"three": 3, "six": 6, "nine": 9, "twelve": 12}
+
+
+def _elective_rule(rule):
+    """(credits, excluded course ids) for an "N credits from CMSC3XX or CMSC4XX" text rule, else None."""
+    if rule.kind != "text":
+        return None
+    m = ELECTIVE_RE.search(rule.text or "")
+    if not m:
+        return None
+    word = m.group(1).lower()
+    credits = NUMBER_WORDS.get(word) or (float(word) if word.replace(".", "", 1).isdigit() else None)
+    if not credits:
+        return None
+    return credits, set(re.findall(r"[A-Z]{4}\d{3}[A-Z]?", m.group(2) or ""))
+
+
+def _named(rule):
+    """Every course id a rule names."""
+    if rule.kind == "course":
+        return {rule.course_id}
+    return {cid for ch in rule.children for cid in _named(ch)}
+
+
+def _is_upper_cmsc(cid):
+    return cid.startswith("CMSC") and cid[4:5] in ("3", "4")
 
 PLACE_WITHOUT_SAME_SEASON_HISTORY = True
 
@@ -312,11 +369,24 @@ class Planner:
             return (course is not None and not _has_other(course.prereq_tree)
                     and any(_offer_rank(course, t, terms) in (0, 1) for t in terms))
 
+        applies = [r for r in self.requirements if r.program is None or r.program in profile.programs]
+        must = {cid for r in applies if r.rule.kind in ("course", "all_of")
+                for cid in _pick_courses(r.rule, have, plannable)}      # courses every plan includes
+
+        def extra(cid):
+            """How many courses this course's prerequisites would add beyond the courses every plan
+            already includes, so options with fewer extra prerequisites win."""
+            course = self.courses.get(cid)
+            if course is None:
+                return 0
+            planned = {**have, **{m: "A+" for m in must}, cid: "A+"}
+            return len(_prereq_courses(course.prereq_tree, planned, self.courses, plannable))
+
         wanted = []
         for r in self.requirements:
             if r.program is not None and r.program not in profile.programs:
                 continue
-            for cid in _pick_courses(r.rule, have, plannable):
+            for cid in _pick_courses(r.rule, have, plannable, extra):
                 if cid not in wanted:
                     wanted.append(cid)
         queue = list(wanted)                  # also add prerequisites that no requirement lists
@@ -329,6 +399,7 @@ class Planner:
                 if pre in self.courses and pre not in wanted:
                     wanted.append(pre)
                     queue.append(pre)
+        self._add_electives(profile, have, wanted, plannable)
         remaining = [cid for cid in wanted if cid in self.courses]   # can't plan unknown courses
         unlocks = {cid: sum(_mentions(self.courses[o].prereq_tree, cid) for o in remaining if o != cid)
                    for cid in remaining}
@@ -336,6 +407,7 @@ class Planner:
         semesters = []        
         for term in terms:
             snapshot = StudentProfile(courses=list(assumed), programs=profile.programs)
+            done = {cid: t.grade for cid, t in _best_attempts(assumed).items()}
             chosen, total = [], 0.0
             ranked = sorted((_offer_rank(self.courses[cid], term, terms), -unlocks[cid], cid)
                             for cid in remaining
@@ -347,6 +419,8 @@ class Planner:
                                    and all(b.kind == "permission_required" for b in res.blockers))
                 if res.status != "eligible" and not only_permission:
                     continue                    # unknown is never eligible, except when only permission is missing
+                if only_permission and _prereq_courses(course.prereq_tree, done, self.courses):
+                    continue                    # "X and Y, or permission": wait until X and Y are done
                 if total + course.credits_min > req.max_credits_per_term:
                     continue
                 chosen.append(PlannedCourse(course_id=cid, credits=course.credits_min,
@@ -359,4 +433,35 @@ class Planner:
                 assumed += [TakenCourse(course_id=pc.course_id, grade="A+", credits=pc.credits) for pc in chosen]
         return self.validate(profile, Plan(semesters=semesters), max_credits=req.max_credits_per_term)
 
-
+    def _add_electives(self, profile, have, wanted, plannable):
+        """Upper-level CMSC electives ("six credits from CMSC3XX or CMSC4XX excluding ..."). A course
+        counts as an elective only if no other requirement of the student's programs names it.
+        Courses the student's track lists as options come first, then courses other tracks list,
+        then other 400-level CMSC courses, most often offered first.
+        Electives are only chosen if their prerequisites are already met or planned."""
+        reqs = [r for r in self.requirements if r.program is None or r.program in profile.programs]
+        named = set().union(*(_named(r.rule) for r in reqs)) if reqs else set()
+        track_courses = {cid for r in self.requirements for cid in _named(r.rule)}   # listed by any track
+        for r in reqs:
+            parsed = _elective_rule(r.rule)
+            if parsed is None:
+                continue
+            credits, excluded = parsed
+            listed = _named(r.rule) | {cid for other in reqs if other.program == r.program for cid in _named(other.rule)}
+            counted = 0.0
+            for cid in list(have) + wanted:
+                if _is_upper_cmsc(cid) and cid not in named and cid not in excluded and cid in self.courses:
+                    counted += self.courses[cid].credits_min
+            planned = {**have, **{w: "A+" for w in wanted}}
+            pool = sorted((cid for cid, c in self.courses.items()
+                           if cid.startswith("CMSC4") and cid not in planned and cid not in excluded
+                           and plannable(cid)
+                           and not _prereq_courses(c.prereq_tree, planned, self.courses, plannable)),
+                          key=lambda cid: (cid not in listed, cid not in track_courses,
+                                           -len(self.courses[cid].semesters_offered), cid))
+            for cid in pool:
+                if counted >= credits:
+                    break
+                wanted.append(cid)
+                named.add(cid)                 # one course fills one requirement
+                counted += self.courses[cid].credits_min
