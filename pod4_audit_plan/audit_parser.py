@@ -1,116 +1,179 @@
-"""Pod 4 audit parser: degree-audit text -> StudentProfile (see contract.AuditParser).
+"""Pod 4 audit parser: UMD uAchieve degree-audit (the PDF students download) -> StudentProfile.
 
-Expected layout (fixtures/sample_audit.txt): "Key: value" header lines, then upper-case section
-headers COMPLETED / IN PROGRESS / REMAINING / TRANSFER CREDIT. A course row is
+This is the one real parser (UAchieveParser implements contract.AuditParser). It reads course rows,
+the catalog year and the CS track (from the program code and the program line in the header). It
+deliberately ignores the student's name and ID, GPA, and the NEEDS/SELECT FROM requirement sections
+(the planner works requirements out itself). Text that is not a uAchieve audit raises
+UnsupportedAuditError; there is no fallback parser.
 
-    <COURSE ID>  <name>  [<grade>]  <n> cr  <Season YYYY>
-
-with the grade set off from the name by two or more spaces (in-progress rows have none).
-
-Anything the parser cannot read is added to `StudentProfile.unreadable` instead of being guessed or
-dropped. Course rows are never inferred from the REMAINING section; the planner works those out.
-Never log `audit_text`: it is a student record.
+Never log audit text or the parsed profile: they are student records.
 """
+
+from __future__ import annotations
+
+import io
 import re
 
 from contract import StudentProfile, TakenCourse
 
-_SEASON_MONTH = {"spring": 1, "summer": 5, "fall": 8, "winter": 12}   # contract.TERM_MONTHS
-_SECTION_STATUS = {"COMPLETED": "completed", "IN PROGRESS": "in_progress", "TRANSFER CREDIT": "transfer"}
-_GRADE = r"(?:[A-DF][+-]?|P|S|W|I|NG|AUD)"
+UNSUPPORTED_MESSAGE = "Unsupported file. Please upload your uAchieve audit PDF."
 
+
+class UnsupportedAuditError(ValueError):
+    """The text is not a UMD uAchieve audit. The message is safe to show the student."""
+
+
+MAX_PDF_PAGES = 40
+
+_SEASON_MONTH = {"Sp": 1, "Su": 5, "Fa": 8, "Wi": 12}   # contract.TERM_MONTHS: 01 spring, 05 summer, 08 fall, 12 winter
+_ANY_ROW = re.compile(r"^(?:Sp|Su|Fa|Wi)\d{2}\s+\S.*\d+\.\d{2}\b")
 _ROW = re.compile(
-    rf"^\s*(?P<dept>[A-Za-z]{{4}})\s?(?P<num>\d{{3}}[A-Za-z]{{0,2}})\b"   # CMSC216, CMSC 216, MATH141H
-    rf"(?P<name>.*?)"
-    rf"(?:\s{{2,}}(?P<grade>{_GRADE}))?"
-    rf"\s+(?P<credits>\d+(?:\.\d+)?)\s*cr\b"
-    rf"(?:\s+(?P<season>[A-Za-z]+)\s+(?P<year>\d{{4}}))?\s*$"
+    r"^(?P<season>Sp|Su|Fa|Wi)(?P<yy>\d{2})\s+(?P<cid>[A-Z]{4}\d{3}[A-Z]{0,2})\s+(?P<cr>\d+(?:\.\d+)?)\b\s*(?P<rest>.*)$"
 )
-_TERM = re.compile(r"\b(spring|summer|fall|winter)\s+(\d{4})\b", re.I)
-_PROGRAM_HEADER = re.compile(r"\bProgram\s*:\s*(.*?)(?=\s{2,}\w[\w ]*:|$)", re.I)
-_CATALOG_HEADER = re.compile(r"\bCatalog\s+year\s*:\s*(\d{4})\b", re.I)
-_GRADUATION_HEADER = re.compile(r"\b(?:Expected\s+)?Graduation(?:\s+term)?\s*:\s*(.+?)\s*$", re.I)
+# Final letter grades, P/S/W/I, TP (transfer/AP credit), and mid-term grades like MA-, MC+.
+_GRADE = re.compile(r"^(?:[A-DF][+-]?|P|S|W|I|TP|M[A-D][+-]?)$")
+_CATALOG = re.compile(r"Catalog\s+Year\s+(?:Fall|Spring|Summer|Winter)\s+(\d{4})")
+_SEASON_NAME = {"Sp": "Spring", "Su": "Summer", "Fa": "Fall", "Wi": "Winter"}
+# AP exam credit with no UMD course equivalent: the "course" is an exam code like "XCMSC A4" or "XCMSC PRIN 5".
+_AP_ROW = re.compile(
+    r"^(?P<season>Sp|Su|Fa|Wi)(?P<yy>\d{2})\s+X[A-Z0-9]+(?: [A-Z0-9]+)*?\s+(?P<cr>\d+\.\d{2})\s+TP\s+(?P<desc>.+)$"
+)
+_NO_CREDIT = re.compile(r"\s0\.00\s+TNC\b")   # transfer row that earned no credit
+_PROGRAM_CODE = re.compile(r"Program\s+Code\s+(\w+)")
+# Program codes are the reliable track signal (the header title varies: "Machine Learning",
+# "Data Science Track", plain "Computer Science" for the general track).
+_CODE_TRACKS = {"07010": "CS-general", "0701F": "CS-machine-learning", "0701B": "CS-data-science"}
+_TRACKS = {
+    "machine learning": "CS-machine-learning",
+    "cybersecurity": "CS-cybersecurity",
+    "data science": "CS-data-science",
+    "general": "CS-general",
+    "quantum information": "CS-quantum-information",
+}
 
 
-def _term(season: str, year: str) -> int | None:
-    month = _SEASON_MONTH.get(season.lower())
-    return int(year) * 100 + month if month else None
+def looks_like_uachieve(text: str) -> bool:
+    return bool(
+        "uachieve" in text.lower()
+        or ("Prepared On" in text and "Catalog Year" in text and re.search(r"^(?:Sp|Su|Fa|Wi)\d{2}\s+[A-Z]{4}\d{3}", text, re.M))
+    )
 
 
-def _program(name: str) -> str:
-    """'CS Major' -> 'CS-major', 'UH' -> 'UH' (the profile.programs convention)."""
-    words = name.split()
-    if " ".join(words).lower() in ("cs major", "cmsc major", "computer science major"):
-        return "CS-major"
-    if len(words) >= 2 and words[-1].lower() in ("major", "minor"):
-        return f"{'-'.join(words[:-1])}-{words[-1].lower()}"
-    return "-".join(words)
+def pdf_to_text(data: bytes) -> str:
+    """Text of a PDF. Raises ValueError with a message that is safe to show the student.
+
+    pdfplumber, not pypdf: pypdf drops the audit's header block (program and catalog year)."""
+    import pdfplumber   # imported here so the rest of the app doesn't need it
+
+    try:
+        with pdfplumber.open(io.BytesIO(data)) as pdf:
+            if len(pdf.pages) > MAX_PDF_PAGES:
+                raise ValueError("That PDF is longer than a degree audit should be.")
+            text = "\n".join((page.extract_text() or "") for page in pdf.pages)
+    except ValueError:
+        raise
+    except Exception as e:   # corrupt, password-protected or unsupported; don't echo its contents
+        raise ValueError("Couldn't open that PDF (it may be corrupted or password-protected).") from e
+    if not text.strip():
+        raise ValueError("That PDF has no readable text (is it a scan or screenshot?).")
+    return text
 
 
-class AuditParser:
+def _track_from_title(title: str) -> str | None:
+    t = re.sub(r"\btrack\b", "", title.lower()).strip(" -")
+    for name, program in _TRACKS.items():
+        if name in t:
+            return program
+    return None
+
+
+def _program(lines: list[str], text: str) -> tuple[list[str], list[str]]:
+    """CS programs from the header. Returns (programs, notes). An unrecognized track never drops
+    the major: the profile keeps CS-major and the note tells the student what was not read."""
+    title = ""
+    for i, line in enumerate(lines):
+        if line.startswith("Prepared On") and i > 0:
+            title = lines[i - 1]     # the program line sits just above 'Prepared On'
+            break
+    code_m = _PROGRAM_CODE.search(text)
+    code = code_m.group(1).upper() if code_m else ""
+
+    if not (title.lower().startswith("computer science") or code in _CODE_TRACKS):
+        return [], [f"Program '{title}' is not a CS program, so it wasn't read" if title else "Program not found"]
+
+    programs = ["CS-major"]
+    track_text = title.split("-", 1)[1].strip() if "-" in title else ""
+    track = _CODE_TRACKS.get(code) or _track_from_title(track_text)
+    if track:
+        programs.append(track)
+        return programs, []
+    if track_text:
+        return programs, [f"CS track '{track_text}' not recognized, so only the CS major was read"]
+    return programs, ["CS track not found on the audit, so only the CS major was read"]
+
+
+def _ap_note(m: re.Match) -> str:
+    year = 2000 + int(m["yy"])
+    return (f"AP exam credit with no UMD course equivalent: {m['desc'].strip()}, "
+            f"{float(m['cr']):g} cr, {_SEASON_NAME[m['season']]} {year} (not used for prerequisites or requirements)")
+
+
+def parse_uachieve(text: str) -> StudentProfile:
+    if not looks_like_uachieve(text):
+        raise UnsupportedAuditError(UNSUPPORTED_MESSAGE)
+    lines = [re.sub(r"\s+", " ", ln).strip() for ln in text.splitlines()]
+    lines = [ln for ln in lines if ln]
+
+    found: dict[tuple, TakenCourse] = {}   # a course repeats under every requirement it counts for
+    skipped = set()
+    ap_notes: dict[str, None] = {}   # ordered, de-duplicated
+    for ln in lines:
+        m = _ROW.match(ln)
+        if not m:
+            ap = _AP_ROW.match(ln)
+            if ap:
+                ap_notes[_ap_note(ap)] = None   # AP exam rows like "XCMSC A4": shown, never guessed into a course
+            elif _NO_CREDIT.search(ln):
+                pass                            # AP exam with no credit (e.g. a score of 2): nothing to record
+            elif _ANY_ROW.match(ln):
+                skipped.add(ln)
+            continue
+        toks = m["rest"].split()
+        grade = toks.pop(0) if toks and _GRADE.match(toks[0]) else None
+        in_progress = bool(toks and toks[0] == "IP")
+        if in_progress:
+            status, grade = "in_progress", None          # a mid-term grade is not a final grade
+        elif grade == "TP":
+            status, grade = "transfer", None             # AP/transfer credit has no letter grade
+        else:
+            status = "completed"
+        term = 2000 + int(m["yy"])
+        term = term * 100 + _SEASON_MONTH[m["season"]]
+        key = (m["cid"], term)
+        found.setdefault(key, TakenCourse(course_id=m["cid"], status=status, grade=grade, credits=float(m["cr"]), term=term))
+
+    courses = sorted(found.values(), key=lambda c: (c.term or 0, c.course_id))
+    programs, notes = _program(lines, text)
+    catalog = _CATALOG.search(text)
+
+    unreadable = list(notes)
+    unreadable.extend(ap_notes)
+    if skipped:
+        unreadable.append(f"{len(skipped)} course rows in an unrecognized format were skipped")
+    unreadable.append("Remaining-requirement sections (NEEDS / SELECT FROM) were not read")
+    if not courses:
+        unreadable.insert(0, "No course rows found; is this a UMD uAchieve audit?")
+
+    return StudentProfile(
+        courses=courses,
+        programs=programs,
+        catalog_year=int(catalog.group(1)) if catalog else None,
+        unreadable=unreadable,
+    )
+
+
+class UAchieveParser:
+    """contract.AuditParser for UMD uAchieve audits. Raises UnsupportedAuditError for anything else."""
+
     def parse(self, audit_text: str) -> StudentProfile:
-        courses: list[TakenCourse] = []
-        programs: list[str] = []
-        unreadable: list[str] = []
-        catalog_year = target = None
-        status = None            # status of the section we are in; None before a section or in REMAINING
-        in_remaining = False
-        saw_section = False
-
-        for raw in audit_text.splitlines():
-            line = raw.strip()
-            if not line:
-                continue
-
-            header = line.upper()
-            if header in _SECTION_STATUS or header == "REMAINING":
-                saw_section = True
-                in_remaining = header == "REMAINING"
-                status = _SECTION_STATUS.get(header)
-                continue
-            if in_remaining:
-                continue
-
-            if status is None:                                   # header block, before any section
-                m = _PROGRAM_HEADER.search(line)
-                if m:
-                    programs += [_program(p.strip()) for p in re.split(r"[,;&+]", m.group(1)) if p.strip()]
-                m = _CATALOG_HEADER.search(line)
-                if m:
-                    catalog_year = int(m.group(1))
-                m = _GRADUATION_HEADER.search(line)
-                if m:
-                    t = _TERM.search(m.group(1))
-                    target = _term(*t.groups()) if t else None
-                    if target is None:
-                        unreadable.append(f"Graduation term: {m.group(1)}")
-                continue
-
-            row = _ROW.match(line)
-            if row:
-                term = _term(row["season"], row["year"]) if row["season"] else None
-                if row["season"] and term is None:
-                    unreadable.append(line)                      # e.g. "Autumn 2025": keep the row visible
-                    continue
-                courses.append(TakenCourse(
-                    course_id=(row["dept"] + row["num"]).upper(),
-                    status=status,
-                    grade=None if status == "in_progress" else row["grade"],
-                    credits=float(row["credits"]),
-                    term=term,
-                ))
-            elif status == "transfer" and "not shown" in line.lower():
-                unreadable.append("Transfer credit table")
-            else:
-                unreadable.append(line)
-
-        if not saw_section:
-            unreadable.append("No COMPLETED, IN PROGRESS, REMAINING or TRANSFER CREDIT section found")
-
-        return StudentProfile(
-            courses=courses,
-            programs=programs,
-            catalog_year=catalog_year,
-            target_graduation_term=target,
-            unreadable=unreadable,
-        )
+        return parse_uachieve(audit_text)
