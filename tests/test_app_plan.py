@@ -109,3 +109,47 @@ def test_transfer_with_a_low_letter_grade_still_fails():
     ev = _ev()
     low = c.StudentProfile(courses=[c.TakenCourse(course_id="MATH140", status="transfer", grade="D")])
     assert ev.check("MATH141", low).status == "not_eligible"
+
+
+def _plan_for(track):
+    profile = c.StudentProfile(programs=["CS-major", track], courses=[
+        c.TakenCourse(course_id=cid, grade="A", credits=3)
+        for cid in ("CMSC131", "CMSC132", "CMSC216", "CMSC250", "MATH140", "MATH141", "MATH240", "MATH241", "STAT400")])
+    with TestClient(m.app) as client:
+        return client.post("/plan/generate", json={
+            "profile": profile.model_dump(), "start_term": 202701, "graduation_term": 202808,
+            "max_credits_per_term": 15}).json()
+
+
+def _planned(plan):
+    return [pc["course_id"] for s in plan["semesters"] for pc in s["courses"]]
+
+
+def test_ml_plan_covers_every_ml_requirement():
+    plan = _plan_for("CS-machine-learning")
+    ids = _planned(plan)
+    upper = [cid for cid in ids if cid[4] == "4"]
+    assert {"CMSC320", "CMSC421", "CMSC422"} <= set(ids)
+    assert len(upper) >= 8               # 421, 422, 2 track choices, 2 more areas, 2 electives
+    assert plan["status"] != "invalid"
+    assert all(s["courses"] and sum(pc["credits"] for pc in s["courses"]) <= 15 for s in plan["semesters"])
+
+
+def test_two_more_areas_picks_two_different_areas():
+    with TestClient(m.app):
+        planner = m.app.state.planner
+        rule = next(r for r in planner.requirements if r.requirement_id == "cs-machine-learning-two-more-areas")
+        ids = set(_planned(_plan_for("CS-machine-learning")))
+        areas = [g for g in rule.rule.children if ids & {ch.course_id for ch in g.children}]
+        assert len(areas) >= 2
+
+
+def test_general_track_plan_is_not_invalid():
+    assert _plan_for("CS-general")["status"] != "invalid"
+
+
+def test_permission_route_waits_for_the_course_prerequisites():
+    plan = _plan_for("CS-machine-learning")
+    first = plan["semesters"][0]
+    # CMSC416 is "CMSC330 and CMSC351, or permission": never in the same term as 330/351
+    assert "CMSC416" not in [pc["course_id"] for pc in first["courses"]]
