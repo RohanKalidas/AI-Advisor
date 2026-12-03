@@ -13,6 +13,7 @@ from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, Planned
                       Requirement, StudentProfile, TakenCourse)
 from pod1_data_graph.evaluator import PrereqEvaluatorImpl, GRADES, grade_meets, _rank
 
+HONORS_RE = re.compile(r"[A-Z]{4}\d{3}H")   # honors version of a course, e.g. MATH141H
 NOT_TAKEN_GRADES = {"W", "I", "F"}     # withdrawn, incomplete, failed: no credit, treated as not taken
 
 def _assumed(courses):
@@ -27,6 +28,8 @@ def _assumed(courses):
         if t.status == "in_progress" or (t.status == "transfer" and t.grade not in GRADES):
             grade = "A+"
         out.append(t.model_copy(update={"status": "completed", "grade": grade}))
+        if HONORS_RE.fullmatch(t.course_id):     # MATH141H also counts as MATH141
+            out.append(t.model_copy(update={"course_id": t.course_id[:-1], "status": "completed", "grade": grade}))
     return out
 
 def _best_attempts(taken):
@@ -213,9 +216,10 @@ def _pick_courses(rule, have, prefer=lambda cid: True, extra=lambda cid: 0):
             continue
         picks = _pick_courses(ch, have, prefer, extra)
         if picks:
-            options.append((not all(prefer(c) for c in picks), len(picks) + sum(extra(c) for c in picks), i, picks))
-    options.sort(key=lambda o: o[:3])                # schedulable first, then fewest courses (counting missing
-                                                     # prerequisites), then listed order
+            options.append((not all(prefer(c) for c in picks), len(picks) + sum(extra(c) for c in picks),
+                            not all(c.startswith("CMSC") for c in picks), i, picks))
+    options.sort(key=lambda o: o[:4])                # schedulable first, then fewest courses (counting missing
+                                                     # prerequisites), then CMSC options, then listed order
     out = []
     for *_, picks in options[:need]:
         out += [c for c in picks if c not in out]
@@ -465,7 +469,9 @@ class Planner:
         then other 400-level CMSC courses, most often offered first.
         Electives are only chosen if their prerequisites are already met or planned."""
         reqs = [r for r in self.requirements if r.program is None or r.program in profile.programs]
-        named = set().union(*(_named(r.rule) for r in reqs)) if reqs else set()
+        # Courses used by a requirement that doesn't share courses can't also be electives. Courses for a
+        # requirement that does share them (allow_overlap, like "two more areas") can.
+        named = set().union(*(_named(r.rule) for r in reqs if not r.allow_overlap)) if reqs else set()
         track_courses = {cid for r in self.requirements for cid in _named(r.rule)}   # listed by any track
         for r in reqs:
             parsed = _elective_rule(r.rule)
