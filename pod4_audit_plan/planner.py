@@ -252,6 +252,9 @@ def _is_upper_cmsc(cid):
 
 PLACE_WITHOUT_SAME_SEASON_HISTORY = True
 
+CS_COURSES_PER_TERM = 2       # CMSC courses a term. A term gets more only if the plan can't finish
+MAX_CS_COURSES_PER_TERM = 4   # by graduation otherwise, and never more than this
+
 def _base_rank(course, term):
     """0 = confirmed, 1 = offered in the same season before (a guess), 2 = no better evidence
     (last resort, only if the setting allows it), None = not allowed."""
@@ -404,7 +407,27 @@ class Planner:
         unlocks = {cid: sum(_mentions(self.courses[o].prereq_tree, cid) for o in remaining if o != cid)
                    for cid in remaining}
                    
-        semesters = []        
+        caps = {t: CS_COURSES_PER_TERM for t in terms}     # 2 CMSC courses a term to start
+        semesters, left = self._schedule(profile, assumed, remaining, unlocks, terms, req, caps)
+        while left:                                        # can't finish by graduation: allow one more
+            best = None                                    # CMSC course in the term where it helps most
+            for t in terms:
+                if caps[t] >= MAX_CS_COURSES_PER_TERM:
+                    continue
+                trial = {**caps, t: caps[t] + 1}
+                sems, rest = self._schedule(profile, assumed, remaining, unlocks, terms, req, trial)
+                key = (len(rest), caps[t])                 # fits the most, then the lightest term
+                if len(rest) < len(left) and (best is None or key < best[0]):
+                    best = (key, trial, sems, rest)
+            if best is None:
+                break                                      # more courses a term wouldn't help
+            _, caps, semesters, left = best
+        return self.validate(profile, Plan(semesters=semesters), max_credits=req.max_credits_per_term)
+
+    def _schedule(self, profile, assumed, remaining, unlocks, terms, req, caps):
+        """Place courses term by term, at most caps[term] CMSC courses and max_credits_per_term credits
+        a term. Returns the semesters and the courses that didn't fit before graduation."""
+        semesters, assumed, remaining = [], list(assumed), list(remaining)
         for term in terms:
             snapshot = StudentProfile(courses=list(assumed), programs=profile.programs)
             done = {cid: t.grade for cid, t in _best_attempts(assumed).items()}
@@ -423,6 +446,8 @@ class Planner:
                     continue                    # "X and Y, or permission": wait until X and Y are done
                 if total + course.credits_min > req.max_credits_per_term:
                     continue
+                if cid.startswith("CMSC") and sum(pc.course_id.startswith("CMSC") for pc in chosen) >= caps[term]:
+                    continue
                 chosen.append(PlannedCourse(course_id=cid, credits=course.credits_min,
                                             offering_confirmed=(rank == 0)))
                 total += course.credits_min
@@ -431,7 +456,7 @@ class Planner:
                 placed = {pc.course_id for pc in chosen}
                 remaining = [cid for cid in remaining if cid not in placed]
                 assumed += [TakenCourse(course_id=pc.course_id, grade="A+", credits=pc.credits) for pc in chosen]
-        return self.validate(profile, Plan(semesters=semesters), max_credits=req.max_credits_per_term)
+        return semesters, remaining
 
     def _add_electives(self, profile, have, wanted, plannable):
         """Upper-level CMSC electives ("six credits from CMSC3XX or CMSC4XX excluding ..."). A course
