@@ -157,8 +157,6 @@ def parse_uachieve(text: str) -> StudentProfile:
     unreadable.extend(ap_notes)
     if skipped:
         unreadable.append(f"{len(skipped)} course rows in an unrecognized format were skipped")
-    if any(c.status == "transfer" for c in courses):
-        unreadable.append("AP/transfer credits have no letter grade, so rules that need a minimum grade in them can't be confirmed")
     unreadable.append("Remaining-requirement sections (NEEDS / SELECT FROM) were not read")
     if not courses:
         unreadable.insert(0, "No course rows found; is this a UMD uAchieve audit?")
