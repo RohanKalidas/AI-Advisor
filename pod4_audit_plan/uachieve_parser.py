@@ -38,6 +38,7 @@ _SEASON_NAME = {"Sp": "Spring", "Su": "Summer", "Fa": "Fall", "Wi": "Winter"}
 _AP_ROW = re.compile(
     r"^(?P<season>Sp|Su|Fa|Wi)(?P<yy>\d{2})\s+X[A-Z0-9]+(?: [A-Z0-9]+)*?\s+(?P<cr>\d+\.\d{2})\s+TP\s+(?P<desc>.+)$"
 )
+_NO_CREDIT = re.compile(r"\s0\.00\s+TNC\b")   # transfer row that earned no credit
 _PROGRAM_CODE = re.compile(r"Program\s+Code\s+(\w+)")
 # Program codes are the reliable track signal (the header title varies: "Machine Learning",
 # "Data Science Track", plain "Computer Science" for the general track).
@@ -132,6 +133,8 @@ def parse_uachieve(text: str) -> StudentProfile:
             ap = _AP_ROW.match(ln)
             if ap:
                 ap_notes[_ap_note(ap)] = None   # AP exam rows like "XCMSC A4": shown, never guessed into a course
+            elif _NO_CREDIT.search(ln):
+                pass                            # AP exam with no credit (e.g. a score of 2): nothing to record
             elif _ANY_ROW.match(ln):
                 skipped.add(ln)
             continue
