@@ -10,16 +10,19 @@ without the LLM or Pinecone. Never log request bodies: they contain audits and c
 from __future__ import annotations
 
 import os
+import re
 from contextlib import asynccontextmanager
+from datetime import date
 from pathlib import Path
+from typing import Optional
 
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
 from app.uachieve import looks_like_uachieve, parse_uachieve, pdf_to_text
-from contract import (Answer, AskRequest, AuditParseRequest, Citation, Plan, StudentProfile,
-                      ValidatePlanRequest)
+from contract import (Answer, AskRequest, AuditParseRequest, Citation, Course, Plan, PlanRequest,
+                      StudentProfile, ValidatePlanRequest)
 from pod3_retrieval.config import load_env
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -77,8 +80,88 @@ def health() -> dict:
     return {"ok": True}
 
 
+# "What should I take next semester?" is answered by the planner, not the LLM: code decides the plan.
+# A question that names a course ("Can I take CMSC421 next semester?") is an eligibility check, so it
+# still goes to the advisor.
+PLANNING_RE = re.compile(
+    r"\b(next (semester|term)|what (classes|courses) should i take|what should i take|"
+    r"which (classes|courses) should i take|plan (my|out)|(four|4)[- ]year plan|semester plan|"
+    r"schedule for (spring|fall))\b", re.I)
+COURSE_ID_RE = re.compile(r"\b[A-Z]{4}\s?\d{3}[A-Z]{0,2}\b", re.I)
+
+
+def is_planning_question(question: str) -> bool:
+    return bool(PLANNING_RE.search(question)) and not COURSE_ID_RE.search(question)
+
+
+def next_term(today: Optional[date] = None) -> int:
+    """The next Fall or Spring to plan from: Aug-Dec -> next Spring, Jan-Jul -> this Fall."""
+    t = today or date.today()
+    return (t.year + 1) * 100 + 1 if t.month >= 8 else t.year * 100 + 8
+
+
+def default_plan_request(profile: StudentProfile, today: Optional[date] = None) -> PlanRequest:
+    start = next_term(today)
+    grad = profile.target_graduation_term
+    if not grad or grad < start:
+        grad = start + 300                      # three years out, same season
+    return PlanRequest(profile=profile, start_term=start, graduation_term=grad)
+
+
+def plan_answer(profile: Optional[StudentProfile]) -> Answer:
+    """A next-semester suggestion built by the planner. The text is written by code, not the LLM."""
+    if profile is None or not profile.courses:
+        return Answer(status="insufficient_evidence",
+                      text="Upload your degree audit first (Degree audit in the sidebar, then Read audit), "
+                           "and I can suggest courses based on what you've already taken.")
+    if not profile.programs:
+        return Answer(status="insufficient_evidence",
+                      text="I couldn't tell your major or track from that audit, so I can't plan for it. "
+                           "Check that you uploaded your uAchieve degree audit.")
+    try:
+        plan = app.state.planner.generate(default_plan_request(profile))
+    except Exception:
+        return Answer(status="insufficient_evidence",
+                      text="I couldn't build a plan from that audit right now. Try the Generate 4-year plan button, "
+                           "or ask an academic advisor.")
+    if not plan.semesters:
+        return Answer(status="insufficient_evidence",
+                      text="I couldn't find any remaining required courses to schedule from your audit. "
+                           "Electives, the Upper Level Concentration and Gen Eds still need an advisor's review.")
+
+    courses = app.state.planner.courses
+    first = plan.semesters[0]
+    lines = [f"Here's what I'd suggest for {first.label}, based on your audit:"]
+    for pc in first.courses:
+        c = courses.get(pc.course_id)
+        lines.append(f"• {pc.course_id}" + (f" {c.name}" if c else "") + f" ({pc.credits:g} credits)")
+    lines.append(f"That's {first.total_credits:g} credits.")
+    if any(not pc.offering_confirmed for pc in first.courses):
+        lines.append(f"The {first.label} schedule isn't published yet, so these are based on when each course "
+                     "ran in past semesters.")
+    if len(plan.semesters) > 1:
+        lines.append("")
+        lines.append("After that: " + "; ".join(
+            f"{s.label}: {', '.join(c.course_id for c in s.courses)}" for s in plan.semesters[1:]) + ".")
+    lines.append("")
+    if plan.status == "invalid":
+        errors = [i.message for i in plan.issues if i.severity == "error"][:2]
+        lines.append("Heads up, this plan has problems: " + " ".join(errors))
+    elif plan.status == "plausible":
+        lines.append("Some parts can't be fully checked yet (unpublished schedules, or requirements that need "
+                     "an advisor), so confirm with your advisor before registering.")
+    else:
+        lines.append("Every requirement check passed.")
+    citations = [Citation(source_type="course", source_id=pc.course_id, detail=f"planned for {first.label}",
+                          as_of=courses[pc.course_id].fetched_on if pc.course_id in courses else None)
+                 for pc in first.courses]
+    return Answer(text="\n".join(lines), status="answered", citations=citations)
+
+
 @app.post("/ask", response_model=Answer)
 def ask(req: AskRequest) -> Answer:
+    if is_planning_question(req.question):
+        return plan_answer(req.profile)
     return app.state.advisor.answer(req.question, req.profile, req.history)
 
 
@@ -119,6 +202,19 @@ def parse_audit_file(file: UploadFile = File(...)) -> StudentProfile:
 @app.post("/plan/validate", response_model=Plan)
 def validate_plan(req: ValidatePlanRequest) -> Plan:
     return app.state.planner.validate(req.profile, req.plan)
+
+
+@app.post("/plan/generate", response_model=Plan)
+def generate_plan(req: PlanRequest) -> Plan:
+    return app.state.planner.generate(req)
+
+
+@app.get("/courses/{course_id}", response_model=Course)
+def get_course(course_id: str) -> Course:
+    course = app.state.planner.courses.get(course_id.upper())
+    if course is None:
+        raise HTTPException(status_code=404, detail="Course not found.")
+    return course
 
 
 # Serve the frontend at http://localhost:8000/. Mounted last so the API routes above win.
