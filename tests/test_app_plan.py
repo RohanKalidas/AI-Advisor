@@ -111,13 +111,13 @@ def test_transfer_with_a_low_letter_grade_still_fails():
     assert ev.check("MATH141", low).status == "not_eligible"
 
 
-def _plan_for(track):
+def _plan_for(track, graduation_term=202808):
     profile = c.StudentProfile(programs=["CS-major", track], courses=[
         c.TakenCourse(course_id=cid, grade="A", credits=3)
         for cid in ("CMSC131", "CMSC132", "CMSC216", "CMSC250", "MATH140", "MATH141", "MATH240", "MATH241", "STAT400")])
     with TestClient(m.app) as client:
         return client.post("/plan/generate", json={
-            "profile": profile.model_dump(), "start_term": 202701, "graduation_term": 202808,
+            "profile": profile.model_dump(), "start_term": 202701, "graduation_term": graduation_term,
             "max_credits_per_term": 15}).json()
 
 
@@ -153,3 +153,21 @@ def test_permission_route_waits_for_the_course_prerequisites():
     first = plan["semesters"][0]
     # CMSC416 is "CMSC330 and CMSC351, or permission": never in the same term as 330/351
     assert "CMSC416" not in [pc["course_id"] for pc in first["courses"]]
+
+
+def _cs_per_term(plan):
+    return [sum(pc["course_id"].startswith("CMSC") for pc in s["courses"]) for s in plan["semesters"]]
+
+
+def test_two_cs_courses_a_term_when_there_is_time():
+    plan = _plan_for("CS-machine-learning", graduation_term=203001)
+    assert max(_cs_per_term(plan)) == 2
+    assert plan["status"] != "invalid"
+
+
+def test_more_cs_courses_only_when_needed_to_graduate_on_time():
+    # 10 CMSC courses in 4 terms: two terms need a third course, none needs a fourth
+    plan = _plan_for("CS-machine-learning", graduation_term=202808)
+    per_term = _cs_per_term(plan)
+    assert max(per_term) == 3
+    assert sum(n > 2 for n in per_term) <= 2
