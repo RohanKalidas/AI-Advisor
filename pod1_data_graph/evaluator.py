@@ -18,10 +18,20 @@ def grade_meets(actual, required) -> bool:
     return GRADES.index(actual) >= GRADES.index(required)
 
 
+def _is_ungraded_transfer(t: TakenCourse) -> bool:
+    """AP/transfer credit has no letter grade (uAchieve shows "TP"). UMD only grants it for a passing
+    result, so it meets a course's minimum grade, the same rule the planner uses."""
+    return t.status == "transfer" and t.grade not in GRADES
+
+
 def _rank(t: TakenCourse):
-    """Higher is better: finished beats in-progress, then higher grade wins."""
+    """Higher is better: finished beats in-progress, then higher grade wins.
+    Ungraded AP/transfer credit ranks as a C- (it meets the usual minimum)."""
     finished = t.status != "in_progress"
-    g = GRADES.index(t.grade) if t.grade in GRADES else -1
+    if _is_ungraded_transfer(t):
+        g = GRADES.index("C-")
+    else:
+        g = GRADES.index(t.grade) if t.grade in GRADES else -1
     return (finished, g)
 
 
@@ -45,7 +55,7 @@ class PrereqEvaluatorImpl:
             if t is None or t.status == "in_progress":
                 return "unmet", [Blocker(kind="missing_course", course_id=node.course_id,
                                          required_grade=node.min_grade)]
-            if not grade_meets(t.grade, node.min_grade):
+            if not _is_ungraded_transfer(t) and not grade_meets(t.grade, node.min_grade):
                 return "unmet", [Blocker(kind="grade_too_low", course_id=node.course_id,
                                          required_grade=node.min_grade, actual_grade=t.grade)]
             return "met", []
