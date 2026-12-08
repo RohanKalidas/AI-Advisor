@@ -6,6 +6,9 @@ Semicolons are top-level separators; "; or" binds tighter than "; and".
 Inside a clause, "and" binds tighter than "or".
 """
 import re
+from itertools import combinations
+from math import comb
+
 from contract import PrereqNode
 
 COURSE = r"[A-Z]{4}\d{3}[A-Z]{0,2}"
@@ -19,6 +22,7 @@ ONE_OF_RE = re.compile(r"(?:any\s+)?one of\s*\((.*)\)", re.I | re.S)
 COMPLETED_RE = re.compile(r"^(?:must\s+have\s+|have\s+)(?:successfully\s+)?completed\s+", re.I)
 N_RE = re.compile(rf"(\d+)\s+courses?\s+(?:with a minimum grade of\s+({GRADE})\s+)?from\s+\((.*)\)",
                   re.I | re.S)
+MAX_COMBINATIONS = 20     # "N courses from (...)" expands to every choice of N; keep the tree small
 SEP = re.compile(r",\s*(?:(and|or)\s+)?|\s+(and|or)\s+", re.I)
 
 
@@ -103,10 +107,15 @@ def _parse_atom(text, grade):
         n, g, inner = int(m.group(1)), m.group(2), m.group(3)
         ids = COURSE_RE.findall(inner)
         leftovers = re.sub(r"[\s,]|\bor\b", "", re.sub(COURSE, "", inner))
+        g = g.upper() if g else None
         if n == 1 and ids and not leftovers:
-            g = g.upper() if g else None
             return _collapse("any_of", [PrereqNode(kind="course", course_id=i, min_grade=g) for i in ids])
-        return _other(text)             # "2 courses from ..." has no node type, keep the wording
+        if 1 < n <= len(ids) and not leftovers and comb(len(ids), n) <= MAX_COMBINATIONS:
+            # "2 courses from (A, B, C)" -> any_of[all_of[A, B], all_of[A, C], all_of[B, C]]
+            return _collapse("any_of", [
+                PrereqNode(kind="all_of", children=[PrereqNode(kind="course", course_id=i, min_grade=g) for i in pick])
+                for pick in combinations(ids, n)])
+        return _other(text)             # anything else, keep the wording
     m = G_FROM_RE.fullmatch(text)
     if m:
         inner = m.group(2)

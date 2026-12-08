@@ -3409,11 +3409,144 @@
           "min_grade": null,
           "children": [
             {
-              "kind": "other",
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
-              "children": [],
-              "text": "2 courses from (CMSC330, CMSC351, ENEE324, or ENEE382)"
+              "children": [
+                {
+                  "kind": "all_of",
+                  "course_id": null,
+                  "min_grade": null,
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "CMSC330",
+                      "min_grade": null,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "CMSC351",
+                      "min_grade": null,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
+                  "text": null
+                },
+                {
+                  "kind": "all_of",
+                  "course_id": null,
+                  "min_grade": null,
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "CMSC330",
+                      "min_grade": null,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "ENEE324",
+                      "min_grade": null,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
+                  "text": null
+                },
+                {
+                  "kind": "all_of",
+                  "course_id": null,
+                  "min_grade": null,
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "CMSC330",
+                      "min_grade": null,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "ENEE382",
+                      "min_grade": null,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
+                  "text": null
+                },
+                {
+                  "kind": "all_of",
+                  "course_id": null,
+                  "min_grade": null,
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "CMSC351",
+                      "min_grade": null,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "ENEE324",
+                      "min_grade": null,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
+                  "text": null
+                },
+                {
+                  "kind": "all_of",
+                  "course_id": null,
+                  "min_grade": null,
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "CMSC351",
+                      "min_grade": null,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "ENEE382",
+                      "min_grade": null,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
+                  "text": null
+                },
+                {
+                  "kind": "all_of",
+                  "course_id": null,
+                  "min_grade": null,
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "ENEE324",
+                      "min_grade": null,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "ENEE382",
+                      "min_grade": null,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
+                  "text": null
+                }
+              ],
+              "text": null
             },
             {
               "kind": "other",
