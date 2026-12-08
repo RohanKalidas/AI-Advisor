@@ -107,3 +107,32 @@ def test_one_of_with_plain_commas_is_any_of():
     t = parse_prereq("MATH246 and one of (MATH240, MATH341, or MATH461).")
     assert shape(t) == ("all_of", [("MATH246", None),
                                    ("any_of", [("MATH240", None), ("MATH341", None), ("MATH461", None)])])
+
+def test_n_courses_from_list_becomes_every_choice():
+    t = parse_prereq("2 courses from (CMSC330, CMSC351, or ENEE324).")
+    assert shape(t) == ("any_of", [
+        ("all_of", [("CMSC330", None), ("CMSC351", None)]),
+        ("all_of", [("CMSC330", None), ("ENEE324", None)]),
+        ("all_of", [("CMSC351", None), ("ENEE324", None)])])
+
+def test_n_courses_from_list_keeps_the_grade():
+    t = parse_prereq("2 courses with a minimum grade of C- from (MATH240, MATH241).")
+    assert shape(t) == ("all_of", [("MATH240", "C-"), ("MATH241", "C-")])
+
+def test_n_courses_from_list_with_other_wording_stays_other():
+    t = parse_prereq("2 courses from (CMSC330, CMSC351, or any 400-level MATH course).")
+    assert t.kind == "other"
+
+def test_n_courses_from_too_many_choices_stays_other():
+    ids = ", ".join(f"CMSC4{i:02d}" for i in range(10))   # 10 choose 3 = 120 > MAX_COMBINATIONS
+    assert parse_prereq(f"3 courses from ({ids}).").kind == "other"
+
+def test_cmsc456_prerequisite_is_parsed():
+    text = ("(CMSC106, CMSC131, or ENEE150; or equivalent programming experience); and (2 courses from "
+            "(CMSC330, CMSC351, ENEE324, or ENEE382); or any one of these courses and a 400-level MATH course, "
+            "or two 400-level MATH courses); and Permission of CMNS-Mathematics department.")
+    t = parse_prereq(text)
+    middle = t.children[1]
+    assert middle.kind == "any_of"
+    assert shape(middle.children[0])[0] == "any_of"            # the 6 pairs from the 4 courses
+    assert len(middle.children[0].children) == 6
