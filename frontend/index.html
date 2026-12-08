@@ -208,9 +208,10 @@
   /* Messages fade out under the title instead of being cut off in a hard line. */
   .log { flex: 1; overflow-y: auto;
     -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 28px); mask-image: linear-gradient(to bottom, transparent 0, #000 28px); }
-  .thread { padding: 8px 36px 36px; }
+  /* Messages, the input box and the start screen all share one centered 900px column. */
+  .thread { max-width: 972px; margin: 0 auto; padding: 8px 36px 36px; }
 
-  .hero { display: none; margin-bottom: 30px; padding: 0 4px; }
+  .hero { display: none; margin-bottom: 30px; padding: 0 4px; text-align: center; }
   .hero h1 {
     font-family: "Source Serif 4", Georgia, serif; font-weight: 300; font-size: 50px; letter-spacing: -0.02em; line-height: 1.1;
     color: var(--text); display: inline-flex; align-items: center; gap: 16px;
@@ -259,8 +260,13 @@
 
   /* composer */
   .composer { padding: 0 36px 22px; flex-shrink: 0; }
+  /* The message list reserves scrollbar space on both sides so its column stays centered;
+     the composer gets the same 8px per side so their edges line up exactly. */
+  @media (min-width: 861px) {
+    .log { scrollbar-gutter: stable both-edges; }
+    .composer { padding: 0 44px 22px; }
+  }
   .composer-inner { max-width: 900px; margin: 0 auto; }
-  .main.empty .composer-inner { margin: 0; }
   .box {
     background: var(--paper); color: var(--ink); border-radius: 28px; padding: 18px 18px 14px 22px;
     box-shadow: 0 22px 60px rgba(20, 6, 8, 0.32); transition: box-shadow .15s;
@@ -276,6 +282,8 @@
     display: inline-flex; align-items: center; gap: 7px; height: 38px; padding: 0 14px; border-radius: 999px;
     font-size: 14px; color: var(--ink-2); background: var(--paper-2); transition: background .12s, color .12s;
   }
+  .tool, .model { white-space: nowrap; flex-shrink: 0; }
+  .audit-pill { min-width: 0; }
   .tool { cursor: pointer; }
   .tool:hover { background: #e6dcd8; color: var(--ink); }
   .audit-pill {
@@ -286,14 +294,14 @@
   .spacer { flex: 1; }
   .count { font-size: 12px; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
   .send {
-    width: 44px; height: 44px; border-radius: 16px; background: #2b2122; color: #fff;
+    flex-shrink: 0; width: 44px; height: 44px; border-radius: 16px; background: #2b2122; color: #fff;
     display: grid; place-items: center; transition: background .12s, opacity .12s;
   }
   .send:hover:not(:disabled) { background: var(--accent); }
   .box.empty .send, .send:disabled { opacity: .4; cursor: default; }
   .disclaimer { text-align: center; font-size: 12px; color: var(--muted); padding: 12px 0 0; }
 
-  .suggest { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .suggest { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
   .suggest button {
     display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px;
     font-size: 14px; color: var(--text-2); background: var(--glass); border: 1px solid var(--line);
@@ -315,7 +323,7 @@
   .badge.invalid { color: var(--error); }
   .badge.invalid::before { background: var(--error); }
   /* Semesters wrap into an even grid: nothing clipped, no sideways scrolling. */
-  .plan-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; padding: 16px 0 8px; }
+  .plan-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; padding: 16px 0 8px; }
   .plan-card {
     border-radius: 20px; padding: 18px 18px 8px; border: 1px solid var(--line);
     background: linear-gradient(165deg, rgba(226, 71, 75, 0.16) 0%, rgba(255, 255, 255, 0.035) 70%);
@@ -332,8 +340,10 @@
   @media (max-width: 860px) {
     .topbar { padding: 18px 20px 6px; min-height: 72px; }
     .topbar .title { font-size: 22px; }
-    .hero h1 { font-size: 36px; }
-    .thread { padding: 8px 20px 28px; }
+    .box .model { display: none; }   /* label only; frees room for the attached file on phones */
+    .hero h1 { font-size: 28px; gap: 10px; }
+    .hero .mark { width: 26px; height: 26px; }
+    .thread { padding: 8px 14px 28px; }
     .composer { padding: 0 14px 14px; }
   }
 </style>
