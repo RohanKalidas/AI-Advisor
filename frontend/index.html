@@ -166,6 +166,31 @@
     background: rgba(255, 255, 255, 0.08) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none' stroke='%23eadfdb' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='m1 1 4 4 4-4'/></svg>") no-repeat right 14px center; }
   select.input option { background: #2b2021; color: var(--text); }
 
+  /* Graduation term picker: a small glass calendar instead of the OS dropdown. */
+  .picker-btn { display: flex; align-items: center; justify-content: space-between; gap: 10px; text-align: left; cursor: pointer; }
+  .picker-btn svg { color: var(--muted); transition: transform .15s; }
+  .picker-btn[aria-expanded="true"] { border-color: rgba(255, 255, 255, 0.35); background: rgba(255, 255, 255, 0.11); }
+  .picker-btn[aria-expanded="true"] svg { transform: rotate(180deg); }
+  .picker-btn .unset { color: var(--faint); }
+  .picker-pop {
+    position: fixed; z-index: 50; width: 284px; padding: 14px 14px 10px; border-radius: 20px;
+    background: rgba(46, 24, 27, 0.92); border: 1px solid var(--line); color: var(--text);
+    -webkit-backdrop-filter: blur(30px) saturate(140%); backdrop-filter: blur(30px) saturate(140%);
+    box-shadow: 0 24px 60px rgba(10, 3, 5, 0.5); animation: pop-in .14s ease-out;
+  }
+  @keyframes pop-in { from { opacity: 0; transform: translateY(-4px); } }
+  @media (prefers-reduced-motion: reduce) { .picker-pop { animation: none; } }
+  .pp-head { display: flex; justify-content: space-between; align-items: baseline; padding: 0 2px 8px; }
+  .pp-head span { font-family: "Source Serif 4", Georgia, serif; font-size: 16px; }
+  .pp-head button { font-size: 12.5px; color: var(--muted); }
+  .pp-head button:hover { color: var(--text); }
+  .pp-row { display: grid; grid-template-columns: 44px repeat(3, 1fr); gap: 4px; align-items: center; padding: 3px 0; border-top: 1px solid rgba(255, 255, 255, 0.06); }
+  .pp-year { font-family: "Source Serif 4", Georgia, serif; font-size: 15px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .pp-term { height: 32px; border-radius: 10px; font-size: 13px; color: var(--text-2); transition: background .1s, color .1s; }
+  .pp-term:hover { background: var(--glass-2); color: var(--text); }
+  .pp-term:focus-visible { outline: 2px solid rgba(255, 255, 255, 0.55); outline-offset: -2px; }
+  .pp-term.sel { background: var(--paper); color: var(--ink); font-weight: 500; }
+
   .sb-foot { padding: 14px 18px; border-top: 1px solid var(--line); }
   .profile { display: flex; align-items: center; gap: 12px; }
   .avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; font-size: 14px; font-weight: 600; }
@@ -352,8 +377,12 @@
 
       <div class="sb-label"><span>Goals</span></div>
       <div class="field-row">
-        <label for="grad">Target graduation</label>
-        <select id="grad" class="input"><option value="">Not set</option></select>
+        <label for="gradBtn">Target graduation</label>
+        <button type="button" id="gradBtn" class="input picker-btn" aria-haspopup="dialog" aria-expanded="false">
+          <span id="gradLabel" class="unset">Not set</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m1 1 4 4 4-4"/></svg>
+        </button>
+        <select id="grad" hidden><option value="">Not set</option></select>
       </div>
       <div class="field-row">
         <label for="interests">Interests</label>
@@ -448,6 +477,65 @@ const ICONS = {
     o.value = y + m; o.textContent = names[m] + " " + y; $("grad").appendChild(o);
   }
 })();
+
+/* ---------- graduation term picker ---------- */
+// The hidden <select id="grad"> stays the source of truth; this just draws a nicer way to set it.
+function syncGrad() {
+  const s = $("grad"), opt = s.options[s.selectedIndex];
+  $("gradLabel").textContent = s.value && opt ? opt.textContent : "Not set";
+  $("gradLabel").classList.toggle("unset", !s.value);
+}
+let gradPop = null;
+function closeGradPicker(refocus = true) {
+  if (!gradPop) return;
+  gradPop.remove(); gradPop = null;
+  $("gradBtn").setAttribute("aria-expanded", "false");
+  if (refocus) $("gradBtn").focus();
+}
+function openGradPicker() {
+  const s = $("grad"), btn = $("gradBtn");
+  gradPop = el("div", "picker-pop"); gradPop.setAttribute("role", "dialog"); gradPop.setAttribute("aria-label", "Target graduation");
+  const head = el("div", "pp-head"); head.appendChild(el("span", "", "Graduating in"));
+  const clear = el("button", "", "Not set"); clear.type = "button";
+  clear.addEventListener("click", () => { s.value = ""; syncGrad(); closeGradPicker(); });
+  head.appendChild(clear); gradPop.appendChild(head);
+
+  const years = {};
+  for (const o of s.options) if (o.value) (years[o.value.slice(0, 4)] ||= []).push(o);
+  for (const [y, opts] of Object.entries(years)) {
+    const row = el("div", "pp-row"); row.appendChild(el("span", "pp-year", y));
+    for (const o of opts) {
+      const b = el("button", "pp-term" + (o.value === s.value ? " sel" : ""), o.textContent.split(" ")[0]);
+      b.type = "button"; b.setAttribute("aria-label", o.textContent); b.dataset.v = o.value;
+      b.addEventListener("click", () => { s.value = o.value; syncGrad(); closeGradPicker(); });
+      row.appendChild(b);
+    }
+    gradPop.appendChild(row);
+  }
+  document.body.appendChild(gradPop);   // outside the sidebar so its blur and scrolling can't clip it
+
+  // Open below the field, or above it when there isn't room.
+  const r = btn.getBoundingClientRect(), h = gradPop.offsetHeight, w = gradPop.offsetWidth;
+  const below = window.innerHeight - r.bottom - 12;
+  gradPop.style.top = (below >= h || below > r.top ? r.bottom + 8 : r.top - h - 8) + "px";
+  gradPop.style.left = Math.max(12, Math.min(r.left, window.innerWidth - w - 12)) + "px";
+  btn.setAttribute("aria-expanded", "true");
+  (gradPop.querySelector(".pp-term.sel") || gradPop.querySelector(".pp-term")).focus();
+
+  // Arrow keys move through the grid: left/right by term, up/down by year.
+  gradPop.addEventListener("keydown", e => {
+    const all = [...gradPop.querySelectorAll(".pp-term")], i = all.indexOf(document.activeElement);
+    const step = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -3, ArrowDown: 3 }[e.key];
+    if (step && i >= 0) { e.preventDefault(); all[Math.max(0, Math.min(all.length - 1, i + step))].focus(); }
+    if (e.key === "Escape") { e.preventDefault(); closeGradPicker(); }
+    if (e.key === "Tab") closeGradPicker(false);
+  });
+}
+$("gradBtn").addEventListener("click", () => gradPop ? closeGradPicker() : openGradPicker());
+document.addEventListener("mousedown", e => { if (gradPop && !gradPop.contains(e.target) && !$("gradBtn").contains(e.target)) closeGradPicker(false); });
+window.addEventListener("resize", () => closeGradPicker(false));
+$("logScroll").addEventListener("scroll", () => closeGradPicker(false));
+document.querySelector(".sb-scroll").addEventListener("scroll", () => closeGradPicker(false));
 
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 function termName(t) { if (!t) return ""; const m = { 1: "Spring", 5: "Summer", 8: "Fall", 12: "Winter" }[t % 100]; return m ? m + " " + Math.floor(t / 100) : String(t); }
@@ -635,7 +723,7 @@ function renderAudit(p) {
     for (const u of p.unreadable) out.appendChild(el("div", "warn-item", u));
   }
 
-  if (p.target_graduation_term && !$("grad").value) $("grad").value = String(p.target_graduation_term);
+  if (p.target_graduation_term && !$("grad").value) { $("grad").value = String(p.target_graduation_term); syncGrad(); }
   $("planBtn").hidden = false; hidePlanErr();
 }
 
