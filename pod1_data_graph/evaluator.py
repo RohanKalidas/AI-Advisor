@@ -2,6 +2,9 @@
 
 Rules: in-progress never counts; too-low or uncomparable grade blocks; an unparsed tree or
 an 'other' node gives 'unknown', never 'eligible'; a definite blocker beats an unknown one.
+When the only route left is permission ("X and Y; or permission of instructor" with X or Y
+missing), the result is 'not_eligible': the missing courses are blockers, and so is the
+permission route, which code can't grant.
 Extras over the reference: repeated attempts use the best one, and cross-listed courses
 count as the same course.
 """
@@ -81,7 +84,13 @@ class PrereqEvaluatorImpl:
         if "met" in states:
             return "met", []
         if "unknown" in states:
-            return "unknown", pick("unknown")
+            unknown = pick("unknown")
+            if "unmet" in states and all(b.kind == "permission_required" for b in unknown):
+                # "X and Y; or permission of instructor" with X or Y missing: the only open route
+                # is permission, which code can't grant. Report the missing courses (not eligible
+                # yet) and keep the permission route as a blocker so it can be mentioned.
+                return "unmet", pick("unmet") + unknown
+            return "unknown", unknown
         return "unmet", pick("unmet")
 
     def check(self, course_id: str, profile: StudentProfile) -> EligibilityResult:
