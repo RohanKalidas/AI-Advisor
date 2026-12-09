@@ -23,6 +23,7 @@ wires up the real ones (Pod 1 courses + evaluator, Pod 2 requirements, Pinecone,
 
 from __future__ import annotations
 
+import logging
 import os
 from datetime import date
 from typing import Callable, Optional
@@ -34,6 +35,8 @@ from pod3_retrieval.fetchers import RecordStore, fetch_check, fetch_lookup, fetc
 from pod3_retrieval.ids import RequirementMatcher, extract_ids, normalize_course_ids
 from pod3_retrieval.llm import LLMClient, LLMUnavailable
 from pod3_retrieval.router import RouteResult, rewrite_and_route
+
+logger = logging.getLogger(__name__)
 
 OFF_TOPIC_TEXT = (
     "I can only help with UMD courses, prerequisites, and degree requirements. "
@@ -127,7 +130,11 @@ class PodThreeAdvisor:
         """Never raises LLMUnavailable: an LLM outage becomes a "try again later" Answer."""
         try:
             return self._answer(question, profile, history)
-        except LLMUnavailable:
+        except LLMUnavailable as exc:
+            # Log the real reason (rate limit, outage, truncation, router failure); the student
+            # only sees the generic "try again" text.
+            cause = exc.__cause__
+            logger.warning("Answer unavailable: %s%s", exc, f" (cause: {cause!r})" if cause else "")
             return unavailable()
 
     def _answer(
@@ -156,6 +163,7 @@ class PodThreeAdvisor:
         try:
             evidence = self._fetch_all(routes, query, profile)
         except Exception:
+            logger.exception("Evidence fetch failed for routes %s", routes)
             return unavailable()
 
         return generate_answer(query, evidence, self.llm)
