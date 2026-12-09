@@ -89,3 +89,32 @@ def test_retriever_failure_returns_try_again_answer():
 
     assert answer.status == "insufficient_evidence"
     assert answer.text == UNAVAILABLE_TEXT
+
+def test_evidence_failure_logs_the_real_error(caplog):
+    advisor = make_advisor(FakeStore(), FailingRetriever())
+    advisor.router = lambda question, history: {
+        "rewritten_query": question, "routes": ["search"], "fallback_reason": None}
+
+    with caplog.at_level("WARNING", logger="pod3_retrieval.advisor"):
+        answer = advisor.answer("Which courses cover algorithms?")
+
+    assert answer.text == UNAVAILABLE_TEXT
+    assert "Evidence fetch failed" in caplog.text
+    assert "Pinecone unavailable" in caplog.text
+
+
+def test_llm_outage_logs_the_reason(caplog):
+    from pod3_retrieval.llm import LLMUnavailable
+
+    class RateLimitedLLM:
+        def generate(self, system, prompt):
+            raise LLMUnavailable("Rate limit reached; try again shortly.")
+
+    advisor = make_advisor(FakeStore(), FakeRetriever())
+    advisor.llm = RateLimitedLLM()
+
+    with caplog.at_level("WARNING", logger="pod3_retrieval.advisor"):
+        answer = advisor.answer("What is CMSC351?")
+
+    assert answer.text == UNAVAILABLE_TEXT
+    assert "Rate limit reached" in caplog.text
