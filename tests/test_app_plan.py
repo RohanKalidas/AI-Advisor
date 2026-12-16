@@ -188,8 +188,8 @@ def test_honors_course_counts_as_the_regular_course():
 def test_no_credit_ap_row_is_not_reported_as_unreadable():
     from pod4_audit_plan.uachieve_parser import parse_uachieve
     text = ("Prepared On 11/11/2026 Program Code 0701F Catalog Year Fall 2025\nuAchieve\n"
-            "Fa25 CMSC131 4.00 B+ OBJECT-ORIENTED PROG I\n"
-            "Sp25 XPHYS CELM2 0.00 TNC tna PHYSICS C-ELM/SCR 2\n")
+            "Fa25 CMSC131 4.00 A OBJECT-ORIENTED PROG I\n"
+            "Sp24 XCHEM CHEM2 0.00 TNC tna CHEMISTRY/SCR 2\n")
     profile = parse_uachieve(text)
     assert not any("unrecognized format" in u for u in profile.unreadable)
     assert [t.course_id for t in profile.courses] == ["CMSC131"]
