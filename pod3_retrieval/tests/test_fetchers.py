@@ -425,3 +425,15 @@ def test_check_includes_requirement_facts():
                      [], PROFILE, today=TODAY, requirement_ids=["cs-major-core", "made-up"])
     assert any("CS Major Core" in f.text for f in ev.facts)
     assert ("not_found", "made-up") in [(w.code, w.source_id) for w in ev.warnings]
+
+
+def test_unmet_phrase_names_the_permission_alternative():
+    tree = PrereqNode(kind="any_of", children=[
+        PrereqNode(kind="all_of", children=[
+            PrereqNode(kind="course", course_id="CMSC330", min_grade="C-"),
+            PrereqNode(kind="course", course_id="CMSC351", min_grade="C-")]),
+        PrereqNode(kind="other", text="permission of instructor")])
+    by_id = {cid: Blocker(kind="missing_course", course_id=cid, required_grade="C-")
+             for cid in ("CMSC330", "CMSC351")}
+    assert _unmet_phrase(tree, by_id, set()) == (
+        "one of (CMSC330 (min C-) and CMSC351 (min C-)) or permission of instructor")

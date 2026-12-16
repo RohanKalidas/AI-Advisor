@@ -60,3 +60,29 @@ def test_restrictions_are_passed_as_notes():
     r = ev.check("DEMO300", profile(took("DEMO101")))
     assert r.status == "eligible"
     assert "Restricted to DEMO majors." in r.notes
+
+def _or_permission(text="permission of instructor"):
+    # "DEMO101 and DEMO102; or permission of instructor" (CMSC416's shape)
+    return c.PrereqNode(kind="any_of", children=[
+        c.PrereqNode(kind="all_of", children=[leaf("DEMO101", "C-"), leaf("DEMO102", "C-")]),
+        c.PrereqNode(kind="other", text=text)])
+
+def test_only_permission_left_is_not_eligible_with_missing_courses():
+    ev = PrereqEvaluatorImpl([course("DEMO416", _or_permission())])
+    r = ev.check("DEMO416", profile(took("DEMO101")))
+    assert r.status == "not_eligible"
+    assert [(b.kind, b.course_id) for b in r.blockers] == [
+        ("missing_course", "DEMO102"), ("permission_required", None)]
+
+def test_courses_done_with_permission_alternative_is_eligible():
+    ev = PrereqEvaluatorImpl([course("DEMO416", _or_permission())])
+    assert ev.check("DEMO416", profile(took("DEMO101"), took("DEMO102"))).status == "eligible"
+
+def test_non_permission_alternative_stays_unknown():
+    # "or equivalent programming experience" can't be ruled out, so it is still unknown
+    ev = PrereqEvaluatorImpl([course("DEMO416", _or_permission("equivalent programming experience"))])
+    assert ev.check("DEMO416", profile()).status == "unknown"
+
+def test_permission_only_course_stays_unknown():
+    ev = PrereqEvaluatorImpl([course("DEMO499", c.PrereqNode(kind="other", text="permission of department"))])
+    assert ev.check("DEMO499", profile()).status == "unknown"

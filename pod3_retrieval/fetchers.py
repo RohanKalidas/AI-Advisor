@@ -64,7 +64,8 @@ def _blocker_phrase(bl: Blocker, in_progress: set[str]) -> str:
 
 def _unmet_phrase(node, by_id: dict, in_progress: set, nested: bool = False) -> Optional[str]:
     """Render only the unsatisfied part of a prereq tree, keeping its and/or structure.
-    Assumes status == not_eligible, so every unmet node has a course blocker (no 'other')."""
+    Assumes status == not_eligible, so every unmet node has a course blocker; an 'other' node
+    appears only as a permission alternative inside any_of."""
     if node.kind == "course":
         bl = by_id.get(node.course_id)
         return _blocker_phrase(bl, in_progress) if bl else None
@@ -72,6 +73,10 @@ def _unmet_phrase(node, by_id: dict, in_progress: set, nested: bool = False) -> 
         return None
     parts = [_unmet_phrase(ch, by_id, in_progress, nested=True) for ch in node.children]
     if node.kind == "any_of":
+        # A permission route is an alternative the student hasn't used ("…; or permission of
+        # instructor"): name it so the answer says "X and Y, or permission", not just "X and Y".
+        parts = [p if p is not None or ch.kind != "other" or not _is_permission(ch.text) else ch.text
+                 for p, ch in zip(parts, node.children)]
         if not parts or any(p is None for p in parts):   # an option is satisfied
             return None
         return parts[0] if len(parts) == 1 else "one of " + " or ".join(parts)
@@ -80,6 +85,12 @@ def _unmet_phrase(node, by_id: dict, in_progress: set, nested: bool = False) -> 
         return None
     joined = " and ".join(parts)
     return f"({joined})" if nested and len(parts) > 1 else joined
+
+
+def _is_permission(text: Optional[str]) -> bool:
+    """Same test the evaluator uses for a permission_required blocker."""
+    t = (text or "").lower()
+    return "permission" in t or "approval" in t
 
 
 def _norm(text: str) -> str:
