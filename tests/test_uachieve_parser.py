@@ -1,6 +1,6 @@
 """pod4_audit_plan/uachieve_parser.py on SYNTHETIC uAchieve-style audits (fake students, safe to commit).
 
-The layout copies a real audit: header block, then one row per course ("Sp26 MATH140 4.00 TP CALCULUS AB/SCR 5").
+The layout copies a real audit: header block, then one row per course ("Fa23 MATH140 4.00 TP CALCULUS AB/SCR 4").
 Rows repeat under every requirement a course counts for. AP exams with a UMD equivalent appear as that course
 (MATH140); AP exams without one appear under an exam code ("XCMSC A4")."""
 import pathlib, sys
@@ -16,17 +16,17 @@ from pod4_audit_plan.uachieve_parser import (UAchieveParser, UnsupportedAuditErr
 def audit(header="Computer Science - Machine Learning\nPrepared On 01/01/2026 09:00 AM\nProgram Code 0701F\nCatalog Year Fall 2025"):
     return f"""Student, Fake
 {header}
-Sp24 MATH140 4.00 TP CALCULUS AB/SCR 5
-XMATH AB5
+Fa23 MATH140 4.00 TP CALCULUS AB/SCR 4
+XMATH AB4
 Advanced Placement Exam
-Sp23 XCMSC A4 3.00 TP COMP SCI A/SCR 4
-Sp23 XCMSC A4 3.00 TP COMP SCI A/SCR 4
+Fa22 XCMSC A3 3.00 TP COMP SCI A/SCR 3
+Fa22 XCMSC A3 3.00 TP COMP SCI A/SCR 3
 Sp25 XCMSC PRIN 5 3.00 TP COMP SCI PRIN/SCR 5
 Sp25 HIST200 3.00 TP U.S. HISTORY/SCR 5
-Fa25 CMSC131 4.00 B+ OBJECT-ORIENTED PROG I
-Fa25 CMSC131 4.00 B+ OBJECT-ORIENTED PROG I
-Sp26 CMSC250 4.00 A- DISCRETE STRUCTURES
-Fa26 CMSC216 4.00 MC+ IP INTRO TO CMPTR SYSTEMS
+Fa25 CMSC131 4.00 A- OBJECT-ORIENTED PROG I
+Fa25 CMSC131 4.00 A- OBJECT-ORIENTED PROG I
+Sp26 CMSC250 4.00 B DISCRETE STRUCTURES
+Fa26 CMSC216 4.00 MB- IP INTRO TO CMPTR SYSTEMS
 Fa26 STAT400 3.00 IP APPLIED PROB & STAT I
 NEEDS: 2 COURSES
 SELECT FROM: CMSC 330,351
@@ -57,8 +57,8 @@ def test_unsupported_text_is_an_error_not_a_fallback():
 def test_reads_completed_in_progress_and_transfer_credits():
     got = {x.course_id: x for x in parse_uachieve(audit()).courses}
     assert set(got) == {"MATH140", "HIST200", "CMSC131", "CMSC250", "CMSC216", "STAT400"}   # duplicate collapsed
-    assert got["CMSC131"].status == "completed" and got["CMSC131"].grade == "B+" and got["CMSC131"].term == 202508
-    assert got["CMSC250"].grade == "A-" and got["CMSC250"].term == 202601
+    assert got["CMSC131"].status == "completed" and got["CMSC131"].grade == "A-" and got["CMSC131"].term == 202508
+    assert got["CMSC250"].grade == "B" and got["CMSC250"].term == 202601
     assert got["MATH140"].status == "transfer" and got["MATH140"].grade is None and got["MATH140"].credits == 4
     assert got["HIST200"].status == "transfer"
     assert got["CMSC216"].status == "in_progress" and got["CMSC216"].grade is None   # mid-term grade is not final
@@ -69,8 +69,8 @@ def test_ap_rows_without_a_umd_course_are_listed_not_skipped_or_guessed():
     p = parse_uachieve(audit())
     assert not any(x.course_id.startswith("X") for x in p.courses)
     ap = [u for u in p.unreadable if u.startswith("AP exam credit with no UMD course equivalent")]
-    assert len(ap) == 2                                   # the repeated XCMSC A4 row shows once
-    assert any("COMP SCI A/SCR 4" in u and "3 cr" in u and "Spring 2023" in u for u in ap)
+    assert len(ap) == 2                                   # the repeated XCMSC A3 row shows once
+    assert any("COMP SCI A/SCR 3" in u and "3 cr" in u and "Fall 2022" in u for u in ap)
     assert any("COMP SCI PRIN/SCR 5" in u and "Spring 2025" in u for u in ap)
     assert not any("were skipped" in u for u in p.unreadable)
 
