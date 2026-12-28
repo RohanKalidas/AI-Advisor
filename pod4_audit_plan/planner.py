@@ -216,7 +216,8 @@ def _attempted(node, have):
 _CONDITION_RE = re.compile(
     r"\b(?:must be in|must be admitted|admitted to|admission to|enrolled in (?:the|a|an)\b|restricted to|"
     r"(?:freshman|sophomore|junior|senior) standing|\d+ (?:or more )?credits?(?: hours?)? (?:completed|of coursework)|"
-    r"completed (?:at least )?\d+ credits)", re.I)
+    r"completed (?:at least )?\d+ credits|\d+ credits (?:in|of) [A-Z]{4}\b|"
+    r"academic writing|world language placement)", re.I)
 
 
 def _is_assumable(text):

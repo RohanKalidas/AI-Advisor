@@ -136,3 +136,18 @@ def test_cmsc456_prerequisite_is_parsed():
     assert middle.kind == "any_of"
     assert shape(middle.children[0])[0] == "any_of"            # the 6 pairs from the 4 courses
     assert len(middle.children[0].children) == 6
+
+
+def test_grade_repeated_for_each_course():
+    assert shape(parse_prereq("Minimum grade of C- in BIOE120 and C- in MATH141.")) == \
+        ("all_of", [("BIOE120", "C-"), ("MATH141", "C-")])
+    assert shape(parse_prereq("C- or better in CMSC250 and CMSC330.")) == ("all_of", [("CMSC250", "C-"), ("CMSC330", "C-")])
+
+
+def test_list_without_parentheses_means_any_one_of_them():
+    want = ("any_of", [("CHEM231", "C-"), ("CHEM237", "C-")])
+    assert shape(parse_prereq("1 course with a minimum grade of C- from CHEM231, CHEM237.")) == want
+    assert shape(parse_prereq("Minimum grade of C- from CHEM231 or CHEM237.")) == want
+    assert shape(parse_prereq("Minimum grade of C- from CHEM231.")) == ("CHEM231", "C-")
+    # Unclear wording is kept whole, never half-read.
+    assert parse_prereq("1 course with a minimum grade of C- from CHEM231 and CHEM237.").kind == "other"

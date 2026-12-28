@@ -19,6 +19,11 @@ MIN_RE = re.compile(rf"(?:an?\s+)?minimum grade of\s+({GRADE})\s+in\s+(.*)", re.
 SUFFIX_RE = re.compile(r"\s+with an?\s+(?:minimum\s+)?(?:grade of\s+)?((?-i:[A-D][+-]?))(?:\s+or\s+(?:better|higher))?\s*$", re.I)
 G_FROM_RE = re.compile(rf"(?:an?\s+)?minimum grade of\s+({GRADE})\s+from\s+\((.*)\)", re.I | re.S)
 ONE_OF_RE = re.compile(r"(?:any\s+)?one of\s*\((.*)\)", re.I | re.S)
+# "C- in MATH141" on its own, as in "minimum grade of C- in BIOE120 and C- in MATH141".
+SHORT_GRADE_RE = re.compile(rf"(?:an?\s+)?((?-i:{GRADE}))\s+in\s+(.*)", re.I | re.S)
+# "minimum grade of C- from CHEM231, CHEM237" and "1 course ... from CHEM231 or CHEM237", with no parentheses.
+FROM_LIST_RE = re.compile(rf"(?:(?:1|one)\s+course\s+)?(?:with\s+)?(?:(?:an?\s+)?minimum grade of\s+({GRADE})\s+)?from\s+([^()]+)",
+                          re.I | re.S)
 COMPLETED_RE = re.compile(r"^(?:must\s+have\s+|have\s+)(?:successfully\s+)?completed\s+", re.I)
 CONCURRENT_RE = re.compile(r"^(?:must\s+)?(?:have\s+)?(?:(?:successfully\s+)?completed,?\s+or\s+)(?:must\s+)?(?:be\s+)?"
                            r"(?:concurrently\s+enrolled|enrolled\s+concurrently)\s+in\s+(.*)$", re.I | re.S)
@@ -105,6 +110,9 @@ def _parse_atom(text, grade):
     text = text.strip().rstrip(".").strip()
     if not text:
         return _other("(empty)")
+    m = SHORT_GRADE_RE.fullmatch(text)
+    if m and COURSE_FULL.fullmatch(m.group(2).strip()):
+        return PrereqNode(kind="course", course_id=m.group(2).strip(), min_grade=m.group(1).upper())
     m = N_RE.fullmatch(text)
     if m:
         n, g, inner = int(m.group(1)), m.group(2), m.group(3)
@@ -160,8 +168,16 @@ def _parse_clause(body, default_grade=None):
         return _allow_concurrent(node) if _all_courses(node) else _other(original)
     if re.search(r"concurrent|eligibility|^students who", original, re.I):        
         return _other(original)
+    f = FROM_LIST_RE.fullmatch(original)
+    if f:
+        # Decide on the whole list at once: splitting it at the commas would turn "one of these" into "all of these".
+        ids = COURSE_RE.findall(f.group(2))
+        if not ids or re.sub(r"[\s,]|\bor\b", "", re.sub(COURSE, "", f.group(2)), flags=re.I):
+            return _other(original)
+        g = f.group(1).upper() if f.group(1) else default_grade
+        return _collapse("any_of", [PrereqNode(kind="course", course_id=i, min_grade=g) for i in ids])
     grade, rest = default_grade, COMPLETED_RE.sub("", original)
-    m = MIN_RE.match(rest)
+    m = MIN_RE.match(rest) or SHORT_GRADE_RE.fullmatch(rest)
     if m:
         grade, rest = m.group(1).upper(), m.group(2)
     else:
