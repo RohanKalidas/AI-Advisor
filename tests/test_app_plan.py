@@ -193,3 +193,22 @@ def test_no_credit_ap_row_is_not_reported_as_unreadable():
     profile = parse_uachieve(text)
     assert not any("unrecognized format" in u for u in profile.unreadable)
     assert [t.course_id for t in profile.courses] == ["CMSC131"]
+
+
+def test_gen_ed_questions_are_detected():
+    for q in ("what gen eds do i take", "Which gen eds do I still need?", "what gen ed classes should I take", "what general education requirements do I have left"):
+        assert m.is_gen_ed_question(q), q
+    for q in ("What gen eds does MATH140 cover?", "Which courses count as humanities gen eds?", "What are the gen ed requirements?"):
+        assert not m.is_gen_ed_question(q), q
+
+
+def test_gen_ed_question_with_an_audit_lists_only_what_is_left():
+    profile = _profile("ENGL101", "MATH140", "COMM107").model_dump(mode="json")
+    with TestClient(m.app) as client:
+        a = client.post("/ask", json={"question": "what gen eds do i take", "profile": profile}).json()
+        no_audit = client.post("/ask", json={"question": "what gen eds do i take"}).json()
+    assert a["status"] == "answered" and a["citations"]
+    assert "Humanities" in a["text"] and "Professional Writing" in a["text"]
+    for done in ("Academic Writing", "Oral Communication", "Analytic Reasoning"):
+        assert done not in a["text"]
+    assert "Going by the courses in your audit" not in no_audit["text"]      # goes to the advisor

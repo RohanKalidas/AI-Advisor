@@ -108,6 +108,38 @@ def default_plan_request(profile: StudentProfile, today: Optional[date] = None) 
     return PlanRequest(profile=profile, start_term=start, graduation_term=grad)
 
 
+# "What gen eds do I still need?" with an audit loaded: code compares the student's courses with the rules.
+# Without an audit, or about a specific course or category, it goes to the advisor.
+_GEN_ED = r"gen(?:eral)?[\s-]?ed(?:s|ucation)?(?:\s+(?:courses?|classes|requirements?))?"
+GEN_ED_RE = re.compile(
+    rf"\b(?:what|which)\s+(?:other\s+|more\s+)?{_GEN_ED}\s+(?:do|should|can|must|have|am)\s+i\b|"
+    rf"\b(?:what|which)\s+{_GEN_ED}\s+(?:are|is)\s+(?:left|remaining|missing)\b|"
+    rf"\bmy\s+(?:remaining|missing)\s+{_GEN_ED}\b|\b{_GEN_ED}\s+(?:do\s+)?i\s+(?:still\s+)?(?:need|have\s+left)\b", re.I)
+
+
+def is_gen_ed_question(question: str) -> bool:
+    return bool(GEN_ED_RE.search(question)) and not COURSE_ID_RE.search(question)
+
+
+def gen_ed_answer(profile: StudentProfile) -> Answer:
+    """The Gen Eds this student still needs, worked out by code from their audit."""
+    slots = app.state.planner.gen_ed_slots(profile)
+    lines = ["Going by the courses in your audit, you still need these Gen Eds:"] if slots else \
+        ["Going by the courses in your audit, you've covered every Gen Ed."]
+    lines += [_gen_ed_line(g).replace("Gen Ed: ", "", 1) for g in slots]
+    if slots:
+        lines += ["", "The examples are suggestions; any course with the same Gen Ed codes works. Where a line has two "
+                      "categories, one course can cover both."]
+    lines += ["", "I can't see exemptions, so check this against the Gen Ed section of your uAchieve audit."]
+    citations = [Citation(source_type="requirement", source_id=r.requirement_id, detail=r.name,
+                          source_url=r.source_url, as_of=r.verified_on)
+                 for r in app.state.planner.requirements if r.requirement_id in GEN_ED_SOURCES]
+    return Answer(text="\n".join(lines), status="answered", citations=citations)
+
+
+GEN_ED_SOURCES = ("gen-ed-distributive-allocation", "gen-ed-big-question", "gen-ed-diversity", "gen-ed-minimum-credits")
+
+
 def _gen_ed_line(g) -> str:
     examples = f", for example {' or '.join(g.examples[:2])}" if g.examples else ""
     return f"• Gen Ed: {g.label} ({g.credits:g} credits){examples}"
@@ -179,6 +211,8 @@ def plan_answer(profile: Optional[StudentProfile]) -> Answer:
 def ask(req: AskRequest) -> Answer:
     if is_planning_question(req.question):
         return plan_answer(req.profile)
+    if is_gen_ed_question(req.question) and req.profile is not None and req.profile.courses:
+        return gen_ed_answer(req.profile)
     return app.state.advisor.answer(req.question, req.profile, req.history)
 
 
