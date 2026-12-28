@@ -1,7 +1,7 @@
 """Pod 4 audit parser: UMD uAchieve degree-audit (the PDF students download) -> StudentProfile.
 
 This is the one real parser (UAchieveParser implements contract.AuditParser). It reads course rows,
-the catalog year and the CS track (from the program code and the program line in the header). It
+the catalog year and the major and track (from the program code and the program line in the header). It
 deliberately ignores the student's name and ID, GPA, and the NEEDS/SELECT FROM requirement sections
 (the planner works requirements out itself). Text that is not a uAchieve audit raises
 UnsupportedAuditError; there is no fallback parser.
@@ -51,6 +51,16 @@ _TRACKS = {
     "quantum information": "CS-quantum-information",
 }
 
+# Majors with degree rules: audit title -> (program, {track name: program}). Any other major is still
+# read, named after its title ("Biological-Sciences-major"), and noted as not having rules yet.
+_MAJORS = {
+    "mathematics": ("MATH-major", {
+        "traditional": "MATH-traditional",
+        "applied": "MATH-applied",
+        "statistics": "MATH-statistics",
+    }),
+}
+
 
 def looks_like_uachieve(text: str) -> bool:
     return bool(
@@ -88,7 +98,7 @@ def _track_from_title(title: str) -> str | None:
 
 
 def _program(lines: list[str], text: str) -> tuple[list[str], list[str]]:
-    """CS programs from the header. Returns (programs, notes). An unrecognized track never drops
+    """Programs from the header. Returns (programs, notes). An unrecognized track never drops
     the major: the profile keeps CS-major and the note tells the student what was not read."""
     title = ""
     for i, line in enumerate(lines):
@@ -99,7 +109,7 @@ def _program(lines: list[str], text: str) -> tuple[list[str], list[str]]:
     code = code_m.group(1).upper() if code_m else ""
 
     if not (title.lower().startswith("computer science") or code in _CODE_TRACKS):
-        return [], [f"Program '{title}' is not a CS program, so it wasn't read" if title else "Program not found"]
+        return _other_major(title)
 
     programs = ["CS-major"]
     track_text = title.split("-", 1)[1].strip() if "-" in title else ""
@@ -110,6 +120,25 @@ def _program(lines: list[str], text: str) -> tuple[list[str], list[str]]:
     if track_text:
         return programs, [f"CS track '{track_text}' not recognized, so only the CS major was read"]
     return programs, ["CS track not found on the audit, so only the CS major was read"]
+
+
+def _other_major(title: str) -> tuple[list[str], list[str]]:
+    """A major other than CS, from the audit's title line ("Mathematics - Applied Mathematics Track")."""
+    if not title or re.search(r"\d", title):
+        return [], ["Program not found"]
+    major, _, track_text = (p.strip() for p in title.partition(" - "))
+    major = re.sub(r"\s+major$", "", major, flags=re.I)
+    known = _MAJORS.get(major.lower())
+    if not known:
+        slug = re.sub(r"[^A-Za-z]+", "-", major).strip("-")
+        return [f"{slug}-major"], [f"TerpAdvisr doesn't have the {major} degree requirements yet. Course and "
+                                   "eligibility questions work, but it can't build a plan"]
+    program, tracks = known
+    for name, track in tracks.items():
+        if name in track_text.lower():
+            return [program, track], []
+    return [program], [f"{major} track '{track_text}' not recognized, so only the major's shared requirements were read"
+                       if track_text else f"{major} track not found on the audit, so only the major's shared requirements were read"]
 
 
 def _ap_note(m: re.Match) -> str:

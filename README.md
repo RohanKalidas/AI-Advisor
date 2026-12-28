@@ -20,7 +20,7 @@ is nothing to cite, it says there isn't enough evidence instead of guessing.
   credit limits, and at most two CS courses a term unless more are needed to graduate on time.
 
 **Coverage:** every CMSC, MATH and STAT course offered from Spring 2025 to Fall 2026 (355 courses), and
-128 requirement rules covering the CS major and its tracks, the upper level concentration, gen eds,
+150 requirement rules covering the CS major and its tracks, the Math major and three of its tracks, gen eds,
 Honors, College Park Scholars and FIRE.
 
 ## How it works
@@ -63,6 +63,29 @@ without any keys, run `ADVISOR_FAKE=1 uvicorn app.main:app --port 8000`, which s
 
 Optional settings in `api.env`: `GEMINI_MAX_ATTEMPTS` (retries, default 2) and `GEMINI_TIMEOUT_MS`
 (default 20000). `api.env` is gitignored; never commit real keys.
+
+## Add every department's courses
+
+Only CMSC, MATH and STAT courses are in the repo so far. This downloads and parses all departments from
+umd.io, then loads them into search. It takes several minutes:
+
+    python -m pod1_data_graph.pull_all
+    python -m pod3_retrieval.ingest_courses
+
+It ends with a list of the prerequisite wording the parser couldn't read, most common first. After
+changing the parser, run `python -m pod1_data_graph.pull_all --reparse` to update the saved data without
+downloading again.
+
+## Add a major
+
+1. Add a folder in `pod2_requirements/data/` with one JSON file for the major and one per track. Copy the
+   shape of `mathematics_major/`. Use `"kind": "pool"` for rules like "two 400-level STAT courses".
+   Leave `"verified": false` until a second person has checked the rule against its source.
+2. Add the audit's title and track names to `_MAJORS` in `pod4_audit_plan/uachieve_parser.py`.
+3. Add the ways students name it to `PROGRAM_ALIASES` and `PROGRAM_PARENTS` in `pod3_retrieval/ids.py`.
+4. Add a plan test for a new freshman, like `test_math_major_plans_from_a_new_freshman`.
+
+A student whose major has no rules yet can still upload an audit and ask about courses and eligibility.
 
 ## Tests
 

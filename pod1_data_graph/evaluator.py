@@ -21,6 +21,13 @@ def grade_meets(actual, required) -> bool:
     return GRADES.index(actual) >= GRADES.index(required)
 
 
+def is_permission(text) -> bool:
+    """True for wording that means "ask someone": permission, approval, or "students who have taken
+    comparable courses may contact the department"."""
+    t = (text or "").lower()
+    return any(w in t for w in ("permission", "approval", "may contact", "may request"))
+
+
 def _is_ungraded_transfer(t: TakenCourse) -> bool:
     """AP/transfer credit has no letter grade (uAchieve shows "TP"). UMD only grants it for a passing
     result, so it meets a course's minimum grade, the same rule the planner uses."""
@@ -67,8 +74,7 @@ class PrereqEvaluatorImpl:
 
         if node.kind == "other":
             text = node.text or ""
-            kind = "permission_required" if any(
-                w in text.lower() for w in ("permission", "approval")) else "restriction"
+            kind = "permission_required" if is_permission(text) else "restriction"
             return "unknown", [Blocker(kind=kind, text=text)]
 
         results = [self._eval(ch, taken) for ch in node.children]

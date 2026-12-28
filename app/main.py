@@ -124,10 +124,12 @@ def plan_answer(profile: Optional[StudentProfile]) -> Answer:
         return Answer(status="insufficient_evidence",
                       text="I couldn't build a plan from that audit right now. Try the Generate 4-year plan button, "
                            "or ask an academic advisor.")
+    if not plan.semesters and any("doesn't have the degree requirements" in i.message for i in plan.issues):
+        return Answer(status="insufficient_evidence", text=plan.issues[0].message + ".")
     if not plan.semesters:
         return Answer(status="insufficient_evidence",
                       text="I couldn't find any remaining required courses to schedule from your audit. "
-                           "Electives, the Upper Level Concentration and Gen Eds still need an advisor's review.")
+                           "Electives, Gen Eds and any upper level concentration still need an advisor's review.")
 
     courses = app.state.planner.courses
     first = plan.semesters[0]

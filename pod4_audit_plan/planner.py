@@ -13,7 +13,7 @@ from collections import Counter
 
 from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, PlannedCourse, PlannedSemester,
                       Requirement, StudentProfile, TakenCourse, pool_matches)
-from pod1_data_graph.evaluator import PrereqEvaluatorImpl, GRADES, grade_meets, _rank
+from pod1_data_graph.evaluator import PrereqEvaluatorImpl, GRADES, grade_meets, is_permission, _rank
 
 HONORS_RE = re.compile(r"[A-Z]{4}\d{3}H")   # honors version of a course, e.g. MATH141H
 NOT_TAKEN_GRADES = {"W", "I", "F"}     # withdrawn, incomplete, failed: no credit, treated as not taken
@@ -231,8 +231,7 @@ def _has_other(node):
     if node is None:
         return True
     if node.kind == "other":
-        return not (_is_assumable(node.text)
-                    or any(w in (node.text or "").lower() for w in ("permission", "approval")))
+        return not (_is_assumable(node.text) or is_permission(node.text))
     if node.kind == "any_of" and node.children:         # "BMGT230 or equivalent": BMGT230 is enough
         return all(_has_other(ch) for ch in node.children)
     return any(_has_other(ch) for ch in node.children)
@@ -576,7 +575,7 @@ class Planner:
         credit = lambda cid: self.courses[cid].credits_min if cid in self.courses else 3
         for r in _specific_first(applies):
             everything = set(grades)
-            available = everything if r.allow_overlap else everything - used
+            available = everything - used
             if not _pools(r.rule):
                 if not r.allow_overlap:
                     # The state is per course list, so a partly met rule still claims what it names.

@@ -32,16 +32,19 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "any_of",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
               "course_id": "MATH107",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             },
@@ -49,6 +52,7 @@
               "kind": "course",
               "course_id": "MATH113",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             },
@@ -56,6 +60,7 @@
               "kind": "course",
               "course_id": "MATH115",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             }
@@ -66,6 +71,7 @@
           "kind": "other",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": "permission of CMNS-Mathematics department"
         },
@@ -73,6 +79,7 @@
           "kind": "other",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": "must have math eligibility of STAT100 or higher and math eligibility is based on the Math Placement Exam or the successful completion of Math 003 with appropriate eligibility"
         }
@@ -80,7 +87,9 @@
       "text": null
     },
     "coreq_ids": [],
-    "cross_listed_ids": [],
+    "cross_listed_ids": [
+      "DATA100"
+    ],
     "fetched_on": "2026-11-19"
   },
   {
@@ -111,11 +120,13 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "DATA100",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -123,6 +134,7 @@
           "kind": "course",
           "course_id": "STAT100",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -130,6 +142,7 @@
           "kind": "course",
           "course_id": "MATH135",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -137,6 +150,7 @@
           "kind": "other",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": "any 400-level STAT course"
         }
@@ -144,7 +158,9 @@
       "text": null
     },
     "coreq_ids": [],
-    "cross_listed_ids": [],
+    "cross_listed_ids": [
+      "DATA110"
+    ],
     "fetched_on": "2026-11-19"
   },
   {
@@ -173,6 +189,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -208,16 +225,19 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "any_of",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
               "course_id": "MATH131",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             },
@@ -225,6 +245,7 @@
               "kind": "course",
               "course_id": "MATH141",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             }
@@ -235,6 +256,7 @@
           "kind": "other",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": "students who have taken courses with comparable content may contact the department"
         }
@@ -242,7 +264,9 @@
       "text": null
     },
     "coreq_ids": [],
-    "cross_listed_ids": [],
+    "cross_listed_ids": [
+      "DATA400"
+    ],
     "fetched_on": "2026-11-19"
   },
   {
@@ -273,11 +297,13 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "STAT400",
           "min_grade": "C-",
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -285,6 +311,7 @@
           "kind": "course",
           "course_id": "STAT410",
           "min_grade": "C-",
+          "concurrent_ok": false,
           "children": [],
           "text": null
         }
@@ -323,16 +350,19 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "any_of",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
               "course_id": "MATH240",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             },
@@ -340,6 +370,7 @@
               "kind": "course",
               "course_id": "MATH461",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             },
@@ -347,6 +378,7 @@
               "kind": "course",
               "course_id": "MATH341",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             }
@@ -357,11 +389,13 @@
           "kind": "any_of",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
               "course_id": "MATH340",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             },
@@ -369,6 +403,7 @@
               "kind": "course",
               "course_id": "MATH241",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             }
@@ -379,7 +414,9 @@
       "text": null
     },
     "coreq_ids": [],
-    "cross_listed_ids": [],
+    "cross_listed_ids": [
+      "SURV410"
+    ],
     "fetched_on": "2026-11-19"
   },
   {
@@ -410,16 +447,19 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "any_of",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
               "course_id": "SURV410",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             },
@@ -427,6 +467,7 @@
               "kind": "course",
               "course_id": "STAT410",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             }
@@ -437,6 +478,7 @@
           "kind": "course",
           "course_id": "MATH410",
           "min_grade": "C-",
+          "concurrent_ok": false,
           "children": [],
           "text": null
         }
@@ -444,7 +486,9 @@
       "text": null
     },
     "coreq_ids": [],
-    "cross_listed_ids": [],
+    "cross_listed_ids": [
+      "SURV420"
+    ],
     "fetched_on": "2026-11-19"
   },
   {
@@ -472,11 +516,13 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "STAT400",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -484,6 +530,7 @@
           "kind": "course",
           "course_id": "STAT410",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         }
@@ -519,78 +566,98 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "MATH241",
-              "min_grade": "C-",
-              "children": [],
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "MATH241",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "MATH340",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "MATH340",
-              "min_grade": "C-",
-              "children": [],
-              "text": null
-            }
-          ],
-          "text": null
-        },
-        {
-          "kind": "any_of",
-          "course_id": null,
-          "min_grade": null,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "MATH240",
-              "min_grade": "C-",
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "MATH461",
-              "min_grade": "C-",
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "MATH341",
-              "min_grade": "C-",
-              "children": [],
-              "text": null
-            }
-          ],
-          "text": null
-        },
-        {
-          "kind": "any_of",
-          "course_id": null,
-          "min_grade": null,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "STAT400",
-              "min_grade": "C-",
-              "children": [],
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "MATH240",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "MATH461",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "MATH341",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "STAT410",
-              "min_grade": "C-",
-              "children": [],
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "STAT400",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "STAT410",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             }
           ],
@@ -600,6 +667,7 @@
           "kind": "other",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": "students who have taken courses with content comparable to STAT400/410 may request permission of the instructor"
         }
@@ -635,27 +703,65 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "STAT400",
-              "min_grade": "C-",
-              "children": [],
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "STAT400",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "STAT410",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "STAT410",
-              "min_grade": "C-",
-              "children": [],
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "STAT401",
+                  "min_grade": null,
+                  "concurrent_ok": true,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "STAT420",
+                  "min_grade": null,
+                  "concurrent_ok": true,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             }
           ],
@@ -665,13 +771,7 @@
           "kind": "other",
           "course_id": null,
           "min_grade": null,
-          "children": [],
-          "text": "must have completed or be concurrently enrolled in STAT401 or STAT420"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": "students who do not meet the STAT401 or STAT420 requirement but who have taken a statistics course may contact the math department to confirm eligibility"
         }
@@ -710,11 +810,13 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "STAT401",
           "min_grade": "C-",
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -722,6 +824,7 @@
           "kind": "course",
           "course_id": "STAT420",
           "min_grade": "C-",
+          "concurrent_ok": false,
           "children": [],
           "text": null
         }
@@ -760,11 +863,13 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "MATH120",
           "min_grade": "C-",
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -772,6 +877,7 @@
           "kind": "course",
           "course_id": "MATH136",
           "min_grade": "C-",
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -779,6 +885,7 @@
           "kind": "course",
           "course_id": "MATH140",
           "min_grade": "C-",
+          "concurrent_ok": false,
           "children": [],
           "text": null
         }
@@ -817,16 +924,19 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "any_of",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
               "course_id": "STAT400",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             },
@@ -834,6 +944,7 @@
               "kind": "course",
               "course_id": "STAT410",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             }
@@ -844,11 +955,13 @@
           "kind": "any_of",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
               "course_id": "MATH340",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             },
@@ -856,6 +969,7 @@
               "kind": "course",
               "course_id": "MATH241",
               "min_grade": "C-",
+              "concurrent_ok": false,
               "children": [],
               "text": null
             }
@@ -897,6 +1011,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -930,6 +1045,7 @@
       "kind": "course",
       "course_id": "STAT410",
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -963,6 +1079,7 @@
       "kind": "course",
       "course_id": "STAT600",
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -995,11 +1112,14 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
     "coreq_ids": [],
-    "cross_listed_ids": [],
+    "cross_listed_ids": [
+      "MATH610"
+    ],
     "fetched_on": "2026-11-19"
   },
   {
@@ -1028,11 +1148,13 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "STAT410",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -1040,6 +1162,7 @@
           "kind": "other",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": "students who have taken courses with comparable content may contact the department"
         }
@@ -1078,6 +1201,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -1110,6 +1234,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -1143,11 +1268,13 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "STAT410",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -1155,6 +1282,7 @@
           "kind": "other",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": "students who have taken courses with comparable content may contact the department"
         }
@@ -1191,11 +1319,13 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "STAT700",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -1203,6 +1333,7 @@
           "kind": "other",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": "students who have taken courses with comparable content may contact the department"
         }
@@ -1238,16 +1369,19 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "all_of",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
               "course_id": "STAT410",
               "min_grade": null,
+              "concurrent_ok": false,
               "children": [],
               "text": null
             },
@@ -1255,6 +1389,7 @@
               "kind": "course",
               "course_id": "STAT420",
               "min_grade": null,
+              "concurrent_ok": false,
               "children": [],
               "text": null
             }
@@ -1265,6 +1400,7 @@
           "kind": "other",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": "students who have taken courses with comparable content may contact the department"
         },
@@ -1272,6 +1408,7 @@
           "kind": "other",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": "permission of instructor"
         }
@@ -1308,11 +1445,13 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "STAT700",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -1320,6 +1459,7 @@
           "kind": "course",
           "course_id": "STAT420",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         }
@@ -1355,11 +1495,13 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "STAT700",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -1367,6 +1509,7 @@
           "kind": "other",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": "permission of instructor"
         }
@@ -1402,11 +1545,13 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "STAT700",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -1414,6 +1559,7 @@
           "kind": "course",
           "course_id": "STAT701",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -1421,6 +1567,7 @@
           "kind": "course",
           "course_id": "STAT740",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -1428,6 +1575,7 @@
           "kind": "course",
           "course_id": "STAT741",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         }
@@ -1463,11 +1611,13 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "STAT700",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -1475,6 +1625,7 @@
           "kind": "other",
           "course_id": null,
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": "must have completed a graduate course in analysis"
         }
@@ -1511,11 +1662,13 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "STAT700",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -1523,6 +1676,7 @@
           "kind": "course",
           "course_id": "STAT420",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         }
@@ -1559,6 +1713,7 @@
       "kind": "course",
       "course_id": "STAT740",
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -1591,11 +1746,13 @@
       "kind": "any_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [
         {
           "kind": "course",
           "course_id": "STAT700",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         },
@@ -1603,6 +1760,7 @@
           "kind": "course",
           "course_id": "STAT420",
           "min_grade": null,
+          "concurrent_ok": false,
           "children": [],
           "text": null
         }
@@ -1638,6 +1796,7 @@
       "kind": "other",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": "Must have completed one year of graduate study in Mathematical Statistics"
     },
@@ -1673,6 +1832,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -1708,6 +1868,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -1743,6 +1904,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -1775,6 +1937,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -1807,6 +1970,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -1839,6 +2003,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -1871,6 +2036,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -1903,6 +2069,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -1935,6 +2102,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -1970,6 +2138,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },
@@ -2005,6 +2174,7 @@
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
+      "concurrent_ok": false,
       "children": [],
       "text": null
     },

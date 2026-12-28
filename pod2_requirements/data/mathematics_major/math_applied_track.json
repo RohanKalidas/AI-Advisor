@@ -1,0 +1,309 @@
+[
+  {
+    "requirement_id": "math-applied-required",
+    "name": "Applied track: required courses",
+    "category": "major",
+    "program": "MATH-applied",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH410",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "STAT410",
+          "min_grade": "C-"
+        }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": true
+  },
+  {
+    "requirement_id": "math-applied-stat",
+    "name": "Applied track: one more statistics course",
+    "category": "major",
+    "program": "MATH-applied",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "pool",
+      "min_grade": "C-",
+      "n": 1,
+      "depts": [
+        "STAT"
+      ],
+      "min_level": 400,
+      "max_level": 499,
+      "exclude": [
+        "STAT400",
+        "STAT410",
+        "STAT464",
+        "STAT498"
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": true
+  },
+  {
+    "requirement_id": "math-applied-linear",
+    "name": "Applied track: linear algebra or optimization course",
+    "category": "major",
+    "program": "MATH-applied",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "any_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH401",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH405",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH423",
+          "min_grade": "C-"
+        }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": true
+  },
+  {
+    "requirement_id": "math-applied-numerical",
+    "name": "Applied track: numerical analysis course",
+    "category": "major",
+    "program": "MATH-applied",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "any_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "AMSC460",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "AMSC466",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "CMSC460",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "CMSC466",
+          "min_grade": "C-"
+        }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": true
+  },
+  {
+    "requirement_id": "math-applied-topic",
+    "name": "Applied track: applied topics course",
+    "category": "major",
+    "program": "MATH-applied",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "any_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH416",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH420",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH424",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH431",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH452",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH456",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH462",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH463",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH464",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH475",
+          "min_grade": "C-"
+        }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": true
+  },
+  {
+    "requirement_id": "math-applied-depth",
+    "name": "Applied track: one-year sequence",
+    "category": "major",
+    "program": "MATH-applied",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "any_of",
+      "children": [
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH410",
+              "min_grade": "C-"
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH411",
+              "min_grade": "C-"
+            }
+          ]
+        },
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH410",
+              "min_grade": "C-"
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH463",
+              "min_grade": "C-"
+            }
+          ]
+        },
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH416",
+              "min_grade": "C-"
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH464",
+              "min_grade": "C-"
+            }
+          ]
+        },
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH462",
+              "min_grade": "C-"
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH463",
+              "min_grade": "C-"
+            }
+          ]
+        },
+        {
+          "kind": "all_of",
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "STAT410",
+              "min_grade": "C-"
+            },
+            {
+              "kind": "course",
+              "course_id": "STAT420",
+              "min_grade": "C-"
+            }
+          ]
+        }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": true
+  },
+  {
+    "requirement_id": "math-applied-eight-upper",
+    "name": "Applied track: eight 400-level courses in total",
+    "category": "major",
+    "program": "MATH-applied",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "pool",
+      "min_grade": "C-",
+      "n": 8,
+      "depts": [
+        "MATH",
+        "AMSC",
+        "STAT"
+      ],
+      "min_level": 400,
+      "max_level": 499,
+      "include": [
+        "CMSC460",
+        "CMSC466"
+      ],
+      "exclude": [
+        "MATH461",
+        "MATH478",
+        "MATH480",
+        "MATH481",
+        "MATH482",
+        "MATH483",
+        "MATH484",
+        "STAT464"
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": true
+  }
+]

@@ -20,8 +20,8 @@ def test_course_id_suffix():
     assert extract_course_ids("Is CMSC389T offered?") == ["CMSC389T"]
 
 
-@pytest.mark.parametrize("q", ["CMSC3510", "XCMSC351", "ENGL101"])
-def test_course_ids_ignore_partials_and_other_depts(q):
+@pytest.mark.parametrize("q", ["CMSC3510", "XCMSC351", "TAKE250", "ENGL10"])
+def test_course_ids_ignore_partials_and_made_up_depts(q):
     assert extract_course_ids(q) == []
 
 
@@ -230,3 +230,15 @@ def test_cs_major_phrase_alone_still_expands_major():
 ])
 def test_guessed_numbers(question, rewritten, history, expected):
     assert guessed_numbers(question, rewritten, history) == expected
+
+
+def test_course_ids_from_every_department():
+    assert extract_course_ids("bsci 330, then BMGT340 and engl101") == ["BSCI330", "BMGT340", "ENGL101"]
+
+
+def test_math_program_phrases_find_math_requirements():
+    m = RequirementMatcher.from_dir()
+    assert "math-intro" in m.match("what does the math major require?")
+    assert "math-applied-eight-upper" in m.match("what does the applied math track require?")
+    ids = extract_ids("what do I need for my track?", m, ["MATH-major", "MATH-statistics"])[1]
+    assert ids and all(i.startswith("math-statistics") for i in ids)

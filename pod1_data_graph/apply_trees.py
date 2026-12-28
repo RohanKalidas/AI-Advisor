@@ -36,6 +36,24 @@ def parse_coreqs(text):
     return [], False
 
 
+def parse_cross_listed(raw, course_id):
+    """Course ids in "Cross-listed with: AMSC460." (umd.io puts it in additional_info or also_offered_as)."""
+    found = re.findall(ID, raw.get("also_offered_as") or "")
+    for m in re.finditer(rf"Cross-?listed with:?\s*((?:{ID}(?:\s*,\s*(?:and\s+)?|\s+and\s+)?)+)", raw.get("additional_info") or "", re.I):
+        found += re.findall(ID, m.group(1))
+    return [cid for cid in dict.fromkeys(found) if cid != course_id]
+
+
+def add_parsed_fields(rec):
+    """A pulled course dict with prereq_tree, coreq_ids and cross_listed_ids filled in from its raw text.
+    Safe to run again on an already parsed record, for example after improving the parser."""
+    raw = rec.get("raw") or {}
+    return {**rec,
+            "prereq_tree": parse_prereq(repair_prereq_text(raw)).model_dump(mode="json"),
+            "coreq_ids": parse_coreqs(raw.get("coreqs"))[0],
+            "cross_listed_ids": parse_cross_listed(raw, rec["course_id"])}
+
+
 def repair_prereq_text(raw):
     """Return the prerequisite text to parse. Normally just raw["prereqs"].
 
@@ -91,14 +109,12 @@ def main():
     out, failed, with_other, coreq_unparsed, repaired = [], [], [], [], []
     for rec in records:
         raw = rec.get("raw") or {}
-        rec = dict(rec)
+        rec = add_parsed_fields(rec)
         prereq_text = repair_prereq_text(raw)
         if prereq_text != (raw.get("prereqs") or ""):
             repaired.append((rec["course_id"], prereq_text))
-        tree = parse_prereq(prereq_text).model_dump(mode="json")
-        rec["prereq_tree"] = tree
-        ids, ok = parse_coreqs(raw.get("coreqs"))
-        rec["coreq_ids"] = ids
+        tree = rec["prereq_tree"]
+        _, ok = parse_coreqs(raw.get("coreqs"))
         if not ok:
             coreq_unparsed.append((rec["course_id"], raw.get("coreqs")))
         others = other_texts(tree)

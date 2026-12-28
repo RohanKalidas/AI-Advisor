@@ -403,7 +403,7 @@
     <div class="sb-foot">
       <div class="profile">
         <div class="avatar">T</div>
-        <div><div class="n">Terp</div><div class="s">Computer Science</div></div>
+        <div><div class="n">Terp</div><div class="s" id="profileMajor">UMD student</div></div>
       </div>
     </div>
   </aside>
@@ -686,7 +686,7 @@ const drop = $("drop");
 ["dragleave", "drop"].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove("drag"); }));
 drop.addEventListener("drop", e => { const f = e.dataTransfer.files[0]; if (f) pickFile(f); });
 
-$("clearBtn").addEventListener("click", () => { $("file").value = ""; state.file = null; state.parsed = null; setFileLabel(null); $("auditOut").hidden = true; $("planBtn").hidden = true; hidePlanErr(); hideAuditErr(); $("parseBtn").disabled = true; });
+$("clearBtn").addEventListener("click", () => { $("file").value = ""; state.file = null; state.parsed = null; $("profileMajor").textContent = "UMD student"; setFileLabel(null); $("auditOut").hidden = true; $("planBtn").hidden = true; hidePlanErr(); hideAuditErr(); $("parseBtn").disabled = true; });
 function showAuditErr(t) { $("auditErr").textContent = t; $("auditErr").hidden = false; }
 function hideAuditErr() { $("auditErr").hidden = true; }
 
@@ -702,6 +702,15 @@ $("parseBtn").addEventListener("click", async () => {
   $("parseBtn").textContent = "Read audit"; $("parseBtn").disabled = false;
 });
 
+// "CS-major" -> "Computer Science", "Biological-Sciences-major" -> "Biological Sciences"
+const MAJOR_NAMES = { CS: "Computer Science", MATH: "Mathematics" };
+function majorName(programs) {
+  const m = (programs || []).find(x => x.endsWith("-major"));
+  if (!m) return "UMD student";
+  const key = m.slice(0, -"-major".length);
+  return MAJOR_NAMES[key] || key.replace(/-/g, " ");
+}
+
 function renderAudit(p) {
   const out = $("auditOut"); out.replaceChildren(); out.hidden = false;
 
@@ -710,6 +719,7 @@ function renderAudit(p) {
   out.appendChild(kv("Courses read", String(p.courses.length)));
   if (p.catalog_year) out.appendChild(kv("Catalog year", String(p.catalog_year)));
   for (const x of p.programs) out.appendChild(kv(x, ""));
+  $("profileMajor").textContent = majorName(p.programs);
 
   if (p.courses.length) {
     const h = el("div", "sb-label"); h.appendChild(el("span", "", "Courses")); out.appendChild(h);
@@ -748,7 +758,8 @@ function renderPlan(plan, names) {
   const turn = el("div", "turn bot plan");
   const body = el("div");
   const head = el("div", "plan-head");
-  head.appendChild(el("div", "bot-body", plan.semesters.length
+  const noRules = plan.issues.find(i => /doesn't have the degree requirements/.test(i.message));
+  head.appendChild(el("div", "bot-body", noRules ? "I can't build a plan for this major yet." : plan.semesters.length
     ? "Here's a suggested plan based on your audit."
     : "I couldn't find any remaining required courses to schedule from your audit."));
   const statusWords = { verified: "Verified", plausible: "Plausible", invalid: "Needs changes" };
@@ -784,12 +795,19 @@ function renderPlan(plan, names) {
   const notes = el("div", "plan-notes");
   for (const i of plan.issues.filter(i => i.severity === "error")) notes.appendChild(el("div", "e", i.message));
   // Warnings the student has to act on: an assumed math placement, or a needed course we have no data for.
-  for (const i of plan.issues.filter(i => i.severity === "warning" && /math placement|catalog data/.test(i.message)))
+  for (const i of plan.issues.filter(i => i.severity === "warning" && /math placement|catalog data|you meet this condition/.test(i.message)))
     notes.appendChild(el("div", "", i.message + "."));
   const est = plan.issues.filter(i => i.code === "OFFERING_UNCONFIRMED").length;
   if (est) notes.appendChild(el("div", "", "Estimated means the schedule isn't published yet, so it's based on past semesters."));
   if (plan.issues.some(i => i.code === "RULE_UNVERIFIED" && i.requirement_id))
-    notes.appendChild(el("div", "", "Some requirements, like electives, the Upper Level Concentration and Gen Eds, still need your advisor to check them."));
+    notes.appendChild(el("div", "", "cs-ulc-credits" in plan.requirement_status
+      ? "Some requirements, like electives, the Upper Level Concentration and Gen Eds, still need your advisor to check them."
+      : "Some requirements, like electives and Gen Eds, still need your advisor to check them."));
+  // Gen Eds and free electives aren't planned yet, so say how far this gets toward the 120-credit minimum.
+  const taken = new Map(((state.parsed || {}).courses || []).filter(c => !["W", "I", "F"].includes(c.grade)).map(c => [c.course_id, c.credits || 0]));
+  const total = [...taken.values()].reduce((a, b) => a + b, 0) + plan.semesters.reduce((a, s) => a + s.total_credits, 0);
+  if (plan.semesters.length && total < 120)
+    notes.appendChild(el("div", "", "Your courses plus this plan come to about " + total + " credits. A degree needs at least 120, so fill the rest with Gen Eds and electives."));
   if (plan.status !== "invalid") notes.appendChild(el("div", "", "Confirm with your academic advisor before registering."));
   body.appendChild(notes);
 

@@ -39,7 +39,8 @@ def _collapse(kind, kids):
 def _normalize(text):
     text = re.sub(r"\s+", " ", text).strip()
     text = re.sub(r"\b([A-D][+-])(?=in\b)", r"\1 ", text)                    # "C-in" -> "C- in"
-    text = re.sub(rf"({GRADE})\s+or\s+(?:higher|better)\s+in\b", r"\1 in", text)  # "C- or higher in"
+    text = re.sub(rf"\b(minimum grade)\s+(?={GRADE}\s)", r"\1 of ", text, flags=re.I)     # "minimum grade C- in"
+    text = re.sub(rf"({GRADE})\s+or\s+(?:higher|better)\s+(in|from)\b", r"\1 \2", text)  # "C- or higher in"
     return text
 
 
@@ -182,10 +183,18 @@ def _parse_clause(body, default_grade=None):
     return _collapse("any_of", ands)
 
 
+# "students who have taken courses with comparable content may contact the department": another way in,
+# not one more thing everybody needs.
+CONTACT_RE = re.compile(r"^students who\b.*\bmay\s+(?:contact|request)\b", re.I | re.S)
+
+
 def _parse_top(text):
-    groups = []
+    groups, routes = [], []
     for seg in _split_top(text, ";"):
         if not seg.strip(" ."):
+            continue
+        if groups and CONTACT_RE.match(seg.strip()):
+            routes.append(_other(seg.strip().rstrip(".")))
             continue
         m = re.match(r"(and|or)\s+(.*)", seg, re.I | re.S)
         conn, body = (m.group(1).lower(), m.group(2)) if m else (None, seg)
@@ -196,7 +205,8 @@ def _parse_top(text):
             groups.append([node])
     if not groups:
         return _other(text or "(empty)")
-    return _collapse("all_of", [_collapse("any_of", g) for g in groups])
+    main = _collapse("all_of", [_collapse("any_of", g) for g in groups])
+    return PrereqNode(kind="any_of", children=[main] + routes) if routes else main
 
 
 def parse_prereq(text):

@@ -13,15 +13,20 @@ import re
 from pathlib import Path
 from typing import Iterable, Mapping, Optional
 
+ROOT = Path(__file__).resolve().parents[1]
+# Real department codes only, so "take 250" is never read as a course in a department called TAKE.
+DEPARTMENTS = frozenset(json.loads(
+    (ROOT / "pod1_data_graph" / "data" / "departments.json").read_text(encoding="utf-8"))["departments"])
+
 COURSE_ID_PATTERN = re.compile(
     r"(?<![A-Za-z0-9])"
-    r"(CMSC|MATH|STAT)\s*"
+    rf"({'|'.join(sorted(DEPARTMENTS))})\s*"
     r"(\d{3}[A-Za-z]{0,2})"
     r"(?![A-Za-z0-9])",
     re.IGNORECASE,
 )
 
-REQ_DATA_DIR = Path(__file__).resolve().parents[1] / "pod2_requirements" / "data"
+REQ_DATA_DIR = ROOT / "pod2_requirements" / "data"
 
 # Extra ways students refer to ONE requirement, beyond its official name.
 # Keep phrases to 2+ words (or a distinctive acronym like "ulc") so common words like
@@ -78,6 +83,10 @@ PROGRAM_ALIASES: dict[str, tuple[str, ...]] = {
     "CS-data-science": ("data science track", "ds track", "data science specialization"),
     "CS-quantum-information": ("quantum information track", "quantum track", "qi track",
                                "quantum specialization"),
+    "MATH-major": ("math major", "mathematics major", "math degree", "mathematics degree"),
+    "MATH-traditional": ("traditional math track", "traditional track", "math traditional track"),
+    "MATH-applied": ("applied math track", "applied mathematics track", "applied track"),
+    "MATH-statistics": ("math statistics track", "statistics track", "stat track", "stats track"),
     "gen_ed": ("gen ed", "gen eds", "gened", "general education"),
     "FIRE": ("fire program", "fire requirement", "fire citation", "first year innovation"),
     "ACES": ("aces citation", "aces program", "aces living learning"),
@@ -96,7 +105,7 @@ PROGRAM_ALIASES: dict[str, tuple[str, ...]] = {
 PROGRAM_PARENTS: dict[str, str] = {
     t: "CS-major" for t in ("CS-general", "CS-machine-learning", "CS-cybersecurity",
                             "CS-data-science", "CS-quantum-information")
-}
+} | {t: "MATH-major" for t in ("MATH-traditional", "MATH-applied", "MATH-statistics")}
 
 # profile.programs spellings (audit parser output) -> Pod 2's Requirement.program.
 # Matching is case-insensitive; anything not listed is used as-is.
@@ -137,35 +146,39 @@ def extract_course_ids(text: str) -> list[str]:
     return list(seen)
 
 
-# Any department's course ID, unlike COURSE_ID_PATTERN.
-_ANY_COURSE_ID = re.compile(r"(?<![A-Za-z0-9])([A-Za-z]{4})\s*(\d{3}[A-Za-z]{0,2})(?![A-Za-z0-9])")
 # A course number with no department: "250" in "can I take 250?". Not "400-level", "120 credits" or "400s".
 _BARE_NUMBER = re.compile(
     r"(?<![A-Za-z0-9.$/-])([1-8]\d{2}[A-Za-z]?)(?![A-Za-z0-9%+])(?!\.\d)"
     r"(?![\s-]*(?:or\s+(?:higher|above)\s+)?(?:level|credit|cr\b|hour|student|word|point|day|minute|page))", re.IGNORECASE)
-# Words that name a department without its code, so "cs 250" is not a bare number.
+# Everyday names for departments, so "cs 250" and "bio 330" are not bare numbers.
 _SUBJECT_WORDS = {
-    "CMSC": ("cmsc", "cs", "comp sci", "compsci", "computer science"),
-    "MATH": ("math",),
-    "STAT": ("stat", "stats", "statistics"),
+    "CMSC": ("cs", "comp sci", "compsci", "computer science"),
+    "STAT": ("stats", "statistics"),
+    "BSCI": ("bio", "biology"),
+    "CHEM": ("chemistry",),
+    "PHYS": ("physics",),
+    "ECON": ("economics",),
+    "PSYC": ("psych", "psychology"),
+    "ENGL": ("english",),
+    "HIST": ("history",),
+    "COMM": ("communication", "communications"),
+    "GVPT": ("government", "politics"),
+    "SOCY": ("sociology",),
+    "PHIL": ("philosophy",),
+    "BMGT": ("business",),
+    "INST": ("info sci", "infosci", "information science"),
+    "KNES": ("kinesiology",),
 }
 
 
 def bare_course_numbers(question: str) -> list[str]:
     """Course numbers written without a department, in order ("take 250 or MATH240" -> ["250"])."""
-    rest = _ANY_COURSE_ID.sub(lambda m: m.group(0) if _is_word(m.group(1)) else " ", question)
+    rest = COURSE_ID_PATTERN.sub(" ", question)
     return list(dict.fromkeys(m.group(1).upper() for m in _BARE_NUMBER.finditer(rest)))
 
 
-def _is_word(prefix: str) -> bool:
-    """True for ordinary four-letter words that can sit before a number: "take 250" is not a course ID."""
-    return prefix.lower() in _FOUR_LETTER_WORDS
-
-
-_FOUR_LETTER_WORDS = frozenset(
-    "take took does then than with have need want pass know like into from over both also been done skip "
-    "drop only just this that what when will plan fail find show tell good hard easy next make "
-    "goes gets your were each once even same much many must they them here used uses ".split())
+def _ids(text: str) -> set[tuple[str, str]]:
+    return {(d.upper(), n.upper()) for d, n in COURSE_ID_PATTERN.findall(text)}
 
 
 def guessed_numbers(question: str, rewritten: str, history: Iterable[str] = ()) -> list[str]:
@@ -174,25 +187,14 @@ def guessed_numbers(question: str, rewritten: str, history: Iterable[str] = ()) 
 
     A department counts as given if the question names it ("CMSC330 or 351", "cs 250"), or if
     the conversation already named that exact course."""
-    numbers = bare_course_numbers(question)
-    if not numbers:
-        return []
-    said = {(d.upper(), n.upper()) for text in history for d, n in _ANY_COURSE_ID.findall(text)}
+    said = {pair for text in history for pair in _ids(text)}
+    named = {d for d, _ in _ids(question)}
     words = " " + re.sub(r"[^a-z]+", " ", question.lower()) + " "
-    found = {}
-    for d, n in _ANY_COURSE_ID.findall(rewritten):
-        if not _is_word(d):
-            found.setdefault(n.upper(), []).append(d.upper())
+    named |= {d for d, names in _SUBJECT_WORDS.items() if any(f" {w} " in words for w in names)}
     out = []
-    for n in numbers:
-        depts = found.get(n, [])
-        given = depts and all(
-            (d, n) in said or any(f" {w} " in words for w in _SUBJECT_WORDS.get(d, (d.lower(),))) for d in depts)
-        # "CMSC330 or 351": the ID pattern consumed "CMSC330", so look for its department too.
-        if not given and depts:
-            named = {d.upper() for d, _ in _ANY_COURSE_ID.findall(question) if not _is_word(d)}
-            given = all((d, n) in said or d in named for d in depts)
-        if not given:
+    for n in bare_course_numbers(question):
+        depts = {d for d, num in _ids(rewritten) if num == n}
+        if not depts or not all(d in named or (d, n) in said for d in depts):
             out.append(n)
     return out
 
@@ -353,7 +355,7 @@ def extract_ids(
         t = _norm(query)
         if " track " in t and not _has_any(t, ("major", "degree", "graduate", "graduation")):
             # "my track" means the track alone, not the whole CS major
-            tracks = [p for p in programs if p.lower().startswith("cs-") and p.lower() != "cs-major"]
+            tracks = [p for p in programs if p in PROGRAM_PARENTS]
             programs = tracks or programs
         requirement_ids = matcher.program_requirements(programs)
     return course_ids, requirement_ids
