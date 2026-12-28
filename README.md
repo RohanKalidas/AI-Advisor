@@ -16,7 +16,7 @@ is nothing to cite, it says there isn't enough evidence instead of guessing.
 - **Eligibility checks** against your audit: "Can I take CMSC421?"
 - **Topic search** by meaning: "Which courses should I take to learn machine learning?"
 - **Degree requirements:** "What does the Machine Learning track require?"
-- **A four-year plan** from your audit, checked term by term for prerequisites, typical offerings,
+- **A four-year plan** from your audit, including slots for the Gen Eds you still need, checked term by term for prerequisites, typical offerings,
   credit limits, and at most two CS courses a term unless more are needed to graduate on time.
 
 **Coverage:** every course in all 221 departments offered from Spring 2025 to Spring 2027 (9,640 courses), and

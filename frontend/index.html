@@ -334,6 +334,9 @@
   .plan-course .id { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14px; }
   .plan-course .nm { font-size: 13px; color: var(--text-2); line-height: 1.4; margin-top: 2px; }
   .est { font-size: 11.5px; font-weight: 400; font-style: italic; color: var(--muted); }
+  .plan-course.gened { opacity: .85; }
+  .plan-course.gened .id { font-weight: 500; }
+  .plan-course .ex { font-size: 12px; color: var(--muted); }
   .plan-notes { margin-top: 8px; display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
   .plan-notes .e { color: var(--error); }
 
@@ -759,7 +762,7 @@ function renderPlan(plan, names) {
   const body = el("div");
   const head = el("div", "plan-head");
   const noRules = plan.issues.find(i => /doesn't have the degree requirements/.test(i.message));
-  head.appendChild(el("div", "bot-body", noRules ? "I can't build a plan for this major yet." : plan.semesters.length
+  head.appendChild(el("div", "bot-body", noRules ? "I can't plan this major's courses yet, but here are the Gen Eds you still need." : plan.semesters.length
     ? "Here's a suggested plan based on your audit."
     : "I couldn't find any remaining required courses to schedule from your audit."));
   const statusWords = { verified: "Verified", plausible: "Plausible", invalid: "Needs changes" };
@@ -775,8 +778,9 @@ function renderPlan(plan, names) {
       const card = el("div", "plan-card");
       card.appendChild(el("h3", "", s.label));
       // Say "estimated" once per semester when it applies to every course, instead of on each row.
+      const n = s.courses.length + (s.gen_eds || []).length;
       const allEst = s.courses.length > 0 && s.courses.every(c => !c.offering_confirmed);
-      const cr = el("div", "cr", s.total_credits + " credits · " + s.courses.length + (s.courses.length === 1 ? " course" : " courses"));
+      const cr = el("div", "cr", s.total_credits + " credits · " + n + (n === 1 ? " course" : " courses"));
       if (allEst) { const t = el("span", "est", " · estimated"); t.title = EST_TIP; cr.appendChild(t); }
       card.appendChild(cr);
       for (const c of s.courses) {
@@ -787,6 +791,13 @@ function renderPlan(plan, names) {
         if (names[c.course_id]) item.appendChild(el("div", "nm", names[c.course_id]));
         card.appendChild(item);
       }
+      for (const g of s.gen_eds || []) {
+        const item = el("div", "plan-course gened");
+        item.appendChild(el("div", "id", "Gen Ed · " + g.credits + " cr"));
+        item.appendChild(el("div", "nm", g.label));
+        if (g.examples.length) item.appendChild(el("div", "nm ex", "e.g. " + g.examples.join(", ")));
+        card.appendChild(item);
+      }
       row.appendChild(card);
     }
     body.appendChild(row);
@@ -795,19 +806,21 @@ function renderPlan(plan, names) {
   const notes = el("div", "plan-notes");
   for (const i of plan.issues.filter(i => i.severity === "error")) notes.appendChild(el("div", "e", i.message));
   // Warnings the student has to act on: an assumed math placement, or a needed course we have no data for.
-  for (const i of plan.issues.filter(i => i.severity === "warning" && /math placement|catalog data|you meet this condition|condition to check yourself/.test(i.message)))
+  for (const i of plan.issues.filter(i => i.severity === "warning" && /math placement|catalog data|you meet this condition|condition to check yourself|Gen Eds don't fit/.test(i.message)))
     notes.appendChild(el("div", "", i.message + "."));
   const est = plan.issues.filter(i => i.code === "OFFERING_UNCONFIRMED").length;
   if (est) notes.appendChild(el("div", "", "Estimated means the schedule isn't published yet, so it's based on past semesters."));
   if (plan.issues.some(i => i.code === "RULE_UNVERIFIED" && i.requirement_id))
     notes.appendChild(el("div", "", "cs-ulc-credits" in plan.requirement_status
-      ? "Some requirements, like electives, the Upper Level Concentration and Gen Eds, still need your advisor to check them."
-      : "Some requirements, like electives and Gen Eds, still need your advisor to check them."));
-  // Gen Eds and free electives aren't planned yet, so say how far this gets toward the 120-credit minimum.
+      ? "Some requirements, like electives and the Upper Level Concentration, still need your advisor to check them."
+      : "Some requirements, like electives, still need your advisor to check them."));
+  // Free electives aren't planned yet, so say how far this gets toward the 120-credit minimum.
   const taken = new Map(((state.parsed || {}).courses || []).filter(c => !["W", "I", "F"].includes(c.grade)).map(c => [c.course_id, c.credits || 0]));
   const total = [...taken.values()].reduce((a, b) => a + b, 0) + plan.semesters.reduce((a, s) => a + s.total_credits, 0);
   if (plan.semesters.length && total < 120)
-    notes.appendChild(el("div", "", "Your courses plus this plan come to about " + total + " credits. A degree needs at least 120, so fill the rest with Gen Eds and electives."));
+    notes.appendChild(el("div", "", "Your courses plus this plan come to about " + total + " credits. A degree needs at least 120, so fill the rest with " + (noRules ? "your major's courses and electives." : "electives.")));
+  if (plan.semesters.some(s => (s.gen_eds || []).length))
+    notes.appendChild(el("div", "", "Gen Eds are yours to choose. The examples are suggestions; if your audit already shows one as done, skip it."));
   if (plan.status !== "invalid") notes.appendChild(el("div", "", "Confirm with your academic advisor before registering."));
   body.appendChild(notes);
 

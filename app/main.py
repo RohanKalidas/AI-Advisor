@@ -108,6 +108,11 @@ def default_plan_request(profile: StudentProfile, today: Optional[date] = None) 
     return PlanRequest(profile=profile, start_term=start, graduation_term=grad)
 
 
+def _gen_ed_line(g) -> str:
+    examples = f", for example {' or '.join(g.examples[:2])}" if g.examples else ""
+    return f"• Gen Ed: {g.label} ({g.credits:g} credits){examples}"
+
+
 def plan_answer(profile: Optional[StudentProfile]) -> Answer:
     """A next-semester suggestion built by the planner. The text is written by code, not the LLM."""
     if profile is None or not profile.courses:
@@ -124,12 +129,16 @@ def plan_answer(profile: Optional[StudentProfile]) -> Answer:
         return Answer(status="insufficient_evidence",
                       text="I couldn't build a plan from that audit right now. Try the Generate 4-year plan button, "
                            "or ask an academic advisor.")
-    if not plan.semesters and any("doesn't have the degree requirements" in i.message for i in plan.issues):
-        return Answer(status="insufficient_evidence", text=plan.issues[0].message + ".")
+    no_rules = next((i.message for i in plan.issues if "doesn't have the degree requirements" in i.message), None)
+    if no_rules:
+        first = plan.semesters[0].gen_eds if plan.semesters else []
+        extra = "\n\nYou can still plan Gen Eds. For " + plan.semesters[0].label + ":\n" + \
+            "\n".join(_gen_ed_line(g) for g in first) if first else ""
+        return Answer(status="insufficient_evidence", text=no_rules + "." + extra)
     if not plan.semesters:
         return Answer(status="insufficient_evidence",
                       text="I couldn't find any remaining required courses to schedule from your audit. "
-                           "Electives, Gen Eds and any upper level concentration still need an advisor's review.")
+                           "Electives and any upper level concentration still need an advisor's review.")
 
     courses = app.state.planner.courses
     first = plan.semesters[0]
@@ -137,6 +146,7 @@ def plan_answer(profile: Optional[StudentProfile]) -> Answer:
     for pc in first.courses:
         c = courses.get(pc.course_id)
         lines.append(f"• {pc.course_id}" + (f" {c.name}" if c else "") + f" ({pc.credits:g} credits)")
+    lines += [_gen_ed_line(g) for g in first.gen_eds]
     lines.append(f"That's {first.total_credits:g} credits.")
     if any(not pc.offering_confirmed for pc in first.courses):
         lines.append(f"The {first.label} schedule isn't published yet, so these are based on when each course "
@@ -144,7 +154,8 @@ def plan_answer(profile: Optional[StudentProfile]) -> Answer:
     if len(plan.semesters) > 1:
         lines.append("")
         lines.append("After that: " + "; ".join(
-            f"{s.label}: {', '.join(c.course_id for c in s.courses)}" for s in plan.semesters[1:]) + ".")
+            f"{s.label}: " + ", ".join([c.course_id for c in s.courses] + [f"{g.label} Gen Ed" for g in s.gen_eds])
+            for s in plan.semesters[1:]) + ".")
     lines.append("")
     if plan.status == "invalid":
         errors = [i.message for i in plan.issues if i.severity == "error"][:2]
@@ -157,6 +168,10 @@ def plan_answer(profile: Optional[StudentProfile]) -> Answer:
     citations = [Citation(source_type="course", source_id=pc.course_id, detail=f"planned for {first.label}",
                           as_of=courses[pc.course_id].fetched_on if pc.course_id in courses else None)
                  for pc in first.courses]
+    citations += [Citation(source_type="course", source_id=cid, detail="Gen Ed example", as_of=courses[cid].fetched_on)
+                  for g in first.gen_eds for cid in g.examples[:2]]
+    if not citations:                       # nothing to point to: the contract needs a source for an answer
+        return Answer(text="\n".join(lines), status="insufficient_evidence")
     return Answer(text="\n".join(lines), status="answered", citations=citations)
 
 

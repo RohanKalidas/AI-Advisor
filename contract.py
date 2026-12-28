@@ -1,5 +1,5 @@
 """
-UMD AI Advisor: v0.9 CONTRACT (draft until frozen at kickoff)
+UMD AI Advisor: v0.10 CONTRACT (draft until frozen at kickoff)
 
 This file is the one thing every pod agrees on. Rules:
   * Everyone builds against these shapes. Stubs return them; real code returns them.
@@ -28,6 +28,7 @@ v0.8.1: DeptId pattern enforced on Course.dept_id, exclude_depts, and equivalent
 
 v0.9: (all majors) RuleNode gains `pool` ("two 400-level STAT courses"); PrereqNode courses gain
       `concurrent_ok` ("completed or concurrently enrolled in"). Both are additive: old data still loads.
+v0.10: PlannedSemester gains `gen_eds` (GenEdSlot): a Gen Ed the student still has to choose, with examples.
 
 Known limitations (v1): repeated courses, transfer equivalencies, residency rules and
   upper-level credit rules are not modelled. Pod 2 decides how double-counting is handled;
@@ -135,7 +136,9 @@ class Course(BaseModel):
     credits_min: float = Field(ge=0)  # umd.io sends credits as a string; normalize. 0 is allowed
     credits_max: float = Field(ge=0)  # same as min unless variable-credit
     description: str = ""
-    gen_ed: list[list[str]] = Field(default_factory=list)  # as umd.io gives it; inner-list meaning is an OPEN QUESTION
+    gen_ed: list[list[str]] = Field(default_factory=list)
+    # as umd.io gives it. Codes in one inner list count together; separate inner lists are alternatives.
+    # "DSNL|BSCI180" is lab credit that also needs BSCI180. See pod4_audit_plan/gen_ed.py.
     core: list[str] = Field(default_factory=list)
     # Only terms CONFIRMED from the Schedule of Classes. Missing = unknown, not "not offered".
     semesters_offered: list[TermCode] = Field(default_factory=list)
@@ -391,15 +394,24 @@ class PlannedCourse(BaseModel):
     offering_confirmed: bool = False  # True only if the term is in Course.semesters_offered
 
 
+class GenEdSlot(BaseModel):
+    """A Gen Ed the student still needs. Code never picks the course; `examples` are suggestions."""
+    label: str                        # "Humanities + Big Question"
+    codes: list[str] = Field(min_length=1)          # ["DSHU", "SCIS"]: one course must have all of them
+    credits: float = Field(default=3, ge=0)
+    examples: list[CourseId] = Field(default_factory=list)
+
+
 class PlannedSemester(BaseModel):
     term: TermCode
     label: str                        # "Fall 2026"
     courses: list[PlannedCourse] = Field(default_factory=list)
+    gen_eds: list[GenEdSlot] = Field(default_factory=list)
 
     @computed_field
     @property
     def total_credits(self) -> float:
-        return sum(c.credits for c in self.courses)
+        return sum(c.credits for c in self.courses) + sum(g.credits for g in self.gen_eds)
 
 
 class Plan(BaseModel):
