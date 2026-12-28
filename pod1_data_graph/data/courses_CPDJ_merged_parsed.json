@@ -1,0 +1,217 @@
+[
+  {
+    "course_id": "CPDJ100",
+    "name": "College Park Scholars: Data Justice First-Year Colloquium I",
+    "dept_id": "CPDJ",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Colloquium I, the first course in the College Park Scholars Data Justice program curriculum, will introduce students to a wide range of information issue areas, with an overarching theme for them to consider opportunities to improve the world by making data less biased and more accessible.  The deliverables are intended as low-risk opportunities to write or design in response to the topics, and to engage students every week in creating something in response to what they are learning.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in College Park Scholars Data Justice Program (CPDJ).",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPDJ101",
+    "name": "College Park Scholars: Data Justice: First-Year Colloquium II",
+    "dept_id": "CPDJ",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Colloquium II is an academic course that builds upon the foundation of Scholars learning in Colloquium I. Students will continue to discuss, propose, critique, simulate, and practice. Students will be asked to apply critical thinking and ethical frameworks to Data Justice topics, issues, and principles through reading, discussion, and group projects.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the College Park Scholars Data Justice (CPDJ) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "CPSP118I.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPDJ200",
+    "name": "College Park Scholars: Data Justice: Second-Year Colloquium I",
+    "dept_id": "CPDJ",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "This colloquium is designed to design the research, capstone and/or practicum on a project that reflects your academic interests, your current career goals, and utilizing skills and perspective learned thus far in the Data Justice program. To introduce students to a wide range of information issue areas, with an overarching theme for them to consider opportunities to improve the world by making data less biased and more accessible. The deliverables are intended as low-risk opportunities to write or design in response to the topics, and to engage students every week in creating something in response to what they are learning.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "CPDJ100.",
+      "coreqs": null,
+      "restrictions": "Must be in the College Park Scholars Data Justice (CPDJ) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPDJ100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPDJ230",
+    "name": "College Park Scholars: Data Justice Internship Practicum",
+    "dept_id": "CPDJ",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Through the internship practicum, students will be applying a data justice framework in a professional setting. Upon completion of 90 hours of supervised skill building via an approved internship, students will understand the connections between critical data theory and data justice in practice. In addition to their internship hours, their knowledge and skills will be assessed during weekly course meetings, through prompted journal entries, check-ins, and a poster at Scholars Academic Showcase. Their internship will be required to have an orientation towards building equity in the Information and Technology sector, building community awareness around data justice issues, or supporting an organization working on a community data justice issue.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPDJ200.",
+      "coreqs": null,
+      "restrictions": "Must be in the College Park Scholars Data Justice program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPDJ200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPDJ240",
+    "name": "College Park Scholars: Data Justice Service-Learning Practicum",
+    "dept_id": "CPDJ",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Through the service-learning practicum, students will be applying a data justice framework in a professional setting. Upon completion of 90 hours of supervised skill building via service learning experiences, students will understand the connections between critical data theory and data justice in practice. In addition to their service-learning hours, their knowledge and skills will be assessed through prompted journal entries, check-ins, and a poster at Scholars Academic Showcase. Their service-learning will be required to have an orientation towards building equity in the Information and Technology sector, building community awareness around data justice issues, or supporting an organization working on a community data justice issue.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPDJ200.",
+      "coreqs": null,
+      "restrictions": "Must be in the College Park Scholars Data Justice program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPDJ200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPDJ250",
+    "name": "College Park Scholars: Data Justice Research Practicum",
+    "dept_id": "CPDJ",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Through the research practicum, students will be applying a data justice framework to a research question. Upon completion of the research project,  students will more deeply understand the connections between critical data theory and data justice. Their knowledge and skills will be assessed through check-ins, an annotated bibliography, a literature review, a prospectus, and a poster on that research presented at Scholars Academic Showcase. Their research  will have an orientation towards building equity in the Information and technology sector, building community awareness around data justice issues, or supporting existing work on a community data justice issue.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPDJ200.",
+      "coreqs": null,
+      "restrictions": "Must be in the College Park Scholars Data Justice program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPDJ200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

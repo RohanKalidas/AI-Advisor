@@ -1,0 +1,512 @@
+[
+  {
+    "course_id": "KORA101",
+    "name": "Elementary Korean I",
+    "dept_id": "KORA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the Korean language. Primary emphasis on oral skills, but Hangul, the Korean alphabet, will also be introduced.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have appropriate World Language Placement (WLP) score; and permission of ARHU-School of Languages, Literatures, and Cultures department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Must have appropriate World Language Placement (WLP) score"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ARHU-School of Languages, Literatures, and Cultures department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "KORA102",
+    "name": "Elementary Korean II",
+    "dept_id": "KORA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Continued training in elementary spoken and written Korean.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "KORA101; or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": "Permission of instructor required for new students.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "KORA101",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "KORA201",
+    "name": "Intermediate Korean I",
+    "dept_id": "KORA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An intermediate-level course designed for non-Heritage students. It begins the second year of instruction in the University's two-track Korean Program.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "KORA102; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "KORA102",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "KORA202",
+    "name": "Intermediate Korean II",
+    "dept_id": "KORA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The second stage of an intermediate-level course designed for non-Heritage students. It continues the second year of instruction in the University's two track Korean Program.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "KORA201; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "KORA201",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "KORA398A",
+    "name": "Special Topics in Korean Studies; Language and Society of the Two Koreas",
+    "dept_id": "KORA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is a Big Ten Academic Alliance CourseShare course. The instructor is at the University of Minnesota, but you enroll and receive credit for it at Maryland. Click here for more course information.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "KORA398B",
+    "name": "Special Topics in Korean Studies; Performing Resistance: Cultural Expressions of Political Protest in Modern Korea",
+    "dept_id": "KORA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is a Big Ten Academic Alliance CourseShare course. The instructor is at Ohio State University, but you enroll and receive credit for it at Maryland.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "KORA398G",
+    "name": "Special Topics in Korean Studies; History and Culture of Korean Food",
+    "dept_id": "KORA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is a Big Ten Academic Alliance CourseShare course. The instructor is at Penn State University, but you enroll and receive credit for it at Maryland. Click here for more course information.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "KORA398O",
+    "name": "Special Topics in Korean Studies; Imagining Disaster: Korea and the Apocalyptic Modern",
+    "dept_id": "KORA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is a Big Ten Academic Alliance CourseShare course. The instructor is at Rutgers University, but you enroll and receive credit for it at Maryland. Click here for more course information.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "KORA398U",
+    "name": "Special Topics in Korean Studies; Korean Politics",
+    "dept_id": "KORA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is a Big Ten Academic Alliance CourseShare course. The instructor is at the University of Michigan, but you enroll and receive credit for it at Maryland. Click here for more information.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "KORA398V",
+    "name": "Special Topics in Korean Studies; Advanced Korean Through Current Events",
+    "dept_id": "KORA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced Korean through examination of current events in Korea.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "KORA202.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "KORA202",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "KORA398W",
+    "name": "Special Topics in Korean Studies; Advanced Korean Through Culture",
+    "dept_id": "KORA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced-level Korean course through an in-depth study of various Korean cultures.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "KORA398X",
+    "name": "Special Topics in Korean Studies; Seoul: History and Places",
+    "dept_id": "KORA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is a Big Ten Academic Alliance CourseShare course. The instructor is at the University of Michigan, but you enroll and receive credit for it at Maryland. Click here for more course information.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "KORA499",
+    "name": "Independent Study Korean",
+    "dept_id": "KORA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

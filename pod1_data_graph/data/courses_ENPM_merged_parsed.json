@@ -1,0 +1,3047 @@
+[
+  {
+    "course_id": "ENPM604",
+    "name": "Machine Learning Techniques Applied to Cybersecurity",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Focuses on applying machine learning techniques to cybersecurity, and includes labs to be done independently, as well as an overview of the latest machine learning algorithms and their application to cyber. A brief overview of which techniques should be applied to particular cyber problems will be provided, and the course culminates in students researching the latest applications of Machine learning to cyber, allowing the students to each develop a niche of expertise in that specific subtopic. As such, the students should be increasingly employable in their area of cyber expertise by industries searching for solutions to their cyber problem space.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM808R or ENPM604.",
+      "formerly": "ENPM808R.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM605",
+    "name": "Python Applications for Robotics",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This hands-on course will look at the use of Python 3 with the Robot Operating System (ROS) in order to control a mobile robot in Gazebo simulated environments.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM809E or ENPM605.",
+      "formerly": "ENPM809E.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM606",
+    "name": "Data Science",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The purpose of this course is to teach some of the best and most general approaches to get the most out of data through clustering, classification, and regression techniques. Students will gain experience analyzing several kinds of data, including document collections, financial data, scientific data, and natural images.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "Comfortable with basic math concepts (sums, variables), discrete math, and some programming experience (i.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM808W or ENPM606.",
+      "formerly": "ENPM808W .",
+      "additional_info": "e. have taken an introductory programming course or equivalent, in any language, but preferably Python)."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Comfortable with basic math concepts (sums, variables), discrete math, and some programming experience (i"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM611",
+    "name": "Software Engineering",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Software engineering concepts, methods, and practices important to both the theorist and the practitioner will be covered. The entire range of responsibilities expected of a software engineer are presented. The fundamental areas of requirements development, software design, programming languages, and testing are covered extensively. Sessions on supporting areas such as systems engineering, project management, and software estimation are also included.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Competency in one programming language is required, Python preferred."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM612",
+    "name": "System and Software Requirements",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Focus will be placed on the theoretical and practical aspects of requirements development. Students will recognize the place of requirements, how to work with users, requirements methods and techniques, the various requirements types, how to set requirements development schedules, requirements evolution, how to model and prototype requirements, how to evaluate and manage risk in requirements, techniques to test requirements, how to manage the requirements process, and how to write an effective requirements document.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENPM611.",
+      "coreqs": null,
+      "restrictions": "Permission of Maryland Applied Graduate Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENPM611",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM613",
+    "name": "Software Design and Architecture",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers the software design process, from understanding the need or problem, to creating suitable architecture and detailed design solutions, to preserving and evolving the design during implementation and maintenance. The main study topics include: requirements analysis models; user centered design; architecture design through decomposition and composition; architecture styles and architecture tactics for supporting various quality attributes such as security and usability; design for reuse and with reuse; detailed design object-oriented principles (such as SOLID) and design patterns; approaches for evaluating, comparing, and selecting design solutions; standard notations for documenting architecture views, detailed design, and analysis models; and industry standards for creating design deliverables. Students will acquire not only technical knowledge, but also soft skills such as communication, collaborations, critical thinking, leadership, negotiation, and time management.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENPM611.",
+      "coreqs": null,
+      "restrictions": "Permission of Maryland Applied Graduate Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENPM611",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM614",
+    "name": "Software Testing & Maintenance",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The purpose of this course is to provide an overview of software testing and maintenance and how these activities fit into the Software Engineering Life-Cycle. Many examples used in the lectures are derived from analysis of various NASA systems. Topics include various forms of testing such as Functional Testing, Combinatorial Testing, Structural Testing, Model-Based Testing, Security-oriented testing as well as Software Architecture's role in testability & maintainability, Regression Testing, Automated Testing, Testing Coverage including MC/DC coverage and testing standards.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENPM611.",
+      "coreqs": null,
+      "restrictions": "Permission of Maryland Applied Graduate Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENPM611",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM615",
+    "name": "Embedded Systems",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to embedded systems design and evaluation: requirements, specification, architecture, hardware and software components, integration and performance evaluation. Topics include instruction sets, CPU, embedded computing platform, program design and analysis, operating systems, hardware accelators, multiprocessors, networks, and system analysis. Real-life embedded systems design examples will be used throughput the course to illustrate these concepts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Must have completed undergraduate courses in logic design, computer architecture, and programming."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM621",
+    "name": "Heat Pumps and Beyond: Decarbonization Strategies and Software Tools for Modern Thermal Systems",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Thermal engineering of heat pump and refrigeration systems and thermal systems modeling. Thermodynamics and heat transfer. Cycle analysis, alternative refrigerants, graphical analysis using property charts. Analysis of applications such as space conditioning, food perservation, manufacturing, heat recovery and cogeneration.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM622",
+    "name": "Energy Conversion I - Stationary Power",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Thermal engineering of modern power generation systems. Cycle analysis of various modern power generation technologies including gas turbine, combined cycle, waste burning and cogeneration. Energy storage and energy transport.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM623",
+    "name": "Engineering Combustion Emissions for Air Pollution Control",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis of the sources and mechanisms of combustion generated air pollution. Air pollution due to internal combustion engines, power generation and industrial emissions. Techniques to minimize and control emission.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM625",
+    "name": "Heating, Ventilation and Air Conditioning of Buildings",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fundamentals of heating, ventilation and air conditioning analysis and design. Thermodynamics, heat transfer and fluid mechanics principles applied to field problems. Quantitative analyses stressed. Topics include psychometrics, thermal loads, incompressible flow in ducts and pipes, heat exchangers, cooling towers, and refrigeration.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601
+    ],
+    "raw": {
+      "prereqs": "Undergraduate thermodynamics, fluid mechanics and heat transfer.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Undergraduate thermodynamics, fluid mechanics and heat transfer"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM631",
+    "name": "Advanced Networking",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Exploration of how such a variety of devices can use a big range of technologies to connect seamlessly to each other. In the second half of the course we translate the basic knowledge of the protocols to more hands-on exercises in containerization (Docker) and at the end we give an introduction to Kubernetes, that is an open-source system for automating deployment and management of containerized applications.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of Maryland Applied Graduate Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students must have undergraduate coursework in computer networking and protocols and ability to write code in one programming language before taking this course."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM633",
+    "name": "Introduction to Machine Learning",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Basic algorithms and techniques in machine learning and their practical implementation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM808A, ENME808E or ENPM633.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM634",
+    "name": "Penetration Testing",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course offers a hands-on deep dive into advanced penetration testing and red teaming. Building on foundational security tools covered in the prerequisite course, students will learn to research and write custom exploits, move through networks post-exploitation, and practice operational security. The course also covers vulnerability disclosure and how to effectively communicate findings to both technical and executive audiences.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENPM685.",
+      "coreqs": null,
+      "restrictions": "Permission of Maryland Applied Graduate Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM809Q or ENPM634.",
+      "formerly": "ENPM809Q.",
+      "additional_info": "Recommended: Familiarity with Linux and Windows operating systems, as well as TCP/IP and basic networking concepts recommended."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENPM685",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM635",
+    "name": "Thermal Systems Design Analysis",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Evaluates the trade-offs associated with thermal systems. Use of software for system simulation, evaluation and optimization. Applications include power and refrigeration systems, pipe flow systems, distillation columns, dehumidifying coils, and co-generation systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Undergraduate courses in thermodynamics, fluid mechanics and heat transfer.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM635 or ENME635.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Undergraduate courses in thermodynamics, fluid mechanics and heat transfer"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM637",
+    "name": "Managing Software Engineering Projects",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Addresses the breadth of managing software engineering projects. It will help in transforming inspiring software engineers to software project leaders. The course will impart advanced principles, methods and tools for management of software projects in a realistic software engineering context. A hybrid project management will be taught with more focused on Agile Project Management paradigms. The course will also impart a cutting-edge scalable, modular, and integrated patterns of the Scaled Agile Framework (SAFe) 4.0 for the software engineering program and portfolios management. In addition, the course will also instill DevOps best practices to build much more responsible organizations that can move quickly in ever-changing circumstances. Methods for managing and optimizing the software development process are discussed along with techniques for performing each phase of the systems development lifecycle.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM808E or ENPM637.",
+      "formerly": "ENPM808E.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM640",
+    "name": "Rehabilitation Robotics",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to a field of robotics dedicated to improving the lives of people with disabilities. The course is designed for students wishing to learn more about rehabilitation robotics, one of the fasting growing fields of robotics. Rehabilitation robotics is the application of robots to overcome disabilities resulting from neurologic injuries and physical trauma, and improve quality of life. This course considers not only engineering design and development, but also the human factors that make some innovative technologies successful and others commercial failures. Engineering innovation by itself, without considering other factors such as evidence-based R&D and product acceptance, may mean that some technologies don't become or remain available or are inefficacious to aid their intended beneficiaries. This course differs from medical robotics in its focus on improving the quality of life through robot-mediated rehabilitation treatments, rather than improving or enhancing applications such as surgical interventions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM808J, ENPM640, or ENME444.",
+      "formerly": "ENPM808J.",
+      "additional_info": "Recommended: Basic understanding of linear time-invariant control systems (e.g. ENPM667) is preferred but not required. No background or previous experience in assistive robotics, human biomechanics, and/or neuroscience is required."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM645",
+    "name": "Human-Robot Interaction",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "To define the intersection of human-robot interactions to include human-computer interfaces, as well as robotic emotions and facial expressions emulations. The result will provide a basis for students to assess the best approaches for interacting effectively with robots. Areas to be covered include biologically-inspired robotics, cognitive robotics, cultural and social aspects of robotics, data mining, examples of human systems interfaces, and machine learning with respect to A.I. principles and limitations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM808K or ENPM645.",
+      "formerly": "ENPM808K.",
+      "additional_info": "Recommended: Some knowledge of A.I. fundamentals and data analytics recommended, but not required."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM650",
+    "name": "Solar Thermal Energy Systems",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers a review of related fundamentals, including limitations imposed by thermodynamics, solar spectral characteristics, measurement, and analytical models to predict solar irradiance with respect to time, location and orientation. The course will then examine the characteristics of various components in solar thermal systems with particular emphasis on flat plate and concentrating collectors, fixed and tracking collector systems, heat exchangers and thermal storage to understand how they work and how their performance is influenced by their design. The course will then lead to an examination of systems and system performance, including system design, predicted energy savings and related economics. The course will introduce low temperature applications such as solar hot water, space heating and water distillation, as well as concentrating solar energy for solar thermo-chemical processes to produce hydrogen and solar power generation systems. A project of importance to the development of Solar Thermal Power Systems will be assigned.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "Undergraduate level courses in thermodynamics, heat transfer, and fluid mechanics, at least one semester each.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Undergraduate level courses in thermodynamics, heat transfer, and fluid mechanics, at least one semester each"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM651",
+    "name": "Heat Transfer for Modern Application",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Presents the three modes of heat transfer: conduction, convection, and radiation. One- and two-dimensional steady-state and transient conductions are studied. The lumped capacitance analysis is used for transient conduction when suitable. Convection heat transfer is studied in both external and internal flow cases and under laminar and turbulent flow regimes. Free convection is also studied where the heat transfer is due to flow-induced by fluid buoyancy. Radiation heat transfer is studied by considering both the general characteristics of radiation along with the properties of radiating surfaces and radiation heat transfer between surfaces. For each subject, real engineering examples will be tackled by using Engineering Equations Solver and Coil Designer software. As an application of multi-mode heat transfer principles, the design and optimization of air-to-refrigerant heat exchangers are studied in the course.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Undergraduate Transfer Processes.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Undergraduate Transfer Processes"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM655",
+    "name": "AI-Based Software Systems",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The goal of this new course is to address the important problem of specifying, developing, and testing software systems that are based on artificial intelligence (AI) components.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM808O or ENPM655.",
+      "formerly": "ENPM808O.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM656",
+    "name": "Energy Conversion II -- Mobile Power",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Presents the scientific and engineering basis for design, manufacture, and operation of thermal conversion technologies utilized for mobility power generation. The interface between fuel combustion chemistry and generated power are addressed. The practical aspects of design and operation of various alternatives for power are compared. The impact of choices with regard to power and fuel alternatives as well as air pollution potential are also considered.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "Must have completed undergraduate courses in thermodynamics, heat transfer, and fluid mechanics; or ENPM672.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Must have completed undergraduate courses in thermodynamics, heat transfer, and fluid mechanics"
+        },
+        {
+          "kind": "course",
+          "course_id": "ENPM672",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM660",
+    "name": "Wind Energy Engineering",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An examination of four central topics in wind energy engineering: the nature of wind energy as a resource for generating electricity; the aerodynamics of wind turbines by which the wind energy is converted into mechanical energy; the mechanics and dynamics of the wind energy system (tower, rotor, hub, drive train, and generator); and the electrical aspects of wind turbines. Additional topics to be included in the course include:Wind turbine design; wind turbine control; wind turbine siting, system design, and integration; Wind energy system economics; and wind energy systems environmental impacts and aspects. The course is intended to pass along substantial subject matter knowledge and skills, it can only be treated as an introduction to this extensive, multidisciplinary topic. However, students are expected to emerge with a substantial knowledge of wind energy systems and the methods used to analyze such systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM661",
+    "name": "Planning for Autonomous Robots",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Planning is a fundamental capability needed to realize autonomous robots. Planning in the context of autonomous robots is carried out at multiple different levels. At the top level, task planning is performed to identify and sequence the tasks needed to meet mission requirements. At the next level, planning is performed to determine a sequence of motion goals that satisfy individual task goals and constraints. Finally, at the lowest level, trajectory planning is performed to determine actuator actions to realize the motion goals. Different algorithms are used to achieve planning at different levels. This graduate course will introduce planning techniques for realizing autonomous robots. In addition to covering traditional motion planning techniques, this course will emphasize the role of physics in the planning process. This course will also discuss how the planning component is integrated with control component. Mobile robots will be used as examples to illustrate the concepts during this course. However, techniques introduced in the course will be equally applicable to robot manipulators.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM662",
+    "name": "Introduction to Robot Modeling",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course introduces basic principles for modeling a robot. Most of the course is focused on modeling manipulators based on serial mechanisms. The course begins with a description of the homogenous transformation and rigid motions. It then introduces concepts related to kinematics, inverse kinematics, and Jacobians. This course then introduces Eulerian and Lagrangian Dynamics. Finally, the course concludes by introducing basic principles for modeling manipulators based on parallel mechanisms. The concepts introduced in this course are subsequently utilized in control and planning courses.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Students should have intermediate programming skills (Python) and basic algebra knowledge for this course."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM663",
+    "name": "Building a Manufacturing Robotic Software System",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This hands-on course will look at the components of manufacturing robots, including architectures, planning/control, simulation, and measurement science. Students will explore the work that is being researched around the world in each of these areas, and will perform small hands-on exercises in most of the classes to gain a deeper understanding of how a selected set of these technologies can be applied to real-world challenges.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM809B or ENPM663.",
+      "formerly": "ENPM809B.",
+      "additional_info": "Recommended: Prior C++ or Python programming experience."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM664",
+    "name": "Embedded System Hacking and Security",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The purpose of this course is to reveal the tools, techniques and procedures (TTPs) employed by adversaries to exploit and subvert the security of embedded systems. This course will cover the core concepts and techniques to analyze and characterize the behavior of embedded systems and platforms. Concepts will be introduced and discussed within the context of an adversary intent on altering or subverting the behavior of such systems. The course does not expect students to have any prior embedded systems experience.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Prior programming experience, familiarity with computer architectures and reading assembly.",
+      "coreqs": null,
+      "restrictions": "Must have permission of Maryland Applied Graduate Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM809I or ENPM664.",
+      "formerly": "ENPM809I.",
+      "additional_info": "This course requires the purchase of a kit.  Information will be provided by the department when permission is requested."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Prior programming experience, familiarity with computer architectures and reading assembly"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM665",
+    "name": "Cloud Security",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers the fundamentals of securing cloud-based workloads from the ground up with many hands-on examples. Through these hands-on exercises the course will demonstrate where the similarities and differences are when securing the cloud compared to securing traditional IT.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM809J or ENPM665.",
+      "formerly": "ENPM809J.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM667",
+    "name": "Control of Robotic Systems",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is a basic course on the design of controllers for robotic systems. The course starts with mainstay principles of linear control, including a review of elementary concepts of systems, and discusses applications to independent joint control. The second part of the course introduces a physics-based approach to control design that uses energy and optimization principles to tackle the design of controllers that exploit the underlying dynamics of robotic systems. The course ends with an introduction to force control and basic principles of geometric control if time allows.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM670",
+    "name": "Energy Audits for Decarbonization and Sustainability Enhancement",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides students with fundamentals and applications of energy audit, modeling, and management in building energy systems. It will cover key definitions, units, the supply/demand fundamentals for the various energy sources, the challenges of decarbonization (across several sectors), drivers of energy demand in the buildings sector (residential, commercial, manufacturing), energy audit procedures for various types of systems, economics/life-cycle costing and more. Students will gain experience conducting energy audits through real-world project(s), different modeling tools (e.g. System Advisor Models), and data sources necessary to conduct core analyses across sectors will be covered.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Prior knowledge of undergraduate basic thermodynamics and heat transfer. Knowledge of electrical systems and controls is desirable."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM671",
+    "name": "Advanced Mechanics of Materials",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Formulate and quantitatively state the mechanical/physical responses of structural components and configurations subjected to loads, temperature, pre-strains etc. The two methods of anlysis employed are the mechanics of materials approach and the theory of elasticity approach. Analysis and design of components of structural/machine systems as experienced in aeronautical, civil, mechanical and nuclear engineering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "Undergraduate level knowledge of mechanics of materials.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Undergraduate level knowledge of mechanics of materials"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM672",
+    "name": "Fundamentals for Thermal Systems",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Included in this course is an introduction to thermodynamics, fluid mechanics and heat transfer. Emphasis is on gaining an understanding of the physical concepts through the solving of numerical problems associated with simple thermal fluid processes and cycles. Both ideal gases and multiphase fluids will be considered as the working fluids.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of Maryland Applied Graduate Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Undergraduate engineering, physics or chemistry degree."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM673",
+    "name": "Perception for Autonomous Robots",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course offers a foundation in computer vision. Students will learn techniques and algorithms that can be used to solve an abundance of perception problems. This course is dedicated to anyone interested in giving their autonomous system (e.g., robot, autonomous driving car, or simply a smart camera) means to understand their surrounding world. Throughout the projects of this course students will gain hands-on experience in solving real-life problems such as lane detection for autonomous driving, computing velocities of moving objects, and building a 3D model of an object using 2D images from cameras. Moreover, students will gain experience with state-of-the-art tools such as programming using OpenCV, Python and introduction to Machine Learning using PyTorch.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of Maryland Applied Graduate Engineering (MAGE).",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Familiarity with Python. Must have completed or be concurrently enrolled in ENPM661; and must have proficiency in a programming language."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM680",
+    "name": "Introduction to Secure Coding for Software Engineering",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers core concepts and techniques to analyze and characterize such security bugs, and potential ways to mitigate them. Concepts will be introduced and discussed within the context of an adversary intent on altering or subverting the behavior of the software with security impacts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM809W or ENPM680.",
+      "formerly": "ENPM809W.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM685",
+    "name": "Security Tools for Information Security",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will perform host- and network-based security tasks relating to security, investigation, compliance verification and auditing using a wide selection of commonly used tools on both Windows and Linux platforms, with emphasis on open source tools.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Familiarity with Linux and Windows operating systems, as well as TCP/IP and basic networking concepts."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM686",
+    "name": "Information Assurance",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The first half of lectures provides an overview of cybersecurity. One third of these lectures focuses on the fundamentals of cybersecurity like authentication, access control, and security models. The second third focuses on the practice of cybersecurity using Unix and Windows NT as case studies. The last third is dedicated to security in distributed systems including network security, and World Wide Web security. The second half of the lectures focuses on the information assurance process. First, information assets are enumerated and classified. Second, the main vulnerabilities and threats are identified. Third, a risk assessment is conducted by considering the probability and impact of the undesired events. Finally, a risk management plan is developed that includes countermeasures involving mitigating, eliminating, accepting, or transferring the risks, and considers prevention, detection, and response.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM687",
+    "name": "Digital Forensics and Incidence Responses",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will implement a robust incident response methodology, including proper forensic handling of evidence, and cover legal aspects of national and international law regarding forensics. The bulk of the course covers evidence acquisition, preservation, analysis and reporting on multiple platforms.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students must have experience with both Windows and Unix-based operating systems, including using the command line."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM690",
+    "name": "Robot Learning",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Machine learning may be used to greatly expand the capabilities of robotic systems, and has been applied to a variety of robotic system functions including planning, control, and perception. Adaptation and learning are particularly important for development of autonomous robotic systems that must operate in dynamic or uncertain environments. Ultimately we would like for the robots to expand their knowledge and improve their own performance through learning while operating in the environment (on-line and/or lifelong learning). This graduate course will explore the application of machine learning techniques, paradigms, and control design to robotic systems, focusing primarily on key useful representations and model building techniques for application in non-stationary robotic systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM808F or ENPM690.",
+      "formerly": "ENPM808F.",
+      "additional_info": "Recommended: Proficiency in at least one commonly used programming language (e.g., C++, Python, Java), CMSC422 (Intro to Machine Learning) or equivalent."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM691",
+    "name": "Hacking of C programs and Unix Binaries",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Teaches the fundamentals of secure programming in C. An in depth discussion on various security vulnerabilities (e.g., buffer overflows) in C applications will be taught with hands-on demo of concepts during the class. Students will learn how a C program runs \"under-the-hood\". The course will teach nitty-gritty of C programs by analyzing at the assembly level. The course discusses best practices (e.g., coding standards) and design principles for secure programming so that security can be built-in during design time. In addition to assignments, students are required to present papers related to this course.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENEE150 or equivalent.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENEE150",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "equivalent"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM692",
+    "name": "Manufacturing and Automation",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers automation and product realization, digital factories, and disruptive manufacturing technologies. The role of additive manufacturing, sustainability, and performance simulation in selected manufacturing scenarios will be explored alongside automation strategies for rapid product development.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM808P or ENPM692.",
+      "formerly": "ENPM808P.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM693",
+    "name": "Network Security",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to various approaches to design security protocols used in data networks; familiarization with some current technologies. Security threats and countermeasures, communication security and basic encryption techniques, authentication protocols, data confidentiality and integrity, analysis of cryptographic protocols, and access control in large systems and networks.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM808N or ENPM693.",
+      "formerly": "ENPM808N.",
+      "additional_info": "Recommended: Networks & Protocols course or equivalent knowledge, and basic programming knowledge."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM694",
+    "name": "Networks and Protocols",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides an in-depth review of the Internet with a focus on the end-to-end effects of technologies and protocols that operate in different layers.  All protocols and technologies are covered in a holistic framework with an emphasis on their effect on the network and application performance. The course also includes a brief introduction of more modern concepts in the field of networking such as SDN and NFV to encourage deeper study of those topics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM694 or ENPM818O.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM695",
+    "name": "Secure Operating Systems",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Operating systems are the basic building block on which programmers build applications and on which security-minded professionals rely, whether they are monitoring activity on a computer, testing applications for security, or determining how malicious code affected their network. This course covers advanced topics in operating systems including process management and communication, remote procedure calls, memory management (including shared memory and virtual memory), checkpointing and recovery, file system, I/O subsystem and device management, distributed file systems and security. The course consists of reading and discussing research papers and includes a course project.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENPM691; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": "Permission of Maryland Applied Graduate Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "This course assumes knowledge of C programming and a previous operating systems class or knowledge in various issues such as process management, process synchronization, the critical section problem, CPU scheduling, memory management, secondary storage management.  Recommended: CMSC106."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENPM691",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM696",
+    "name": "Reverse Software Engineering",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An in-depth understanding of software reverse engineering concepts and hands-on training with reverse engineering tools, including disassemblers, decompilers, and code analyzers. Students will become familiar with both low-level software and the x86 instruction set through binary reversing sessions. This course also provides insights into many subjects such as system security, source code analysis, software design, and program understanding that will be beneficial in a variety of fields.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: ENEE150 or equivalent. Proficiency with using a *nix command line in a shell of their choice, e.g., Bash, Zsh, csh. Ability to create and manage virtual machines running intel-based Linux and Windows distributions."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM700",
+    "name": "Software Development for Robotics",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Teaches the tools and processes to develop professional quality software for deployed systems and products. Students will learn the best practices of taking new ideas or prototypes, and understanding what it takes to build the complex software that is so important to today's commercialized robotic systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENPM702.",
+      "coreqs": null,
+      "restrictions": "Permission of Maryland Applied Graduate Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM808X or ENPM700.",
+      "formerly": "ENPM808X.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENPM702",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM701",
+    "name": "Autonomous Robotics",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is a hands-on course exploring the principles of robotic autonomy. Students will explore the theoretical, algorithmic, and implementation aspects of autonomous robotic modeling and controls, perception, localization and SLAM, planning, and decision making. These techniques will be applied through completion of a semester-long hands-on project employing the course material, ground-based mobile robots, and Python.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of Maryland Applied Graduate Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM809T or ENPM701.",
+      "formerly": "ENPM809T.",
+      "additional_info": "This course requires the purchase of a robotics kit."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM702",
+    "name": "Introductory Robot Programming",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This hands-on course will introduce students to the C++ programming language and is specifically designed for students who have had little to no programming experience in their previous studies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM809Y or ENPM702.",
+      "formerly": "ENPM809Y .",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM703",
+    "name": "Fundamentals of AI and Deep Learning",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fundamentals of machine learning techniques with a deep dive into cutting edge concepts that enabled neural networks to achieve state of the art performance in many visual, textual, and biomedical problems. Fundamental concepts like forward networks, convolution networks, recurrent neural networks, back propagation, loss functions, batch gradient descent, and stochastic optimization will be studied.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENPM809K or ENPM703.",
+      "formerly": "ENPM809K.",
+      "additional_info": "Recommended: Linear algebra; Fundamentals of programming; Fundamentals of statistics."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM808",
+    "name": "Advanced Topics in Engineering",
+    "dept_id": "ENPM",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Independent study project on a topic relevant to their academic program, supervised by a University of Maryland, College Park faculty member. Requires application and approval.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM808A",
+    "name": "Advanced Topics in Engineering; Probability and Statistics for Engineering AI",
+    "dept_id": "ENPM",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "This course covers the fundamentals of optimization, from formulating a mathematical optimization problem from a problem description, to solving a mathematical optimization problem using numerical algorithms in optimization software, with an emphasis on convex optimization. The main topics include: linear algebra overview; convex sets and convex functions; convex optimization; duality theory and optimality criteria, Karush-Kuhn-Tucker conditions; reinforcement learning; unconstrained optimization algorithms: gradient method, Newton's method, quasi-Newton methods; constrained optimization algorithms: conditional gradient method, gradient projection method, alternating direction method of multipliers, interior point method, primal-dual method; stochastic gradient descent; distributed optimization; global search algorithms. Students will acquire not only theoretical knowledge of optimization, but also hands-on experience with optimization methods and software through assignments and a project.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM808B",
+    "name": "Advanced Topics in Engineering; Foundations of Machine Learning for Engineering AI",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course aims at providing a foundational treatment of modern machine learning at the masters level, complemented with comprehensive projects that involve implementing the state-of-the-art machine learning algorithms on several datasets. The course topics are divided into 3 categories: 1) Classics of learning, including Bayesian decision theory, maximum likelihood estimation, Fisher's discriminant analysis, nearest neighbor classification, and support vector machines, clustering and dimensionality reduction, 2) Modern approaches to learning, including neural networks, deep learning networks, generative adversarial networks, autoencoders, and transformers, 3) Engineering perspectives on learning, including the effects of quantization and hardware implementation challenges, introduction to neuromorphic hardware and learning, and introduction to secure machine learning.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM808D",
+    "name": "Advanced Topics in Engineering; Generative Engineering AI",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites: ENAI600 and ENAI601 This is the equivalent of ENAI605 for Fall 2026 only This course develops the student s analytical and practical familiarity with, and understanding of, key generative engineering AI techniques and their application across select engineering disciplines. Students will develop proficiency in the mathematical foundations underlying current and future digital twin technologies, including variational filters for inference, generative models for prediction, and reinforcement learning for decision making, and will explore the potential for digital twins todrive innovation and solve complex engineering problems. Through lectures, hands-on assignments, and projects, students will develop knowledge and skills to harness the power of generative AI in advancing engineering research and practice.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM808E",
+    "name": "Advanced Topics in Engineering; Underwater Robot Perception",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The course deals with robot perception in marine environments, exploringhow to address 2 key questions: 1) positioning and navigation: where am I, where to go and how? 2) terrain mapping: building 2-D/3-D visual record of surrounding environment or individual 3-D objects. These generic issues are also encountered by terrestrial and aerial robots, but marine environments pose unique challenges. Among them, turbidity limits visibility range of optical imaging systems - key sensors commonly employed by land robots - leading to deterioration of visual information in underwater images. The course explores the application ofvarious computer vision techniques to images of 2-D forward-look sonarsystems (or through integration with information from optical images). It is shown that the same sonar projection geometry applies to certain 2-D radar imaging devices, allowing their utilizationfor autonomous driving cars.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "ENPM673.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENPM673",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM808G",
+    "name": "Advanced Topics in Engineering; Numerical Methods for Engineering AI",
+    "dept_id": "ENPM",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "This course covers the fundamentals of optimization, from formulating a mathematical optimization problem from a problem description, to solving a mathematical optimization problem using numerical algorithms in optimization software, with an emphasis on convex optimization. The main topics include: linear algebra overview; convex sets and convex functions; convex optimization; duality theory and optimality criteria, Karush-Kuhn-Tucker conditions; reinforcement learning; unconstrained optimization algorithms: gradient method, Newton's method, quasi-Newton methods; constrained optimization algorithms: conditional gradient method, gradient projection method, alternating direction method of multipliers, interior point method, primal-dual method; stochastic gradient descent; distributed optimization; global search algorithms. Students will acquire not only theoretical knowledge of optimization, but also hands-on experience with optimization methods and software through assignments and a project.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM808J",
+    "name": "Advanced Topics in Engineering; Design of Experiments",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The course objective is to learn how to plan, design and conduct experiments efficiently and effectively, and analyze the resulting data to obtain objective conclusions. Both design and statistical analysis issues are discussed. Opportunities to use the principles taught in the course arise in all phases of engineering work, including new product design and development, process development, and manufacturing process improvement. Applications from various fields of engineering (including chemical, mechanical, electrical, materials science, industrial, etc.) will be illustrated throughout the course.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM808K",
+    "name": "Advanced Topics in Engineering; Advanced Systems Architecting",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course continues the MSSE systems engineering course progression with a comprehensive focus on system architecture that drives systems and enterprise engineering decision making at many levels. The course introduces students to models for enterprise, business, systems-level, service/component level, discipline-specific architectures. Students will use integrated architecting tools to solve problems of interest to them and that stress the capture, analysis, reconciliation, leverage, and execution of architecture at many levels and the exercise of ANSI/ISO/IEC/IEEE standards for architectural description.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM808L",
+    "name": "Advanced Topics in Engineering; Analytics for Decision Support",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Understand organizational decision-making characteristics and the roles of analytics and decision support systems to enhance and optimize outcomes. Through hands-on practice, be able to lead/collaborate to implement a data analytics project to support organizational goals and measure its effectiveness.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM808N",
+    "name": "Advanced Topics in Engineering; Solar Energy and Technologies",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course is aimed at sharing knowledge and experiences in the solar energy and technology area. The goal is to provide students a general summary of the solar energy industries, their technologies, and prospectus in the future alternative energy field. It is also the hope that students will be able to utilize their knowledge in other related fields such as battery and energies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM808P",
+    "name": "Advanced Topics in Engineering; Printed Electronics",
+    "dept_id": "ENPM",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM808Q",
+    "name": "Advanced Topics in Engineering; Large Language Models in Engineering AI",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course introduces graduate engineering students to the foundations and frontiers of Large Language Models (LLMs), with an emphasis on both conceptual understanding and practical skills. We begin with core topics in natural language processing, tokenization, and language representation, then explore the transformer architecture, attention mechanisms, and the full LLM pipeline-from training to deployment. Students will examine key developments such as in-context learning, emergent capabilities, and prompt engineering, as well as multimodal extensions like Vision-Language Models (VLMs). Later weeks will address ethical considerations and recent trends in unified multimodal models. Through a mix of lectures, discussions, and hands-on assignments, students will be well-prepared to engage with cutting-edge research and real-world applications in generative AI.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM808V",
+    "name": "Advanced Topics in Engineering; Quality Management Systems and Lean Six Sigma",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course delves into Quality Management Systems and Lean Six Sigma, offering a comprehensive understanding of quality principles, CMMI QMS, and Six Sigma DMAIC methodology. Participants will learn to develop Six Sigma projects, perform statistical analysis, create control charts, and conduct root cause analysis. Additionally, students will master the use of statistical distributions and hypothesis testing for quality improvement, as well as regression analysis and acceptance testing. By the course's end, attendees will be well-equipped to drive quality enhancements and process optimization within their organizations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM809A",
+    "name": "Special Topics in Engineering; Industry Practices in Medical Robotics",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course provides a design-oriented introduction to standard practices deployed by the medical robotics industry, an emerging and oneof the fastest growing fields of robotics and more broadly, the medical device industry. These robotic devices are dedicated to improving the lives of people living with or recovering from injuries, illnesses, and disabilities. The course is designed for graduate students wishing to learn and acquire theoretical as well as practical knowledge skills in industry practices for medical robotics. In contrastwith other sub- specialties and/or courses in robotics, this course covers not only engineering design and development (D&D) but also usability engineering and risk management.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM809F",
+    "name": "Special Topics in Engineering; Internet of Things",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course covers the fundamental aspects of Internet of Things (IoT) including IoTarchitecture, network protocols, data management and access technologies, IoT security threats and technologies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM809G",
+    "name": "Special Topics in Engineering; Network Data Science",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course will introduce methods for analyzing and understanding the structure and function of networks, including social networks, web graphs, and sensor networks. The course will introduce students to the math and science of network analysis. Through real world examples, including analysis of their own networks, students will develop skills for describing and understanding the structure, patterns, and functionality of networks. Students will read classic and cutting-edge articles and booksabout these topics and discuss their applicability to various network types. The class will culminate with a capstone project in which students will apply the analysis methods they have learned to understand a particular question about a network they choose.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM809I",
+    "name": "Special Topics in Engineering; Fundamentals of Unmanned Air Vehicles",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course will cover the instruction in, and deployment of, key knowledge and skills associated with the characterization, operation, design, analysis and testing of unmanned air vehicles (UAVs). Primary focus will be given toward UAV flight mechanics. The course explores the essential underlying physics, configuration issues, system development, guidance, navigation, control, and sensors of UAV problems, including autopilot for stability, control and functions of path planning. The course material and text leads the student from rigid-body dynamics through aerodynamics, stability augmentation, and state estimation using onboard sensors, to maneuvering through desired paths. To facilitate understanding, the intent is to augment traditional homework assignments with a simulation project utilizing a MATLAB modeling environment. Students begin by modeling rigid-body dynamics, then add aerodynamics and sensor models. They develop a low-level autopilot code, a path-following routine, and plotting algorithms. Students will further be exposed to small UAV flight through the use of RC aircraft. The students will observe operation and programing of flight of small RC aircraft (e.g., quad- copters).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM809J",
+    "name": "Special Topics in Engineering; Introduction to Power Systems Engineering",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A power systems analysis course focused on providing the fundamental concepts and calculations necessary for non-electrical engineering students to pursue education in related areas (e.g., electric vehicle engineering).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM809Q",
+    "name": "Special Topics in Engineering; Gas Turbines",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A course designed to acquaint the student with the design and analysis of modern gas turbine engines for land, sea and air use. The emphasis is  on the constraints and limitations of the various components that comprise gas turbine engines such as axial and centrifugal compressors, combustors, axial and radial turbines, intercoolers, reheaters, regenerators and inlet/exit diffusers and nozzles. In addition, component matching and the problems associated with it will be studied. The course looks atthe fundamentals of exhaust gas composition and the production of effluents. Also, future concepts in turbomachinery propulsion and energymanagement will be discussed. The course assumes a basic knowledgeof thermodynamics and will add to the student's knowledgein such areas as compressible flow in turbomachinery, combustion analysis and emissions control. The culmination of the course is a final design project.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM809V",
+    "name": "Special Topics in Engineering; Advanced Hacking of Linux",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course provides an in-depth understanding of how to find flaws in Linux (both userspace and kernel space) and software within embedded devices (focusing on bare-metal software/firmware and hardware-focused techniques). Students will get an inside look at how modern operating systems and embedded devices protect their programs, flaws within the protection mechanisms, and how to exploit them. Although this is an offensive-focused course, mitigations to protect the programs will also be discussed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENPM691 or ENPM696.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENPM691",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENPM696",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM809X",
+    "name": "Special Topics in Engineering; Data and Algorithms",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The course will teach the algorithms, heuristics, and code development skills in solving numerous sorting, graph theory, string processing, and job scheduling problems. It provides both a broad coverage of basic algorithms and data structures and in-depth coverage on selected topics. Moderate to heavy programming in C or Python is expected. Through this study the students will improve their problem-solving skills via various algorithm development examples and exercises.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818E",
+    "name": "Variable Topics in Engineering; Software/Product Engineering 360: The Business of Engineering",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course will introduce the various software/product business functions that drive and generate revenue for the business such as product management, product marketing, go-to-market, customer success, finance, product design, product operations and analytics, legal, etc. For each business function, key responsibilities, purpose, concepts and tools and techniques will be covered and the theory will be amplified with case-studies, industry speakers and a group project.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818F",
+    "name": "Variable Topics in Engineering; Network Automation",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites: ENPM818O or ENPM694. A working knowledge of Python, or d emonstrated programming experience in any language with the ability to pick up Python syntax and concepts quickly. The course focuses on tools and techniques to remotely and programmatically configure and manage network devices. Topics will include: structured data formats and data models, JSON, XML, YAML, YANG.Machine to machine communication: remote procedure calls, RESTful APIs and device configuration protocols such as NETCONF and RESTCONF. Configuring and managing network devices with Python network configuration libraries. Ansible architecture, configuration, playbook creation and special modules. The students will work on a group project to design,build and test a networkconfiguration and monitoring system inPython",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818G",
+    "name": "Variable Topics in Engineering; Embedded Systems Hardware",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Basics of logic designs leading to design of processors, memory, communication ports as well as multiprocessor systems enriched with design examples. Topics include embedded system modeling, hardware description languages (Verilog), dedicated hardware designs, and single-core, multi-core, and accelerator processing elements. Real-life embedded systems hardware design examples will be used throughout the course to illustrate these concepts and to prepare students for a future career inembedded systems design.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818I",
+    "name": "Variable Topics in Engineering; Embedded Software Design and Optimization",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "ENPM 818I covers the design and optimization of stable, maintainable, and secure embedded software systems. The main study topics include: Software engineering design and documentation artifacts; Information assurance and cybersecurity; CPU architectures, system components, and development tools; Operating system details; Programming models and tools; IO busses and networking protocols; and Low-level optimization techniques. Students will acquire not only technical knowledge, but alsosoft skillssuch as communication, collaborations, critical thinking,leadership, negotiation, and time management.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818J",
+    "name": "Variable Topics in Engineering; (Real Time) Operating Systems",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course covers the real time system operating systems and its main components. From understanding its applications in daily life, business, space, academia, etc. This course will carry some good examples for each section. Topics include RTOS Introduction, Process, Task and Threads, Scheduling, Concurrency, Memory Management, Virtual Memory, File Systems and I/O, Device Drivers, Virtual Machines, Basics of Dockers and CPU and Memory Benchmarking. Course will end with a final group project. Course format includes lectures, homework, Quizzes, Two midterms, final project and exam. Course carries a perfect blend of theory and programming practices to prepare students for core application development with Realtime OS. Students will acquire not only technical knowledge, but also soft skills such as collaborations, critical thinking, and time management.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818K",
+    "name": "Variable Topics in Engineering; Embedded System and IoT Security",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "As the deployment of embedded systems, IoT devices, and intelligent edge technologies continues to expand, the scope for security breaches and potential attacks also increases. Whether it's a compact IoT thermostat in a home or a complex interconnected system, each connected device presents one or more potential vulnerabilities that malicious actors can exploit. With countless devices already connected and an even greater number on the horizon, ensuring the security of these devices and safeguarding the generated data becomes an absolute necessity. In this course, our primary focus is on studying the security of embedded systems and IoT. Throughout the course, we extensively address current security challenges and their corresponding solutions, spanning hardware, software, architectural, and network domains inherent to both embedded systems and IoT landscapes. The core principles of cryptography and its practical applications within interconnected embedded systems will be covered. Additionally, the course will conduct a thorough exploration of specific attack scenarios such as Spectre and Meltdown, gaining a comprehensive grasp of the contemporary strategies employed by modern embedded systems to mitigate these vulnerabilities. The overarching objective of this course is to provide students with a solid foundational understanding of security within the realm of embedded systems and the expansive scope of the IoT.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818L",
+    "name": "Variable Topics in Engineering; Low Power Design for Embedded Systems",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Throughout the course, we delve into the mechanisms behind power consumption in embedded systems and explore various techniques employed to minimize power usage. Students will engage in hands-on projects where they gain practical experience in observing and measuring power consumption across different operational modes of an embedded system. Additionally, they will learn how to implement strategies to effectively reduce power consumption. Efficient power management is crucial for embedded systems, as it directly impacts their longevity and functionality. The course aims to provide students with a solid foundation in understanding power consumption within embedded systems. Moreover, we examine existing solutions to address the challenges associated with designing low-power embedded systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818M",
+    "name": "Variable Topics in Engineering; Introduction to Networking and Distributed Systems 5G/6G",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Course includes basics of TCP/IP Stack, Applications Layers, Data Flow Layers, Data Encapsulation, Protocol Stack, Basic Network Terminology, Network Topology, ARP, BOOTP, DHCP, Local Area Network, Network Components, IPv4, ICMP, Transport Layer Protocols, Application Layer Protocols, Client/Server Models, Subnet/NAT, Routing, Switching, Basics of Distributed Systems, Wireless Protocols, 5G/6G, Edge, Cloud, Energy Consumptions. Course format includes lectures, homework, Quizzed, Two midterms, final project and exam. Course carries a perfect blend of theory and programming practices to prepare students for core network development and/or network architecture.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818N",
+    "name": "Variable Topics in Engineering; Cloud Computing",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course provides an in-depth exploration of cloud computing concepts, technologies, and applications. Students will learn about the fundamentals of cloud computing, its architecture, deployment models, and various services offered by major cloud providers. Practical hands-on exercises and real-world case studies will enable students to apply their knowledge to develop and deploy applications in the cloud. Overall, students will gain a comprehensive understanding of cloud computing concepts, technologies, and best practices, enabling them to design, implement, and manage applications and services in cloud environments.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818O",
+    "name": "Variable Topics in Engineering; Networks and Protocols for Cloud Engineering",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course lays the foundation for networking principles and protocols applicable for cloud engineers. Starting with an introduction to layered architecture of data networks and introduces the concept of protocols and services of TCP/IP networks. It then progresses to provide details of operation of each layer of the protocol stack. These include detailed discussion on error detection, reliable data transfer, Local Area Networks (LANs), multiple access protocols, routing algorithms, flow control and congestion control mechanisms. Students will also learn 5G wireless data networks and protocols as it pertains to cloud access, including Internet of Things (IoT) protocols, Software Defined Networking, Network Function Virtualization concepts, IP Multicast and Mobile IP. As part of the course work, the students will learn how to capture and analyze real world network traffic.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of Maryland Applied Graduate Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818P",
+    "name": "Variable Topics in Engineering; Linux System Administration",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course will provide a hand-ons experience with the installation, configuration and administration of Linux operating systems. Linux topics will include operating system architecture and components, task scheduling, memory and process management, device drivers, partitioning and file systems, boot processes, command line, customizing the environment, shell scripting, networking, and securing the system. The hands-on portion of the class will be an opportunity for the students to create and manage virtual machines, install Linux in virtual machines, work with the command line and various Linux tools to customize, administer and secure Linux-based systems. The lab sessions will also cover launching Linux cloud instances as well. To summarize, students will acquire the technical knowledge to install, customize, manage, and secure a system running a Linux Operating System.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818Q",
+    "name": "Variable Topics in Engineering; Python Programming for Cloud Engineering",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will build foundational skills in Python syntax, control structures, functions, and modular design, advancing to object-oriented programming,exception handling, and file operations. The course covers scientific libraries such as Numpy, Scipy, and Matplotlib for data manipulation and visualization. Essential database programming and network communication with Python are included. The final segment focuses on web application development with Flask and integration with cloud services, culminating in a group capstone project that simulates real-world cloud engineering workflows. This course equips students with the Python programming skills critical for cloud engineering roles.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENAI607 or ENPM818Q This course provides a comprehensive and practical introduction to Python programming tailored for cloud-centric applications.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818R",
+    "name": "Variable Topics in Engineering; Virtualization and Container Technologies",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course on virtualization and container technologies will cover a range of topics related to these two fundamental concepts in the field of IT and software development. This comprehensive course is designed to provide participants with an in-depth understanding of virtualization and container technologies, empowering them to architect and optimize modern IT infrastructures.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818T",
+    "name": "Variable Topics in Engineering; Data Storage and Databases",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course provides an in-depth exploration of modern database technologies and data management practices essential for aspiring data professionals. Students will develop a comprehensive understanding of both traditional relational databases and emerging NoSQL systems and learn how to effectively model, design, and manage databases to meet diverse storage and access needs.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of Maryland Applied Graduate Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818V",
+    "name": "Variable Topics in Engineering; 5G Advanced Communication Networks and Devices, System Designs and Protocols",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course provides an in-depth understanding of advanced technologies and design principles used in 5G mobile and IoT networks and devices based on 3GPP Standards. The course covers 4G/LTE and LTE-M, Narrow BandIoT (NB-IoT) and 5G New Radio (NR) and NR-Lite standards, as well as their advanced features for new vertical applications and evolution toupcoming 6G systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818W",
+    "name": "Variable Topics in Engineering; Python Applications for Engineering AI",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course provides a comprehensive introduction to Python programming, covering fundamental concepts such as program structure, variables, assignments, and built-in data types, including strings, lists, tuples, and dictionaries. Students will explore control flow, functions, modules, and basic I/O and file operations. The course also introduces object-oriented programming, classes, and exception handling. Beyond thebasics, students will delve into algorithms and data structures, including recursion, searching, graph algorithms, priority queues, search trees, and hash tables. The course further explores algorithms used in artificial intelligence and machine learning, such as regression, classification, and clustering. Additionally, students will gain hands-on experience with essential scientific computing libraries, including NumPy, SciPy, and Matplotlib. By the end of the course, students will have a solid foundation in Python programming and its applications in data structures, algorithms, and AI-driven problem-solving.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENPM818Z",
+    "name": "Variable Topics in Engineering; On-Road Automated Vehicles",
+    "dept_id": "ENPM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prereequisites: ENPM605 and ENPM673. This course provides a deep dive into the core technical and technological components of automated passenger vehicles for on-road applications. Students will explore the essential systems that enable self-driving capabilities, including perception, sensor fusion, localization, motion planning, and control. The course emphasizes a hands-on approach using CARLA and Autoware, allowing students to developand test advanced driving algorithms in simulated urban and highway environments, focusing on the challenges and requirements specific to passenger vehicle automation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

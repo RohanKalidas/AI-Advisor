@@ -1,0 +1,2623 @@
+[
+  {
+    "course_id": "CHBE100",
+    "name": "Exploring ChBE",
+    "dept_id": "CHBE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Overview of the specializations and career paths available in chemical and biomolecular engineering. Academic planning, policies and resources will be covered including introduction to undergraduate research, study abroad, internship and co-op opportunities as well as chemical engineering student groups. A peer mentoring program will enable students to interact with successful upper-class chemical engineering students and build their chemical engineering peer network.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Permission of instructor; and permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "coreqs": null,
+      "restrictions": "Must be in a major within the ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Permission of instructor"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Chemical & Biomolecular Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE101",
+    "name": "Introduction to Chemical and Biomolecular Engineering",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to methods of chemical engineering calculations and analysis. Stoichiometric relations, material and energy balances, and behavior of gases, vapors, liquids and solids. Analytical and computer methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CHEM135; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": "MATH141.",
+      "restrictions": "Must be in Engineering: Chemical program; or permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE101 or ENCH215.",
+      "formerly": "ENCH215.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHEM135",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [
+      "MATH141"
+    ],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE102",
+    "name": "Coffee BEANS: Brewing Engineering and Analysis for Nurturing Sustainability",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In this interdisciplinary course, students will explore the intricate journey of making one of the world's most-consumed beverage through the combined lens of sustainability and engineering. We will address the critical question: How sustainable is a daily cup of coffee? The course will begin with an overview of coffee production, from cultivation to consumption, examining energy targets, water usage, waste practices, and the environmental impact of coffee farming. Instruction in lectures will provide background on engineering concepts and types of sustainable practices. Students will engage in experiments, focusing on extraction techniques, to visualize scientific principles. The course will also align discussions with the United Nations Sustainable Development Goals, emphasizing the global implications of coffee production and consumption.",
+    "gen_ed": [
+      [
+        "DSNS",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE250",
+    "name": "Computer Methods in Chemical Engineering",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Algorithm development and application of software to the analysis of chemical engineering problems. File management and editing, graphics and numerical methods. Use of spreadsheets, statistics/math software and process simulators for the design of chemical process equipment.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CHBE101; and must have completed or be concurrently enrolled in MATH241.",
+      "coreqs": null,
+      "restrictions": "Must be in a major within the ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE250 or ENCH250.",
+      "formerly": "ENCH250.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHBE101",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH241",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE301",
+    "name": "Chemical and Biomolecular Engineering Thermodynamics I",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Principles of thermodynamics and their application to engineering problems. First and second laws of thermodynamics, properties of gases, liquids and solids, phase equilibrium, flow and non-flow systems, energy conversion, production of work from heat, thermodynamic analysis of processes, equilibrium stage operations and the thermodynamics of chemically reacting systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CHBE101; and must have completed or be concurrently enrolled in CHBE250 and MATH241.",
+      "coreqs": null,
+      "restrictions": "Must be in Engineering: Chemical program; and permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCH300 or CHBE301.",
+      "formerly": "ENCH300.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHBE101",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHBE250",
+              "min_grade": null,
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH241",
+              "min_grade": null,
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE302",
+    "name": "Chemical and Biomolecular Engineering Thermodynamics II",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Contemporary trends in chemical engineering thermodynamics that bridge the gap between fundamentals and applications. Thermodynamic analysis of non-ideal and structured systems; such as complex fluids, strongly fluctuating and nanoscale systems, dissipative systems, biosystems, and systems under extreme conditions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CHBE301.",
+      "coreqs": "CHBE250.",
+      "restrictions": "Must be in a major within ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE302 or ENCH400.",
+      "formerly": "ENCH400.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CHBE301",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [
+      "CHBE250"
+    ],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE333",
+    "name": "Chemical Engineering Seminar",
+    "dept_id": "CHBE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "To develop oral communication skills through a series of class presentations of current chemical engineering topics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Junior standing; and must be in a major within ENGR-Chemical & Biomolecular Engineering department; and permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE333 or ENCH333.",
+      "formerly": "ENCH333.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE369",
+    "name": "Teaching Experiences in Chemical Engineering",
+    "dept_id": "CHBE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE410",
+    "name": "Statistics and Design of Experiments",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to probability, statistics, and design of experiments for chemical engineers.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in CHBE250, MATH241, and MATH246.",
+      "coreqs": null,
+      "restrictions": "Must be in a major within the ENGR-Chemical & Biomolecular Engineering department; and permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE410 or ENCH476.",
+      "formerly": "ENCH476.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHBE250",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH241",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH246",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE422",
+    "name": "Chemical and Biomolecular Engineering Transport Phenomena I",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Principals of fluid dynamics as applied to model development and process design. Mass, momentum and energy conservation. Statics and surface tension. Equation of Continuity and Navier-Stokes Equation with application to laminar flow. Dimensional analysis. Macroscopic balances, Bernoulli Equation and friction factors with application to turbulent flow.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in CHBE101, CHBE250, MATH241, and MATH246.",
+      "coreqs": null,
+      "restrictions": "Must be in a major within the ENGR-Chemical & Biomolecular Engineering department; and permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE422 or ENCH422.",
+      "formerly": "ENCH422.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHBE101",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHBE250",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH241",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH246",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE424",
+    "name": "Chemical and Biomolecular Engineering Transport Phenomena II",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Principles of mass and heat transfer as applied to model development and process design. Species continuity equation with application to diffusion, and convection in laminar flow. Macroscopic balances and mass transfer coefficients with application to turbulent flow. Microscopic equation of energy with application to heat conduction, and convection in laminar flow. Macroscopic energy balance and heat transfer coefficients with application to turbulent flow. Heat exchanger design.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CHBE422.",
+      "coreqs": "CHBE302.",
+      "restrictions": "Must be in Engineering: Chemical program; and permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE424 or ENCH424.",
+      "formerly": "ENCH424.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CHBE422",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [
+      "CHBE302"
+    ],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE426",
+    "name": "Chemical and Biomolecular Separation Processes",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Separation by stages operations. Rate dependent separation processes. Design application in distillation, gas absorption, liquid extraction, drying, adsorption and ion exhange.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": "CHBE302; and  CHBE424.",
+      "restrictions": "Must be in Engineering: Chemical program; and permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE426 or ENCH426.",
+      "formerly": "ENCH426.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE437",
+    "name": "Chemical and Biomolecular Engineering Laboratory",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Application of chemical engineering process and unit operation principals in small-scale semi-commercial equipment. Data from experimental observations are used to evaluate performance and efficiency of operations. Emphasis on correct presentation of results inreport form.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CHBE424, CHBE426, and CHBE440.",
+      "coreqs": null,
+      "restrictions": "Must be in a major within ENGR-Chemical & Biomolecular Engineering department; and permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE437 or ENCH437.",
+      "formerly": "ENCH437.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHBE424",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHBE426",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHBE440",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE440",
+    "name": "Chemical Kinetics and Reactor Design",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fundamentals of chemical reaction kinetics and their application to the design and operation of chemical reactors. Reaction rate theory, homogeneous reactions and catalysis electrochemical reactions. Catalytic reactor design.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in CHBE301, MATH241, and MATH246.",
+      "coreqs": null,
+      "restrictions": "Must be in Engineering: Chemical program; and permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE440 or ENCH440.",
+      "formerly": "ENCH440.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHBE301",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH241",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH246",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE442",
+    "name": "Chemical and Biomolecular Systems Analysis",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Dynamic response applied to process systems. Goals and modes of control, Laplace transformations, analysis and synthesis of simple control systems, closed loop response, dynamic testing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CHBE424 and CHBE426.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE442 or ENCH442.",
+      "formerly": "ENCH442.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHBE424",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHBE426",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE444",
+    "name": "Process Engineering Economics and Design I",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Principles of chemical engineering economics and process design. Equipment sizing and costing. Economic evaluation of projects. Flowsheet synthesis. Introduction to flowsheet simulators and concepts of flowsheet optimization. Synthesis of Heat Exchanger Networks and Distillation Sequences.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CHBE424, CHBE426, and CHBE440.",
+      "coreqs": null,
+      "restrictions": "Must be in a major within the ENGR-Chemical & Biomolecular Engineering department; and permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE444 or ENCH444.",
+      "formerly": "ENCH444.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHBE424",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHBE426",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHBE440",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE446",
+    "name": "Process Engineering Economics and Design II",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Application of chemical engineering principles for the design of chemical processing equipment. Representative problems in the design of chemical plants will be the focus of this capstone design class. Comprehensive reports are required.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CHBE442 and CHBE444.",
+      "coreqs": null,
+      "restrictions": "Must be in a major within the ENGR-Chemical & Biomolecular Engineering department; and permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE446 or ENCH446.",
+      "formerly": "ENCH446.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHBE442",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHBE444",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE451",
+    "name": "Photovoltaics: Solar Energy",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The emphasis of the class is on developing a conceptual understanding of the device physics and manufacturing processes of crystalline and thin-film photovoltaic cells, and to develop elementary computational skills necessary to quantify solar cell efficiency. The class material includes detailed, system-level energy balances necessary to understand how solar energy fits into the complete energy generation, conversion, and storage picture. Quantitative comparisons of PV technology to solar chemical conversion processes and biofuels are made.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCH468L, CHBE451 or CHBE651.",
+      "formerly": "ENCH468L.",
+      "additional_info": "Jointly offered with: CHBE651."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE452",
+    "name": "Introduction of Machine Learning in Chemical Engineering",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction of data science and machine learning approaches to modern problems in chemical engineering and materials science. This course develops data science approaches, including their foundational mathematical and statistical basis, and applies these methods to data sets of limited size and precision. Methods for regression and clustering will be developed and applied, with an emphasis on validation and error quantification. Techniques that will be developed include linear and nonlinear regression, clustering and logistic regression, dimensionality reduction, unsupervised learning, and artificial neural networks. These methods will be applied to a range of engineering problems, including conducting polymers, stretchable conductors, organic synthesis, and quality control in manufacturing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of Department or Instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE452 or CHBE652.",
+      "formerly": null,
+      "additional_info": "Recommended:  Basic knowledge of chemical engineering, materials science, ordinary differential equations, and Python is desirable.  Jointly offered with: CHBE652."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE457",
+    "name": "Design and Processing of Polymers for Biomedical Devices",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides a foundation for understanding the use of various materials in medical applications. We will discuss design principles, based on biological context for drug delivery, diagnosis of disease, imaging applications, tissue engineering, among other relevant topics. The course will cover nanomedicine approaches (lipids, polymers, gold nanoparticles, carbon nanotubes, etc.), as well as scaffolds for tissue engineering and regenerative medicine. We will discuss advantages, challenges, and recent advances in the field. The course will highlight the importance of rational engineering when designing products to be used to treat and diagnose disease.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "MATH246; and CHEM231; and (CHBE301, ENMA461, or BIOE232).",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE453, CHBE457, or ENMA425.",
+      "formerly": null,
+      "additional_info": "Recommended: Knowledge of basic fluid dynamics: CHBE422/BIOE331 or equivalent."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH246",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHEM231",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHBE301",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENMA461",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BIOE232",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE468",
+    "name": "Research",
+    "dept_id": "CHBE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE468D",
+    "name": "Research; Intro to Molecular and Cellular Bioengineering",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE469",
+    "name": "Special Projects",
+    "dept_id": "CHBE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE472",
+    "name": "Control of Air Pollution Sources",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Sources and effects of air pollutants, regulatory trends, atmospheric dispersion models, fundamentals of two-phase flow as applied to air pollution and air pollution control systems, design of systems for control of gases and particulate matter.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE472, CHBE672 or ENCH672.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: CHBE672."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE473",
+    "name": "Advanced Batteries and Fuel Cells",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The lecture will start from the basic electrochemical thermodynamics and kinetics, with emphasis on electrochemical techniques, fundamental principle and performance of batteries, and supercapacitors.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE473 or CHBE673.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: CHBE673."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE474",
+    "name": "Biopharmaceutical Process Development and Manufacturing",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers the fundamental steps involved in process development and manufacturing of biopharmaceuticals. An overview of different classes of biopharmaceuticals as well as manufacturing requirements for clinical development and regulatory approval will be provided. In depth coverage of manufacturing steps including cell culture, purification and formulation as well as drug product manufacturing, analysis and stability will be covered. Scientific literature will be used to highlight current challenges and novel solutions in each step of the manufacturing process. Scale up considerations, GMP requirements and process economics will also be introduced.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BIOE120; and permission of instructor.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE474, BIOE489T, ENCH648D or CHBE674.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: CHBE674."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE480",
+    "name": "Bionanotechnology: Physical Principles",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Physics at nano/micro scales. Biomolecular building blocks. Simplest biomolecular assembly: protein folding. Nanoscale intermolecular interactions important for biology. Protein-ligand binding. Protein higher-order assembly: filaments, networks. Protein filaments and motility. DNA, RNA and their assembly assisted by proteins. Viral capsid assembly. Lipid assembly into micelles, bilayers. Lipid-protein co-assembly in membranes. Lipid and polymer structures useful in medicine. Targeted delivery of drugs, genes by nano/micro structures. Cellular assembly in the eye, in insect wings. Cellular assembly at surfaces: gecko feet, duck feathers. Cellular assembly in the presence of crystals: biomineralization.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BIOE120; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCH648N, CHBE480 or CHBE680.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: CHBE680."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE486",
+    "name": "Heterogeneous Catalysis for Energy Applications",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to heterogeneous catalytic science and technology for energy conversion and hydocarbon processing. Preparation and mechanistic characterization of catalyst systems, kinetics of catalyzed reactions, adsorption and diffusion influences in heterogenious reactions. An overview of heterogeneous catalysis in various energy-related applications, including petroleum refining, chemicals from biomass, valorization of shale gas, and CO2 utilization will be introduced.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in CHBE302, CHBE424, and CHBE440; and permission of instructor.",
+      "coreqs": null,
+      "restrictions": "Must be in a major within the ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE486, CHBE686 or ENCH686.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHBE302",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHBE424",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHBE440",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE490",
+    "name": "Polymer Science",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The elements of the polymer chemistry and industrial polymerization, polymer structures and physics, thermodynamics of polymer solutions, polymer processing methods, and engineering applications of polymers.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE490, ENCH490, or ENMA495.",
+      "formerly": "ENCH490.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE491",
+    "name": "Electrochemical Energy Engineering",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces students to the fundamentals of electrochemical engineering, covering thermodynamics, kinetics, and transport in electrochemical cells, as well as electrode structures and electroanalytical techniques. The course will next transition to focus on electrochemical devices, including batteries, fuel cells, and other devices as guided by student input.  This course will serve as a foundation for students who are interested in becoming practicing electrochemical engineers, those who would like to pursue research careers, and those who wish to become familiar with a specialized area within engineering that will have a crucial and growing importance during their careers.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CHBE302, CHBE440, and CHBE422.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR - Chemical & Biomolecular Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE691 or CHBE491.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: CHBE691."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHBE302",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHBE440",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHBE422",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE493",
+    "name": "Chemical Processes in Beer Brewing",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers chemical engineering principles and chemical processes involved in the brewing and quality control of beer. Topics will include extraction and isomerization of bittering compounds from hops, enzymatic reactions involved in mashing beer, colloidal chemistry of haze formation, and microbiology of yeast and fermentation. Quantitative models will be applied to these processes based on fundamental chemical engineering principles from reaction kinetics, thermodynamics, transport phenomena, and colloid and interfacial science.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in CHBE424 and CHBE440; and permission of instructor.",
+      "coreqs": null,
+      "restrictions": "Must be in a major within the ENGR-Chemical & Biomolecular Engineering department; and permission of ENGR- & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE493 or CHBE693.",
+      "formerly": null,
+      "additional_info": "Neither the students nor the instructor will be making or working with alcoholic beverages in the course."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHBE424",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHBE440",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE494",
+    "name": "Sustainable Separations and Carbon Capture",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides a comprehensive overview of sustainable separations and carbon dioxide capture using synthetic membranes and sorbents.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in CHBE424, CHBE426 and CHBE440; and permission of instructor.",
+      "coreqs": null,
+      "restrictions": "Must be in a major within the ENGR-Chemical & Biomolecular Engineering department; and must have permission of ENGR- & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE494 or CHBE694.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHBE424",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHBE426",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHBE440",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE497",
+    "name": "Protein Engineering",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course will cover the fundamentals of protein engineering and its applications in medicine, chemical processes, and energy. Topics will include the structure and function of biological molecules, rational design and directed evolution, construction of protein and peptide libraries, protein screening platforms, methods for characterizing structure and function of biological molecules. Scientific literature will be used to highlight key discoveries and current work in protein engineering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BIOE120, CHBE302, and CHBE440; and permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE497, BIOE489R, ENCH 648P or CHBE697.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: CHBE697."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BIOE120",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHBE302",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHBE440",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE608",
+    "name": "Research in Chemical Engineering",
+    "dept_id": "CHBE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE609",
+    "name": "Graduate Seminar",
+    "dept_id": "CHBE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Advanced special students require department permission.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE610",
+    "name": "Chemical Engineering Thermodynamics",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced application of the general thermodynamic methods to chemical engineering problems. First and second law consequences; estimation and correlation of thermodynamic properties; phase and chemical reaction equilibria.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCH610 or CHBE610.",
+      "formerly": "ENCH610.",
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate courses CHBE301 and CHBE302\t\t."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE620",
+    "name": "Methods of Engineering Analysis",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Application of selected mathematical techniques to the analysis and solution of engineering problems; included are the applications of matrices, vectors, tensors, differential equations, integral transforms, and probability methods to such problems as unsteady heat transfer, transient phenomena in mass transfer operations, stagewise processes, chemical reactors, process control, and nuclear reactor physics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MATH246 and CHBE250; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCH620 or CHBE620.",
+      "formerly": "ENCH620.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH246",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHBE250",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE630",
+    "name": "Transport Phenomena",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Heat, mass and momentum transfer theory from the viewpoint of the basic transport equations. Steady and unsteady state; laminar and turbulent flow; boundary layer theory, mechanics of turbulent transport; with specific application to complex chemical engineering situations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCH630 or CHBE630.",
+      "formerly": "ENCH630.",
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate courses CHBE422 and ENCH424\t\t\t."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE640",
+    "name": "Advanced Chemical Reaction Kinetics",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The theory and application of chemical reaction kinetics to reactor design. Reaction rate theory; homogeneous batch and flow reactors; fundamentals of catalysis; design of heterogeneous flow reactors.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCH640 or CHBE640.",
+      "formerly": "ENCH640.",
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course CHBE440."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE648",
+    "name": "Special Problems in Chemical Engineering",
+    "dept_id": "CHBE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE651",
+    "name": "Photovoltaics: Solar Energy",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The emphasis of the class is on developing a conceptual understanding of the device physics and manufacturing processes of crystalline and thin-film photovoltaic cells, and to develop elementary computational skills necessary to quantify solar cell efficiency. The class material includes detailed, system-level energy balances necessary to understand how solar energy fits into the complete energy generation, conversion, and storage picture. Quantitative comparisons of PV technology to solar chemical conversion processes and biofuels are made.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE451 or CHBE651.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: CHBE451."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE652",
+    "name": "Introduction of Machine Learning in Chemical Engineering",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction of data science and machine learning approaches to modern problems in chemical engineering and materials science. This course develops data science approaches, including their foundational mathematical and statistical basis, and applies these methods to data sets of limited size and precision. Methods for regression and clustering will be developed and applied, with an emphasis on validation and error quantification. Techniques that will be developed include linear and nonlinear regression, clustering and logistic regression, dimensionality reduction, unsupervised learning, and artificial neural networks. These methods will be applied to a range of engineering problems, including conducting polymers, stretchable conductors, organic synthesis, and quality control in manufacturing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of Department or Instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE452 or CHBE652.",
+      "formerly": null,
+      "additional_info": "Recommended: Basic knowledge of chemical engineering, materials science, ordinary differential equations, and Python is desirable.  Jointly offered with: CHBE452."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE672",
+    "name": "Control of Air Pollution Sources",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Sources and effects of air pollutants, regulatory trends, atmospheric dispersion models, fundamentals of two-phase flow as applied to air pollution and air pollution control systems, design of systems for control of gases and particulate matter.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE472 or CHBE672.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: CHBE472."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE673",
+    "name": "Advanced Batteries and Fuel Cells",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Basic electrochemical thermodynamics and kinetics, with emphasis on electrochemical techniques, fundamental principle and performance of batteries, and supercapacitors.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE473 or CHBE673.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: CHBE473."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE680",
+    "name": "Bionanotechnology: Physical Principles",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Physics at nano/micro scales. Biomolecular building blocks. Simplest biomolecular assembly: protein folding. Nanoscale intermolecular interactions important in biology. Protein-ligand binding. Protein higher-order assembly: filaments, networks. Protein filaments and motility. DNA, RNA and their assembly assisted by proteins. Viral capsid assembly. Lipid assembly into micelles, bilayers. Lipid-protein co-assembly in membranes. Lipid and polymer-based carriers useful in medicine. Antimicrobial therapies. Targeted cancer therapy. Ideal properties of nanocarriers in terms of size, charge, and surface chemistry.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCH648N, CHBE480 or CHBE680.",
+      "formerly": "ENCH648N.",
+      "additional_info": "Jointly offered with: CHBE480."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE686",
+    "name": "Advanced Heterogeneous Catalysis for Energy Applications",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to heterogeneous catalytic science and technology for energy conversion and hydocarbon processing. Preparation and mechanistic characterization of catalyst systems, kinetics of catalyzed reactions, adsorption and diffusion influences in heterogenious reactions. An overview of heterogeneous catalysis in various energy-related applications, including petroleum refining, chemicals from biomass, valorization of shale gas, and CO2 utilization will be introduced.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in CHBE302, CHBE424, and CHBE440; and permission of instructor.",
+      "coreqs": null,
+      "restrictions": "Permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE486, ENCH686 or  CHBE686.",
+      "formerly": "ENCH686.",
+      "additional_info": "Jointly offered with: CHBE486."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHBE302",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHBE424",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHBE440",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE690",
+    "name": "Polymer Reaction Engineering",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced topics in polymerization kinetics, reactor design and analysis; addition and step-growth polymerization; homogeneous and heterogeneous polymerization; photopolymerization; reactor dynamics; optimal operation and control of industrial polymerization reactors.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENCH640; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCH781 or CHBE690.",
+      "formerly": "ENCH781.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCH640",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE691",
+    "name": "Electrochemical Energy Engineering",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces students to the fundamentals of electrochemical engineering, covering thermodynamics, kinetics, and transport in electrochemical cells, as well as electrode structures and electroanalytical techniques. The course will next transition to focus on electrochemical devices, including batteries, fuel cells, and other devices as guided by student input.  This course will serve as a foundation for students who are interested in becoming practicing electrochemical engineers, those who would like to pursue research careers, and those who wish to become familiar with a specialized area within engineering that will have a crucial and growing importance during their careers.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CHBE302, CHBE440, and CHBE422.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR - Chemical & Biomolecular Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE491 or CHBE691.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: CHBE491."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHBE302",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHBE440",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHBE422",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE693",
+    "name": "Chemical Processes in Beer Brewing",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers chemical engineering principles and chemical processes involved in the brewing and quality control of beer. Topics will include extraction and isomerization of bittering compounds from hops, enzymatic reactions involved in mashing beer, colloidal chemistry of haze formation, and microbiology of yeast and fermentation. Quantitative models will be applied to these processes based on fundamental chemical engineering principles from reaction kinetics, thermodynamics, transport phenomena, and colloid and interfacial science.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in CHBE424 and CHBE440; and permission of instructor.",
+      "coreqs": null,
+      "restrictions": "Must be in a major within the ENGR-Chemical & Biomolecular Engineering department; and permission of ENGR- & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE493 or CHBE693.",
+      "formerly": null,
+      "additional_info": "Neither the students nor the instructor will be making or working with alcoholic beverages in the course.   Jointly offered with: CHBE493."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHBE424",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHBE440",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE694",
+    "name": "Sustainable Separations and Carbon Capture",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides a comprehensive overview of sustainable separations and carbon dioxide capture using synthetic membranes and sorbents.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in CHBE424, CHBE426 and CHBE440; and permission of instructor.",
+      "coreqs": null,
+      "restrictions": "Must be in a major within the ENGR-Chemical & Biomolecular Engineering department; and must have permission of ENGR- & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE494 or CHBE694.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: CHBE494."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHBE424",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHBE426",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHBE440",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE697",
+    "name": "Protein Engineering",
+    "dept_id": "CHBE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers the fundamentals of protein engineering and its applications in medicine, chemical processes, and energy. Topics will include the structure and function of biological molecules, rational design and directed evolution, construction of protein and peptide libraries, protein screening platforms, methods for characterizing structure and function of biological molecules. Scientific literature will be used to highlight key discoveries and current work in protein engineering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE497, BIOE489R, BIPH697, ENCH648P or CHBE697.",
+      "formerly": "ENCH648P.",
+      "additional_info": "Cross-listed with: BIPH697. Jointly offered with: CHBE497."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BIPH697"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE799",
+    "name": "Master's Thesis Research",
+    "dept_id": "CHBE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "CHBE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CHBE899",
+    "name": "Doctoral Dissertation Research; Chemical Engineering",
+    "dept_id": "CHBE",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

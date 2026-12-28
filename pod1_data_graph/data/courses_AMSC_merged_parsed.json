@@ -1,0 +1,1433 @@
+[
+  {
+    "course_id": "AMSC420",
+    "name": "Mathematical Modeling",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The course will develop skills in data-driven mathematical modeling through individual and group projects. Emphasis will be placed on both analytical and computational methods, and on effective oral and written presentation of results.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "1 course with a minimum grade of C- from (MATH240, MATH461, MATH341, ENEE290, MATH243); and 1 course with a minimum grade of C- from (MATH241, MATH340); and 1 course with a minimum grade of C- from (MATH246, MATH341, ENEE290, MATH243); and 1 course with a minimum grade of C- from (STAT400, STAT410); and 1 course with a minimum grade C- from (CMSC106, CMSC131).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC420 or MATH420.",
+      "formerly": null,
+      "additional_info": "Recommended: AMSC460 or AMSC466. Cross-listed with: MATH420."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH240",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH461",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH341",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENEE290",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH243",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH241",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH340",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH246",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH341",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENEE290",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH243",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "STAT400",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "STAT410",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CMSC106",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CMSC131",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "MATH420"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC460",
+    "name": "Computational Methods",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Basic computational methods for interpolation, least squares, approximation, numerical quadrature, numerical solution of polynomial and transcendental equations, systems of linear equations and initial value problems for ordinary differential equations. Emphasis on methods and their computational properties rather than their analytic aspects. Intended primarily for students in the physical and engineering sciences.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "1 course with a minimum grade of C- from (MATH240, MATH341, MATH461, ENEE290, MATH243); and 1 course with a minimum grade of C- from (MATH241, MATH340); and 1 course with a minimum grade of C- from (CMSC106, CMSC131); and 1 course with a minimum grade of C- from (MATH246, MATH341, ENEE290, MATH243).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC460, AMSC466, CMSC460, or CMSC466.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: CMSC460."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH240",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH341",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH461",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENEE290",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH243",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH241",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH340",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CMSC106",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CMSC131",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH246",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH341",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENEE290",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH243",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CMSC460"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC466",
+    "name": "Introduction to Numerical Analysis I",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Floating point computations, direct methods for linear systems, interpolation, solution of nonlinear equations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "1 course with a minimum grade of C- from (CMSC106, CMSC131); and minimum grade of C- in MATH410.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC460, CMSC460, AMSC466, or CMSC466.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: CMSC466."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CMSC106",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CMSC131",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH410",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CMSC466"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC498A",
+    "name": "Selected Topics in Applied Mathematics",
+    "dept_id": "AMSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC660",
+    "name": "Scientific Computing I",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fundamental techniques in scientific computation with an introduction to theory and software for each topic. Computer numbers and sources of errors, numerical linear algebra, optimization, and Monte Carlo methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Must have knowledge of Matlab or Python.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC660 or CMSC660.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: CMSC660."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have knowledge of Matlab or Python"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CMSC660"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC661",
+    "name": "Scientific Computing II",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Numerical methods for solving ordinary and partial differential equations (elliptic, parabolic, hyperbolic, and dispersive): motivation, analysis, and implementation. Finite difference methods, finite element methods, Fourier and Chebyshev spectral methods, and meshless methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC661 or CMSC661.",
+      "formerly": null,
+      "additional_info": "Must have knowledge of Matlab or Python. Cross-listed with: CMSC661.   Must have basic knowledge of ordinary and partial differential equations similar to the content offered in undergraduate courses MATH246 and MATH462."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CMSC661"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC663",
+    "name": "Advanced Scientific Computing I",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In the sequence Advanced Scientific Computing I & Advanced Scientific Computing II, (CMSC663/CMSC663 and AMSC664/CMSC664, respectively) students work on a year-long individual project to develop software for a scientific task in a high performance computing environment. Lectures will be given on available computational environments, code development, implementation of parallel algorithms.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "AMSC660 or CMSC660; and (AMSC661 or CMSC661).",
+      "coreqs": null,
+      "restrictions": "Permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC663 or CMSC663.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: CMSC663."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "AMSC660",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CMSC660",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "AMSC661",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CMSC661",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CMSC663"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC665",
+    "name": "Scientific Computing III: Data-Driven and Machine Learning Methods",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course introduces graduate students to contemporary numerical methods and techniques for data generation and analysis. The course program includes numerical approximation theory, neural-network-based methods for solving PDEs and inverse problems, neural operators for parametric PDEs, methods for dimensional reduction, including diffusion maps and autoencoders, generative models, and graph data analysis (if time allows).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC808N, CMSC828V, AMSC665 or CMSC665.",
+      "formerly": "AMSC808N and CMSC828V.",
+      "additional_info": "Students are assumed to have background in Real Analysis (MATH 410), probability theory (STAT 410), and Partial Differential Equations (MATH462). Recommended: AMSC660 or AMSC661. Cross-listed with: CMSC665.    If these courses (or their equivalent) have not been taken, ask for the instructor's permission.Cross-listed with CMSC828V. Credit only granted for CMSC828V or AMSC665."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CMSC665",
+      "CMSC828V"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC673",
+    "name": "Partial Differential Equations I",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis of boundary value problems for Laplace's equation, initial value problems for the heat and wave equations. Fundamental solutions, maximum principles, energy methods. First order nonlinear PDE, conservation laws. Characteristics, shock formation, weak solutions. Distributions, Fourier transform.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC673 or MATH673.",
+      "formerly": null,
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course MATH411. Cross-listed with: MATH673.  Offered fall only. Cross-listed with MATH673."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "MATH673"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC674",
+    "name": "Partial Differential Equations II",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Boundary value problems for elliptic partial differential equations via operator-theoretic methods. Hilbert spaces of functions. Duality, weak convergence. Sobolev spaces. Spectral theory of compact operators. Eigenfunction expansions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC674 or MATH674.",
+      "formerly": null,
+      "additional_info": "To prepare for this course, students should take MATH673 or AMSC673 or consult with the course instructor before registering. Cross-listed with: MATH674.  Offered Spring only."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "MATH674"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC689",
+    "name": "Research Interactions in Applied Mathematics and Scientific Computation",
+    "dept_id": "AMSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC698K",
+    "name": "Advanced Topics in Applied Mathematics; Quantum Computation on NISQ devices",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Conventional computers encode information in binary form, achieving very  high precision in deterministic calculations. Quantum computers, on the  other hand, encode information in quantum objects, which exhibit probabilistic behavior when measured; thus, one might infer that this approach is more powerful in solving problems in the probabilistic realm. While instrumentation of quantum computers is in its infancy, quantum algorithms are being developed to provide efficient solutions to various probabilistic problems. This course offers a hands-on approach to quantum computing, including implementation and testing of quantum algorithms on real quantum hardware. Example codes and homework assignments will employ python modules to handle the data exchange with quantum computers. Prerequisites: AMSC698Q (The Mathematics of Quantum Information Science)  or CMSC675 (Introduction to Quantum Information Processing) or permission from the instructor.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC698Q",
+    "name": "Advanced Topics in Applied Mathematics; The Mathematics of Quantum Information Science",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC714",
+    "name": "Numerical Methods For Stationary PDEs",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Topics include: Maximum principle, finite difference method, upwinding, error analysis; Variational formulation of elliptic problems, inf-sup theory; The finite element method and its implementation; Piecewise polynomial interpolation theory in Sobolev spaces; A priori and a posteriori error analyses, adaptivity; Fast solvers; Variational crimes; Mixed finite element methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC 714 or AMSC 614.",
+      "formerly": "AMSC614.",
+      "additional_info": "This course is a complement to the graduate courses MATH 673 and MATH 674 in PDEs, AMSC 666 in numerical analysis, and AMSC 660 and AMSC 661 in scientific computing.    Students must have completed one graduate level course in partial differential equations or one graduate level course in numerical analysis or scientific computing."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC715",
+    "name": "Numerical Methods for Evolution Partial Differential Equations",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Topics include: Heat and wave equations: maximum principle, energy methods and Sobolev spaces, finite difference and finite element methods, von Neumann analysis, stability and error estimates;Linear first order PDEs: upwinding and monotone schemes, finite difference, finite volume, and discontinuous Galerkin methods; Nonlinear conservation laws: weak solutions and entropy conditions,monotone methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "Permission of instructor; or one graduate level course in partial differential equations or one graduate level course in numerical analysis or scientific computing.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC612 or AMSC715.",
+      "formerly": "AMSC612.",
+      "additional_info": "This course continues AMSC 714, but can be taken independently, and is a complement to the graduate courses MATH 673 and MATH 674 in PDEs, AMSC 666 in numerical analysis, and AMSC 660 and AMSC 661 in scientific computing.       Click here for course information."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Permission of instructor"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "one graduate level course in partial differential equations or one graduate level course in numerical analysis or scientific computing"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC721",
+    "name": "Mathematical Population Biology",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Foundational principles for modeling and analysis of real-life phenomena in population biology. Topics include design and analysis of models for general classes of unstructured (single species discrete-time and continuous-time, interacting populations etc.) and structured (spatially-structured, age- structured, sex-structured) population biology models in ecology and epidemiology, dynamics analysis of population biology models (asymptotic stability and bifurcation theory), numerical discretization of continuous-time models, statistical analysis (parameter estimation, uncertainty quantification).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC721, BIOL721 or MATH721.",
+      "formerly": null,
+      "additional_info": "Open to advanced undergraduates by permission of instructor. Cross-listed with: MATH721.   Students must have completed Calculus, differential equations, modeling, linear algebra, familiarity with mathematical software and programming languages (e.g., MATLAB, R, Python etc.).Cross-listed with BIOL721 and MATH721. Credit only granted for AMSC721, BIOL721 or MATH721."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "MATH721",
+      "BIOL721"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC760",
+    "name": "Applied Statistics Practicum",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A semester-long applied statistical project (a minimum 10 hours per week or 120 hours in total), in an internship or collaborative research-laboratory setting working on a substantive applied quantitative project with significant statistical content. One option for the collaborative project is training in statistical consulting, with activities consisting of training and role-playing sessions with the Course Instructor coupled with actual non-paid short-term consulting sessions with campus graduate student and faculty clients about statistical aspects of their research.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed one year of graduate study in Applied Statistics.",
+      "coreqs": null,
+      "restrictions": "Must have approved AMSC760 project proposal.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have completed one year of graduate study in Applied Statistics"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC762",
+    "name": "Data Analysis Project",
+    "dept_id": "AMSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "This course cannot be used to meet any of the Applied Statistics Area's seminar requirements. Offered yearly, required of and limited to MS non-thesis and doctoral students in Applied Statistics Area, for whom the resulting projects serve as a Qualifying Exam component. After 5-6 lectures or presentations on components of successful data analyses and write-ups, 3-4 sessions will discuss previous student project submissions. The culminating project, to be completed in a two week period between semesters, is an analysis and written report of one of three project choices made available each year to represent a spectrum of realistic applied statistical problems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of CMNS-Applied Mathematics department; and permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC763",
+    "name": "Advanced Linear Numerical Analysis",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced topics in numerical linear algebra, such as dense eigenvalue problems, sparse elimination, iterative methods, and other topics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "AMSC666 or CMSC666; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC600, AMSC763, CMSC760, or CMSC763.",
+      "formerly": "AMSC600 and CMSC760.",
+      "additional_info": "Cross-listed with: CMSC763."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "AMSC666",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CMSC666",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CMSC763"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC764",
+    "name": "Advanced Numerical Optimization",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Modern numerical methods for solving unconstrained and constrained nonlinear optimization problems in finite dimensions. Design of computational algorithms and the analysis of their properties.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MATH410; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC607, AMSC764 or  CMSC764.",
+      "formerly": null,
+      "additional_info": "Cross-listed with C MSC764.          F ormerly: AMSC607."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH410",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC799",
+    "name": "Master's Thesis Research",
+    "dept_id": "AMSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC808A",
+    "name": "Advanced Topics in Applied Mathematics",
+    "dept_id": "AMSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC808G",
+    "name": "Advanced Topics in Applied Mathematics; Nonlinear PDE:  Theory and Computation",
+    "dept_id": "AMSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC808N",
+    "name": "Advanced Topics in Applied Mathematics; Numerical Methods for Data Science and Machine Learning",
+    "dept_id": "AMSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC808X",
+    "name": "Advanced Topics in Applied Mathematics; Numerical Methods for Data Science and Machine Learning",
+    "dept_id": "AMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "AMSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AMSC899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "AMSC",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

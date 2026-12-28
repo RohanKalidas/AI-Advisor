@@ -1,0 +1,216 @@
+[
+  {
+    "course_id": "CPET100",
+    "name": "College Park Scholars: Environment, Technology & Economy First-Year Colloquium I",
+    "dept_id": "CPET",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Introductory colloquium: Examination of issues related to the convergence of the environment, technology and the economy.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Environment, Technology & Economy (CPET) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPET101",
+    "name": "College Park Scholars: Environment, Technology & Economy First-Year Colloquium II",
+    "dept_id": "CPET",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introductory colloquium II: Continued examination of issues related to the convergence of the environment, technology and the economy. Group projects in sustainable development.",
+    "gen_ed": [
+      [
+        "DSSP",
+        "DVUP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPET100.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Environment, Technology & Economy (CPET) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPET100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPET200",
+    "name": "College Park Scholars: Environment, Technology & Economy Second-Year Colloquium",
+    "dept_id": "CPET",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Advanced colloquium: Continued examination of issues related to sustainable development.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CPET101.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Environment, Technology & Economy (CPET) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPET101",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPET230",
+    "name": "College Park Scholars: Environment, Technology & Economy Internship Practicum",
+    "dept_id": "CPET",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Supervised internship project in an area related to the environment, technology and the economy.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPET200.",
+      "coreqs": null,
+      "restrictions": "Students must be matriculated into the College Park Scholars Environment, Technology & the Economy (CPET) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPET200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPET240",
+    "name": "College Park Scholars: Environment, Technology & Economy Service-Learning Practicum",
+    "dept_id": "CPET",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Supervised Service-Learning project in an area related to the environment, technology and the economy.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Students must be matriculated into the College Park Scholars Environment, Technology & the Economy (CPET), Science, Technology & Society (CPSS), Arts (CPSA) and Business, Society, & Economy (CPBE) programs.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Restricted to students in the Environment, Technology, and Economy program (CPET)."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPET250",
+    "name": "College Park Scholars: Environment, Technology & Economy Research Practicum",
+    "dept_id": "CPET",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Supervised research project in an area related to the environment, technology and the economy.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPET200.",
+      "coreqs": null,
+      "restrictions": "Students must be matriculated into the College Park Scholars Environment, Technology & the Economy (CPET) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPET200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

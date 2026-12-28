@@ -1,0 +1,217 @@
+[
+  {
+    "course_id": "CPMS100",
+    "name": "College Park Scholars: Media, Self & Society First-Year Colloquium I",
+    "dept_id": "CPMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Introductory colloquium: Examination of issues related to the media.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Media, Self & Society (CPMS) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPMS101",
+    "name": "College Park Scholars: Media, Self & Society First-Year Colloquium II",
+    "dept_id": "CPMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Examination of the media's coverage of topical issues.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPMS100.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Media, Self & Society (CPMS) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPMS100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPMS200",
+    "name": "College Park Scholars: Media, Self and Society: Second-Year Colloquium I",
+    "dept_id": "CPMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Builds on the foundational media skills that Media Scholars students learned in their freshman year. Students will continue to analyze and create media, but this semester we will place more emphasis on media in your field and major. Students will develop proficiency in using advanced digital media tools, build their professional online presence, enhance their communication and presentation skills, and analyze the changing media landscape - valuable competencies for success in their chosen fields.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "CPMS101.",
+      "coreqs": null,
+      "restrictions": "Must be enrolled in the College Park Scholars Media, Self and Society (CPMS) program.",
+      "also_offered_as": null,
+      "credit_granted_for": "CPSP218J or CPMS200.",
+      "formerly": "CPSP218J.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPMS101",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPMS225",
+    "name": "Analyzing Media Practice through Theory",
+    "dept_id": "CPMS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Media analysis investigating patterns of ownership, the working of media organizations, patterns of coverage and the nature of audiences.",
+    "gen_ed": [
+      [
+        "DSHS",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CPMS100.",
+      "coreqs": null,
+      "restrictions": "Must be in the Scholars Media, Self & Society Program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "CPSP222.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPMS100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPMS230",
+    "name": "College Park Scholars: Media, Self & Society - Internship Practicum",
+    "dept_id": "CPMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Supervised internship project in an area related to media, self and society.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPMS101.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Media, Self & Society (CPMS) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPMS101",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPMS240",
+    "name": "College Park Scholars: Media, Self & Society - Service-Learning Practicum",
+    "dept_id": "CPMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Supervised Service-Learning project in an area related to media, self and society.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPMS101.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Media, Self & Society (CPMS) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPMS101",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

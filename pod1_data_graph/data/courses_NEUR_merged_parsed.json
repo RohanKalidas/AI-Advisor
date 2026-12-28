@@ -1,0 +1,646 @@
+[
+  {
+    "course_id": "NEUR123",
+    "name": "Neuroscience Student Ambassador Program",
+    "dept_id": "NEUR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "NEUR123 is a 1 -credit, 15 week asynchronous course that allows Neuroscience students credit for serving as ambassadors. This course allows neuroscience ambassadors to develop leadership, communication, peer mentorship, and community engagement skills through service in the Undergraduate Neuroscience Ambassador Program. Students apply course concepts to participate in prospective student recruitment events, host and plan community building and professional development events, and lead the program's social media initiatives. They also meet bi-annually with the Director of Undergraduate Program as an advisory board to share feedback collected from the NEUR study body.  , This course is modeled after a similar course offered by PLCY (PLCY399B).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission Required .",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Course is repeatable for up to 6 credits.  Restricted to NEUR Ambassadors. NEUR123 is a 1 -credit, 15 week asynchronous course that allows Neuroscience students credit for serving as ambassadors. This course allows neuroscience ambassadors to develop leadership, communication, peer mentorship, and community engagement skills through service in the Undergraduate Neuroscience Ambassador Program. Students apply course concepts to participate in prospective student recruitment events, host and plan community building and professional development events, and lead the program's social media initiatives. They also meet each semester with the Director of Undergraduate Program as an advisory boardto share feedback collected from the NEUR study body. This course is modeled after a similar course offered by PLCY (PLCY399B)."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "NEUR200",
+    "name": "Introduction to Neuroscience",
+    "dept_id": "NEUR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In an evolutionary sense, the job of the nervous system is to produce, control, and coordinate behaviors that help an animal survive and reproduce. Neuroscience is the study of how the nervous system does that. Provides a broad introduction to neuroscience, always keeping the behavioral consequences in view.",
+    "gen_ed": [
+      [
+        "DSNS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BSCI170.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC309U, NEUR200, PSYC202 or PSYC301.",
+      "formerly": "PSYC309U.",
+      "additional_info": "Cross-listed with: PSYC202."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BSCI170",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "PSYC202"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "NEUR305",
+    "name": "Neural Systems and Circuits",
+    "dept_id": "NEUR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Overview of the fundamental principles underlying the systems and circuits of the human nervous system, with a focus on cognitive processes and how these systems interact. Students will engage in the analysis of case studies, apply their knowledge of the neural circuitry to explain everyday phenomena, hypothesize ways to further investigate the nervous system, and propose how knowledge of  neural circuits can be used in human society and the resulting implications.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in MATH120 or higher MATH course; and a minimum grade of C- in NEUR200 or BSCI353; or equivalent.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH120",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "higher MATH course"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "NEUR200",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "BSCI353",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "NEUR306",
+    "name": "Cellular and Molecular Neuroscience",
+    "dept_id": "NEUR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will gain an appreciation of neuroscience as the nexus of chemistry, physics, and biology. Additionally, they will gain an understanding of how: both individual and networks of neurons function as variable electrical circuits; our nervous systems transduce signals from the outside world and sets-off molecular cascades; the behavior of a neuron can be changed and or remain the same in response to changing variables.  Techniques used to study the nervous system at a cellular and molecular level will be discussed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "1 course with a minimum grade of C- from NEUR200, BSCI207, BSCI330 or BSCI331.",
+      "coreqs": "Must have completed or be concurrently enrolled in 1 of the following courses (PHYS132, PHYS142, PHYS260, PHYS272, or PHYS332).",
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "NEUR306 or BSCI353.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: BSCI353. Credit cannot be applied to the requirements of any Biological Sciences Major."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "NEUR200",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSCI207",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSCI330",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSCI331",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BSCI353"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "NEUR329",
+    "name": "Instructional Assistance Practicum",
+    "dept_id": "NEUR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Repeatable to 9 credits.  Students serve as instructional assistants in selected undergraduate neuroscience courses. Roles and responsibilities and pre/co-requisites are determined on a course- specific basis and approved by the Program Curriculum Committee.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Course not acceptable toward major requirements in the Neuroscience."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "NEUR338A",
+    "name": "Special Topics in Behavioral and Cognitive Neuroscience; Decoding the Brain: Machine Learning for Neuroscience",
+    "dept_id": "NEUR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with PSYC489C and BSCI439Z.   Analyze neuroscience data and integrate machine learning and AI techniques to probe cognition. This is an interdisciplinary course implementing modern data analysis techniques - from signal processing and classical machine learning to artificial neural networks - using Python programming to answer questions in neuroscience. Students will work withopen-source datasets, including EEG recordings of the Flanker task and FMRI data from the ABIDE dataset, with particular attention to behavioral analysis, brain decoding, and classifying neurodiversity. Ethics and course of bias will be considered throughout the course at all stages: data collection, analysis, model training, and interpretation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in DATA120, and a minimum grade of C- in NEUR200 or BSCI353, or a higher-level Neuroscience course and Python experience (or permission of the instructor).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC489C, BSCI439Z, or NEUR338A.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "DATA120",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "a minimum grade of C- in NEUR200"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSCI353",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "a higher-level Neuroscience course"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "Python experience (or permission of the instructor)"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "NEUR379",
+    "name": "Special Topics: Research in Neuroscience",
+    "dept_id": "NEUR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Recommended: At least a 3.0 neuroscience track GPA and no records of academic misconduct.  Repeatable to 12 credits. Research and/or integrated reading in a topic related to neuroscience, under the direction and close supervision of a member of the University of Maryland faculty.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of Neuroscience Program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "NEUR379H",
+    "name": "Special Topics: Research in Neuroscience",
+    "dept_id": "NEUR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "NEUR398H",
+    "name": "Neuroscience Honors Seminar",
+    "dept_id": "NEUR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Repeatable to 4 credits. This seminar provides an opportunity for the honors students to share their research projects and sharpen their communication skills through presentations, discussions, and peer-review thesis writing. Guest speakers will be invited to provide additional information and insights into various topics in professional development practice, graduate school info and application, etc.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "NEUR200.",
+      "coreqs": "NEUR379, NEUR479, or equivalent research credit with instructor permission.",
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "NEUR200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "NEUR405",
+    "name": "Neuroscience Laboratory",
+    "dept_id": "NEUR",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Students will utilize neurophysiological techniques to examine fundamental principles of  neurons and neural circuits. This course will reinforce content from prerequisite NEUR courses. Students will also strengthen skills in experimental design and scientific writing.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "NEUR306 or BSCI353; and 1 of the following courses (PHYS132, PHYS142, PHYS260, PHYS272, or PHYS332).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC401, NEUR405, BSCI455 or BSCI454.",
+      "formerly": null,
+      "additional_info": "Recommended: NEUR305. Cross-listed with: BSCI455. Students must pay a $40.00 lab fee."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "NEUR306",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BSCI353",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "1 of the following courses (PHYS132, PHYS142, PHYS260, PHYS272, or PHYS332)"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BSCI455"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "NEUR479",
+    "name": "Advanced Research in Neuroscience",
+    "dept_id": "NEUR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Recommended: Minimum neuroscience track GPA of 3.0.  Repeatable to 12 credits. Research and/or integrated reading in neuroscience under the direction and close supervision of a faculty member.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Complete at least 3 credits of NEUR379 (or equivalent) with the same faculty member as NEUR479 credit.",
+      "coreqs": null,
+      "restrictions": "Permission of the Neuroscience Program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Complete at least 3 credits of NEUR379 (or equivalent) with the same faculty member as NEUR479 credit"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "NEUR479H",
+    "name": "Advanced Research in Neuroscience",
+    "dept_id": "NEUR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

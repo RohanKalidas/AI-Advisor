@@ -1,0 +1,345 @@
+[
+  {
+    "course_id": "SDSI414",
+    "name": "Data Science Techniques",
+    "dept_id": "SDSI",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An exploration of how to extract insights from large-scale datasets. The course will cover the complete analytical funnel from data extraction and cleaning to data analysis and insights interpretation and visualization. The data analysis component will focus on techniques in both supervised and unsupervised learning to extract information from datasets. Topics will include clustering, classification, and regression techniques. Through homework assignments, a project, exams and in-class activities, students will practice working with these techniques and tools to extract relevant information from structured and unstructured data.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in MATH115 (or higher) and STAT100; and a minimum grade of C- from INST126 or GEOG276; and a minimum grade of C- from one of the following (INST201, INST301, BSOS233, or SDSB233); and a minimum grade of C- from one of the following (AASP101, ANTH210, ANTH260, ECON200, ECON201, GEOG202, GVPT170, PSYC100, or SOCY100); and a minimum grade of C- from BSOS233 or INST314.",
+      "coreqs": null,
+      "restrictions": "Must be in Social Data Science program.",
+      "also_offered_as": null,
+      "credit_granted_for": "SDSI414 or INST414.",
+      "formerly": null,
+      "additional_info": "Recommended: Minimum C- in MATH140 and (INST326, BSOS326, or GEOG376).  Jointly offered with: INST414."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "MATH115 (or higher)"
+            },
+            {
+              "kind": "course",
+              "course_id": "STAT100",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "INST126",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "GEOG276",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "a minimum grade of C- from one of the following (INST201, INST301, BSOS233, or SDSB233)"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "a minimum grade of C- from one of the following (AASP101, ANTH210, ANTH260, ECON200, ECON201, GEOG202, GVPT170, PSYC100, or SOCY100)"
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BSOS233",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "INST314",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SDSI492",
+    "name": "Integrated Capstone for Social Data Science",
+    "dept_id": "SDSI",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The capstone provides a platform for Social Data Science students where they can apply a subset of the concepts, methods, and tools they learn as part of the SDSC program to address a problem in data science or information.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BSOS326 or SDSB326, INST327, INST366, SURV400, INST462, and INST414 or SDSI414.",
+      "coreqs": null,
+      "restrictions": "Must be in Social Data Science program; and must have earned a minimum of 90 credits; and permission of INFO-College of Information Studies.",
+      "also_offered_as": null,
+      "credit_granted_for": "INST490, INST491 or SDSI492.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: INST490, INST491."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BSOS326",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "SDSB326",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "INST327",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "INST366",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "SURV400",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "INST462",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "INST414",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "SDSI414",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SDSI496",
+    "name": "Research Capstone for Social Data Science",
+    "dept_id": "SDSI",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This capstone provides students the opportunity to learn about the major stages in a modern research project in social data science, including the design, approval, coding, analysis, and presentation of a research project. Students will apply this learning through group research projects, culminating in a poster and paper presenting their findings.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BSOS326 or SDSB326, INST327, INST366, SURV400 or SDSB340, and INST414 or SDSI414.",
+      "coreqs": null,
+      "restrictions": "Must be in Social Data Science program; and must have earned a minimum of 90 credits; and permission of INFO-College of Information Studies.",
+      "also_offered_as": null,
+      "credit_granted_for": "INST490, SDSI492 or SDSI496.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BSOS326",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "SDSB326",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "INST327",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "INST366",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "SURV400",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "SDSB340",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "INST414",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "SDSI414",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

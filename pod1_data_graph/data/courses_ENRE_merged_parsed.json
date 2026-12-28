@@ -1,0 +1,655 @@
+[
+  {
+    "course_id": "ENRE447",
+    "name": "Fundamentals of Reliability Engineering",
+    "dept_id": "ENRE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides a general survey of the techniques of reliability engineering with a focus on theoretical basis and quantitative methods, with frequent examples of application. Topics include mathematical definition of reliability, probabilistic models to represent failure phenomena, statistical life models for non-repairable components, reliability data analysis, failure modes and effects analysis, risk analysis, and system reliability models including fault trees, event trees.  Students will learn how to apply these techniques to problems related to engineering systems, with example cases for process plants, energy systems and infrastructure.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in MATH141 and MATH246.",
+      "coreqs": null,
+      "restrictions": "Must be a student in the Clark School of Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Questions about permission for the course should be directed to enmeundergrad@umd.   edu."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH141",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH246",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE489",
+    "name": "Special Topics in Reliability Engineering",
+    "dept_id": "ENRE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE600",
+    "name": "Fundamentals of Failure Mechanisms",
+    "dept_id": "ENRE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced failure mechanisms in reliability engineering wiil be taught from a basic materials and defects point of view. The methods of predicting the physics of failure of devices, materials, components and systems are reviewed. The main emphasis will be given to basic degradation mechanisms through understanding the physics, chemistry, and mechanics of such mechanisms. Mechanical failures are introduced through understanding fatigue, creep and yielding in materials, devices and components. The principles of cumulative damage and mechanical yielding theory are taught. The concepts of reliability growth, accelerated life testing, environmental testing are introduced. Physical, chemical and thermal related failures are introduced through a basic understanding of degradation mechanisms such as diffusion, electromigration, defects and defect migration. The failure mechanisms in basic material types will be taught. Failure mechanisms observed in real electronic devices and electronic packaging will also be presented. Problems related to manufacturing, and microelectronics will be analyzed. Mechanical failures are emphasized from the point of view of complex fatigue theory.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA626 or ENRE600.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: ENMA626. Sections that begin with a letter are taught via ITV and are not intended for College Park campus students."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "ENMA626"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE602",
+    "name": "Principles of Reliability Analysis",
+    "dept_id": "ENRE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Principal methods of reliability analysis, including fault tree and reliability block diagrams; Failure Mode and Effects Analysis (FMEA); event tree construction and evaluation; reliability data collection and analysis; methods of modeling systems for reliability analysis. Focus on problems related to process industries, fossil-fueled power plant availability, and other systems of concern to engineers.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Sections that begin with a letter are taught via ITV and are not intended for College Park campus students."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE620",
+    "name": "Mathematical Techniques of Reliability Engineering",
+    "dept_id": "ENRE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Basic probability and statistics. Application of selected mathematical techniques to the analysis and solution of reliability engineering problems. Applications of matrices, vectors, tensors, differential equations, integral transforms, and probability methods to a wide range of reliability related problems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE640",
+    "name": "Collection and Analysis of Reliability Data",
+    "dept_id": "ENRE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Reliability data collection and analysis is of high (practical) importance in many essential engineering tasks including but not limited to: design alternatives evaluation, failure root cause analysis, early detection of field reliability problems, warranty reserve allocation, and others. The course teaches nonparametric and parametric statistical procedures of reliability data analysis for both non-repairable and repairable systems.  It covers test data analysis (including accelerated and degradation testing),  field data analysis (including warranty data and connected fleets data).  Machine learning methods in reliability data analysis are discussed as well, along with special topics on condition-based maintenance and prognostics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students must have completed ENRE447 or ENRE602."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE641",
+    "name": "Probabilistic Physics of Failure and Accelerated Testing",
+    "dept_id": "ENRE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Models for life testing at constant stress. Graphical and analytical methods. Test plans for accelerated testing. Competing failure modes and size effects. Models and data analyses for step and time varying stresses. Optimizing of test plans.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE645",
+    "name": "Human Reliability Analysis",
+    "dept_id": "ENRE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Methods of solving practical human reliability problems, cognitive and behavioral modeling, task analysis, performance shaping factors, error classification, distribution of human performance and uncertainty bounds, sources of human error probability data, human error risk mitigation, examples and case studies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE648",
+    "name": "Special Problems in Reliability Engineering",
+    "dept_id": "ENRE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE648G",
+    "name": "Special Problems in Reliability Engineering; Probabilistic Optimization",
+    "dept_id": "ENRE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE648J",
+    "name": "Special Problems in Reliability Engineering; Application of AI in Reliability: Prognostics and Systems Health Management(PHM)",
+    "dept_id": "ENRE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE648M",
+    "name": "Special Problems in Reliability Engineering",
+    "dept_id": "ENRE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE655",
+    "name": "Machine Learning Algorithms for Reliability Engineering",
+    "dept_id": "ENRE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students learn representative machine learning algorithms with applications to reliability engineering. This course will cover model-based methods for reliability analysis, reliability model parameter estimation with both maximum likelihood approaches and Bayesian approaches, model selection, and model-based methods for health monitoring and reliability prediction. This course will also cover data-driven methods for reliability analysis, including neural networks, deep neural networks, random forest, support vector machines. Lastly, this course will cover topics on decision optimization based on reliability analysis, focusing on the Markov decision process and reinforcement learning.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students must have completed ENRE447 or ENRE602."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE670",
+    "name": "Probabilistic Risk Assessment",
+    "dept_id": "ENRE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Why study risk, sources of risk, overview of Risk Assessment and Risk Management, relation to System Safety and Reliability Engineering; measures, representation, communication, and perception of risk; overview of use of risk assessment results in decision making; overview of Probabilistic Risk Assessment (PRA) process; detailed converge of PRA methods including (1) methods for risk scenario development such as identification of initiators, event sequence diagrams, event trees, causal modeling (fault trees, influence diagrams, and hybrid methods), and simulation approaches; (2) methods of risk scenario likelihood assessment, including quantitative and qualitative approaches, as well as uncertainty modeling and analysis. Also covers methods for risk modeling of system hardware behavior, physical phenomena, human behavior, software behavior, organizational environment, and external physical environment. Additional core topics include risk model integration and quantification (Boolean-based, binary decsion diagram, Bayesian belief networks, and hybrid methods), simulation-based Dynamic PRA methods (discrete and continuous) and several examples of large scale PRAs for space missions, nuclear power, aviation and medical systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students must have completed ENRE447 or ENRE602."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE695",
+    "name": "Design for Reliability",
+    "dept_id": "ENRE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Reliability is the ability of a product or system to perform as intended (i.e., without failure and within specified performance limits) for a specified time, in its life-cycle conditions. Knowledge of reliability concepts and principles, as well as risk assessment, mitigation and management strategies prepares engineers to contribute effectively to product development and life cycle management. This course teaches the fundamental knowledge and skills in reliability as it pertains to the design, manufacture, and use of electrical, mechanical, and electro-mechanical products. Topics cover the suitability of the supply chain members to contribute towards development, manufacturing, distribution and support of reliable products; efficient and cost-effective design and manufacture of reliable products; process capability and process control; derating, uprating, FMMEA, reliability prediction and reliability allocation; how to plan and implement product testing to assess reliability; how to analyze degradation, failure, and return data to estimate fundamental reliability parameters; root cause analysis; and reliability issues associated with warranties, regulatory requirements, and liabilities.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENME695 or ENRE695.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: ENME695."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "ENME695"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE799",
+    "name": "Master's Thesis Research",
+    "dept_id": "ENRE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "ENRE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENRE899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "ENRE",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

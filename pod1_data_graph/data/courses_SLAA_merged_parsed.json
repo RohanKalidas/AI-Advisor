@@ -1,0 +1,854 @@
+[
+  {
+    "course_id": "SLAA610",
+    "name": "Research and Theories in Second Language Acquisition",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to current theories and research findings Second Language Acquisition (SLA).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA611",
+    "name": "Fundamentals of Foreign Language Acquisition and Instruction",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to theoretical and practical issues relevant to foreign language learning, language acquisition, and curriculum construction.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA620",
+    "name": "Second Language Research Methodologies",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An exploration of research methodology in second language acquisition (SLA), with a focus on developing practical skills in data analysis and interpretation.  Preparation in both critical evaluation of existing research and design of new research models.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "SLAA610; and must have completed or be concurrently enrolled in SLAA611.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "SLAA610",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "SLAA611",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA630",
+    "name": "Second Language Testing",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to basic concepts in the assessment of second language knowledge. Issues of reliability, dependability, construct validity, utility, and washback on instruction are examined.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "SLAA610; or permission of ARHU-School of Languages, Literatures, and Cultures department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "SLAA610",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ARHU-School of Languages, Literatures, and Cultures department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA640",
+    "name": "Psycholinguistics",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the field of psycholinguistics that covers speech perception, word recognition, sentence and discourse processing, speech production, and language acquisition. Basic concepts, research methods, major research topics, leading theories and related research findings, with implications of psycholinguistic theories and findings for second language studies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "SLAA610; or permission of ARHU-School of Languages, Literatures, and Cultures department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "SLAA610",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ARHU-School of Languages, Literatures, and Cultures department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA649R",
+    "name": "Special Topics in Second Language Acquisition; Research Critique",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA650",
+    "name": "Second Language Analysis",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An overview of the field of linguistics with a particular attention to its application in SLA studies, introduces students to the basic concepts and skills related to the scientific study of language, and provides them with opportunities to apply these concepts and skills in the analysis of language. It covers topics such as phonetics, phonology, morphology, syntax, semantics, language acquisition, and language use.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "SLAA610; or permission of ARHU-School of Languages, Literatures, and Cultures department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "SLAA610",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ARHU-School of Languages, Literatures, and Cultures department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA719",
+    "name": "Second Language Acquisition and Application Internship",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA741",
+    "name": "Cognitive Processes in Second Language Learning",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines the roles played by varied types of learning processes and memory, general processing issues, and the cognitive bases of individual differences in learning and processing a second language.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "SLAA610; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "SLAA610",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA742",
+    "name": "Second Language Processing",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers leading theoretical approaches and experimental methods in second language processing. Draws on research and theories in Second Language Acquisition (SLA), formal linguistics, cognitive grammar, psycholinguistics, and neurolinguistics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor required for MA students.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA749B",
+    "name": "Special Topics in Second Language Learning; Individual Differences in SLA",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Designed for MA and PhD students who are current or future researchers interested in IDs in second language acquisition (SLA). In addition to exploring relevant theoretical frameworks and approaches to studying major IDs both classic (e.g., L2 aptitude, anxiety, motivation) and morerecent (e.g., L2 grit, mobile technology acceptance and engagement),we will also dedicate time and attention to the methods and measurement of this domain. However, the focus of this seminar will be primarily substantive rather than methodological.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA749R",
+    "name": "Special Topics in Second Language Learning; Research Synthesis and Meta-Analysis",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The practice of synthesizing quantitative research via meta-analysis hasand will very likely continue to gain momentum in second language acquisition (SLA) just as it has throughout much of the social and medical sciences. This course is designed for graduate students in SLA interested in learning the conceptual motivations and hands-on techniques for (a) conducting research synthesis and meta-analysis and for (b) embracing and practicing a synthetic approach to both primary and secondary research. Throughout the semester, course participants will interact and engage with a variety of readings, both methodologicaland substantive in nature, towards arriving at a conceptual and practical understanding of the synthetic approach. The main assignment for the course will be a synthetic research study. This project may takeone of several forms including a research synthesis, a meta-analysis, a methodological synthesis, or combination of these",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA749T",
+    "name": "Special Topics in Second Language Learning; Statistics for Second Language Research",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Focuses on mixed-effects models that are commonly used in L2 research. Topics covered include data structures in within-participants experiments and longitudinal studies, cross-random effects (by-participant and by-item), random-effects structures (random intercepts and slopes), growth curve models, sample size justifications, and generalized mixed-effects models for binary, count, and ordinal outcomes. Readings and examples will be drawn from SLA research. Proficiency in R is expected.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA750",
+    "name": "Instructed Second Language Acquisition",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Survey of studies on effectiveness of SLA instruction within various domains of language, with focus on research design.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202701
+    ],
+    "raw": {
+      "prereqs": "SLAA610.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "SLAA610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA759L",
+    "name": "Special Topics in Second Language Instruction; Learning Vocabulary in Instructed Contexts",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Discuss how lexical items are learned, taught, and assessed in language classrooms, computer-assisted language learning environments and beyond. Topics covered included various interventions to enhance vocabulary learning, different types of vocabulary measures, and eye-tracking research in vocabulary studies. Students will develop a full research proposal with piloted materials and detailed analysis plans as their final project.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA760",
+    "name": "Fundamentals of Second Language Assessment",
+    "dept_id": "SLAA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An overview of current assessment models in foreign and second language learning.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "SLAA610.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "SLAA610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA779",
+    "name": "Directed Research in Second Language Acquisition and Application",
+    "dept_id": "SLAA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA798",
+    "name": "Master's Independent Study",
+    "dept_id": "SLAA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA799",
+    "name": "Master's Thesis Research",
+    "dept_id": "SLAA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA888",
+    "name": "Doctoral Independent Study",
+    "dept_id": "SLAA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "SLAA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SLAA899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "SLAA",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

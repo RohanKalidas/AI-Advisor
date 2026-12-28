@@ -1,0 +1,1242 @@
+[
+  {
+    "course_id": "JAPN101",
+    "name": "Elementary Japanese I",
+    "dept_id": "JAPN",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "Introduction to basic patterns of contemporary spoken Japanese and to the two phonetic syllabaries (Katakana and Hiragana).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have appropriate World Language Placement (WLP) score"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN102",
+    "name": "Elementary Japanese II",
+    "dept_id": "JAPN",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "Continued introduction to the basic spoken patterns of contemporary Japanese.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in JAPN101; or appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "JAPN101",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN201",
+    "name": "Intermediate Japanese I",
+    "dept_id": "JAPN",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "Contemporary spoken and written Japanese.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in JAPN102; or or appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "JAPN102",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "or appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN202",
+    "name": "Intermediate Japanese II",
+    "dept_id": "JAPN",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "Contemporary spoken and written Japanese.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in JAPN201; or appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "JAPN201",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN301",
+    "name": "Advanced Japanese I",
+    "dept_id": "JAPN",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "Advanced conversation, oral comprehension, and selected readings.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in JAPN202; or appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "JAPN202",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN302",
+    "name": "Advanced Japanese II",
+    "dept_id": "JAPN",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "Continued readings in varied modern texts and advanced conversation and oral comprehension.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in JAPN301; or appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "JAPN301",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN306",
+    "name": "Introduction to Business Japanese",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to business Japanese including business etiquette, terminology, and e-mail discourse. Emphasis on cross-cultural concepts and practices needed for successful interaction within business settings. Taught in English and Japanese.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have earned a minimum grade of C- in JAPN202.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have earned a minimum grade of C- in JAPN202"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN310",
+    "name": "Contemporary Japanese Theatre",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores current works by Japanese playwrights with attention to their theatricality, their use of language, and the social issues they bring to light. Students will develop their skills for reading in Japanese, contextual research, and translation for performance and voice-over. Students will also stage selections of the plays to work on oral delivery and gesture. Readings will be in Japanese (with adjustments for student language levels) and in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in JAPN201 or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "JAPN201",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN311",
+    "name": "Traditional Japanese Language and Culture",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to classical Japanese language (kobun) through representative texts and genres from the literary traditions of the Heian period (794-1185) to the Early Modern period (1600-1868). Taught in Japanese and English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in JAPN202; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "JAPN202",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN315",
+    "name": "Reading Japanese Empire",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Reading a wide variety of cultural, intellectual, and official texts, this course explores how Japan's age of empire (1869-1945) was understood, imagined, and lived in various colonial contexts and in the metropolitan center. Students will gain a textured understanding of the complexities and contradictions of Japan's imperial project and the fraught ways this history plays out today in Japan and Asia. Taught in English.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN320",
+    "name": "The Language and Culture of Japanese Food",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores Japanese food culture and related language, including terms used in recipes and menus for cooking techniques and ingredients. Examines how sound-symbolic expressive words (giongo, gitaigo, giseigo) are used to describe sensory aspects of food such as taste, appearance, color, texture, and smell. Introduces fundamental fields in linguistics, including phonetics, phonology, morphology, semantics, and pragmatics. Culminates in a potluck meal to showcase a variety of dishes and preparations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in JAPN202.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "JAPN202",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN325",
+    "name": "Modern Japanese Literature and Film (In Translation)",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores and questions the significance of some of modern Japan's most dynamic historical transformations, pressing social issues, and modes of cultural expression. Covers the Meiji period (1868-1912) to the 21st century.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN330",
+    "name": "Manga: Method and Message",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Manga: Method and Message is grounded in the practice of critical analysis of Japanese comics. The course covers the history of manga from its early incarnations in Tokugawa-era illustrated hand-scrolls (e-maki), through the 1930s popular paper theater (kamishibai), to contemporary genres of the medium, such as comic strips (yonkoma manga), gekiga , shojo manga, Boys Love (BL), biographical manga and a wide variety of commercial productions. The assigned manga represent the works of a diverse group of author-creators, who depict varied daily life, tragic histories, and social and political critiques. Students also learn about the Japanese government's strategic deployment of manga during the wartime era and contemporary uses of comics for state-supported propaganda. While introducing students to analytical vocabulary and reading practices that engage visuals, script, spacing, and coloring, the curriculum also reinforces a wide-variety of writing strategies for analyzing visual mediums. Through quizzes, diverse writing assignments, drawing, commonplace book entries, group work, and a final individual project, students learn how to conduct rigorous analysis of the artwork, organization, pacing, and coloration of manga while improving analytical writing skills.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN335",
+    "name": "Troubling Gender and Sex in Japan",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "There are a number of overly stereotypical gendered and sexualized images of Japanese in the United States. Consider, for instance, the continued dominance of the icons of Japan, the Samurai and Geisha. An examination of the wide variety of representations of femininity and masculinity and gender and sexual identities in Japan, however, offers us a fruitful opportunity to expand and challenge even our most inclusive ideas of gender and sexuality. The title of this course derives from a feminist, theoretical work by Judith Butler, Gender Trouble. Putting a critical lens to fiction, film, drama, art, and legal documents, we will trouble (complicate and deconstruct) received notions of gender and sexuality in a number of fundamental ways.",
+    "gen_ed": [
+      [
+        "DVUP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Taught in English."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN345",
+    "name": "Mapping Premodern Japan",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Mapping Premodern Japan investigates travel in Japan through concentrated study of a key route in the premodern period. We will explore the role travel played in larger social, political, economic, and cultural structures and how stories of travel shaped ideas of identity, place, and national culture. We will analyze scholarship, conduct research, and learn the process for developing authentic scholarship in Cultural Studies. The course will culminate in a digital humanities final project in which students will conduct research on the major site of study and present their findings using digital storytelling. Taught in English.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "JAPN498M, JAPN498T, or JAPN345.",
+      "formerly": "JAPN498T and JAPN498M.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN355",
+    "name": "Samurai Legends",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores the representations of samurai across media from the medieval period to the present day. We will study medieval warrior tales, classics of noh drama, masterpieces of 20th-century film, such as Kurosawa's Seven Samurai, and contemporary video games to examine how the figure of the samurai has shifted in response to socio-political changes. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN361",
+    "name": "Puppetry Traditions",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to puppetry as a global art form, exploring techniques and styles from around the world. Students will learn basic principles of design and construction in the traditions studied. They will apply what they have learned in making puppets, composing scripts, and creating short performances. This course has a hybrid seminar and lab format. In the seminar hours, students will study puppetry traditions. Lab hours entail hands on construction of puppets.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "TDPS361, EALL361, or JAPN361.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: TDPS361, EALL361. Cross-listed with TDPS361 and EALL361. Credit granted for only JAPN361, TDPS361, or EALL361."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "TDPS361",
+      "EALL361"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN386",
+    "name": "Experiential Learning",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisite: Must have a Learning Proposal approved by the Office of Experiential Learning Programs, faculty sponsor, and student's internship sponsor.  Restriction: Junior standing or higher.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN401",
+    "name": "Readings in Modern Japanese Literature",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Development of advanced reading, vocabulary, grammar, and translation skills through selected readings in Japanese drawn primarily from modern literature.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in JAPN302; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "JAPN302",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN404",
+    "name": "Advanced Japanese Through Manga",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Manga, in their modern incarnation, have been enormously popular across Japanese society for over 100 years. Using the medium of Japanese-language manga, this course helps advanced students reinforce fundamental grammar and expands vocabulary. In particular, students learn varied situational forms of politeness, colloquial speech patterns of spoken Japanese, and advanced onomatopoeia (gitaigo/giseigo/giongo/gijogo). A final research and translation project offers students an opportunity to create an academic portfolio that can be used to confirm advanced Japanese language skills.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "JAPN 202, C- or above.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "JAPN 202, C- or above"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN407",
+    "name": "The Art of Translation",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Theory and practice of translation. Variety of genres. Japanese to English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "1 course with a minimum grade of C- from (JAPN401, JAPN402); or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "JAPN401",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "JAPN402",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN424",
+    "name": "Japan From the Margins",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Japan from the Margins takes as its focus the history and representations of various others in Japanese society. They include ethnic Ainu, Okinawans, and Koreans, a historical outcaste group called the Burakumin, and people marginalized for their non-normative gender and sexual practices. Students learn about the historical specificities of each group as well as their common experiences of institutional discrimination as they grapple with larger questions regarding prejudice, nationalism, and social justice. Taught in English.",
+    "gen_ed": [
+      [
+        "DVUP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN425",
+    "name": "The Atomic Bomb in Literature and Memory",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Study of declassified documents and commentary on the United States decision to use the bomb in 1945, the many ways Japanese writers have attempted to express their indescribable experiences in Hiroshima and Nagasaki, and the shaping of historical narratives and national identities in post-war Japan and the U.S. Taught in English.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN428B",
+    "name": "Seminar in Japanese Discourse and Conversation Analysis; Japanese Business Discourse from a Cross-Cultural Perspective",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prereq:JAPN302 This combined language/linguistics course introduces Japanese business language and cultural practices from a cross-cultural, cross-linguistic perspective and is designed for intermediate to advanced level learners. Initial background readings in English will be drawn from relevant fields including pragmatics (the study of language use in context), conversation and discourse analysis, and corpus linguistics. Japanese language topics include business telephone conversations, e-mail correspondence, and case studies on multinational corporations such as Nintendo, Walmart, and Coca-Cola. Taught in English and Japanese.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN438A",
+    "name": "Topics in Japanese Pragmatics; Stylistic Variation in the Films of Miyazaki Hayao and Studio Ghibli",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prereq -- JAPN201 Familiarizes students with fundamental topics in the field of linguistic pragmatics (the study of language use in context) through the lens of stylistic variation in the films of Miyazaki Hayao and Studio Ghibli. Students are introduced to pragmatic concepts such as deixis (how language is used to \"point\" to social, temporal, and spatial relationships), speech acts (how utterances function as requests, orders, apologies, invitations, etc.), and linguistic (im)politeness. An important area of focus is how the linguistic behavior of various characters contributes to their situated portrayals in these films.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN438P",
+    "name": "Topics in Japanese Pragmatics; Speech Acts and (Im)politeness in Japanese",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Japanese majors and minors.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN445",
+    "name": "Performance and Sexuality in Early Modern Japan",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores the intersections between performance and sexuality in early modern Japan. Our main sites will be the stage, the brothels, and everyday life as we examine how people of the period performed gender and sexuality. We will draw from popular fiction, kabuki, puppet theatre, woodblock prints, guides to the pleasure quarters, and censorship edicts. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Cross-listed with THET428J Credit granted only for JAPN445 or THET428J."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "THET428J"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN447",
+    "name": "Technologies of Japanese Performance",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores technologies of performance in Japan across the centuries. We will focus on concepts of likeness and liveness as they manifest in performance's mythical origins, the traditions of noh drama, the popular, commercial theatres of kabuki, bunraku, and Takarazuka, and contemporary experiments with robotics, Vocaloids, and other new technologies. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "JAPN498P or JAPN447.",
+      "formerly": "JAPN498P.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN457",
+    "name": "Discourse Matters: Analyzing Archival Materials from the Allied Occupation of Japan",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores the impact of censorship on discourse using materials from the UMD Libraries' Gordon W. Prange Collection (https://www.lib.umd.edu/collections/special/japan), an archive of Japanese publications issued in the first four years of the Occupation of Japan (1945-1949). Students will learn to analyze a variety of Japanese language texts, leveraging modern AI tools to facilitate their work. Final presentations will focus on items such as children's books, manga, magazines, and posters. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in JAPN201.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "JAPN201",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN498B",
+    "name": "Special Topics in Japanese Studies; The Supernatural and the Strange in Classical Japan",
+    "dept_id": "JAPN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Investigates supernatural and strange occurrences in novels, plays, folk tales, and ghost stories from the Heian, Medieval, and Edo periods.Through close reading of literary texts, picture scrolls, and performances, we will explore how the presence of eerie and otherworldlytropes provided a means to make sense of the natural, spiritual, and socio-political worlds in premodern Japan. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "JAPN499",
+    "name": "Directed Study in Japanese",
+    "dept_id": "JAPN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

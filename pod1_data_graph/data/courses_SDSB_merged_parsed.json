@@ -1,0 +1,231 @@
+[
+  {
+    "course_id": "SDSB123",
+    "name": "Social Data Science: Pathways and Applications",
+    "dept_id": "SDSB",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Data Science, machine learning, and AI have exploded in popularity, and the big data revolution has affected how science is done in all fields, from the physical sciences to the behavioral and social sciences. This course explores the goals, values, skills, and practices of how data science is conducted within a variety of fields within the social sciences. It will enable students to identify questions and challenges that data science can address and help them find the data science discipline that matches their own values and goals.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in a major in the College of Behavioral and Social Sciences or the College of Information Studies; or permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "BSOS188C or SDSB123.",
+      "formerly": "BSOS188C.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SDSB180",
+    "name": "Introduction to Data Management",
+    "dept_id": "SDSB",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Learn to read data, clean data sets, and perform other vital functions (mainly in Excel). Students will develop fundamental skills that will ease the transition into future coursework (or a career) in data science or analytics. Designed for students who have minimal background in Excel or computer software.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in a major within the College of Behavioral and Social Sciences or the College of Information.",
+      "also_offered_as": null,
+      "credit_granted_for": "SDSB180 or BSOS180.",
+      "formerly": "BSOS180.",
+      "additional_info": "Recommended for BSOS majors who need additional support for their disciplinary stats or research methods sequence."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SDSB210",
+    "name": "R for Social Science",
+    "dept_id": "SDSB",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "An introductory R course covering basic programming skills to implement statistical techniques. This course provides practical foundations for coding in R, including objects, functions, data wrangling, and visualizations. Students will learn how to read in, process, and analyze data in R. No prior programming experience is needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "SDSB210 or PSYC211.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: PSYC211. An introductory R course covering basic programming skills to implement statistical techniques. This course provides practical foundations for coding in R, including objects, functions, data wrangling, and visualizations. Students will learn how to read in, process, and analyze data in R. No prior programming experience is needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "PSYC211"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SDSB233",
+    "name": "Data Science for Social Science",
+    "dept_id": "SDSB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to modern methods of data analysis for social scientists. This course emphasizes teaching students who have no previous coding experience how to analyze data and extract meaning in a social science context. Students will gain critical programming skills and learn inferential thinking through examples and projects with real-world relevance.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in STAT100.",
+      "coreqs": null,
+      "restrictions": "Must be in a major in the College of Behavioral and Social Sciences or the College of Information Studies; or permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "BSOS233, CCJS233, or SDSB233.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: CCJS233. Cross-listed with CCJS233. Credit granted only for SDSB233 or CCJS233."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "STAT100",
+      "min_grade": null,
+      "concurrent_ok": true,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CCJS233"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SDSB326",
+    "name": "Python Programming for the Social Sciences",
+    "dept_id": "SDSB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Python has become an extremely powerful programming language in advanced statistics and data analytics. It includes expansive packages for data handling and processing, including the latest developments in machine learning, and offers Integrated Development Environments (IDE) for code development, testing, debugging, and graphical representation. This course offers a thorough introduction to Python and those packages that are fundamental to data processing and analysis.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BSOS233 or SDSB233.",
+      "coreqs": null,
+      "restrictions": "Must be in a major in the College of Behavioral and Social Sciences or the College of Information Studies; or permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "SDSB326 or BSOS326.",
+      "formerly": "BSOS326.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BSOS233",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "SDSB233",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "SDSB340",
+    "name": "Introduction to Survey Methodology",
+    "dept_id": "SDSB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces the student to a set of principles of survey and data science that are the basis of standard practices in these fields. The course exposes the student to key terminology and concepts of collecting and analyzing data from surveys and other data sources to gain insights and to test hypotheses about the nature of human and social behavior and interaction. It will also present a framework that will allow the student to evaluate the influence of different error sources on the quality of data.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "STAT100.",
+      "coreqs": null,
+      "restrictions": "Must be in a major in the College of Behavioral and Social Sciences or the College of Information Studies; or permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "SURV400 or SDSB340.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "STAT100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

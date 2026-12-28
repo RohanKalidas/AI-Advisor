@@ -1,0 +1,2242 @@
+[
+  {
+    "course_id": "ASTR100",
+    "name": "Introduction to Astronomy",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Take a tour of the universe!  This course wanders through the night sky, learning about phases of the Moon and eclipses, and then stops by the different planets, moons, and small bodies within our solar system.  After that, it's on to bigger things, with stops by the Sun and other stars, learning about how they live and die - possibly in supernovae! - before exploring the weird objects left behind, such as neutron stars and black holes.  All of these objects are within our galaxy, the Milky Way, which is one of uncountable galaxies in the universe!  A tour wouldn't be complete without thinking about where it all came from: the Big Bang.  This course is for non-Astronomy majors and is mostly descriptive with some algebra and trigonometry.",
+    "gen_ed": [
+      [
+        "DSNS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ASTR100, ASTR101, ASTR120, or ASTR130.",
+      "formerly": null,
+      "additional_info": "Discussion sections do not meet the first week of classes. Attend lecture before coming to discussion section."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR101",
+    "name": "General Astronomy",
+    "dept_id": "ASTR",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Descriptive astronomy, appropriate for non-science majors. Sun, moon, planets, stars, nebulae, galaxies and evolution. Laboratory exercises include use of photographic material, computer simulations, and standard laboratory equipment.",
+    "gen_ed": [
+      [
+        "DSNL"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ASTR100, ASTR101, ASTR120, or ASTR130.",
+      "formerly": null,
+      "additional_info": "Discussion sections and lab do not meet the first week of classes. Attend lecture before coming to discussion or lab section. Students must pay a $50.00 Laboratory Materials fee."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR120",
+    "name": "Introductory Astrophysics - Solar System",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "For students majoring in astronomy or with a strong interest in science. Topics include development of astronomy, planetary orbits, electromagnetic radiation, telescopes as well as constituents and origin of the solar system (planets, satellites, comets, asteroids, meteoroids, etc.).",
+    "gen_ed": [
+      [
+        "DSNS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in MATH140.",
+      "coreqs": null,
+      "restrictions": "Must not have completed ASTR101 or ASTR100.",
+      "also_offered_as": null,
+      "credit_granted_for": "ASTR100, ASTR101, or ASTR120.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MATH140",
+      "min_grade": null,
+      "concurrent_ok": true,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR121",
+    "name": "Introductory Astrophysics II - Stars and Beyond",
+    "dept_id": "ASTR",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "For students majoring in astronomy or with a strong interest in science. Includes instrumentation, stellar properties, stellar evolution, structure of the galaxy, other galaxies, large scale structure, Big Bang Theory, and future of the universe.",
+    "gen_ed": [
+      [
+        "DSNL"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "ASTR120 and MATH140; or permission of CMNS-Astronomy department.",
+      "coreqs": null,
+      "restrictions": "Must be in Astronomy program; or permission of CMNS-Astronomy department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ASTR120",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH140",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of CMNS-Astronomy department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR130",
+    "name": "Introductory Astrophysics 1 - Foundations",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "First course in a three-course sequence for students planning to major in Astronomy. Celestial coordinate systems, seasonal astronomy, orbital motion, electromagnetic spectrum, magnitudes. Emphasis on mathematical preparation and rigor in preparation for successive courses.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in MATH115.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ASTR130, ASTR120, ASTR100 or ASTR101.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MATH115",
+      "min_grade": null,
+      "concurrent_ok": true,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR131",
+    "name": "Introductory Astrophysics 2 - Planets and Stars",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Second course in a three-course sequence for students planning to major in Astronomy. Conservation laws; terrestrial planet geology, surfaces, and atmospheres; jovian planets; small bodies; solar structure and activity; stellar characteristics; variable stars; exoplanets; solar system formation.",
+    "gen_ed": [
+      [
+        "DSNS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "ASTR130; and must have completed or be concurrently enrolled in MATH140.",
+      "coreqs": null,
+      "restrictions": "Must be in CMNS- Astronomy program.",
+      "also_offered_as": null,
+      "credit_granted_for": "ASTR131 or ASTR120.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ASTR130",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH140",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR220",
+    "name": "Collisions in Space - The Threat of Asteroid Impacts",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Should we defend our planet against potential asteroid impacts? Collisions in Space will evaluate the threat of asteroid impacts with the Earth using knowledge of asteroid characteristics and orbits. The merits of possible defense plans will be discussed, as well as the budgetary and political concerns associated with implementing any such plan. Appropriate for non-science majors.",
+    "gen_ed": [
+      [
+        "DSNS",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR230",
+    "name": "The Science and Fiction of Planetary Systems",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Have you ever wondered if humans will ever terraform Mars or Europa so we could live there without a spacesuit? Has it ever crossed your mind how lucky you are that you live on a water-rich planet with an oxygen-rich atmosphere? Have you ever suspected novelists and scriptwriters of creating ridiculous planets that violate scientific laws? Does the fate of our planet's thin biosphere keep you up at night? How common is life in the Universe? These are difficult questions, but armed with the right information, you can answer all of them. The Science and Fiction of Planetary Systems will help you develop a deeper understanding of why planets are the way they are. Along the way, you'll see examples of mistakes made in classic science fiction movies, novels and short stories and get the chance to invent your own plausible planets!",
+    "gen_ed": [
+      [
+        "DSNS",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Must have math eligibility of MATH115 or higher; or MATH113.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Must have math eligibility of MATH115 or higher"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH113",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR288",
+    "name": "Special Projects in Astronomy",
+    "dept_id": "ASTR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "A faculty sponsor must be found by the students prior to enrollment.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR288B",
+    "name": "Special Projects in Astronomy; Mathematics in Astronomy",
+    "dept_id": "ASTR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR288I",
+    "name": "Special Projects in Astronomy; Introduction to the Astronomy Major",
+    "dept_id": "ASTR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Introduces new Astronomy majors to the possible career paths that they might choose upon completion of an undergraduate Astronomy degree, soft skills that would be useful in these possible careers, and useful skills and knowledge to better prepare them for research as an undergraduate.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of CMNS-Astronomy department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR288M",
+    "name": "Special Projects in Astronomy; Current Events in Astronomy",
+    "dept_id": "ASTR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR288T",
+    "name": "Special Projects in Astronomy; Introduction to Astrophotography",
+    "dept_id": "ASTR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ASTR 120, ASTR 121, ASTR 130 or permission from instructor  required.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "ASTR 120, ASTR 121, ASTR 130 or permission from instructor required"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR300",
+    "name": "Stars and Stellar Systems",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Designed primarily for non-science majors. Study of stars-types, properties, evolution, and distribution in space; supernovae, pulsars, and black holes.",
+    "gen_ed": [
+      [
+        "DSNS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ASTR100 or ASTR101; and completion of the CORE Distributive Studies requirement in Mathematics and Sciences or General Education Fundamental Studies requirement in Mathematics.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Or permission of CMNS-Astronomy department."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ASTR100",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ASTR101",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "completion of the CORE Distributive Studies requirement in Mathematics and Sciences or General Education Fundamental Studies requirement in Mathematics"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR310",
+    "name": "Observational Astronomy",
+    "dept_id": "ASTR",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Introduction to current optical observational techniques, with brief coverage of infrared, ultraviolet, and x-ray techniques. Statistics, spherical trigonometry time, catalogs, geometrical and physical optics, telescopes, and optical instruments. Effects of the atmosphere. Practical work at the observatory using a CCD camera. Some nighttime observing sessions.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ASTR232, PHYS171 and PHYS265.",
+      "coreqs": null,
+      "restrictions": "Must be in CMNS-Astronomy program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ASTR232",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS171",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS265",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR315",
+    "name": "Astronomy in Practice",
+    "dept_id": "ASTR",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Students learn astronomy research techniques and contribute significantly to the existing body of astronomical knowledge. Students apply methods and tools such as celestial coordinates, telescopes and CCD cameras, and appropriate analysis software to a specific observational goal. Students produce a work detailing their scientific result which will be submitted for publication in a professional venue. Each semester, the course focuses on a specific astronomical topic or type of object, such as asteroids, extrasolar planets, supernovae in other galaxies, quasars, etc.",
+    "gen_ed": [
+      [
+        "DSNL"
+      ],
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must not be in Astronomy program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Appropriate for non-science majors.   Students must pay a $50.00 Laboratory Materials fee."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR320",
+    "name": "Theoretical Astrophysics",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Application of selected physics concepts in an astrophysical context. Topics would include gravity (Keplerian motion, Virial theorem, Roche limit, dynamical friction); gas dynamics (hydrostatic equilibrium, stellar models, spiral density waves), thermodynamics and statistical physics (Boltzmann distribution, Wien displacement, convective instability, degenerate gas); atomic physics (quantum principles, H atom, permitted and forbidden lines); radiation processes (line radiation, opacity).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ASTR232 and PHYS273.",
+      "coreqs": null,
+      "restrictions": "Must be in CMNS-Astronomy program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ASTR232",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS273",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR330",
+    "name": "Solar System Astronomy",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Designed primarily for non-science majors. The structure of planets and of their atmospheres, the nature of comets, asteroids, and satellites. Comparison of various theories for the origin of the solar system. Emphasis on a description of recent data and interpretation.",
+    "gen_ed": [
+      [
+        "DSNS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ASTR100 or ASTR101; and completion of the CORE Distributive Studies requirement in Mathematics and Sciences or the General Education Fundamental Studies requirement in Mathematics.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ASTR330 or GEOL212.",
+      "formerly": null,
+      "additional_info": "Or permission of CMNS-Astronomy department."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ASTR100",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ASTR101",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "completion of the CORE Distributive Studies requirement in Mathematics and Sciences or the General Education Fundamental Studies requirement in Mathematics"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR340",
+    "name": "Origin of the Universe",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Designed primarily for non-science majors. A study of our progression of knowledge about the universe. Topics include: early cosmological models, geocentric vs. heliocentric theory, curvature of space, Hubble's Law, Big Bang Theory, microwave background radiation, evolution of stars and galaxies, dark matter, active galaxies, quasars and the future of the universe.",
+    "gen_ed": [
+      [
+        "DSNS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ASTR100 or ASTR101; and completion of the CORE Distributive Studies requirement in Mathematics and Sciences or General Education Fundamental Studies requirement in Mathematics.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Or permission of CMNS-Astronomy department."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ASTR100",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ASTR101",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "completion of the CORE Distributive Studies requirement in Mathematics and Sciences or General Education Fundamental Studies requirement in Mathematics"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR350",
+    "name": "Black Holes",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Black holes are the most exotic prediction of Einstein's Theory of General Relativity and, amazingly, the Universe seems to manufacture these bizarre objects in copious numbers.  As well as being the ultimate laboratory for studying the nature of space and time, they drive some of the most energetic and extreme phenomena known to astronomers (with quasars and gamma-ray bursts being just a couple of examples).  In this introduction to the physics and astrophysics of black holes, we start by examining the basic physics of black holes, which fundamentally means understanding gravity.  We then look at the nature of stellar-mass black holes and supermassive black holes.  We will discuss the fairly recent realization that black holes may be crucial agents for regulating the growth of galaxies.  Finally, we dive into the realm of theoretical physics and probe how black holes may provide a route for uncovering new laws of physics governing the structure of space and time.",
+    "gen_ed": [
+      [
+        "DSNS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ASTR100 or ASTR101; and completion of the CORE Distributive Studies requirement in Mathematics and Sciences or General Education Fundamental Studies requirement in Mathematics.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ASTR398B or ASTR350.",
+      "formerly": "ASTR398B.",
+      "additional_info": "Or permission of CMNS-Astronomy department."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ASTR100",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ASTR101",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "completion of the CORE Distributive Studies requirement in Mathematics and Sciences or General Education Fundamental Studies requirement in Mathematics"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR380",
+    "name": "Life in the Universe - Astrobiology",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Designed primarily for non-science majors. Study of the astronomical perspective on the conditions for the origin and existence of life in the universe.",
+    "gen_ed": [
+      [
+        "DSNS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR398",
+    "name": "Special Topics in Astronomy",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR399",
+    "name": "Honors Seminar",
+    "dept_id": "ASTR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR406",
+    "name": "Stellar Structure and Evolution",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Study of stellar internal structure, nuclear reactions, and energy transport.  Study of stellar evolution of both low-mass and high-mass stars, including the stellar end states of white dwarfs, neutron stars, and black holes.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ASTR320; or permission of CMNS-Astronomy department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ASTR498N or ASTR406.",
+      "formerly": "ASTR498N.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ASTR320",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of CMNS-Astronomy department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR410",
+    "name": "Radio Astronomy",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to current observational techniques in radio astronomy. The radio sky, radiophysics, coordinates and catalogs, antenna theory, Fourier transforms, interferometry and arrays, aperture synthesis, and radio detectors.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "ASTR121; and (PHYS271 and PHYS270; or PHYS273).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Or permission of CMNS-Astronomy department."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ASTR121",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "PHYS271",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHYS270",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS273",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR415",
+    "name": "Computational Astrophysics",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the most important computational techniques being used in research in astrophysics. Topics include modern high performance computer architectures, scientific visualization and data analysis, and detailed descriptions of numerical algorithms for the solution to a wide range of mathematical systems important in astrophysics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "ASTR232 and PHYS273.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ASTR415 or ASTR615.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ASTR615."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ASTR232",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS273",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR421",
+    "name": "Galaxies",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to structure, kinematics, and dynamics of normal and peculiar galaxies. Quantitative descriptions of normal spiral galaxies (like our Milky Way) and elliptical galaxies will be followed by more exotic considerations such as interacting and merging galaxies, and active galactic nuclei.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "ASTR121; and (PHYS271 and PHYS270; or PHYS273).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Or permission of CMNS-Astronomy department."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ASTR121",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "PHYS271",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHYS270",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS273",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR422",
+    "name": "Cosmology",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to modern cosmology. Topics include large scale structure of universe, the intergalactic medium, the nature of dark matter cosmological models and galaxy formation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in ASTR320; or permission of CMNS-Astronomy department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ASTR320",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of CMNS-Astronomy department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR430",
+    "name": "The Solar System",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Formation and evolution of the Solar System. Planetary surfaces, interiors, atmospheres, and magnetospheres. Asteroids, comets, planetary satellites, and ring systems. Emphasis on using basic physics to understand observed properties of the Solar System. Intended for students majoring in the physical sciences.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "ASTR121; and (PHYS271 and PHYS270; or PHYS273).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Or permission of CMNS-Astronomy department."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ASTR121",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "PHYS271",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHYS270",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS273",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR435",
+    "name": "Astrophysics of Exoplanets",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to exoplanets. Topics include historical development, advantages, and limitations of detection methods, the statistics of exoplanet characteristics, the bulk properties of known expolanets, and remote sensing for characterization of exoplanets.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ASTR232; and PHYS273.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ASTR232",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS273",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR480",
+    "name": "High Energy Astrophysics",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The structure, formation, and astrophysics of compact objects, such as white dwarfs, neutron stars, and black holes, are examined. Phenomena such as supernovae and high-energy particles are also covered.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in ASTR320; or permission of CMNS-Astronomy department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ASTR320",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of CMNS-Astronomy department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR498",
+    "name": "Special Problems in Astronomy",
+    "dept_id": "ASTR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR498A",
+    "name": "Special Problems in Astronomy; Using AI in Astronomy Research",
+    "dept_id": "ASTR",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Prerequisites: ASTR 320 Restrictions: Must be Astronomy major This is a project-based class in which the students will use AI tools to research a topic area, decide on a specific project, conduct targeted research, and write computer code to accomplish the project goals. The capstone will be a written report on their project and an assessment of the value of AI in their work. The class will treat AI as a tool and a virtual assistant in doing research. The learning goals include how to use AI effectively as a tool, how to validate results generated by AI, and an understanding of where current AI tools are successful and where theyfail. The class sessions will start with example exercises and evolve i nto interactive discussions of progress and difficulties on thestudent projects. Use of AI is required for this course.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR601",
+    "name": "Radiative Processes",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Emission, absorption, and scattering of radiation by matter, with astrophysical applications.  Thermodynamics and statistical mechanics: LTE, Boltzmann, and Saha equations; radiative transfer; atomic and molecular radiation; plasma radiation and transfer: bremsstrahlung, synchrotron emission, Compton scattering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of CMNS-Astronomy department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR610",
+    "name": "Astronomical Instrumentation and Techniques",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Review of Maxwell's equations; designs of telescopes, spectrographs, modern detectors; basic concepts for radio detectors and telescopes; interferometry and data processing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of CMNS-Astronomy department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR615",
+    "name": "Computational Astrophysics",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to computational techniques used in astrophysical research. Topics include modern high performance computer architectures, scientific visualization and data analysis, and detailed descriptions of numerical algorithms for the solution to a wide range of mathematical systems important in astrophysics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of CMNS-Astronomy department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ASTR415 or ASTR615.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR620",
+    "name": "Galaxies",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Galaxy classifications; Milky way: basic data, distribution of stars, gas, dust and relativistic particles, large-scale structure and rotation; Spiral galaxies: stellar dynamics and stability, density waves, star bursts, galactic center; Elliptical galaxies: stellar dynamics, cannabalism; galaxy formation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of CMNS-Astronomy department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR622",
+    "name": "Cosmology",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to modern cosmology. Topics include the large scale structure of the universe, cosmological models, the Big Bang, the cosmic microwave background, the nature of dark matter, and galaxy formation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of CMNS-Astronomy department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR630",
+    "name": "Planetary Science",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The science of our planetary system with an emphasis on the aspects of it, that help us understand the origin of the system and thus the relevance to other planetary systems. Topics will include planetary atmospheres, surfaces, and interiors and the small bodies of the solar system (asteroids, comets, Kuiper-belt objects). We will consider the dynamics of these bodies and the physics and chemistry of these bodies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of CMNS-Astronomy department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR635",
+    "name": "Exoplanetary Astrophysics",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces students to the current state of the exoplanetary field, at a graduate level. Topics covered will include exoplanet detection, exoplanet demographics, planet formation and evolution, planetary atmospheres and interiors, and habitability.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of CMNS-Astronomy department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ASTR635 or ASTR688E.",
+      "formerly": "ASTR688E.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR670",
+    "name": "Interstellar Medium and Gas Dynamics",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Content of phases of the interstellar medium: physical processes in the ISM: ionization equilibrium, heating and cooling, interstellar dust; gas dynamics: fluid motions, instabilities, shock waves; magnetohydrodynamics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of CMNS-Astronomy department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR680",
+    "name": "High Energy Astrophysics",
+    "dept_id": "ASTR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The structure, formation, and astrophysics of compact objects, such as white dwarfs, neutron stars, and black holes, are examined.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of CMNS-Astronomy department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "ASTR688M.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR688B",
+    "name": "Special Topics in Modern Astronomy; Current Astronomy Research",
+    "dept_id": "ASTR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR688C",
+    "name": "Special Topics in Modern Astronomy; Seminar in Modern Astronomy Research",
+    "dept_id": "ASTR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR695",
+    "name": "Introduction to Research",
+    "dept_id": "ASTR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Provides an introduction to research programs in the Department of Astronomy and a forum to explore possible research projects. Aimed at incoming graduate students.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR699",
+    "name": "Special Problems in Advanced Astronomy",
+    "dept_id": "ASTR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR799",
+    "name": "Master's Thesis Research",
+    "dept_id": "ASTR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "ASTR",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ASTR899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "ASTR",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

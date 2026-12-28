@@ -35,7 +35,7 @@
     "cross_listed_ids": [
       "INST101"
     ],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC106",
@@ -69,7 +69,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC115",
@@ -87,7 +87,8 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -110,7 +111,7 @@
     "cross_listed_ids": [
       "WGSS115"
     ],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC116",
@@ -148,7 +149,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC122",
@@ -167,7 +168,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -188,7 +190,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC125",
@@ -207,7 +209,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Must have completed or be concurrently enrolled in MATH115 or higher.",
@@ -228,7 +231,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC131",
@@ -243,7 +246,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -266,7 +270,7 @@
       "MATH140"
     ],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC132",
@@ -281,10 +285,11 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
-      "prereqs": "Minimum grade of C- in CMSC131; or must have earned a score of 5 on the A Java AP exam; or must have earned a satisfactory score on the departmental placement exam; and minimum grade of C- in MATH140.",
+      "prereqs": "Minimum grade of C- in CMSC131 or CMSC133; or must have earned a score of 5 on the A Java AP exam; or must have earned a satisfactory score on the departmental placement exam; and minimum grade of C- in MATH140.",
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
@@ -305,11 +310,28 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "CMSC131",
-              "min_grade": "C-",
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CMSC131",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CMSC133",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
@@ -344,7 +366,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC133",
@@ -378,7 +400,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC216",
@@ -393,7 +415,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC132; and minimum grade of C- in MATH141.",
@@ -431,7 +454,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC250",
@@ -446,7 +469,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC131; and minimum grade of C- in MATH141.",
@@ -484,7 +508,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC250H",
@@ -497,7 +521,8 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC131; and minimum grade of C- in MATH141.",
@@ -535,7 +560,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC298A",
@@ -543,14 +568,15 @@
     "dept_id": "CMSC",
     "credits_min": 1.0,
     "credits_max": 1.0,
-    "description": "",
+    "description": "Additional Information: Not applicable to the Computer Science major. Up to 6 credits can be included in the total earned credits and GPA calculation for the degree as general electives.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -571,7 +597,40 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMSC298C",
+    "name": "Special Topics in Computer Science; Career Launch",
+    "dept_id": "CMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites:  Minimum grade of C- in CMSC131, INST126 or equivalent Career Launch (CMSC298C) is a choose-your-own-adventure project-based course that provides product development and design-thinking experience.The course runs every spring semester and an application is required to enroll. Participating students grow their professional networks and technical aptitude through course lessons, group work, and industry mentoring. Refer to the Career Launch website for application details: https://catalyst.umd.edu/current-students/programs/career-launch",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC298Q",
@@ -614,7 +673,40 @@
       "ENME299Q",
       "PHYS299Q"
     ],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMSC298R",
+    "name": "Special Topics in Computer Science; Introduction to Computer Science Research",
+    "dept_id": "CMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites: Minimum grade of C- in CMSc132 and MATH141 Introduces research and the research process and provides necessary skills to be effective in future mentored research projects. Students participate in classroom-based professional development activities, and practice research skills through a semester-long team-based research project. The course also provides an opportunity for self-reflection related to motivation for academic research.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC320",
@@ -629,7 +721,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC216 and CMSC250.",
@@ -667,7 +760,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC330",
@@ -682,7 +775,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC250 and CMSC216.",
@@ -720,7 +814,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC335",
@@ -735,7 +829,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC216 and CMSC250.",
@@ -773,7 +868,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC351",
@@ -788,7 +883,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC250 and CMSC216.",
@@ -826,7 +922,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC388J",
@@ -895,19 +991,20 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC389A",
-    "name": "Special Topics in Computer Science",
+    "name": "Special Topics in Computer Science; Modern Software Development with GenAI",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "PREREQUISITES: Minimum grade of C- in CMSC250 and CMSC216 This course prepares students for the evolving software engineering landscape by teaching them to use AI to boost productivity and build AI-powered applications. Students gain hands-on experience in full-stackdevelopment, leveraging AI tools across the software lifecyclefrom design and coding to testing and cloud deployment while integratingintelligent models such as LLMs and AI agents into their systems. TopicsInclude AI-assisted development (code generation, refactoring, documentation, and agent-based workflows for version control and deployment), building intelligent applications (including RAG pipelines and performance optimization), and core software engineering fundamentals such as version control, architecture, testing,security, UI/UX design, APIs, and cloud deployment. Emphasis is placed on evaluating AI-generated outputs for correctness, security, limitations, and ethical considerations, while using AI to automate testing and quality assurance. Through practical projects, students develop the skills to design and build modern, AI-native software",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -928,7 +1025,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC389B",
@@ -961,7 +1058,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC389E",
@@ -997,7 +1094,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC389L",
@@ -1031,7 +1128,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC389O",
@@ -1101,7 +1198,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC389P",
@@ -1171,7 +1268,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC389X",
@@ -1201,17 +1298,17 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "CMSC250",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "C- in CMSC250"
+          "text": null
         },
         {
           "kind": "course",
           "course_id": "CMSC330",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -1221,7 +1318,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC389Y",
@@ -1288,7 +1385,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC396H",
@@ -1303,7 +1400,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Must have admission into Computer Science Departmental Honors Program.",
@@ -1312,7 +1410,7 @@
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": null
+      "additional_info": "PREREQUISITES: Minimum grade of B- in CMSC216 and CMSC250. Must have admission into the Computer Science Departmental Honors Program."
     },
     "prereq_tree": {
       "kind": "other",
@@ -1324,7 +1422,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC398L",
@@ -1394,7 +1492,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC398M",
@@ -1481,11 +1579,11 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC398N",
-    "name": "Special Topics in Computer Science; Ethics in Computer Science",
+    "name": "Special Topics in Computer Science; Ethics in the Age of AI",
     "dept_id": "CMSC",
     "credits_min": 1.0,
     "credits_max": 1.0,
@@ -1566,7 +1664,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC398P",
@@ -1635,7 +1733,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC398R",
@@ -1703,7 +1801,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC398W",
@@ -1738,7 +1836,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC398Z",
@@ -1771,7 +1869,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC401",
@@ -1784,7 +1882,8 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": "GEOG276; or a minimum grade of C- in CMSC330 and CMSC351; or permission of instructor.",
@@ -1849,7 +1948,7 @@
     "cross_listed_ids": [
       "GEOG470"
     ],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC411",
@@ -1864,7 +1963,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC330; or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
@@ -1902,7 +2002,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC412",
@@ -1916,7 +2016,8 @@
     "semesters_offered": [
       202501,
       202508,
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; and 1 course with a minimum grade of C- from (CMSC414, CMSC417, CMSC420, CMSC430, CMSC433, CMSC435, ENEE440, ENEE457).",
@@ -2036,7 +2137,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC414",
@@ -2051,7 +2152,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
@@ -2106,7 +2208,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC416",
@@ -2120,7 +2222,8 @@
     "semesters_offered": [
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; or permission of instructor.",
@@ -2175,7 +2278,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC417",
@@ -2190,7 +2293,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC351 and CMSC330; and permission of CMNS-Computer Science department.",
@@ -2245,7 +2349,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC420",
@@ -2260,7 +2364,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC351 and CMSC330; and permission of CMNS-Computer Science department.",
@@ -2315,7 +2420,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC421",
@@ -2330,7 +2435,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC351 and CMSC330; and permission of CMNS-Computer Science department.",
@@ -2385,7 +2491,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC422",
@@ -2400,14 +2506,15 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC320, CMSC330, and CMSC351; and 1 course with a minimum grade of C- from (MATH240, MATH341, MATH461, ENEE290); and permission of CMNS-Computer Science department.",
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
-      "credit_granted_for": null,
+      "credit_granted_for": "CMSC422 or CMSC498M.",
       "formerly": null,
       "additional_info": null
     },
@@ -2504,7 +2611,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC423",
@@ -2519,7 +2626,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC351 and CMSC330; and permission of CMNS-Computer Science department.",
@@ -2574,7 +2682,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC424",
@@ -2589,7 +2697,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC351 and CMSC330; and permission of CMNS-Computer Science department.",
@@ -2644,7 +2753,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC425",
@@ -2659,7 +2768,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC330 and CMSC351.",
@@ -2697,7 +2807,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC426",
@@ -2712,7 +2822,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC330 and CMSC351 and 1 course with a minimum grade of C- from (MATH240, MATH341, MATH461, ENEE290); or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program; or permission of the instructor.",
@@ -2816,7 +2927,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC427",
@@ -2829,7 +2940,8 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; 1 course with a minimum grade of C- from (MATH240, MATH341, MATH461, ENEE290).",
@@ -2917,7 +3029,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC430",
@@ -2932,7 +3044,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; and permission of CMNS-Computer Science department.",
@@ -2987,7 +3100,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC431",
@@ -3054,7 +3167,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC433",
@@ -3069,7 +3182,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC330; or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
@@ -3107,7 +3221,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC434",
@@ -3122,7 +3236,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; and permission of CMNS-Computer Science department.",
@@ -3177,7 +3292,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC435",
@@ -3192,7 +3307,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "1 course with a minimum grade of C- from (CMSC412, CMSC417, CMSC420, CMSC430, CMSC433, ENEE447); and permission of CMNS-Computer Science department.",
@@ -3279,7 +3395,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC436",
@@ -3294,7 +3410,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
@@ -3349,7 +3466,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC437",
@@ -3361,7 +3478,8 @@
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC457 or PHYS467; and familiarity with basic programming, languages (e.",
@@ -3416,7 +3534,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC451",
@@ -3431,7 +3549,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC351; and permission of CMNS-Computer Science department.",
@@ -3469,7 +3588,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC452",
@@ -3482,7 +3601,8 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC351; and permission of CMNS-Computer Science department.",
@@ -3520,7 +3640,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC454",
@@ -3534,7 +3654,8 @@
     "semesters_offered": [
       202501,
       202508,
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in CMSC330 and CMSC351.",
@@ -3572,7 +3693,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC456",
@@ -3587,10 +3708,11 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
-      "prereqs": "(CMSC106, CMSC131, or ENEE150; or equivalent programming experience); and (2 courses from (CMSC330, CMSC351, ENEE324, or ENEE382); or any one of these courses and a 400-level MATH course, or two 400-level MATH courses); and Permission of CMNS-Mathematics department or permission of  instructor.",
+      "prereqs": "(CMSC106, CMSC131, or ENEE150; or equivalent programming experience); and (2 courses from (CMSC330, CMSC351, ENEE324, or ENEE382); or any one of these courses and a 400-level MATH course, or two 400-level MATH courses); and Permission of CMNS-Mathematics department or permission of instructor.",
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
@@ -3846,7 +3968,7 @@
       "MATH456",
       "ENEE456"
     ],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC457",
@@ -3859,16 +3981,17 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": "1 course with a minimum grade of C- from (ENEE290, MATH240, MATH341, MATH461, MATH243); and 1 course with a minimum grade of C- from (CMSC351, PHYS313).",
       "coreqs": null,
-      "restrictions": "Permission of CMNS-Computer Science department.",
+      "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": "CMSC457 or PHYS457.",
       "formerly": null,
-      "additional_info": "Only Physics students may use MATH243 to satisfy the Linear Algebra prerequisite for CMSC/PHYS457.   Cross-listed with: PHYS457.  Cross-listed with PHYS457. Credit only granted for CMSC457 or PHYS457."
+      "additional_info": "Only Physics students may use MATH243 to satisfy the Linear Algebra prerequisite for CMSC/PHYS457.  Cross-listed with: PHYS457.  Cross-listed with PHYS457. Credit only granted for CMSC457 or PHYS457."
     },
     "prereq_tree": {
       "kind": "all_of",
@@ -3957,7 +4080,7 @@
     "cross_listed_ids": [
       "PHYS457"
     ],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC460",
@@ -3972,7 +4095,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "1 course with a minimum grade of C- from (MATH240, MATH341, MATH461, ENEE290, MATH243); and 1 course with a minimum grade of C- from (MATH241, MATH340); and 1 course with a minimum grade of C- from (CMSC106, CMSC131); and 1 course with a minimum grade of C- from (MATH246, MATH341, ENEE290, MATH243).",
@@ -4136,7 +4260,7 @@
     "cross_listed_ids": [
       "AMSC460"
     ],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC466",
@@ -4151,7 +4275,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "1 course with a minimum grade of C- from (CMSC106, CMSC131); and minimum grade of C- in MATH410.",
@@ -4208,7 +4333,7 @@
     "cross_listed_ids": [
       "AMSC466"
     ],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC470",
@@ -4319,7 +4444,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC471",
@@ -4389,7 +4514,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC472",
@@ -4401,7 +4526,8 @@
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- or higher in CMSC330 and CMSC351; and 1 course with a minimum grade of C- or higher from (MATH240, MATH341, MATH461, ENEE290).",
@@ -4489,7 +4615,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC473",
@@ -4509,9 +4635,9 @@
       "coreqs": null,
       "restrictions": "Permission of instructor and Permission of CMSC - Computer Science department.",
       "also_offered_as": null,
-      "credit_granted_for": "CMSC498P or CMSC473.",
-      "formerly": "CMSC498P.",
-      "additional_info": "Students will be paired with project advisors from the UMD faculty or alternatively, an industry advisor.  Recommended: Background or exposure to machine learning topics is strongly encouraged.     Students are encouraged to plan for projects results that can be published at academic conferences or will impact academic research."
+      "credit_granted_for": "CMSC473 or CMSC673 .",
+      "formerly": null,
+      "additional_info": "Students will be paired with project advisors from the UMD faculty or alternatively, an industry advisor.  Recommended: Background or exposure to machine learning topics is strongly encouraged.  Jointly offered with: CMSC673.   Students are encouraged to plan for projects results that can be published at academic conferences or will impact academic research. If students complete both CMSC473 and CMSC476,  only one course will count towards the CS major."
     },
     "prereq_tree": {
       "kind": "any_of",
@@ -4540,7 +4666,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC474",
@@ -4608,7 +4734,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC475",
@@ -4623,7 +4749,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "1 course with a minimum grade of C- from (MATH240, MATH341, MATH461, ENEE290, MATH243); and 1 course with a minimum grade of C- from (MATH241, MATH340); and 1 course with a minimum grade of C- from (MATH310, CMSC250).",
@@ -4632,7 +4759,7 @@
       "also_offered_as": null,
       "credit_granted_for": "MATH475 or CMSC475.",
       "formerly": null,
-      "additional_info": "Cross-listed with: MATH475. Credit only granted for MATH475 or CMSC475."
+      "additional_info": "Cross-listed with: MATH475."
     },
     "prereq_tree": {
       "kind": "all_of",
@@ -4746,7 +4873,40 @@
     "cross_listed_ids": [
       "MATH475"
     ],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMSC476",
+    "name": "Capstone in Artificial Intelligence",
+    "dept_id": "CMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Semester-long project course in which each student will identify and carry out a project related to the broad area of Artificial Intelligence, with the goal of working on a research project/paper or a software tool that may benefit the society.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC476 or CMSC676.",
+      "formerly": null,
+      "additional_info": "If students complete both CMSC473 and CMSC476, only one course will count towards the CS major. Pre-requisite: Minimum grade of C- in CMSC421 or CMSC422; and/or permission of CMNS-Computer Science department; or must be in the Computer Science graduate program. Jointly offered with: CMSC676."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC477",
@@ -4759,16 +4919,17 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": "1 course from (MATH240, MATH341, MATH461, ENEE290); and (ENEE467 or CMSC420).",
+      "prereqs": "1 course from (MATH240, MATH243, MATH341, MATH461, ENEE290); and (ENEE467 or CMSC420).",
       "coreqs": null,
       "restrictions": "Must be in the Robotics and Autonomous Systems minor; and permission of Computer Science department.",
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": "Students in the Robotics and Autonomous Systems minor should take ENEE467 as a prerequisite; Computer Science students not in the minor should take CMSC420."
+      "additional_info": "Students in the Robotics and Autonomous Systems minor should take ENEE467 as a prerequisite; Computer Science students not in the minor should take CMSC420.    Only Engineering students may use ENEE290 or MATH243 to satisfy the Linear Algebra prerequisite for CMSC477."
     },
     "prereq_tree": {
       "kind": "all_of",
@@ -4785,6 +4946,14 @@
             {
               "kind": "course",
               "course_id": "MATH240",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH243",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
@@ -4847,7 +5016,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC498A",
@@ -4855,17 +5024,18 @@
     "dept_id": "CMSC",
     "credits_min": 1.0,
     "credits_max": 1.0,
-    "description": "An individualized course designed to allow a student or students to pursue a selected topic not taught as a part of the regular course offerings under the supervision of a Computer Science faculty member. Credit according to work completed.",
+    "description": "Up to 3 additional research credits completed beyond the first 3 will be included in the total earned credits and GPA calculation for the degree as general electives. An individualized course designed to allow a student or students to pursue a selected topic not taught as a part of the regular course offerings under the supervision of a Computer Science faculty member. Credit according to work completed.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
-      "prereqs": null,
+      "prereqs": "A minimum grade of C- or higher in CMSC330 and CMSC351 Additional Information: A maximum of 3 credits of any version can be applied to the Computer Science major as an upper level elective.",
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
@@ -4878,12 +5048,29 @@
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CMSC330",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "CMSC351 Additional Information: A maximum of 3 credits of any version can be applied to the Computer Science major as an upper level elective"
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC498B",
@@ -4916,15 +5103,15 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC498C",
-    "name": "Selected Topics in Computer Science",
+    "name": "Selected Topics in Computer Science; Blockchains, Applied Cryptography, and CryptocurrencY",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "Topics include blockchains ranging from fundamentals like consensus, to privacy-preserving payments, smart contracts, and decentralized finance(DeFi). The course will also cover recent developments in appliedcryptography that are in increasing industrial usage such as zero-knowledge proofs and a small amount on multi-party computation and fully homomorphic encryption. It will look at what it takes to take these technologies from academic theory to real-world usage.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -4933,7 +5120,7 @@
       202608
     ],
     "raw": {
-      "prereqs": null,
+      "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; and permission of CMNS-Computer Science Department.",
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
@@ -4946,12 +5133,46 @@
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CMSC330",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CMSC351",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of CMNS-Computer Science Department"
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC498D",
@@ -4985,19 +5206,20 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC498E",
-    "name": "Selected Topics in Computer Science",
+    "name": "Selected Topics in Computer Science; Robotics",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "PREREQUISITES: Minimum grade C- in CMSC330 and CMSC351 and 1 course with  a minimum grade of C- from (MATH240, MATH341, MATH461); and permission of CMNS-Computer Science Department. In this course, we will give an overview on fundamental components of robotic systems, including the sensing and actuation, control and modeling of motion and perception, dynamics and kinematics, motion planning and manipulation of robots. Students will learn about implementation of basic simulation programs that produce interesting results and verify its correctness. The goal of this class is to get students an appreciation of computational methods and engineering issuesfor modeling robots. We will discuss various considerations and tradeoffs used in designing various methodologies (e.g., time, space, robustness, and generality). This will include data structures, algorithms, computational methods, simulation techniques, runtime complexity, system implementation and integration, in the context of multi-disciplinary design.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -5018,7 +5240,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC498F",
@@ -5051,7 +5273,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC498G",
@@ -5086,7 +5308,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC498J",
@@ -5119,7 +5341,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC498K",
@@ -5152,19 +5374,19 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
-    "course_id": "CMSC498R",
-    "name": "Selected Topics in Computer Science",
+    "course_id": "CMSC498N",
+    "name": "Selected Topics in Computer Science; The Science of Scams",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "Prerequisites: Minimum grade of C- in CMSC351 and CMSC330; and permission of CMNS-Computer Science department. An interdisciplinary examination of scams and online fraud, and how to defend against them. Topics include: the psychology of persuasion, the criminal enterprises running scams at industrial scale, the money-laundering pipelines, the legal gaps that let scammers evade justice, and the technology of modern fraud, from domain impersonation to AI voice cloning. Projects emphasize hands-on work with simulated scams.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202608
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -5185,7 +5407,106 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMSC498P",
+    "name": "Selected Topics in Computer Science; Generative AI",
+    "dept_id": "CMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "PREREQUISITES: Minimum grade of C- in CMSC330 and CMSC351; and 1 course with a minimum grade of C- from (MATH240, MATH341, MATH461, ENEE290); and 1 course with a minimum grade of C- in STAT400; or permission of instructor; and permission of CMNS-Computer Science Department. Introduces concepts, formulations, and applications of deep generative models for images, video, geometry, and text, including large language models. Covers scenarios mainly in computer vision and related areas such as robotics, biology, and language.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMSC498R",
+    "name": "Selected Topics in Computer Science; AI and Public Policy",
+    "dept_id": "CMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course will discuss soci etal issues raised by AI and potential public policy responses to them. We will first discuss some of the latest innovations in AI and how theyare being integrated into work and society. We will then discuss a ran ge of issues raised, including fairness and equity inAI systems, security issues raised by AI, privacy concerns and data ownership and energy and environmental issues raised by fueling AI. Students will be expected to read a wide range of both technical and policy material, and to discuss these readings in class.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in CMSC351, CMSC330 and CMSC320 Advances in Artificial Intelligence are presenting significant opportunities and potential challenges to society.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CMSC351",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CMSC330",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "CMSC320 Advances in Artificial Intelligence are presenting significant opportunities"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "potential challenges to society"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC498W",
@@ -5197,10 +5518,11 @@
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": null,
+      "prereqs": "Minimum grade of C- in CMSC351; and permission of CMNS-Computer Science Department.",
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
@@ -5213,12 +5535,29 @@
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CMSC351",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of CMNS-Computer Science Department"
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC498Y",
@@ -5226,12 +5565,13 @@
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "Prerequisites: Minimum grade of C- in CMSC351 and minimum grade of C- in any STAT400-level course; or DATA400; or ENEE324. Covers statistical inference and machine learning methods for analyzing genomic data. Examples of topics covered will include maximum likelihood(including composite and pseudo-likelihood functions), expectation-maximization, clustering algorithms, hidden markov models, statistical testing, MCMC and variational inference. Our focus will be on how these techniques are utilized to solve biological problems and the practical challenges that arise when analyzing large genomic data sets.",
+    "description": "PREREQUISITES: Minimum grade of C- in CMSC351 and minimum grade of C- in  any STAT400-level course; or DATA400; or ENEE324. Covers core concepts in statistical modeling and machine learning through applications in genomics. Students will learn fundamental approaches including hidden Markov models, neural networks, and transformers, whileexploring how these techniques are applied to biological predictionproblems. Topics include protein family prediction,RNA secondary structure prediction, protein structure prediction, and protein languagemodels. Particular emphasis will be placed on the full machine learning workflow, including data curation, model training, and evaluation using both general and domain-specific metrics. No prior knowledge of biology is required.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -5252,15 +5592,15 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC498Z",
-    "name": "Selected Topics in Computer Science; Differentiable Programming",
+    "name": "Selected Topics in Computer Science; Differentiable Programming for Agentic AI and Physical Intelligence",
     "dept_id": "CMSC",
-    "credits_min": 3.0,
-    "credits_max": 3.0,
-    "description": "Prerequisites: Minimum grade of C- in CMSC351, CMSC330 and CMSC421; CMSC422 preferred; and permission of the CMNS-Computer Science department. This course is an introduction to differentiable Programming, a new programming paradigm in which a numerical program can be differentiated through automatic differentiation, allowing gradient-based optimization of parameters in the program. It has broad applications in Computer Graphics, Computer Vision, Deep Learning, Quantum Computing, System Control, and many more. The course assumes a good working knowledge of linear algebra and differentiation. The course experience includes hands-on projects with differentiable programming for agentic AI systemsand physical intelligence.",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Jointly offered with:CMSC838B PREREQUISITES: Minimum grade of C- in CMSC421 or CMSC422;and permission of the CMNS-Computer Science department. This course is an introduction to differentiable Programming, a new programming paradigm in which a numerical program can be differentiated through automatic differentiation, allowing gradient-based optimization of parameters in the program. It has broad applications in Computer Graphics, Computer Vision, Deep Learning, Quantum Computing, System Control, and many more. The course assumes a good working knowledge of linear algebra and differentiation. The course experience includes hands-on projects with differentiable programming for agentic AI systemsand physical intelligence.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -5286,7 +5626,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC499A",
@@ -5294,17 +5634,18 @@
     "dept_id": "CMSC",
     "credits_min": 1.0,
     "credits_max": 1.0,
-    "description": "Students are provided with an opportunity to participate in a computer science research project under the guidance of a faculty advisor. Format varies. Students and supervising faculty member will agree to a research plan which must be approved by the department. As part of each research plan, students should produce a final paper delineating their contribution to the field.",
+    "description": "Up to 3 additional research credits completed beyond the first 3 will be included in the total earned credits and GPA calculation for the degree as general electives. Students are provided with an opportunity to participate in a computer science research project under the guidance of a faculty advisor. Format varies. Students and supervising faculty member will agree to a research plan which must be approved by the department. As part of each research plan, students should produce a final paper delineating their contribution to the field.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
-      "prereqs": null,
+      "prereqs": "A minimum grade of C- or higher in CMSC330 and CMSC351 Additional Information: A maximum of 3 credits of any version can be applied to the Computer Science major as an upper level elective.",
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
@@ -5317,12 +5658,29 @@
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CMSC330",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "CMSC351 Additional Information: A maximum of 3 credits of any version can be applied to the Computer Science major as an upper level elective"
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC601",
@@ -5337,42 +5695,25 @@
       202608
     ],
     "raw": {
-      "prereqs": "CMSC423; or equivalent.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": "CMSC828O or CMSC601.",
       "formerly": "CMSC828O.",
-      "additional_info": null
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course CMSC423.   Must be in the Graduate Program in Computer Science. All other graduate students must request permission."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "CMSC423",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "equivalent"
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC614",
@@ -5393,7 +5734,7 @@
       "also_offered_as": null,
       "credit_granted_for": "CMSC818O or CMSC614.",
       "formerly": "CMSC818O.",
-      "additional_info": "Recommended: Knowledge of C programming."
+      "additional_info": "Recommended: Knowledge of C programming.   Must be in the Graduate Program in Computer Science. All other graduate students must request permission"
     },
     "prereq_tree": {
       "kind": "all_of",
@@ -5405,7 +5746,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC616",
@@ -5418,7 +5759,8 @@
     "core": [],
     "semesters_offered": [
       202508,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "CMSC411 and CMSC412; or permission of instructor.",
@@ -5427,7 +5769,7 @@
       "also_offered_as": null,
       "credit_granted_for": "CMSC616 or CMSC818X.",
       "formerly": "CMSC818X.",
-      "additional_info": "Must be in the Graduate Program in Computer Science. All other graduate students must request permission."
+      "additional_info": null
     },
     "prereq_tree": {
       "kind": "any_of",
@@ -5473,7 +5815,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC624",
@@ -5486,45 +5828,29 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": "CMSC424; or students who have taken courses with comparable content may contact the department.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": "CMSC624 or CMSC828N.",
       "formerly": "CMSC828N.",
-      "additional_info": null
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course CMSC424.   Must be in the Computer Science Master's or Doctoral program; or permission of the instructor."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "CMSC424",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC631",
@@ -5582,7 +5908,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC634",
@@ -5615,7 +5941,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC651",
@@ -5648,7 +5974,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC656",
@@ -5665,50 +5991,25 @@
       202608
     ],
     "raw": {
-      "prereqs": "CMSC451, CMSC452, or CMSC456.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": "CMSC656 or CMSC858K.",
       "formerly": "CMSC858K.",
-      "additional_info": null
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate courses CMSC451, CMSC452, or CMSC456.   Must be in the Graduate Program in Computer Science. All other graduate students must request permission"
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "CMSC451",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "course",
-          "course_id": "CMSC452",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "course",
-          "course_id": "CMSC456",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC657",
@@ -5724,25 +6025,25 @@
       202608
     ],
     "raw": {
-      "prereqs": "Familiarity with complex numbers and basic concepts in linear algebra (e.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": "CMSC657 or CMSC858K.",
       "formerly": "CMSC858K.",
-      "additional_info": "Previous background in quantum mechanics or theory of computation is not required. g., eigenvalues, eigenvectors, Hermitian and unitary matrices) is required.   Must be in the Graduate Program in Computer Science. All other graduate students must request permission."
+      "additional_info": "Previous background in quantum mechanics or theory of computation is not required.    Familiarity with complex numbers and basic concepts in linear algebra (e.g., eigenvalues, eigenvectors, Hermitian and unitary matrices) is required.Must be in the Graduate Program in Computer Science. All other graduate students must request permission."
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [],
-      "text": "Familiarity with complex numbers and basic concepts in linear algebra (e.g., eigenvalues, eigenvectors, Hermitian and unitary matrices) is required"
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC660",
@@ -5778,7 +6079,7 @@
     "cross_listed_ids": [
       "AMSC660"
     ],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC661",
@@ -5791,30 +6092,117 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": "Must have knowledge of Matlab or Python.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": "AMSC661 or CMSC661.",
       "formerly": null,
-      "additional_info": "Must have basic knowledge of ordinary and partial differential equations (MATH246 and MATH462 or equivalent, or permission of instructor). Cross-listed with: AMSC661."
+      "additional_info": "Must have knowledge of Matlab or Python. Cross-listed with: AMSC661.   Must have basic knowledge of ordinary and partial differential equations similar to the content offered in undergraduate courses MATH246 and MATH462.Must be in the Computer Science Master's or Doctoral program; or permission of the instructor."
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [],
-      "text": "Must have knowledge of Matlab or Python"
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [
       "AMSC661"
     ],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMSC663",
+    "name": "Advanced Scientific Computing I",
+    "dept_id": "CMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In the sequence Advanced Scientific Computing I & Advanced Scientific Computing II, (CMSC663/CMSC663 and AMSC664/CMSC664, respectively) students work on a year-long individual project to develop software for a scientific task in a high performance computing environment. Lectures will be given on available computational environments, code development, implementation of parallel algorithms.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "AMSC660 or CMSC660; and (AMSC661 or CMSC661).",
+      "coreqs": null,
+      "restrictions": "Permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC663 or CMSC663.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: AMSC663."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "AMSC660",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CMSC660",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "AMSC661",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CMSC661",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "AMSC663"
+    ],
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC665",
@@ -5835,7 +6223,7 @@
       "also_offered_as": null,
       "credit_granted_for": "AMSC808N, CMSC828V, AMSC665 or CMSC665.",
       "formerly": "AMSC808N and CMSC828V.",
-      "additional_info": "Students are assumed to have background in Real Analysis (MATH 410), probability theory (STAT 410), and Partial Differential Equations (MATH462). Recommended: AMSC660 or AMSC661. Cross-listed with: AMSC665.    If these courses (or their equivalent) have not been taken, ask for the instructor's permission."
+      "additional_info": "Students are assumed to have background in Real Analysis (MATH 410), probability theory (STAT 410), and Partial Differential Equations (MATH462). Recommended: AMSC660 or AMSC661. Cross-listed with: AMSC665.    If these courses (or their equivalent) have not been taken, ask for the instructor's permission.Must be in the Graduate Program in Computer Science. All other graduate students must request permission"
     },
     "prereq_tree": {
       "kind": "all_of",
@@ -5849,7 +6237,7 @@
     "cross_listed_ids": [
       "AMSC665"
     ],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC673",
@@ -5865,42 +6253,58 @@
       202608
     ],
     "raw": {
-      "prereqs": "Minimum grade of C-in CMSC421 or CMSC422.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
-      "credit_granted_for": "CMSC673, CMSC798P, CMSC473, or CMSC498P.",
-      "formerly": "CMSC798P.",
-      "additional_info": "Jointly offered with: CMSC473.  Must be in the Graduate Program in Computer Science. All other graduate students must request permission."
+      "credit_granted_for": "CMSC673 or CMSC473.",
+      "formerly": null,
+      "additional_info": "Only one of CMSC673 and CMSC676 may be counted toward Computer Science degree requirements. Recommended: Minimum grade of C- in CMSC421 or CMSC422. Jointly offered with: CMSC473.  Must be in the Graduate Program in Computer Science. All other graduate students must request permission."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "CMSC421",
-          "min_grade": "C-",
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "course",
-          "course_id": "CMSC422",
-          "min_grade": "C-",
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMSC676",
+    "name": "Capstone in Artificial Intelligence",
+    "dept_id": "CMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Semester-long project course in which each student will identify and carry out a project related to the broad area of Artificial Intelligence, with the goal of working on a research project/paper or a software tool that may benefit the society.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC476 or CMSC676.",
+      "formerly": null,
+      "additional_info": "Only one of CMSC673 and CMSC676 may be counted toward Computer Science degree requirements. Recommended: Minimum grade of C- in CMSC421 or CMSC422. Jointly offered with: CMSC476."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC701",
@@ -5934,7 +6338,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC702",
@@ -5956,7 +6360,7 @@
       "also_offered_as": null,
       "credit_granted_for": "CMSC702 or CMSC829A.",
       "formerly": "CMSC829A.",
-      "additional_info": null
+      "additional_info": "Must be in the Graduate Program in Computer Science. All other graduate students must request permission"
     },
     "prereq_tree": {
       "kind": "all_of",
@@ -5968,7 +6372,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC711",
@@ -5981,45 +6385,29 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": "CMSC412; or students who have taken courses with comparable content may contact the department.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": null
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course CMSC412. Must be in the Computer Science Master's or Doctoral program; or permission of the instructor."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "CMSC412",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC714",
@@ -6032,62 +6420,29 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": "CMSC411 and CMSC412; or permission of instructor.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": null
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate courses CMSC411 and CMSC412. Must be in the Computer Science Master's or Doctoral program; or permission of the instructor."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "all_of",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "CMSC411",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "CMSC412",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "permission of instructor"
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC722",
@@ -6145,7 +6500,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC723",
@@ -6161,37 +6516,20 @@
       202608
     ],
     "raw": {
-      "prereqs": "Minimum grade of C- in CMSC422; and permission of CMNS-Computer Science department.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": "CMSC723, LING723, or INST735.",
       "formerly": null,
-      "additional_info": "CMSC students may only receive PhD Comp.  Cross-listed with: INST735, LING723.   credit for CMSC723 or CMSC823, not both.Must be in the Graduate Program in Computer Science. All other graduate students must request permission."
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course CMSC422. Cross-listed with: INST735, LING723.   CMSC students may only receive PhD Comp. credit for CMSC723 or CMSC823, not both.Must be in the Graduate Program in Computer Science. All other graduate students must request permission."
     },
     "prereq_tree": {
       "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "CMSC422",
-          "min_grade": "C-",
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "permission of CMNS-Computer Science department"
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
@@ -6199,7 +6537,7 @@
       "INST735",
       "LING723"
     ],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC724",
@@ -6220,7 +6558,7 @@
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": null
+      "additional_info": "Must be in the Graduate Program in Computer Science. All other graduate students must request permission"
     },
     "prereq_tree": {
       "kind": "all_of",
@@ -6232,7 +6570,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC725",
@@ -6300,7 +6638,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC730",
@@ -6333,7 +6671,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC731",
@@ -6366,7 +6704,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC733",
@@ -6399,7 +6737,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC734",
@@ -6412,53 +6750,29 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": "CMSC434; or students who have taken courses with comparable content may contact the department; or permission of instructor.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": null
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course CMSC434. Must be in the Computer Science Master's or Doctoral program; or permission of the instructor."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "CMSC434",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "permission of instructor"
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC740",
@@ -6474,59 +6788,25 @@
       202608
     ],
     "raw": {
-      "prereqs": "MATH240 and CMSC420; or permission of instructor.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": "Must be in the Graduate Program in Computer Science. All other graduate students must request permission."
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course MATH240 and CMSC420. Must be in the Graduate Program in Computer Science. All other graduate students must request permission."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "all_of",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "MATH240",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "CMSC420",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "permission of instructor"
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC751",
@@ -6541,52 +6821,27 @@
       202608
     ],
     "raw": {
-      "prereqs": "CMSC451; or ENEE641; or students who have taken courses with comparable content may contact the department.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": "ENEE459P, ENEE651, ENEE759K or CMSC751.",
       "formerly": "ENEE759K.",
-      "additional_info": "Cross-listed with: ENEE651."
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate courses CMSC451 or ENEE641; or students who have taken courses with comparable content may contact the department. Cross-listed with: ENEE651."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "CMSC451",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "course",
-          "course_id": "ENEE641",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [
       "ENEE651"
     ],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC752",
@@ -6620,7 +6875,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC754",
@@ -6636,59 +6891,25 @@
       202608
     ],
     "raw": {
-      "prereqs": "CMSC451 and CMSC420; or permission of instructor.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": null
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate courses CMSC451 and CMSC420. Must be in the Graduate Program in Computer Science. All other graduate students must request permission"
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "all_of",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "CMSC451",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "CMSC420",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "permission of instructor"
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC756",
@@ -6700,78 +6921,31 @@
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": "CMSC420, CMSC106, CMSC466, and MATH240; or equivalent.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": "Must be in the Computer Science Master's or Doctoral programs.",
       "also_offered_as": null,
       "credit_granted_for": "CMSC818N or CMSC756.",
       "formerly": "CMSC818N.",
-      "additional_info": null
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate courses CMSC420, CMSC106, CMSC466, and MATH240.    Cross-listed with ENEE759R. Credit granted only for CMSC756 or ENEE759R. Must be in the Computer Science Master's or Doctoral program; or permission of the instructor."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "all_of",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "CMSC420",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "CMSC106",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "CMSC466",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "MATH240",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "equivalent"
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
-    "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "cross_listed_ids": [
+      "ENEE759R"
+    ],
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC764",
@@ -6784,7 +6958,8 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": "MATH410 or equivalent; or permission of instructor.",
@@ -6793,7 +6968,7 @@
       "also_offered_as": null,
       "credit_granted_for": "AMSC607, AMSC764, or CMSC764.",
       "formerly": null,
-      "additional_info": null
+      "additional_info": "Must be in the Computer Science Master's or Doctoral program; or permission of the instructor."
     },
     "prereq_tree": {
       "kind": "any_of",
@@ -6839,7 +7014,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC798",
@@ -6854,7 +7029,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -6875,7 +7051,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC799",
@@ -6890,7 +7066,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -6911,7 +7088,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC800",
@@ -6924,7 +7101,8 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -6945,7 +7123,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC801",
@@ -6979,7 +7157,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC818B",
@@ -7012,7 +7190,40 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMSC818C",
+    "name": "Advanced Topics in Computer Systems; Verified Systems Programming with Proof Agents",
+    "dept_id": "CMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Must be in the Computer Science Master's or Doctoral program; or permission of the instructor. This course explores the design and implementation of mechanically verif ied systems software, including operating systems, compilers, and virtua l machines. The course combines foundations from program verification, t heorem proving, and systems programming with emerging AI-assisted workfl ows that pair proof assistants with coding assistants. Students will stu dy representative verified systems, evaluate current tools, and gain han ds-on experience specifying, implementing, and proving correctness prope rties of systems code.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC818G",
@@ -7046,7 +7257,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC818I",
@@ -7054,7 +7265,7 @@
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "Must be in the Graduate Program in Computer Science. All other graduate students must request permission.",
+    "description": "Must be in the Graduate Program in Computer Science. All other graduate students must request permission. This course will cover advanced topics in Large Language Models (LLMs) for cybersecurity, as well as security and privacy issues of LLMs, with a focus on applications and risks of coding agents. We will explore topics including but not limited to agentic methods for security vulnerability detection and patching, securing coding agents, malicious agent skills, and privacy issues of coding agents.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -7080,7 +7291,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC818J",
@@ -7088,7 +7299,7 @@
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "Cross-listed with ENEE759c.  Must be in the Graduate Program in Computer Science. All other graduate students must request permission.",
+    "description": "Cross-listed with ENEE759c.  Must be in the Graduate Program in Computer Science. All other graduate students must request permission. Explores the design and evaluation of domain-specific architectures (DSAs), or hardware accelerators, for applications such as deep learning, computer vision, scientific computing, and databases. Topics include parallelism, memory-access optimization, data specialization, systolic arrays, near-data processing, hardware-software co-design, and trade-offs among performance, power, area, and generality. The course emphasizes recent research through paper readings and discussions, programming assignments involving DSA implementations or studies, and a research-oriented final project.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -7114,7 +7325,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC818Q",
@@ -7148,19 +7359,20 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC818T",
-    "name": "Advanced Topics in Computer Systems; Applied Cryptographic Systems and Privacy Enhancing Technologies.",
+    "name": "Advanced Topics in Computer Systems; Applied Cryptographic Systems and Privacy Enhancing Technologies",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "Must be in the Computer Science Master's or Doctoral program; or permission of the instructor. The course is a seminar structured around selected papers and a course project on advanced cryptographic systems. This will cover systems for privacy-preserving analytics, private information retrieval, encrypted messaging and moderation, privacy-preserving payments, and identity systems and anonymous credentials. This course is intended for computer science graduate students and advanced undergraduates with an interest in the area. Undergraduates should have taken a previous security or cryptography class.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202508
+      202508,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -7181,7 +7393,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC818V",
@@ -7215,20 +7427,54 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
-    "course_id": "CMSC828C",
-    "name": "Advanced Topics in Information Processing",
+    "course_id": "CMSC818Y",
+    "name": "Advanced Topics in Computer Systems",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "Cross-listed with ENEE633. Credit will be only granted for CMSC828C or ENEE633. The goal is to introduce mathematical pattern analysis and recognition. Emphasis is given to parametric and non-parametric statistical pattern recognition methods and clustering with applications to speech, image and video recognition.",
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMSC828C",
+    "name": "Advanced Topics in Information Processing; Statistical Pattern Recognition",
+    "dept_id": "CMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with ENEE633. Credit will be only granted for CMSC828C or ENEE633. Must be in the Computer Science Master's or Doctoral program; or permission of the instructor. The goal is to introduce mathematical pattern analysis and recognition. Emphasis is given to parametric and non-parametric statistical pattern recognition methods and clustering with applications to speech, image and video recognition.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": "MATH461; or students who have taken courses with comparable content may contact the department; or permission of instructor.",
@@ -7274,7 +7520,40 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMSC828D",
+    "name": "Advanced Topics in Information Processing; Large Language Models and AI Agents: Foundations and Recent  Advances",
+    "dept_id": "CMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The course explores recent and emerging research directions in large language models, from their foundations and training methods to their deployment as autonomous agents. Topics span model foundations (model architecture, optimizer) and scaling laws, test-time reasoning, efficient inference, and self-improving agent systems. The course emphasizes critical evaluation of recent findings, connections between empirical advances and theoretical understanding, and the exploration of new research questions in the field.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC828F",
@@ -7308,7 +7587,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC828G",
@@ -7316,7 +7595,7 @@
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "Focus on computer systems and parallel computing research for advancing machine learning, in particular, deep learning. Topics include profiling and parallel scaling of deep learning workloads, kernel optimizations, optimizers, parallel deep learning and inference, and hardware-software co-design.",
+    "description": "Focus on computer systems and parallel computing research for advancing machine learning, in particular, large language model (LLM) systems. Topics include GPU data compression, KV cache and memory management, profiling and parallel scaling of LLM workloads, kernel optimizations, optimizers, parallel training and inference, and hardware-software co-design. Must be in the Graduate Program in Computer Science. All other graduate students must request permission.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -7343,7 +7622,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC828I",
@@ -7377,11 +7656,11 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC828J",
-    "name": "Advanced Topics in Information Processing; Common-sense Reasoning and Natural Language Understanding",
+    "name": "Advanced Topics in Information Processing",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
@@ -7389,7 +7668,8 @@
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202508
+      202508,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -7410,7 +7690,40 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMSC828L",
+    "name": "Advanced Topics in Information Processing; Representation Learning for Active Sensors",
+    "dept_id": "CMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This seminar will explore how to learn meaningful, generalizable, and transferable representations from physical sensing and scientific measurement modalities, including radar, sonar, LiDAR, cryo-EM, and beyond. We will examine how these modalities acquire and encode information, the physical principles governing their measurements, and the challenges they pose for representation learning. We will critically examine the assumptions of foundational representation learning methods underlying assumptions and investigate when and why techniques developed for natural images, language, and conventional audio may fail to generalize.We will take a deep dive into how measurement physics can inform the design of representations, tokenization strategies, model architectures, data augmentations, and learning objectives.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC828V",
@@ -7444,15 +7757,15 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC829C",
-    "name": "Advanced Topics in Bioinformatics and Computational Biology",
+    "name": "Advanced Topics in Bioinformatics and Computational Biology; Algorithms, AI, and Hardware for Biological Data",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "Must be in the Computer Science Master's or Doctoral programs, or permission of instructor. Computational methods and hardware systems play an important role in biological research, enabling the analysis of large, complex datasets ofbiological data such as DNA, RNA, and proteins. This course covers cutting-edge and fundamental research papers on algorithms, AI methods, and hardware accelerators for bioinformatics. Papers are selected from diverse areas including genomics, transcriptomics, proteomics, protein structure prediction, and emerging computing paradigms. This is a seminar-style course intended for graduate students and advanced undergraduates with astrong research interest in bioinformatics. No prior knowledge of biology is required.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -7478,15 +7791,15 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC838B",
-    "name": "Advanced Topics in Programming Languages; Differentiable Programming",
+    "name": "Advanced Topics in Programming Languages; Differentiable Programming for Agentic AI and Physical Intelligence",
     "dept_id": "CMSC",
-    "credits_min": 3.0,
-    "credits_max": 3.0,
-    "description": "",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Must be in the Graduate Program in Computer Science. All other graduate students must request permission. Jointly offered with:CMSC498Z This course is an introduction to differentiable Programming, a new programming paradigm in which a numerical program can be differentiated through automatic differentiation, allowing gradient-based optimization of parameters in the program. It has broad applications in Computer Graphics, Computer Vision, Deep Learning, Quantum Computing, System Control, and many more. The course assumes a good working knowledge of linear algebra and differentiation. The course experience includes hands-on projects with differentiable programming for agentic AI systemsand physical intelligence.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -7512,7 +7825,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC838E",
@@ -7546,7 +7859,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC838L",
@@ -7579,7 +7892,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC838M",
@@ -7613,15 +7926,15 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC838N",
-    "name": "Advanced Topics in Programming Languages",
+    "name": "Advanced Topics in Programming Languages; Language-based Security",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "Must be in the Computer Science Master's or Doctoral programs, or permis sion of instructor. Software is often designed with vague and unprincipled notions of correctness, opening the door to security and privacy vulnerabilities. To teach students how to create software and systems with guarantees of correct and secure execution, this course explores the formal foundations of computer security through the lens of language-based security. Topics include types for security (e.g., information flow typesystems, typed assembly, wasm),formal semantics, security policies and specification, safety- and hyper-properties, secure compilation, andlightweight verification techniques, such as model checking. Studentswill also do in-depth readings on cutting-edge research in this space.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -7646,7 +7959,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC839A",
@@ -7680,7 +7993,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC839C",
@@ -7714,7 +8027,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC839E",
@@ -7748,7 +8061,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848A",
@@ -7756,7 +8069,7 @@
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "Must be in the Graduate Program in Computer Science. All other graduate students must request permission. AI-based agents need to operate in complex environments to make sequences of decisions to achieve some known goal. Many learning frameworks for sequential decision making exist, including reinforcement learning, imitation learning, learning from instructions, and others. In this course we will cover the foundations of all these methods, building up to modern AI-based agents that are enabled by large foundation models such as large language models and large vision/language models.",
+    "description": "Trustworthy ML introduces concepts of trustworthiness in machine learning, drawn from computer science, systems engineering, human-computer interaction, psychology, and philosophy. Trustworthiness topics include robustness, uncertainty, fairness, transparency, values alignment, AI safety, etc. The course should be accessible to anyone with an introductory background in machine learning, such as would be acquired in CMSC 422, INST 737, or equivalent.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -7781,7 +8094,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848B",
@@ -7815,15 +8128,15 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848G",
-    "name": "Selected Topics in Information Processing",
+    "name": "Selected Topics in Information Processing; Advanced Machine Learning and Biomedical Data Science",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "Students will study cutting-edge advanced research topics in machine learning and biomedical data science. The main objective is to cover the underlying mathematical concepts and representative algorithms, paper reading, and implementation. The course project will implement the deep learning model with solving image classification tasks.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -7832,25 +8145,50 @@
       202608
     ],
     "raw": {
-      "prereqs": null,
+      "prereqs": "Minimum grade of C- or higher in CMSC421 or CMSC422 or equivalent.",
       "coreqs": null,
-      "restrictions": null,
+      "restrictions": "Must be in the Computer Science Master's or Doctoral programs, or permission of instructor.",
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CMSC421",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CMSC422",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "equivalent"
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848H",
@@ -7883,7 +8221,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848I",
@@ -7917,7 +8255,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848K",
@@ -7951,7 +8289,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848M",
@@ -7985,7 +8323,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848N",
@@ -8019,7 +8357,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848O",
@@ -8052,7 +8390,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848P",
@@ -8060,7 +8398,7 @@
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "Must be in the Graduate Program in Computer Science. All other graduate students must request permission. This course covers core topics in machine learning theory, including generalization bounds in the offline setting (including VC dimension, one-inclusion graphs, compression schemes) and regret bounds in the online setting (including multiplicative weights, Littlestone dimension). We will also explore advanced topics such as adversarial robustness, the intersection of game theory and learning, etc.",
+    "description": "Must be in the Graduate Program in Computer Science. All other graduate students must request permission. This lecture-based, proof-oriented course focuses on foundational tools in learning theory, including generalization in the offline setting and regret bounds in the online setting, while also exploring active research directions. Machine learning theory asks questions such as: What guarantees can we prove for practical ML methods? What determines the inherent difficulty of different ML problems?",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -8086,7 +8424,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848Q",
@@ -8119,15 +8457,15 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848R",
-    "name": "Selected Topics in Information Processing",
+    "name": "Selected Topics in Information Processing; Language Model Interpretability",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "This course focuses on state-of-the-art methods for interpreting neural language models and understanding their learned behaviors. We will discuss approaches centered on both understanding models internal mechanisms/representations and attributing behaviors back to the training data. We will focus on understanding model behaviors including hallucination, factuality, memorization, and explanation/reasoning elicitation. If time allows, we will discuss recent developments in ameliorating learned behaviors, such as model editing, unlearning, and steering. This is primarily a seminar course focused on paper readings and presentations.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -8137,7 +8475,7 @@
     "raw": {
       "prereqs": null,
       "coreqs": null,
-      "restrictions": null,
+      "restrictions": "Must be in the Computer Science Master's or Doctoral program; or permission of instructor.",
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
@@ -8153,19 +8491,20 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848T",
-    "name": "Selected Topics in Information Processing",
+    "name": "Selected Topics in Information Processing; Frontiers in Multilingual AI",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "Must be in the Computer Science Master's or Doctoral program; or permission of the instructor. This course examines multilingual AI as both a toolkit for solving real- world problems and a lens for identifying limitations of current methods . Topics include multilingual large language models, representation lear ning, cross-lingual transfer, fairness, inclusivity, and human-centered evaluation to design technology that supports user needs. Students will read and discuss research papers, and develop projects addressing issues  around the design and impact of multilingual AI.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -8186,7 +8525,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848U",
@@ -8219,7 +8558,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848V",
@@ -8252,7 +8591,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848W",
@@ -8285,15 +8624,15 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848X",
-    "name": "Selected Topics in Information Processing",
+    "name": "Selected Topics in Information Processing; Robot Learning",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "We will focus on visuomotor policy learning for manipulation, covering topics such as behavior cloning, offline/online RL, sim-to-realtransfer, and multimodal perception (vision, touch, force). We will alsodiscuss challenges in robotics such as embodiment, data efficiency, and generalization across tasks and platforms, along with emerging directions like foundation models and world models. This is a seminar-style course based on recent research papers, with student presentations and a final project.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -8302,7 +8641,7 @@
     "raw": {
       "prereqs": null,
       "coreqs": null,
-      "restrictions": null,
+      "restrictions": "Must be in the Computer Science Master's or Doctoral program; or permission of instructor This course introduces core methods for enabling robots to learn from data.",
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
@@ -8318,15 +8657,15 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC848Y",
-    "name": "Selected Topics in Information Processing",
+    "name": "Selected Topics in Information Processing; AI, Public Policy, and Society",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "Must be in the Graduate Program in Computer Science. All other graduate students must request permission This course is a seminar that focuses on analyzing a dual question: how advancements in AI are shaping policy, political, and societal discourse; and, how is policy treating AI as a subject of governance, and how should AI be governed? This course aims to have CS/AI students engage deeply with literature in international relations, political science, computer science, and engineering. The goal of the course is for students to engage critically with their own CS research and its current and potential integration with society.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -8351,7 +8690,40 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMSC858C",
+    "name": "Advanced Topics in Theory of Computing; Randomized Algorithms",
+    "dept_id": "CMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "It is well-understood by now that allowing algorithms to make random choices improves our capabilities in essentially every area of computer science, discrete math, and in various application areas. We will develop the underlying theory and various powerful techniques, and see applications in areas including networking, machine learning, and optimization. A basic exposure to probability, and strong interest in algorithms and general mathematical reasoning, are the main prerequisites.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC858G",
@@ -8384,7 +8756,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC858I",
@@ -8417,7 +8789,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC858J",
@@ -8450,15 +8822,15 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC858L",
-    "name": "Advanced Topics in Theory of Computing",
+    "name": "Advanced Topics in Theory of Computing; Quantum Complexity",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "Must be in the Computer Science Master's or Doctoral programs, or permis sion of instructor. Complexity theory is the study and classification of the difficulty of computational problems. This class will give an overview of the major results and techniques of quantum complexity. In quantum complexity theory , we add new quantum-inspired complexity classes and study their relationships to classical complexity classes and problems. We also study the complexity of quantum-related computational problems.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -8483,15 +8855,15 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC858N",
-    "name": "Advanced Topics in Theory of Computing",
+    "name": "Advanced Topics in Theory of Computing; Scalable Parallel Algorithms and Data Structures",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "Must be in the Graduate Program in Computer Science. All other graduate students must request permission. This is a research-oriented course on parallel algorithms. The main goal is to develop a rigorous understanding of parallel algorithm design and analysis. The later parts of the course will study a variety of applications which can benefit from fast, scalable, and theoretically-efficient parallel implementations.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
@@ -8516,7 +8888,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC858P",
@@ -8549,7 +8921,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC858Q",
@@ -8582,7 +8954,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC858U",
@@ -8615,19 +8987,20 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC858Y",
-    "name": "Advanced Topics in Theory of Computing",
+    "name": "Advanced Topics in Theory of Computing; Quantum Computer Systems",
     "dept_id": "CMSC",
     "credits_min": 3.0,
     "credits_max": 3.0,
-    "description": "",
+    "description": "Must be in the Computer Science Master's or Doctoral program; or permission of the instructor. This course explores topics in quantum computer systems design, including quantum programming, formal verification, compilation, operating systems, and error correction. Students will read and discuss selected research papers and undertake a semester-long research project, individually or in groups. A background in probability, linear algebra, and software systems (PL, architecture, or OS) is expected. Prior experience in quantum computing is helpful but not required.",
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202601
+      202601,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -8648,7 +9021,40 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMSC878D",
+    "name": "Advanced Topics in Numerical Methods",
+    "dept_id": "CMSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC898",
@@ -8663,7 +9069,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -8684,7 +9091,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "CMSC899",
@@ -8699,7 +9106,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -8720,6 +9128,6 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-07"
+    "fetched_on": "2026-12-28"
   }
 ]

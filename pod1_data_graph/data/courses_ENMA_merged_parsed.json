@@ -1,0 +1,2551 @@
+[
+  {
+    "course_id": "ENMA165",
+    "name": "Introduction to Programming with Python",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces concepts of computer programming using Python from the point-of-view of engineers and scientists (as opposed to computer science). Students will learn the fundamentals of writing and implementing code, and exposed to practical aspects of programming as may be relevant to their studies and careers in the materials field. Topics/activities of note include data management and analysis, laboratory-related scripting, simple automation, and introduction to computational materials concepts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENEE140, ENBC105 or ENMA165.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA180",
+    "name": "Materials Science and Engineering: The Field and the Future",
+    "dept_id": "ENMA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Overview of the profession and the components of the Materials Science and Engineering program. Students will become familiar with the departmental faculty, areas of specialization within MSE, professional society student chapter, research opportunities and other resources available to students.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA201",
+    "name": "Bigger, Faster, Better: The Quest for Absolute Technology",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Can one prevent the transformation of technology from a friend to foe? Constant technological change characterizes our current lives and future, but ambivalence marks our relationships with technology. Students will be introduced to concepts necessary to understand scientific, engineering and societal driving forces of selected technological transformations, and the conflicts inherent in introduction of new technologies. We investigate approaches to judicious implementation of technology to prevent it changing from friend to foe.",
+    "gen_ed": [
+      [
+        "DSNS",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA201 or ENMA289A.",
+      "formerly": "ENMA289A.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA300",
+    "name": "Introduction to Materials Engineering",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Structure of materials, chemical composition, phase transformations, corrosion and mechanical properties of metals, ceramics, polymers and related materials. Materials selection in engineering applications.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENES100; and must have completed or be concurrently enrolled in PHYS260; and permission of ENGR-Materials Science & Engineering department.",
+      "coreqs": "MATH241.",
+      "restrictions": "Permission of ENGR-Mechanical Engineering department, or ENGR-Chemical Engineering department, or ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA300 or ENME382.",
+      "formerly": null,
+      "additional_info": "Recommended: PHYS261 .  Cross-listed with: ENME382."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENES100",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS260",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Materials Science & Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [
+      "MATH241"
+    ],
+    "cross_listed_ids": [
+      "ENME382"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA301",
+    "name": "Modern Materials Engineering",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Five topical areas will be presented, each leading up to specific applications that have recently come to market or are currently experiencing heavy research and development. The goal of each module will be to introduce the basic materials science principles necessary to understand these new areas.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENMA300.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMA300",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA312",
+    "name": "Experimental Methods in Materials Science",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to experimental methods in materials   characterization; synthesis of colloidal nanoparticles; X-ray diffraction and light scattering; optical microscopy; thermal conductivity and expansion; electrical measurements; heat capacity; computational materials design.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENMA300.",
+      "coreqs": "ENMA460.",
+      "restrictions": "Junior standing or higher.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMA300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [
+      "ENMA460"
+    ],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA362",
+    "name": "Mechanical Properties",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The main objective of this course is to understand the properties and mechanisms that control the mechanical performance of materials, such as metals, ceramics, polymers, and composites. In addition to a theoretical understanding of mechanical properties, this course will also teach experimental methods used to determine various mechanical properties of engineering materials.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENMA300.",
+      "coreqs": null,
+      "restrictions": "Junior standing or higher; and permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA457, ENMA362, or ENMA657.",
+      "formerly": "ENMA362.",
+      "additional_info": "Jointly offered with: ENMA657. . For ENMA majors only."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMA300",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA401",
+    "name": "Continuum Modeling of Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces continuum modeling techniques in materials science and engineering. This course covers and emphasizes the applications of continuum modeling techniques using COMSOL software package in simulating a range of materials phenomena and properties. Specific topics of continuum modeling include: The construction and analyses of continuum models using COMSOL software package; Structural mechanics; Heat transfer; Electrical current; Chemical species transport; Fluid flow; Multi-physics models coupling above phenomena.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENMA362, PHYS270, PHYS271, and MATH246; or equivalent; and ENMA165 or MATH206.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA401 or ENMA489C.",
+      "formerly": "ENMA489C.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "ENMA362",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHYS270",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHYS271",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "MATH246",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENMA165",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH206",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA404",
+    "name": "Probability and Statistics with Materials Science Applications",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to statistics for materials scientists with a focus on reliability engineering. Students will learn to use industry standard software that is free to students.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "MATH140 and MATH141.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Junior standing or higher."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH140",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH141",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA410",
+    "name": "Materials for Energy I",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The goal is to demonstrate the role of materials in solving one of the most critical socio-economic issues of our time, affordable and sustainable energy. There will be a discussion of U.S. and global energy and related environmental issues. Topics covered include: fuel cells and batteries (electrochemical energy conversion and storage); catalysts and membrane separations (fossil fuel and biomass energy conversion); and nuclear fuels.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENMA300; and permission of ENGR-Materials Science & Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA410 or ENMA489H.",
+      "formerly": "ENMA489H.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENMA300",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Materials Science & Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA414",
+    "name": "Introduction to Solid State Ionics",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Solid State Ionics is the study of point defects in crystalline and non-crystalline solids; defect equilibria and transport; the influence of chemical and electric potentials, interfaces, and association; and the application of ionically conducting solids in solid-state electrochemical transducer systems and devices.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601
+    ],
+    "raw": {
+      "prereqs": "ENMA300; and permission of ENGR-Materials Science & Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA414 or ENMA489W.",
+      "formerly": "ENMA489W.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENMA300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Materials Science & Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA417",
+    "name": "Li-Ion Battery Design, Fabrication and Testing",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students learn the basics of Li-ion battery fabrication through hands-on manufacturing of Li-ion cells. Students will create cells using different active materials and different electrode loadings, then test their batteries to understand how different electrode designs affect cell performance. Students will gain experience with standard constant current-constant voltage cycling tests, and will also learn about electrochemical impedance spectroscopy (EIS), cyclic voltammetry (CV) and other electrochemical testing methods as time allows. Topical issues related to materials for the battery field will also be discussed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA421",
+    "name": "Design of Composites",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fundamentals of design, processing and selection composite materials for structural applications will be covered. The topics include a review of all classes of materials, an in-depth analysis of micro and macro mechanical behavior including interactions at the two-phase interfaces, modeling of composite morphologies for optimal microstructures, material aspects, cost considerations, processing methods including consideration of chemical reactions and stability of the interfaces, and materials selection considerations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA421 or ENMA489A.",
+      "formerly": "ENMA489A.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA422",
+    "name": "Radiation Effects of Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Ionizing radiation, radiation dosimetry and sensors, radiation processing, radiation effects on: polymers, metals, semiconductors, liquids, and gases. Radiation in advanced manufacturing, radiation-physical technology.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "ENMA300; and permission of ENGR-Materials Science & Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA422 or ENMA489E.",
+      "formerly": "ENMA489E.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENMA300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Materials Science & Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA427",
+    "name": "Materials at the Extremes",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course will provide a study into materials in extreme environments through lectures, detailed real-life case studies and demonstrations. The main objective of this course is to apply your knowledge of materials science and the role it plays in combating the failure modes caused by extreme environments. This course is designed to guide students through an understanding of what defines an extreme environment and how materials are being designed to address these conditions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENMA300.",
+      "coreqs": null,
+      "restrictions": "permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMA300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA434",
+    "name": "Quantum Mechanics for Engineers",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides engineering students with a foundational understanding of quantum mechanics and its practical applications in the field of materials science. This course will equip students with the essential knowledge and skills required to harness the principles of quantum mechanics in their pursuit of innovative solutions in materials science and engineering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MATH241 and PHYS270.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH241",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS270",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA436",
+    "name": "Introduction to Quantum Materials and Devices",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Quantum materials and devices are an emerging field in materials engineering and physics which offer new approaches to electronics and photonics. This course serves as an introduction to quantum materials and their applications in quantum technologies. It will teach concepts needed to understand the quantum mechanical properties of materials and connect their fundamental properties to quantum device applications. Topics will include low-dimensional materials, strongly correlated electron systems, topology in solids, and light-matter interactions",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "ENMA460 and ENMA461 .",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA436 or ENMA636.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENMA636."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENMA460",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENMA461",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA437",
+    "name": "Machine Learning for Materials Science",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Familiarizes students with basic as well as state of the art knowledge of machine learning and its applications to materials science and engineering. Covers the range of machine learning topics with applications including feature identification and extraction, determining predictive descriptors, uncertainty analysis, and identifying the most informative experiment to perform next. One focus of the class is to build the skills necessary for developing an autonomous materials research system, where machine learning controls experiment design, execution, and analysis in a closed-loop.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MATH461, ENMA300, and ENMA165 or equivalent.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA437 or ENMA637.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENMA637."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH461",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENMA300",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENMA165",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "equivalent"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA441",
+    "name": "Characterization of Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Techniques to characterize the properties of materials whose characteristic dimensions range from nanometers to macroscopic. These include conventional crystalline and noncrystalline materials, with a special attention to materials of current technological interest. The course will include recent results from the scientific literature.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENMA300, ENMA165 or MATH206.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department; and senior standing.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA489T or ENMA441.",
+      "formerly": "ENMA489T.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENMA300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENMA165",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH206",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA460",
+    "name": "Introduction to Solid State Physics",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Classes of materials; introduction to basic ideal and real materials' behavior including mechanical, electrical, thermal, magnetic and optical responses of materials; importance of microstructure in behavior. One application of each property will be discussed in detail.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PHYS271, PHYS270, and MATH241.",
+      "coreqs": null,
+      "restrictions": "Junior standing or higher; and must be in the Engineering: Materials Science program or Physics program.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA460 or PHYS431.",
+      "formerly": null,
+      "additional_info": "Materials Engineering students take ENMA460 and Physics students take PHYS431.   Cross-listed with: PHYS431."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PHYS271",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS270",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH241",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "PHYS431"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA461",
+    "name": "Thermodynamics of Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Thermodynamic aspects of materials; basic concepts and their application in design and processing of materials and systems. Topics include: energy, entropy, adiabatic and isothermal processes, internal and free energy, heat capacity, phase equilibria and surfaces and interfaces.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENMA300.",
+      "coreqs": null,
+      "restrictions": "Junior standing or higher.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMA300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA463",
+    "name": "Macroprocessing of Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Processing of modern, bulk engineering materials. Raw materials, forming, firing, finishing and joining. More emphasis on metals and ceramics than polymers.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "ENMA300.",
+      "coreqs": null,
+      "restrictions": "Junior standing or higher.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMA300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA464",
+    "name": "Environmental Effects on Engineering Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the phenomena associated with the resistance of materials to damage under severe environmental conditions. Oxidation, corrosion, stress corrosion, corrosion fatigue and radiation damage are examined from the point of view of mechanism and influence on the properties of materials. Methods of corrosion protection and criteria for selection of materials for use in radiation environments.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENMA300.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Or permission of ENGR-Materials Science & Engineering department; and permission of instructor."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMA300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA465",
+    "name": "Microprocessing Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Micro and nanoscale processing of materials. Emphasis on thin film processing for advanced technologies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENMA300.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA363, ENMA489B, or ENMA465.",
+      "formerly": "ENMA363.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMA300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA466",
+    "name": "Advanced Materials Fabrication Laboratory",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course allows students an opportunity to study advanced materials systems in depth through a combination of lectures and hands-on laboratory experiments. Students will be trained in materials processing and characterization techniques. Each student will fabricate materials and devices in our state-of-the-art nanofabrication clean room facility (Fablab), as well as evaluate them using a variety of characterization techniques.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENMA465; and permission of ENGR-Materials Science & Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENMA465",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Materials Science & Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA470",
+    "name": "Materials Selection for Engineering Design",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will learn about materials classes, properties, limitations and applications and the methodology of materials selection in engineering design.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Permission of ENGR-Materials Science & Engineering department.",
+      "coreqs": null,
+      "restrictions": "Junior standing or higher.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA 470 or ENMA 489O.",
+      "formerly": "ENMA 489O.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of ENGR-Materials Science & Engineering department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA471",
+    "name": "Kinetics, Diffusion and Phase Transformations",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fundamentals of diffusion, the kinetics of reactions including nucleation and growth and phase transformations in materials.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in ENMA461.",
+      "coreqs": null,
+      "restrictions": "Junior standing or higher; or permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMA461",
+      "min_grade": null,
+      "concurrent_ok": true,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA473",
+    "name": "Engineering Using High Strength Metals and Alloys",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is a class focused on the materials engineering challenges of applying high strength metals and alloys to solutions. The extraordinary properties of these alloys derive from (1) highly metastable microstructures, (2) high strengths and melting points of the base metals, (3) complicated processing and fabrication procedures, and (4) their resulting complex behavior in extreme environments. This course will give you the knowledge base you need to select, apply and troubleshoot the performance of high strength metals and alloys in a variety of applications.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENMA300 and permission of ENGR-Materials Science & Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENMA300",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Materials Science & Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA475",
+    "name": "Fundamentals of Diffraction Techniques in Materials Science",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course looks at the advanced methods of x-ray scattering/diffraction available thanks to the more powerful sources available to us. The availability of these sources enables us to study liquid crystals, polymers, nanomaterials, quasiorganized materials (including nano) and disordered materials.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "MATH246, PHYS270, and PHYS271.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA475 or ENMA489M.",
+      "formerly": "ENMA489M.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH246",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS270",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS271",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA481",
+    "name": "Introduction to Electronic and Optical Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Electronic, optical and magnetic properties of materials. Emphasis on materials for advanced optoelectronic and magnetic devices and the relationship between properties and the processing/fabrication conditions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENMA300 and MATH246 .",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: ENMA460 and ENMA465."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENMA300",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH246",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA486",
+    "name": "Seminar in Materials Science and Engineering",
+    "dept_id": "ENMA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Current research in materials science and engineering and related fields. The lectures are presented by scientists and engineers from academia, national laboratory, US government, etc., in the format of seminars.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Engineering: Materials Science program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA487",
+    "name": "Capstone Preparation",
+    "dept_id": "ENMA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "In preparation for the senior level design course, students will do background research and develop white papers from which teams will form around short listed design projects.  The projects should focus on a society, industry, military or technological based problem in Materials Science and Engineering leading to a design and strategy to address the problem in the following course, ENMA 490.  The course will include written and oral presentations of the white papers and team proposals.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Engineering: Materials Science program; and senior standing; and permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA489E",
+    "name": "Selected Topics in Engineering Materials; Chemistry for Energy and Sustainability",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with ENMA489E.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CHEM498E or ENMA489E.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA489M",
+    "name": "Selected Topics in Engineering Materials; Advanced Manufacturing Laboratory (AML)",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An interdisciplinary course designed to provide students with an overview of key processes, technology, and manufacturing techniques involved in fabricating advanced devices and systems. Students will be exposed to state-of-the-art fabrication technologies including soft lithography, 3Dprinting, hybrid manufacturing, material functionalization, and systems integration. In addition to developing a theoretical understanding in the classroom, students will gain hands-on fabrication and characterization experience of systems that can interface with complex environments.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENEE419M, ENMA489M, or BIOE489J.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA490",
+    "name": "Materials Design",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Capstone design course. Students work in teams on projects evaluating a society or industry based materials problem and then design and evaluate a strategy to minimize or eliminate the problem; includes written and oral presentations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENMA487.",
+      "coreqs": null,
+      "restrictions": "Senior standing.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Class meets in Clark Hall Innovation lab, Bay area 5 and 6."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMA487",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA495",
+    "name": "Polymeric Engineering Materials I",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Study of polymeric engineering materials and the relationship to structural type. Elasticity, viscoelasticity, anelasticity and plasticity of single and multiphase materials. Emphasis is on polymetric materials.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENMA300.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMA300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA499",
+    "name": "Independent Undergraduate Research",
+    "dept_id": "ENMA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA601",
+    "name": "Continuum Modeling of Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introductory course of continuum modeling in materials science and engineering. This course covers and emphasizes the applications of continuum modeling techniques using COMSOL software package in simulating a range of materials phenomena and properties.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA401, ENMA601 or ENMA698C.",
+      "formerly": "ENMA698C.",
+      "additional_info": "Jointly offered with: ENMA401."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA613",
+    "name": "Materials Science of Quantum Computing",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Quantum computing is the emerging field that attempts to perform information processing on a quantum mechanical state (qubit).  This graduate level course targets advanced undergraduate and beginning graduate students for an introduction to this field of applied physics and the related material structures needed for elementary quantum computing. This course focuses on targeted topics of quantum mechanics and solid state physics as applicable to ion trap qubits, electron spin qubits, and superconducting qubits with connections to actual material structures their design and means of fabrication.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "Permission of ENGR-Materials Science & Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Strongly recommended coursework in introduction to materials science, electronic materials, solid state physics, quantum mechanics and basic knowledge in computer programming or MATLAB."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of ENGR-Materials Science & Engineering department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA614",
+    "name": "Advanced Solid State Ionics",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced solid state ionics is the higher level study of point defects in crystalline and non-crystalline solids; defect equilibria and transport; the influence of chemical and electric potentials, interfaces, and association; and the application of ionically conducting solids in solid-state electrochemical transducer systems and devices.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601
+    ],
+    "raw": {
+      "prereqs": "Permission of ENGR-Materials Science & Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA 614 or ENMA 698W.",
+      "formerly": "ENMA 698W.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of ENGR-Materials Science & Engineering department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA620",
+    "name": "Polymer Physics",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The thermodynamics, structure, morphology and properties of polymers. Developing an understanding of the relationships between theory and observed behavior in polymeric materials.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA621",
+    "name": "Advanced Design Composite Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fundamentals of design, processing, and selection of composite materials for structural applications are covered. The topics include a review of all classes of engineering materials, an in-depth analysis of micro and macro mechanical behavior including interactions at the two-phase interfaces, modeling of composite morphologies for optimal microstructures, material aspects, cost considerations, processing methods- including consideration of chemical reactions, stability of the interfaces and material selection.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA621 or ENMA698A.",
+      "formerly": "ENMA698A.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA636",
+    "name": "Introduction to Quantum Materials and Devices",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Quantum materials and devices are an emerging field in materials engineering and physics which offer new approaches to electronics and photonics. This course serves as an introduction to quantum materials and their applications in quantum technologies. It will teach concepts needed to understand the quantum mechanical properties of materials and connect their fundamental properties to quantum device applications. Topics will include low-dimensional materials, strongly correlated electron systems, topology in solids, and light-matter interactions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "ENMA650 and ENMA660 .",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA436 or ENMA636.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENMA436."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENMA650",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENMA660",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA637",
+    "name": "Machine Learning for Materials Science",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Familiarizes students with basic as well as state of the art knowledge of machine learning and its applications to materials science and engineering. Covers the range of machine learning topics with applications including feature identification and extraction, determining predictive descriptors, uncertainty analysis, and identifying the most informative experiment to perform next. One focus of the class is to build the skills necessary for developing an autonomous materials research system, where machine learning controls experiment design, execution, and analysis in a closed-loop.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MATH461.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": " ENMA437, ENMA489L, or ENMA637.",
+      "formerly": null,
+      "additional_info": "Recommended: Python knowledge.  Jointly offered with: ENMA437."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MATH461",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA641",
+    "name": "Nanotechnology Characterization",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Techniques to characterize the properties of materials whose characteristic dimensions are a few to a few hundred nanometers, including conventional nanocrystalline materials, but concentrating on novel nanomaterials: carbon nanotubes, quantum dots, quantum wires, and quantum wells are covered. The emphasis is on recent results from the scientific literature concerning those properties that make nanostructures interesting: quantum effects, novel transport phenomena, enhanced mechanical properties associated with localization and with small crystallite size.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA698T or ENMA641.",
+      "formerly": "ENMA698T.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA650",
+    "name": "Nanometer Structure of Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The basic concepts required for understanding nanostructured materials and their behavior will be covered. Topics covered include the structural aspects of crystalline and amorphous solids and relationships to bonding types, point and space groups. Summary of diffraction theory and practice. The reciprocal lattice. Relationships of the microscopically measured properties to crystal symmetry. Structural aspects of defects in crystalline solids.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA660",
+    "name": "Thermodynamics in Materials Science",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Thermodynamics of engineering solids. Thermal, diffusional and mechanical interactions in macroscopic systems. Systems in thermal contact, systems in thermal and diffusive contact, systems in thermal and mechanical contact.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": "ENMA650.",
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [
+      "ENMA650"
+    ],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA661",
+    "name": "Kinetics of Reactions in Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The theory of thermally activated processes in solids as applied to diffusion, nucleation and interface motion. Cooperative and diffusionless transformations. Applications selected from processes such as allotropic transformations, precipitation, martensite formation, solidification, ordering, and corrosion.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENMA660.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMA660",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA663",
+    "name": "Macroprocessing of Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Processing of modern, bulk engineering materials: raw materials, forming, firing, finishing and joining. Note: More emphasis will be placed on metals and ceramics than polymers.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA463 or ENMA663.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENMA463. ."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA664",
+    "name": "Advanced Environmental Effects on Engineering Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the phenomena associated with the resistance of materials to damage under severe environmental conditions. Oxidation, corrosion, stress corrosion, corrosion fatigue and radiation damage are examined from the point of view of mechanism and influence on the properties of materials. Methods of corrosion protection and criteria for selection of materials for use in radiation related environments.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA664 or ENMA698K.",
+      "formerly": "ENMA698K.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA671",
+    "name": "Defects in Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fundamental aspects of point (electronic and atomic) defects, dislocations, and surfaces and interfaces in materials. Defect interactions, defect models, and effects of zero, one and two dimensional defects on material behavior.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA673",
+    "name": "Engineering Using High Strength Metals and Alloys",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "You will learn the fundamental theories and best practices based on a historical perspective and also modern breakthroughs based on computational modeling and advanced in-situ ex-situ characterization of these materials. This course will introduce the insights needed to manipulate the atomic-scale structures and engineer the next generation of materials, including ferrous and non-ferrous alloys, for a wide range of applications, including biomedical, energy, and transportation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA680",
+    "name": "Determination of Structure, Chemical Composition and Defects in Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Basic principles of electron microscopy theory, electron diffraction, and imaging theory. The electron beam sample interaction that gives rise to different signals is related to the structural and compositional information that is obtained from a sample using a TEM. The most common TEM techniques for structural characterization of a sample, namely, electron diffraction, bright/dark field imaging, and high resolution lattice imaging are discussed. Compositional information obtained from x-ray fluorescence and electron energy loss as well as the resolution of these techniques is also covered. A description of techniques used to study magnetic materials is also presented.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENMA650.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMA650",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA681",
+    "name": "Diffraction Techniques in Materials Science",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced methods of x-ray scattering/diffraction available thanks to the more powerful sources available to us. The availability of these sources enables us to study liquid crystals, polymers, nanomaterials, quasiorganized materials (including nano) and disordered materials. We will consider scattering/diffraction from the electronic level and build up to the molecular level.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "Permission of ENGR-Materials Science & Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of ENGR-Materials Science & Engineering department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA683",
+    "name": "Structural Determination Laboratory",
+    "dept_id": "ENMA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "The operation of an electron microscope is covered. TEM techniques that are used to characterize the structure, defects and composition of a sample are presented and used to study a variety of materials. These techniques are: electron diffraction patterns, bright/dark field imaging, high resolution lattic imaging and energy dispersive x-ray spectroscopy. Also covers different sample preparation techniques for TEM. The goal is that the students become independent users of the TEM.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Materials Science & Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA698L or ENMA683.",
+      "formerly": "ENMA698L.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA685",
+    "name": "Advanced Electrical and Optical Materials",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students become familiar with basic and state of the art knowledge of some technologically relevent topics in materials engineering and applied physics, including dielectric/ferroelectric materials, magnetic materials, superconductors, multiferroic materials and optical materials with an underlying emphasis on the thin film and device fabrication technology. Fundamental physical properties and descriptions of different materials and their applications are included. Discussion will include new developments in the fields.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENMA685 or ENMA698F.",
+      "formerly": "ENMA698F.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA688",
+    "name": "Seminar in Materials Science and Engineering",
+    "dept_id": "ENMA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA698",
+    "name": "Special Problems in Materials Science and Engineering",
+    "dept_id": "ENMA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA797",
+    "name": "Independent Study",
+    "dept_id": "ENMA",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course is designed to provide students with a directed independent study course in order to prepare the scholarly paper required for the master's degree without thesis degree option.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA799",
+    "name": "Master's Thesis Research",
+    "dept_id": "ENMA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "ENMA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMA899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "ENMA",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

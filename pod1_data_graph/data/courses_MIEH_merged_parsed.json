@@ -1,0 +1,1382 @@
+[
+  {
+    "course_id": "MIEH300",
+    "name": "A Public Health Perspective: Introduction to Environmental Health",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Environmental health is that branch of public health that deals with the human health effects of exposure to chemical, physical, and biological agents in the community, workplace, and home. Activities within Environmental Health Sciences are associated with recognizing, assessing, understanding, and mitigating the impacts of chemical, physical, and biological agents as well as understanding how human behavior and action impacts the environment. This course focuses on the central concepts, principles, issues, and applications of the essential scientific components and strategies of control of major environmental health problems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in CHEM131 and CHEM132; and must have completed or be concurrently enrolled in SPHL100 or PHSC300.",
+      "coreqs": null,
+      "restrictions": "Must have earned a minimum of 60 credits; and must be in Public Health Science program; or permission of SPHL-School of Public Health.",
+      "also_offered_as": null,
+      "credit_granted_for": "SPHL498N or MIEH300.",
+      "formerly": "SPHL498N.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHEM131",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHEM132",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "SPHL100",
+              "min_grade": null,
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHSC300",
+              "min_grade": null,
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH309",
+    "name": "Environmental Health Research",
+    "dept_id": "MIEH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH321",
+    "name": "Environmental Determinants of Emerging Infectious Diseases",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines the influences of environmental factors, economic development, migration, and land use changes on emergence and reemergence of infectious diseases. Explores how population growth, development, and climate change impact natural reservoirs of infectious diseases and how they are transmitted through human populations. Includes historical accounts, newly emerging and reemerging diseases.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in SPHL100.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "SPHL100",
+      "min_grade": null,
+      "concurrent_ok": true,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH325",
+    "name": "Introduction to Clinical Research Methods",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces you to the importance of clinical research, including how studies are developed, structured, and implemented. You will also get hands-on experience with a variety of clinical sample collection methods. We will broadly review topics important to clinical research, including an overview of bioethics in research, the basics of clinical study structure and design, data collection, and the importance of good record keeping. You will apply this knowledge by developing your own clinical research project and creating a proposal in the structure of a grant funding application. You will also learn about topics related to clinical sample collection, including basic anatomy, the tools and procedures used, and the appropriate application of these procedures, as well as learning how to collect some basic clinical samples such as nasal swabs and blood samples.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH330",
+    "name": "Environmental Justice, Racism, and Environmental Health Disparities: How where you live can kill you",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examination of environmental justice history, theory and science; discussion of linkages between the physical, natural, and social environments and environmental injustice; analysis of how environmental injustice can lead to adverse health conditions and environmental health disparities; discuss environmental justice case studies; and understanding of tools that can be used to understand and address environmental justice issues.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in MIEH300.",
+      "coreqs": null,
+      "restrictions": "Must be in a major in SPHL-School of Public Health.",
+      "also_offered_as": null,
+      "credit_granted_for": "MIEH210 or MIEH330.",
+      "formerly": "MIEH210.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MIEH300",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH331",
+    "name": "The Built Environment, Sustainability, and Public Health: The Good, the Bad, and the Ugly",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides students with a fundamental understanding of theory, concepts, and issues related to the built environment; how the built environment influences behaviors and health outcomes; and opportunities to improve the built environment through planning, zoning, and community development initiatives that can make communities healthier, just, and more sustainable.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in MIEH300; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MIEH215 or MIEH331.",
+      "formerly": "MIEH215.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MIEH300",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH331H",
+    "name": "The Built Environment, Sustainability, and Public Health: The Good, the Bad, and the Ugly",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides students with a fundamental understanding of theory, concepts, and issues related to the built environment; how the built environment influences behaviors and health outcomes; and opportunities to improve the built environment through planning, zoning, and community development initiatives that can make communities healthier, just, and more sustainable.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in MIEH300; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MIEH215 or MIEH331.",
+      "formerly": "MIEH215.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MIEH300",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH333",
+    "name": "Every Drop Counts: Water, Food and Global Public Health",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In-depth interdisciplinary study of the public health issues related to water use for global food production. Topics will include accessibility and availability of safe water for agriculture worldwide, potential microbiological and chemical hazards in agricultural water, alternative water sources such as reclaimed wastewater and return flows, food safety approaches to managing agricultural water, and agricultural influences on surface and groundwater quality. Political, social, and economic factors relating to agricultural water will be addressed, with special focus on regions that are leaders in innovative water management and regions where access to clean water for agriculture is a major challenge.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENSP101 or MIEH300; or permission of department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MIEH333 or ENSP360.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: ENSP360."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENSP101",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MIEH300",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "ENSP360"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH415",
+    "name": "Airborne Infection: The Science of COVID-19 and prevention of future pandemics",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In the wake of the COVID-19 pandemic, the elusive pathway - the aerobiological pathway - of infectious disease transmission remains controversial and the world remains unprepared to control pandemic respiratory viruses. This course will focus on the science of infectious disease aerobiology and explore the historical roots of confusion and political-economic forces that impede understanding and control of airborne infection transmission. Emphasis will be on reading and interpretation of original literature, understanding and using basic mathematical models, and evaluation of intervention strategies in the context of the hierarchy of hazard controls in public health.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: EPIB301 . Jointly offered with: MIEH615."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH480",
+    "name": "Introduction to Occupational Health",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Through in-person site visits, hands-on activities and case studies, students will learn about healthy workplaces and their critical role in public health. The course will center on the field of occupational health and safety. Site visits will enable students to hear firsthand from workers, local health & safety professionals, and former students now in the field. Case studies will allow students to explore today's critical work hazards across various work environments and industries.Students will develop and apply essential skills, such as conducting a safety walk-through in a worksite, leading a worker safety training, and writing a safety plan for an employer.  Upon course completion, students will be prepared to address traditional workplace problems, as well as emerging hazards like extreme heat, poor indoor air quality, and the mental health challenges of today's workplace.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in MIEH300 and EPIB301.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: BSCI201."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MIEH300",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "EPIB301",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH600",
+    "name": "Foundations of Environmental Health",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Overview of the chemical, physical and biological hazards present in our living and working environment and their effects on human health. Topics include: exposure assessment, industrial hygiene and safety, pesticides, community and indoor pollution, food-borne diseases, solid and hazardous wastes, water resources, risk assessment, ecological issues and environmental laws.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "HLTH761 or MIEH600.",
+      "formerly": "HLTH761.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH605",
+    "name": "Fundamentals of Global Health",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Exploration of theoretical frameworks and practicial perspectives in global health with particular attention to the analysis of the biological, epidemiological, social, cultural and behavioral interactions that affect global health study and project implementation. The emphasis is on innovative solutions to health issues in underserved populations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "SPHL600 or SPHL698A.",
+      "formerly": "SPHL698A.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH609",
+    "name": "Methods in Environmental Health",
+    "dept_id": "MIEH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH610",
+    "name": "Global Health Program Planning and Evaluation",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Development of health program and evaluation plans to address critical health problems in international settings, especially transitional or in-conflict countries. Emphasis on linking a tactical program plan to overall health problems of a nation, to include the policy and economic issues involved in assessment, implementation and evaluation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MIEH610, SPHL610 or SPHL698D.",
+      "formerly": "SPHL698D and SPHL610.",
+      "additional_info": "Recommended: MIEH605."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH615",
+    "name": "Airborne Infection: The Science of COVID-19 and prevention of future pandemics",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In the wake of the COVID-19 pandemic, the elusive pathway - the aerobiological pathway - of infectious disease transmission remains controversial and the world remains unprepared to control pandemic respiratory viruses. This course will focus on the science of infectious disease aerobiology and explore the historical roots of confusion and political-economic forces that impede understanding and control of airborne infection transmission. Emphasis will be on reading and interpretation of original literature, understanding and using basic mathematical models, and evaluation of intervention strategies in the context of the hierarchy of hazard controls in public health.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Graduate level epidemiology course. Jointly offered with: MIEH415."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH690",
+    "name": "UMD Global STEWARDS:  Experiential Exploration of Innovations at the Nexus of Food, Energy, and Water Systems (INFEWS)",
+    "dept_id": "MIEH",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Experiential introduction to broad food, energy, water (FEW) nexus topics, focusing on how integration across the biological, physical, social, behavioral, computer and engineering sciences will be critical in solving FEW systems challenges. FEW nexus issues from molecular to societal levels and from local to global scales will be covered. Course meetings will include active learning-based lectures, discussions, on-campus and off-campus field trips, hands-on activities, brainstorming about interdisciplinary FEW systems projects, and guest lectures.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor; and must be in UMD Global STEWARDS Fellows.",
+      "also_offered_as": null,
+      "credit_granted_for": "MIEH690 or GBHL690.",
+      "formerly": "MIEH690.",
+      "additional_info": "."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH691",
+    "name": "UMD Global STEWARDS: Project-Based Data Practicum at the Nexus of Food, Energy, and Water Systems",
+    "dept_id": "MIEH",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "The range of food-energy-water (FEW) systems challenges from local to global scales. During the semester, students will gain real-world experience by participating in the conceptualization and/or conduct of an interdisciplinary FEW systems project. Projects may employ engineering, life sciences, epidemiological or policy approaches; earth system sciences frameworks; computational methods; and/or other innovative approaches. Through this work, students will gain hands-on experience in study design, research methods, and data analysis across varying FEW disciplines. Each student will bring a diverse set of expertise to the projects, creating a microcosm for interdisciplinary team science. During the course, students will have the opportunity to refine oral and written communication skills, including team writing. The deliverable for the course may include a grant proposal, a manuscript, a FactSheet, an Op-Ed, or another actionable type of science/policy writing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "GBHL690,  .",
+      "coreqs": null,
+      "restrictions": "Permission of instructor; and must be in UMD Global STEWARDS Fellows.",
+      "also_offered_as": null,
+      "credit_granted_for": "MIEH691 or GBHL691.",
+      "formerly": "MIEH691 .",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "GBHL690",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "(empty)"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH720",
+    "name": "Principles of Toxicology",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Overview of toxicology, including exposure pathways, toxicokinetics, dermal toxicants, carcinogens, and genetic, reproductive, immuno-, nuero-, target organs, complex mixtures, structure-activity analysis, and determinants of hypo- and hyper-susceptibility. Case studies of global national and regional interest.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MIEH600; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Must have completed some coursework in chemistry and/or biology."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MIEH600",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH730",
+    "name": "Environmental Justice, Built Environment, and Health Disparities",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course will give students the opportunity to conduct an in-depth analysis of environmental justice and environmental racism in the United States and internationally. Students will synthesize their knowledge from environmental science courses with the concepts of civil rights and social justice to more fully understand the existing health disparities and how the built environment contributes to them.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "Must have completed an Environmental Health course.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have completed an Environmental Health course"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH740",
+    "name": "Environmental Health Risk Assessment",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Review of the major methods of human and ecological risk assessment conducted by the U.S. Environment Protection Agency. Emphasis on sources of uncertainty.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MIEH600; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MIEH600",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH770",
+    "name": "Law and Policy in Environmental Health",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Overview of laws that affect the environment, and the various ways in which businesses are regulated by the government in the interest of protecting the environment. International, Federal, state, and local laws and regulations related to the protection of human health and the regulation of environmental containments, including biological, physical and chemical factors affecting community health. Examination of the interactions between and differing responsibilities of various agencies enforcing environmental laws and regulations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "MIEH600; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MIEH600",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH771",
+    "name": "Exposure Assessment of Environmental Hazards",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Approaches and methods for determining exposure to environmental contaminants. Biomonitoring and genetic methods to detect recent exposures. Optimizing exposure assessment.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MIEH600; and must have completed a graduate level statistics course with a B- or higher.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Or permission of instructor."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MIEH600",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have completed a graduate level statistics course with a B- or higher"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH773",
+    "name": "Foodborne, Waterborne and Airborne Infectious Diseases",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In-depth study of foodborne, waterborne and airborne diseases caused by bacteria, viruses and parasites. Topics will include sources and detection of causative agents; their transmission to humans via food, water, air and other environmental media; and methods of disease prevention, including food safety approaches and drinking water treatment.  Classes include lectures, discussions, field-trips and hands-on field sampling and laboratory activities.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": "MIEH600; or permission of instructor.",
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH778",
+    "name": "Practical Experience in Public Health",
+    "dept_id": "MIEH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH780",
+    "name": "Occupational Health",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A synthesis of epidemiology, toxicology, exposure science, risk assessment, and policy. Emphasis will be on methods for anticipating, recognizing, evaluating and controlling workplace hazards; the hierarchy of controls; and current hot topics in occupational health.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MIEH720 and MIEH771; and must have completed SPHL602.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Or permission of instructor."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MIEH720",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MIEH771",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "SPHL602",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH783",
+    "name": "Proposal Development and Marketing for Public Health Scientists",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Every scientist, whether in academia, government, or industry, must write compelling proposals if they are to succeed in having resources to pursue their passions and interests. To write a compelling proposal, we must develop clear and concise hypotheses and definitive ways to test them. But to have an impact, to get funded, to graduate, we must also excel at marketing our ideas and our achievements to other scientists and the public. This course is designed for doctoral students and postdoctoral fellows who want to develop and hone their proposal development and marketing skills.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH786",
+    "name": "Capstone Project in Public Health",
+    "dept_id": "MIEH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Capstone experience provding opportunity to apply knowledge and skills to a specific public health problem or issue. Completion of project relevant to public health under the direction of an advisor.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Permission of SPHL-Maryland Institute for Applied Environmental Health.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of SPHL-Maryland Institute for Applied Environmental Health"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH788",
+    "name": "Critical Readings in Environmental Health",
+    "dept_id": "MIEH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Permission of department required.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH789",
+    "name": "Independent Study",
+    "dept_id": "MIEH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH799",
+    "name": "Master's Thesis Research",
+    "dept_id": "MIEH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "MIEH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MIEH899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "MIEH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

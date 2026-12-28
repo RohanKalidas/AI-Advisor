@@ -1,0 +1,368 @@
+[
+  {
+    "course_id": "BIPH697",
+    "name": "Protein Engineering",
+    "dept_id": "BIPH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers the fundamentals of protein engineering and its applications in medicine, chemical processes, and energy. Topics will include the structure and function of biological molecules, rational design and directed evolution, construction of protein and peptide libraries, protein screening platforms, methods for characterizing structure and function of biological molecules. Scientific literature will be used to highlight key discoveries and current work in protein engineering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Chemical & Biomolecular Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE497, BIOE489R, BIPH697, ENCH648P or CHBE697.",
+      "formerly": "ENCH648P.",
+      "additional_info": "Cross-listed with: CHBE697. Jointly offered with: CHBE497."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CHBE697"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIPH698L",
+    "name": "Biophysics Seminar; Biophysics",
+    "dept_id": "BIPH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIPH699",
+    "name": "Research in Biophysics",
+    "dept_id": "BIPH",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIPH703",
+    "name": "Introduction to Nonequilibrium Statistical Physics",
+    "dept_id": "BIPH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis and microscopic modeling of systems away from thermal equilibrium. Linear response theory, ergodicity, Brownian motion, Monte Carlo modeling, thermal ratchets, far-from-equilibrium fluctuation relations. Introduction to the theoretical tools of nonequilibrium phenomena and their application to problems in physics, chemistry and biology.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "PHYS603 or CHEM687; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BIPH703, CHEM703, CHPH703, or PHYS703.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: CHEM703, CHPH703, PHYS703."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PHYS603",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHEM687",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CHEM703",
+      "CHPH703",
+      "PHYS703"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIPH704",
+    "name": "Cell Biology from a Biophysical Perspective",
+    "dept_id": "BIPH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An approach to cell biology by focusing on mechanisms and unifying paradigms. It will not assume a great deal of factual biological knowledge, but will expect a background that prepares students to think quantitatively and mechanistically.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BSCI404, BIOL704, BIOL708O, or BIPH704.",
+      "formerly": "BIOL708O.",
+      "additional_info": "Recommended: BSCI330, PHYS121, and PHYS122. Cross-listed with: BIOL704. Jointly offered with: BSCI404."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BIOL704"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIPH706",
+    "name": "Quantitative and Computational Biosciences",
+    "dept_id": "BIPH",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Establishes quantitative principles of how living systems work across scales from cells to organisms to populations while connecting mechanisms, models, and measurements. Traditional lectures are combined with computational modules available in Python, R, and MATLAB to help interdisciplinary students from physics, engineering, mathematics, computing, and the life sciences move from learning in the classroom to doing research in practice.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "Coding knowledge.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BIOL706, BIPH706 or BSCI435.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: BIOL706. Cross-listed with BIOL706. Credit granted only for BIPH706 or BIOL706."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Coding knowledge"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BIOL706"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIPH799",
+    "name": "Master's Thesis Research",
+    "dept_id": "BIPH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIPH898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "BIPH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIPH899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "BIPH",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

@@ -1,0 +1,1782 @@
+[
+  {
+    "course_id": "BUSI600",
+    "name": "Fundamentals of Business Decision Making",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Introduces students to the language of business. Topics covered include financial accounting, financial management, data models, strategy, leadership and teamwork, and a brief action learning project on innovation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Business and Management (Master's) program OR Permission of BMGT-Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Pre-work includes the DISC assessment, and a requires a passing grade on a spreadsheet pre-work course.  Smith School of Business. In-person meeting dates are: 1/13 and 1/14."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI610",
+    "name": "Introduction to Financial Accounting",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Overview of financial accounting, periodic financial statements and the financial reporting process. Importance of financial statements as information source for creditors and investors and as a means by which managers can communicate information about their firms.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI610, BUAC602, BUFN602, or BMGT602.",
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI611",
+    "name": "Managerial Accounting",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Use of accounting data in corporate planning and control. Cost-volume- profit analysis, budgeting, pricing decisions and cost data, transfer pricing, activity-based management, performance measures, and standard costing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BUSI610.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI611, BUAC616, or BMGT616.",
+      "formerly": null,
+      "additional_info": "Smith School of Business. Cross-listed with BDBA818B. Credit only granted for BDBA818B or BUSI611."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUSI610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BDBA818B"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI621",
+    "name": "Digital Transformation in Business",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Introduces students to the strategic role of digital transformation within businesses, and provides an overview for how major information technologies may be used to inform and transform the firm's strategic, operational, and tactical decisions. Topics discussed in the course include the strategic use of digital technologies to generate sustainable competitive value; the contributions of new forms of technology infrastructure; the evaluation of new technology investments and the resulting ROI; acquiring, managing and governing technological capabilities within the firm; understanding the role of enterprise systems and social technologies within the firm; and the management of disruptive technologies within and outside the firm.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI621 or BUSO620.",
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI634",
+    "name": "Operations Management",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Operations management is concerned with efficient and effective design and operation of business processes for delivering products and/or services. Emphasis is given to process analysis and design, capacity management and bottlenecks, waiting lines and the impact of uncertainty in process performance, quality management, lean, six-sigma, and revenue management.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI634 or BMGT624.",
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI640",
+    "name": "Corporate Finance",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Focuses on the valuation of the real assets of firms as well as the valuation of stocks and bonds, the primary financial assets in an economy. While details vary, the conceptual foundations of valuation boil down to three themes: time value of money, no-arbitrage, and systematic risk.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI641",
+    "name": "Corporate Finance II",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Builds on the concepts and analytic methods covered in Corporate Finance I. Students will learn about the structure of financial markets, the financing and payout choices of large and small corporations, and the role of risk management in the corporation. In particular, the following issues will be addressed: The drivers of shareholder value; Corporate financing alternatives and the design of a company's capital structure; Coordinating, investment, financing and payout policies; Corporate Finance Issues for Start-up firms; Key issues in international corporate finance.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BUSI640.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUSI640",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI650",
+    "name": "Marketing Management",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Analysis of marketing problems and evaluation of specific marketing efforts regarding the organization's products and services, pricing activities, channel selection, and promotion strategies in both domestic and international markets.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI650 or BMGT612.",
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI662",
+    "name": "Leadership and Teamwork",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Course examines concepts of team-building and leadership which are critical to managerial success. Topics include leadership, decision making, communication and conflict, work motivation, building effective teams, and organizational change and culture.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BMGT600, BUSI662, or BUSM600.",
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI681",
+    "name": "Managerial Economics and Public Policy",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Basic microeconomic principles used by firms, including supply and demand, elasticities, costs, productivity, pricing, market structure and competitive implications of alternative market structures. Market failures and government intervention. Public policy processes affecting business operations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI681 or BMGT604.",
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI683",
+    "name": "The Global Economic Environment",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Relationship between national and international economic environments. Determinants of output, interest rates, prices and exchange rates. Analysis of effect of economic policies (fiscal, monetary, trade, tax) on the firm and the economy.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI690",
+    "name": "Strategic Management",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Analyze and identify profit opportunities and threats in different industry and competitive environments; Analyze and identify a firm's valuable assets, resources and capabilities and how they might be protected, leveraged, and extended in the market; Learn how to organize your company to be the best prepared to adapt its strategy over time as the market environment changes; and how to use organic growth as well as mergers, acquisitions, joint ventures, alliances, and divestitures to ensure that the firm maintians the proper scale and scope to compete effectively over time.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI690 or BMGT614.",
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI710",
+    "name": "Competitive and Collaborative Negotiation",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Increase negotiating self-confidence and improve capacity to achieve win-win solutions to organizational problems. Improve effectiveness at finding creative solutions to conflict.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Business and Management (Master's) program OR Permission of BMGT-Robert  H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BDBA868O or BUSI710.",
+      "formerly": null,
+      "additional_info": "Smith School of Business.Cross-listed with BDBA868O."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BDBA868O"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI718A",
+    "name": "Special Topics in Business; Foundations of AI",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This course section meets in a synchronous hybrid format with some students attending exclusively in-person and others attending exclusively online.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI718D",
+    "name": "Special Topics in Business; Data Driven Analytics",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Cross-listed with BDBA758B. Credit only granted for BDBA758B or BUSI718D",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI718E",
+    "name": "Special Topics in Business; Sustainability: Economics and Strategy",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI718I",
+    "name": "Special Topics in Business; Building Local Advantage: How Enterprises Thrive by Strengthening Local Economies",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This course will meet in person at the Baltimore campus on April 10, 11,  and 12.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI718K",
+    "name": "Special Topics in Business; Legal Environment of Sustainability",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This course section meets in a synchronous hybrid format with some students attending exclusively in-person and others attending exclusively online.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI718N",
+    "name": "Special Topics in Business; Customer Lifetime Valuation",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI718P",
+    "name": "Special Topics in Business; Marketing in the Age of AI",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI718Q",
+    "name": "Special Topics in Business; The Business of Washington",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI721",
+    "name": "Creativity for Business Leaders and Entrepreneurs",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Examines the concept of creativity as it applies in today's and tomorrow's complex business environment. An overview of the cognitive foundations of creativity, examines many of the preconceived notions about creativity in business and discusses multiple ways in which creativity can help business leaders and entrepreneurs to succeed. Topics include creativity techniques for groups and individuals, creativity as a foundation to recognize business opportunities and develop innovative products and services, selecting ideas and making them stick, mental and organizational obstacles to creativity as well as an overview of electronic tools to increase creative capability.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Business and Management (Master's) program OR Permission of BMGT-Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI731",
+    "name": "Managing Brands and Products",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Brand names are valuable assets for firms. Effective brand management is critical to maintaining the long-term profitability of products and services. Topics include understanding brands from the customer's perspective, building brand equity, measuring brand equity, leveraging brand equity, managing brand portfolios and managing brands over time.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "BUSI650.",
+      "coreqs": null,
+      "restrictions": "Must be in Business and Management (Master's) program OR Permission of BMGT-Robert , H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUSI650",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI737",
+    "name": "Innovation & Product Development",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Focuses on the development of innovations, new products or new services from the perspective of a marketer. For an innovation to be successful in the market, it has to be customer centric: hence, in this course, we study how to develop and bring to market elegant and efficient solutions to strong customer needs. This is a fundamental business challenge, faced while working in a startup or in an established company; when developing a new product or a new service; and when serving customers who are individuals or large corporations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BUSI650.",
+      "coreqs": null,
+      "restrictions": "Must be in Business and Management (Master's) program OR Permission of BMGT-Robert  H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUSI650",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI740",
+    "name": "Valuation in Corporate Finance",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "An advanced topics course in Corporate Finance dealing with valuation. Main topics will be, building pro forma statements, cost of capital, using ratios and comparables to value projects and firms, discounted cash flow valuations, WACC and APV methods of valuation and Real Option Valuations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508
+    ],
+    "raw": {
+      "prereqs": "BUSI640.",
+      "coreqs": null,
+      "restrictions": "Must be in Business and Management (Master's) program OR Permission of BMGT-Robert  H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUSI640",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI741",
+    "name": "Financial Strategy for Corporations",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Advanced course in corporate finance, focusing on the issues that firms face when they plan to raise external capital from financial markets. The focus is on the financing problems faced by mid-market to large firms and on capital raised from public markets. The forms of external finance vary from simple debt or equity to more complex securities that bundle with an element of risk management.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "BUSI640.",
+      "coreqs": null,
+      "restrictions": "Must be in Business and Management (Master's) program OR Permission of BMGT-Robert  H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUSI640",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI745",
+    "name": "Fixed Income Analysis",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Describes important financial instruments which have market values that are sensitive to interest rate movements. Develops tools to analyze interest rate sensitivity and value fixed income securities. Defines and explains the vocabulary of the bond management business.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "BUSI640.",
+      "coreqs": null,
+      "restrictions": "Must be in Business and Management (Master's) program OR Permission of BMGT-Robert  H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUSI640",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI758A",
+    "name": "Special Topics in Business; Cyber/Enterprise Risks and Resilience Modeling",
+    "dept_id": "BUSI",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Cross-listed with BDBA758D.  In-person meetings on 4/17 and 4/24.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI758A or BDBA758D For students in the Technology Management Certificate program only.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI758B",
+    "name": "Special Topics in Business; Ethics and Governance of Emergent Technology",
+    "dept_id": "BUSI",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Cross-listed with BDBA868W.  For students in the Technology Management Certificate program only. In-person meetings on 5/8 and 5/15.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BDBA868W or BUSI758B.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI758F",
+    "name": "Special Topics in Business; Investment Fund Management",
+    "dept_id": "BUSI",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI758G",
+    "name": "Special Topics in Business; Corporate Risk Management",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI758K",
+    "name": "Special Topics in Business; Portfolio Management",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI758L",
+    "name": "Special Topics in Business; Law for Technology Managers",
+    "dept_id": "BUSI",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "For students in the Technology Management Certificate program only. In- person meetings on 12/5 and 12/12.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI758T",
+    "name": "Special Topics in Business; Portfolio Management",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI758V",
+    "name": "Special Topics in Business; Digital Promotion and Advertising",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This course section meets in a synchronous hybrid format with some students attending exclusively in-person and others attending exclusively online.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI758W",
+    "name": "Special Topics in Business; Systems and Design Thinking",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI758X",
+    "name": "Special Topics in Business; AI and Business Strategy",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Cross-listed with BDBA808G. Credit will be only granted for BDBA808G or BUSI758X.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI759",
+    "name": "Independent Study in Business",
+    "dept_id": "BUSI",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI781",
+    "name": "Marketing Emergent Technology",
+    "dept_id": "BUSI",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "The many challenges and best practices of successfully marketing emergent technologies. The course will begin with a discussion of past successes and failures in marketing emergent technologies; followed by a study of the effective approaches and frameworks that help technology managers identify and understand customer needs. We will then focus on analyzing how the identified customer needs can guide design and development of emergent technologies. We will subsequently turn our attention to understanding how to translate customer needs and market conditions into effectively positioning our emergent technologies, with the intent of maximizing success when going to market.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business.Cross-listed with BDBA858L. Credit granted only for BUSI781 or BDBA858L."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BDBA858L"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI782",
+    "name": "Science and Technology Project Valuation",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "The application of financial management principles and techniques to science and technology investments and research and development projects.  It will enable technology managers to estimate return on investment of R&D projects, value technology assets, quantify risk and make sound replacement and upgrade decisions for S&T projects. By the end of the course, students will be able to build financial models and make presentations to senior executives explaining the value creation potentially arising from investments in R&D, new product development, as well as infrastructure necessary to sustain the enterprise.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business.For students in the Technology Management Certificate program only. In-person meetings on 3/6, 3/20 and 4/3."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI784",
+    "name": "Systems Design, Development, Test and Evaluation",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Systems engineering approaches to the definition, design, development, implementation, integration, verification, and validation of successful systems.  Particular focus will be placed on the critical collaboration needed between business leaders and IT leaders in the early stages of program definition and how to effectively leverage and assess business-driven enterprise, product, and program development. The course will cover contemporary product lifecycle phases and the systems engineering technical processes associated with research and product development organizations in industry and government.  It will explore currently popular development methodologies such as incremental, spiral, evolutionary, lean, and agile and how these are driven by concept and requirements development, systems analysis and modeling, and system architecting and are measured by technology prototyping, research validation, technology testing, and program/product evaluation.  The intent is exposure to the systems engineering processes and product/program lifecycle is to help technology management professionals align developmental efforts to business/mission strategy; help them to oversee, collaborate with, and evaluate technology development efforts; and help them navigate challenges of technology development and adoption and advance technologies more efficiently from concept to operational use.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Business and Management (Master's) program; or permission of BMGT-Robert H Smith School of Business.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "For students in the Technology Management Certificate program only. In-person meetings on 1/30, 2/6 and 2/20."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI788B",
+    "name": "Introduction to Global Business Experience; Doing Business in Brazil: Addressing Grand Challenges Through the Private Sector",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Cross-listed with BUSM788B, BUSO788B, and EMBA788B.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI788B, BUSM788B, BUSO788B, or EMBA788B.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI788C",
+    "name": "Introduction to Global Business Experience; Doing Business in Brazil",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Cross-listed with BUSM788C, BUSO788C, and EMBA788C.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI788C, BUSM788C, BUSO788C, or EMBA788C.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI788F",
+    "name": "Introduction to Global Business Experience; Doing Business in Europe and North Africa: Lessons in Customer Experience Design",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Cross-listed with EMBA788F, BUSM788F, and BUSO788F.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI788F, BUSM788F, EMBA788F, and BUSO788F.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI788G",
+    "name": "Introduction to Global Business Experience; Doing Business in Europe/North Africa",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Cross-listed with BUSM788G,BUSO788G, BDBA788G, and EMBA788G. Credit only  granted for BUSI788G,BUSM788G,BUSO788G, BDBA788G, or EMBA788G.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI788K",
+    "name": "Introduction to Global Business Experience; Doing Business in South Africa",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI788M",
+    "name": "Introduction to Global Business Experience",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI788V",
+    "name": "Introduction to Global Business Experience; Doing Business in Asia",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Cross-listed with BUSM788V, BUSO788V, BDBA788V, and EMBA788V.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI788V, BUSM788V, BUSO788V, BDBA788V, or EMBA788V.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI788W",
+    "name": "Introduction to Global Business Experience; Doing Business in Asia: Innovation and Entrepreneurship Across Asia",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Cross-listed with BUSM788W, BUSO788W, BDBA788W and EMBA788W.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI788W, BUSM788W, BUSO788W, BDBA788W or EMBA788W.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI791",
+    "name": "Research and Development Strategy and Process",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This course will educate technology management professionals on contemporary strategy, management approaches, and best-practices for research and development. The course will focus on private sector methods to manage technology programs, identify and specify technical requirements, communicate technology use and value, and assess new technologies and architectures. It will include instruction on technology scouting and assessing Technology Readiness Levels (TRLs). Through engagement with experts in creating and managing technology, students will also be exposed to human and behavioral factors that can influence technology adoption in the commercial and public sector.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI791 or BDBA758A.",
+      "formerly": null,
+      "additional_info": "Smith School of Business.Cross-listed with BDBA758A."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BDBA758A"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI793",
+    "name": "Technology Entrepreneurship, Innovation and Commercialization",
+    "dept_id": "BUSI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Best practices and challenges in organizing and cultivating new ideas into successful public and private sector technology ventures.  The course provides an integrated strategic framework for innovation-based entrepreneurs and technology professionals. It will be structured to provide a deep understanding of the core strategic choices facing startup innovators, a synthetic framework for the development and implementation of entrepreneurial strategy in dynamic environments, and the ability to scale those ventures over time. A central theme of the course is that, to achieve competitive advantage, technology entrepreneurs must balance the process of experimentation and learning inherent to both technological advance and entrepreneurship, with the selection and implementation of a strategy that establishes a competitive advantage. The course identifies the key choices entrepreneurs make to take advantage of a novel opportunity and the logic of particular strategic commitments and positions that allow entrepreneurs to establish a competitive advantage.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Business and Management (Master's) program; or permission of BMGT-Robert H Smith School of Business.",
+      "also_offered_as": null,
+      "credit_granted_for": "BDBA868L  or BUSI793.",
+      "formerly": null,
+      "additional_info": "Cross-listed with BDBA868L."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BDBA868L"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUSI799",
+    "name": "Masters Thesis Research",
+    "dept_id": "BUSI",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

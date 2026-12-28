@@ -1,0 +1,930 @@
+[
+  {
+    "course_id": "ITAL103",
+    "name": "Intensive Elementary Italian",
+    "dept_id": "ITAL",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Covers speaking, reading, writing, listening, and culture of Italian-speaking world.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ITAL103 or ITAL121.",
+      "formerly": null,
+      "additional_info": "Not recommended to students who are fluent/native speakers of Italian."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have appropriate World Language Placement (WLP) score"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL203",
+    "name": "Intensive Intermediate Italian",
+    "dept_id": "ITAL",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Covers speaking, reading, writing, listening, and culture of Italian-speaking world.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ITAL103; or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ITAL203 or ITAL122.",
+      "formerly": null,
+      "additional_info": "Not recommended to students who are fluent/native speakers of Italian."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ITAL103",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL204",
+    "name": "Advanced Intermediate Italian",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An intensive study of Italian language and culture. This course completes the sequence of ITAL 103 and 203. After a brief review of important material of Intermediate Italian (ITAL 203), we will cover the last four chapters of Parliamo italiano (Unita 9-12). ITAL 204 is designed to reinforce and deepen the students' knowledge of Italian and its idiomatic usage, and to improve their reading and writing skills through a more in-depth study of more complex grammatical forms. Students are encouraged to practice Italian using grammatical concepts in an active manner. There will be oral and written exercises, short readings, and vocabulary expansion. Special attention will be given to readings, oral comprehension and written compositions. To improve their listening and reading comprehension, students will also view and analyze film clips, and read short articles in newspapers and magazines on current events and global issues pertaining to Italy and the European Union.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ITAL203 or equivalent; or must have appropriate World Language Placement  (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ITAL203",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL207",
+    "name": "Speaking and Writing in Italian",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An intensive upper intermediate language course that focuses on Italian speaking and writing. The course, which is taught entirely in Italian, is designed to reinforce and deepen the students' knowledge of the Italian language and its idiomatic usage, and to improve their speaking ability and listening comprehension. Students will be given practice both in speaking extemporaneously and giving oral reports written on a wide range of topics dealing with contemporary Italy. One of the main objectives of the course is to prepare students to take upper level courses (300-400 levels) in Italian language, literature, and culture",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ITAL204; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Not recommended to students who are fluent/native speakers of Italian."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ITAL204",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL261",
+    "name": "Cuisine, Culture, and Society in Italy Yesterday and Today",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Exposes students to an important aspect of Italian culture: the art of gastronomy. Provides an in-depth understanding of the close relationship between food and culture, while enriching their knowledge of the Italian language through reading and analysis of various texts which deal with the preparation and adaptation of Italian food in different cultural settings. Taught in Italian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "ITAL204; or permission of ARHU-School of Languages, Literatures, and Cultures department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ITAL204",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ARHU-School of Languages, Literatures, and Cultures department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL301",
+    "name": "Italian Composition",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Techniques of composition; grammatical analysis; various genres; vocabulary.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ITAL207; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ITAL207",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL311",
+    "name": "Advanced Oral Expression: Current Events",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Oral expression; development of idiomatic forms and vocabulary to level of the Italian press.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ITAL207; or permission of ARHU-School of Languages, Literatures, and Cultures department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ITAL207",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ARHU-School of Languages, Literatures, and Cultures department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL362",
+    "name": "Survey of Italian Society and Culture: From the 1980s to the Present Day",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Development of Italian society and culture from the 1980s to the present. Literature, cinema, economy, popular culture, daily life. Taught in Italian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "ITAL207; or permission of ARHU-School of Languages, Literatures, and Cultures department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ITAL207",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ARHU-School of Languages, Literatures, and Cultures department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL386",
+    "name": "Experiential Learning",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisite: Must have a Learning Proposal approved by the Office of Experiential Learning Programs, faculty sponsor, and student's internship sponsor.  Restriction: Junior standing or higher.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL399",
+    "name": "Directed Study in Italian",
+    "dept_id": "ITAL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL401",
+    "name": "Advanced Composition and Style",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced writing practice in range of genres.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "ITAL301; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ITAL301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL411",
+    "name": "Monsters and Demons: the Faces of Evil in Dante's Inferno",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An interdisciplinary study of Dante's Inferno as represented in the Divine Comedy. Special emphasis on Dante's own portrayal of monsters and demons and their roles in the poet's eschatological vision of Hell.Taught in English",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL421",
+    "name": "The Italian Renaissance",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A study of major trends of thought in Renaissance literature, art, and science. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL436",
+    "name": "Italian Cinema I: Neorealism",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores representations of Italy in cinema with special focus on identity formation and the movement of Italian neorealism and post neorealism. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CINE441, FILM441 or ITAL436.",
+      "formerly": "FILM441.",
+      "additional_info": "Cross-listed with: CINE441."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CINE441"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL441",
+    "name": "The Dark Side of the Italian Renaissance",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines the dark aspects of the Italian Renaissance, focusing on artistic and literary patronage as a strategy of self-promotion and as a means to achieve and preserve power. From the Northern court of Milan to the Southern Kingdom of Naples, we journey through the Italian peninsula, a land that gave birth to illustrious artists and poets in one of the most troubled periods of Italian history, marked by political conflict, bloody rivalries, family betrayals, and wars. What hides beneath the image of some of these benevolent and enlightened patrons of learning, often praised as \"ideal rulers\" by artists and writers of the Renaissance, are ambitious and crafty politicians, who sought their own interests and goals in their ruthless pursuit of power",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Some knowledge of Italian at the elementary or intermediate level."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL473",
+    "name": "Italian Cinema II (In Translation)",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A study of Italian society and culture through the medium of film from the mid 1970's to the present. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ITAL473, CINE431 or FILM431.",
+      "formerly": "FILM431.",
+      "additional_info": "Cross-listed with: CINE431."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CINE431"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL478A",
+    "name": "Colloquium in Italian; Italian Cinema II (In Translation)",
+    "dept_id": "ITAL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Corequisite - ITAL473 Colloquium section taught in Italian to accompany ITAL473.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL478D",
+    "name": "Colloquium in Italian; Monsters and Demons: the Faces of Evil in Dante's Inferno",
+    "dept_id": "ITAL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Co-requisite: ITAL411. Colloquium section taught in Italian to accompany ITAL411.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL478I",
+    "name": "Colloquium in Italian; The Dark Side of the Italian Renaissance",
+    "dept_id": "ITAL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Corequisite:ITAL441",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL478R",
+    "name": "Colloquium in Italian; The Italian Renaissance",
+    "dept_id": "ITAL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Colloquium section taught in Italian to accompany 400-level Italian courses taught in English. Corequisite: ITAL421",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL478Y",
+    "name": "Colloquium in Italian; Italian Cinema I",
+    "dept_id": "ITAL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Corerequisite: ITAL436",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ITAL499",
+    "name": "Special Topics in Italian Studies",
+    "dept_id": "ITAL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

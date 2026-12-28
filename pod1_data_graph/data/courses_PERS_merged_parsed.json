@@ -1,0 +1,1625 @@
+[
+  {
+    "course_id": "PERS102",
+    "name": "Elementary Persian II",
+    "dept_id": "PERS",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Continuation of PERS101 with emphasis on the use of formal language, vocabulary building, and reading.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "PERS101; or must have appropriate Foreign Language Placement Test (FLPT) score.",
+      "coreqs": null,
+      "restrictions": "Must not be native/fluent speaker of Persian.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PERS101",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate Foreign Language Placement Test (FLPT) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS103",
+    "name": "Beginning Persian I",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the fundamental grammatical structures, phonology, and orthography. Students work toward developing foundational communicative and interactional competence in Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PERS101 or PERS103.",
+      "formerly": null,
+      "additional_info": "Native/fluent speakers of Persian or students who have previously attended school in Persian speaking countries should take the World Language Placement (WLP) and see the Persian Program Advisor to identify the correct Persian course for which to register."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS104",
+    "name": "Beginning Persian II",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Continuation of PERS103 with sustained emphasis on the simultaneous development of structural and communicative competence in Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PERS103; or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PERS102 or PERS104.",
+      "formerly": null,
+      "additional_info": "Native/fluent speakers of Persian or students who have previously attended school in Persian speaking countries should take the World Language Placement and see the Persian Program Advisor to identify the correct Persian course for which to register."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PERS103",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS201",
+    "name": "Intermediate Persian I",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Development of speaking, reading, writing, listening and cultural knowledge through wide variety of activities.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "PERS102; or must have appropriate World Language Placement (WLP).",
+      "coreqs": null,
+      "restrictions": "Must not be native/fluent speaker of Persian.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PERS102",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP)"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS202",
+    "name": "Intermediate Persian II",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Further development of speaking, writing, listening and cultural knowledge, with special focus on culture.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PERS201; or must have appropriate World Language Placement (WLP).",
+      "coreqs": null,
+      "restrictions": "Must not be native/fluent speaker of Persian.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PERS201",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP)"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS251",
+    "name": "Modern Iran",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "General sociopolitical introduction to modern Iran from establishment of the Qajar dynasty in the late 18th century to the present day. Taught in English.",
+    "gen_ed": [
+      [
+        "DSHS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PERS251 or HIST219X.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: HIST219X."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "HIST219X"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS280",
+    "name": "Art Activism in Iran",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores Iranian artists' intent and hope for change and their critical and playful strategies of making a difference through their visual or performing arts created since 1980. While exploring key concepts, contexts, and debates by examining a variety of artworks, we explore diverse and unique transgressive stories, strategies, and styles that these works present to address themes of social justice through the art. We examine how multimedia art forms (dance, theatre, cinema, painting, digital art, and music) empower Iranian artists to practice their identity and exercise their agency as these aspects intersect with race, ethnicity, class, sexuality, ability, and education in a shifting and multilayered context.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ARTH389O or PERS280.",
+      "formerly": null,
+      "additional_info": "Cross-listed with ARTH389O. Credit only granted for PERS280 or ARTH389O."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "ARTH389O"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS283",
+    "name": "Iranian Cinema",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to Iranian cinema, society, and culture. Taught in English.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PERS283, CINE283 or FILM298B.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: CINE283. Cross-listed with FILM298B. Credit only granted for PERS283, FILM283, or FILM298B."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CINE283",
+      "FILM298B"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS298B",
+    "name": "Special Topics in Persian Studies; Language Ideologies and Linguistic Diversity in Iran",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Delves into the role of language in contemporary Iranian society and explores socially significant topics such as standard language ideology,language attitudes, minority language rights, and language and social identity in multilingual Iran primarily through the scholarly lens of sociolinguistics. While the course is primarily taught in English, it requires two years of formal Persian language study or equivalent proficiency.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS301",
+    "name": "Advanced Persian I",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Development of speaking, reading, writing, listening and cultural knowledge through wide variety of activities, especially reading.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "PERS202; or permission of ARHU-School of Languages, Literatures, and Cultures department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Must not be native/fluent speaker of Persian."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PERS202",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ARHU-School of Languages, Literatures, and Cultures department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS302",
+    "name": "Advanced Persian II",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Further development of speaking, reading, writing, listening and cultural knowledge, with special focus on reading, in a variety of literary genres.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PERS301; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Must not be native/fluent speaker of Persian."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PERS301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS311",
+    "name": "Persian Media",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines issues, values, institutions of the contemporary Persian and Persianete world, primarily through analysis and discussion of current events as reported in the written and audiovisual press. Focus will be on increasing content knowledge as well as linguistic competency in Persian. Taught in Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "PERS301; or permission of ARHU-School of Languages, Literatures, and Cultures department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PERS301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ARHU-School of Languages, Literatures, and Cultures department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS312",
+    "name": "Contemporary Iranian Culture",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Study of the culture of contemporary Iran (post-evolution) with focus on the contemporary social, political, literary and artistic life in Iran. Taught in Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PERS301; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Must not be native/fluent speaker of Persian."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PERS301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS353",
+    "name": "Iranian Life in Literature and Film",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Treats major themes in modern literature and life of Iranians. Topics examined include Iranian identity, religious traditions, modern life, and expatriate communities. Taught in English.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS371",
+    "name": "Introduction to Persian Literature in Translation",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to classical and modern canons of Persian literature in historical, esthetic, and social context. Taught in English.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS385",
+    "name": "Theatre and Dance in Iran and Afghanistan",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will learn about stories, plays, and movements in Iran and Afghanistan from past to present. Through watching performances, readings, and discussions, we explore the relationship between storytelling, body, space, and power in forming and performing identity and life experiences. Looking at case studies from traditional, popular, and western style dance and theater are an exciting part of the course. Note: This course requires no prior knowledge of Persian culture or dance and theatre studies on the part of the students.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "TDPS358A, THET328W, PERS398A, or PERS385.",
+      "formerly": "PERS398A.",
+      "additional_info": "Repeatable to 3 credits if content differs. Cross-listed with: TDPS358A, THET328W.  Cross-listed with TDPS358A and THET328W. Credit will be only granted for PERS385 or TDPS358A or THET328W."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "TDPS358A",
+      "THET328W"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS386",
+    "name": "Experiential Learning",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Pre-professional experience in research, analysis and writing in a work setting. Project proposal approved by faculty and internship sponsor.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ARHU-School of Languages, Literatures, and Cultures department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS398Q",
+    "name": "Special Topics in Persian Studies; Social Issues in Contemporary Iran",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Permission required. Taught in Persian. Blending content and advanced language acquisition, the course examines a range of issues of social significance in today's Iran from multiple perspectives. The primary focus is on developing Superior proficiency in the language and culture.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS398R",
+    "name": "Special Topics in Persian Studies; Persian for Professional Purposes",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This advanced-level course introduces students to various genres of use in contemporary Persian both written and spoken. Analysis of various recurring rhetorical contexts as well as typified linguistic responses to such contexts constitutes the primary focus in the course. Taught in Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS399",
+    "name": "Directed Study in Persian",
+    "dept_id": "PERS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS399C",
+    "name": "Directed Study in Persian; Living/Learning in Persian House",
+    "dept_id": "PERS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Taught in Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "Permission of departmetn.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of departmetn"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS399D",
+    "name": "Directed Study in Persian; Capstone Research Project",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS498A",
+    "name": "Special Topics in Persian Studies; Advanced Literacy Skills in Persian",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Taught in Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS498C",
+    "name": "Special Topics in Persian Studies; Modern Persian Protest Literature",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores modern Persian literature as a form of protest and social critique. Focusing on novels, poetry, essays, and plays produced in modern Iran, we will examine how writers give voice to marginalized perspectives and challenge political oppression, social injustice, and human rights violations. In addition to literary texts, the course will include a focused discussion on the rise of protest themes in contemporary Iranian rap music as a powerful parallel form of resistance. Through close readings, listening sessions, and group discussions, students will gain insight into how both literary and musical expressions reflect the struggles and hopes of a changing society. Taught in Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS498D",
+    "name": "Special Topics in Persian Studies; Political, Economic, and Social Thought in Today's Iran",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Taught in Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS498E",
+    "name": "Special Topics in Persian Studies; Translation of Contemporary Persian Texts",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Taught in Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS498G",
+    "name": "Special Topics in Persian Studies; Masterpieces of Modern Persian Literature",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The genesis of Iran s first generation of Modern writers was one of the main consequences of Iran s Constitutional Revolution (1905-1907), and the effect of publication of numerous newspapers and journals. Being acquainted with modern literary techniques, modern approaches and attitudes in prose and poetry created a fertile ground for flourishing of the most notable writers and poets with social and political concernsin Iran. The Course will cast a light on some of the most renowned Persian contemporary writers and poets. The assessment of the works, careers andstyles of several writers and poets in modern Persian literature is the main objective of this class. Also, it aims to develop student's abilities to research and present oral and written works effectively andimprove their analytical skills and interactive capacities.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS498M",
+    "name": "Special Topics in Persian Studies; Sex, Gender, and Sexuality in the Islamic World",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS498N",
+    "name": "Special Topics in Persian Studies; Masterpieces of Persian Literature: Classical Persian Literature",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course is designed to represent a holistic point of view of the vast world of Persian Literature Throughout the different literary genre. We will be focused on both Verse and Prose from the classical text starting from the 11th century and will proceed by a multitude of samples in Persian literature. Taught in Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS498O",
+    "name": "Special Topics in Persian Studies; Persian Literature in Modern Iran",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course facilitates the development of Persian language proficiency and domain-specific knowledge at Advanced High Level on the ACTFL scale. The course assumes a solid knowledge of the core grammatical and lexical features of the Persian Language and involves reading-based discussions and writing activities. The domain of focus is Modern Persian literature. Taught in Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS498P",
+    "name": "Special Topics in Persian Studies; Performing Arts of Iran",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Taught in Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS498R",
+    "name": "Special Topics in Persian Studies; Performing the Middle East: History, Politics, and Aesthetics",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with THET408E and THET608E.  This seminar examines the evolving aesthetics, sociopolitical engagements, and transnational collaborations of theatre and performance in the Middle East. We explore theatrical experimentations and revised historiographies within shifting contexts and trajectories. Readings include historical texts, dramatic literature, and critical scholarship, complemented by archival materials and performance recordings.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "THET408E, PERS498R, or THET608E.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS601",
+    "name": "Modern Persian Literature",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Selected readings in Persian poetry, fiction and drama covering topics related to contemporary Iranian society and culture.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in M.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Taught in Persian. Prof.Studies: Persian (Master's) program; or must be in the Graduate Certificate of Professional Studies-Persian."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS611",
+    "name": "Practicum in Translation and Interpreting",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis, translation, and interpreting of literary, expository, and oral texts, mainly from English to Persian. Focus on interdependence of language, context and culture.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in M.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Taught in Persian and English. Prof.Studies: Persian (Master's) program; or must be in the Graduate Certificate of Professional Studies-Persian."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS632",
+    "name": "Film and Popular Culture in the Persian-speaking World",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Study of socio-cultural, political and identity issues in the Persian-speaking world as seen through visual media, primarily film. In Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in M.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Please visit http://www. Prof.Studies: Persian (Master's) program; or must be in the Graduate Certificate of Professional Studies-Persian. oes.umd.edu/index.php?slab=persian-language for more information."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS641",
+    "name": "Iranian Media and International Relations",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Political interests and diplomatic positions of Iran in the contemporary international context as reflected in its print and electronic media.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in M.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Taught in Persian. Prof.Studies: Persian (Master's) program; or must be in the Graduate Certificate of Professional Studies-Persian."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS642",
+    "name": "Political Issues in Contemporary Iran",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis of current political context in Iran; impact of modernization and westernization. In Persian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in M.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Please visit http://www. Prof.Studies: Persian (Master's) program; or must be in the Graduate Certificate of Professional Studies-Persian. oes.umd.edu/index.php?slab=persian-language for more information."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS662",
+    "name": "Persian Sociolinguistics",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Study of impact of social and regional factors on spoken and written usage.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in M.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Taught in Persian. Prof.Studies: Persian (Master's) program; or must be in the Graduate Certificate of Professional Studies-Persian."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS689I",
+    "name": "Special Topics in Persian Studies; Advanced Literacy Skills",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "students in the Persian MPS program. This integrated-skills course focuses on the development of core components of superior literacy in various domains in Persian. Emphasis is placed on register and stylistic fluidity, critical evaluation, and argumentation within such domains as media, international relations, history, and environmental studies. Click here for more course details.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS689J",
+    "name": "Special Topics in Persian Studies; Modular Studies of Persian Arts",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "students in the Persian MPS program. This sheltered, content-based course focuses on the development of superior proficiency in Persian language and culture through the lens ofthe Persian arts. Invited experts from domains such as architecture, performing arts, calligraphy, and painting will lead modules while students engage in scaffolded language activities across all skills related to these fields. Click here for more course details.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS689K",
+    "name": "Special Topics in Persian Studies; Religions of Iran",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will explore Iran s rich religious landscape, including its major traditions, historical evolution, and contemporary sociopolitical dynamics as they work toward professional-level language learning outcomes.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS689L",
+    "name": "Special Topics in Persian Studies; Research Project",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will hone their professional literate practices in Persian through conceptualizing, conducting, writing, and orally presenting a research project on an issue related to the Persian-speaking world.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PERS689M",
+    "name": "Special Topics in Persian Studies; Sex, Gender, and Sexuality in the Islamic World",
+    "dept_id": "PERS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

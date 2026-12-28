@@ -1,0 +1,1245 @@
+[
+  {
+    "course_id": "RUSS101",
+    "name": "Intensive Elementary Russian I",
+    "dept_id": "RUSS",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "This intensive first-year course is intended to develop the four skills: reading, writing, listening and speaking with an emphasis on communicative competence.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "If the course is full, please put yourself on the waitlist and contact Dr. Elizabeth Papazian (papazian@umd.edu) for permission to enroll."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have appropriate World Language Placement (WLP) score"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS102",
+    "name": "Intensive Elementary Russian II",
+    "dept_id": "RUSS",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "A continuation of RUSS101 which will further develop the four skills: reading, writing, listening and speaking with an emphasis on communicative competence.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "RUSS101 or must have appropriate World Language Placement (WLP) score; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "RUSS101",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "must have appropriate World Language Placement (WLP) score"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS201",
+    "name": "Intermediate Russian I",
+    "dept_id": "RUSS",
+    "credits_min": 5.0,
+    "credits_max": 5.0,
+    "description": "Continued activation and expansion of skills and knowledge acquired in an elementary Russian course with the goal of communicative competence.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "RUSS102; or must have appropriate World Language Placement (WLP) score; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "If the course is full, please put yourself on the waitlist and contact Dr. Elizabeth Papazian (papazian@umd.edu) for permission to enroll."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "RUSS102",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS202",
+    "name": "Intermediate Russian II",
+    "dept_id": "RUSS",
+    "credits_min": 5.0,
+    "credits_max": 5.0,
+    "description": "Continued activation and expansion of skills and knowledge acquired in RUSS201 with the goal of communicative competence.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "RUSS201; or must have appropriate World Language Placement (WLP) score; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "RUSS201",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS299A",
+    "name": "Special Topics in Russian; Russian Cultural Norms",
+    "dept_id": "RUSS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "This one-credit, low-stakes Russian conversation course is designed for students with a foundation in Russian grammar, which may include both heritage speakers and language learners seeking to strengthen theirspeaking confidence. Through discussions conducted in Russian, students will explore cultural norms and modern expressions of Russian identity across music, film, internet culture, and everyday life. By examining popular media, social customs, humor, and communication styles, studentswill gain insight into how Russians interpret and express the world around them. The course emphasizes conversation, cultural understanding,and real-world language use, helping students connect linguistic knowledge with authentic cultural context.  A student-led course through Student-Initiated Courses (STICs) @ UMD: http://stics.umd.edu/   Click here to learn more about STICs.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS301",
+    "name": "Advanced Russian I",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced training in written Russian communicative structures.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "RUSS202; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "RUSS202",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS302",
+    "name": "Advanced Russian II",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced training in written Russian communicative structures.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "RUSS301; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "RUSS301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS303",
+    "name": "Russian Conversation: Functional Skills",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Intended for students who do not anticipate having the opportunity to study in Russia. Skills for daily life (both function and etiquette) and argumentation (rhetoric).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "RUSS202; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "RUSS202",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS321",
+    "name": "Survey of Russian Literature I",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The first half of a survey of Russian literature.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": "RUSS202; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "RUSS202",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS334",
+    "name": "Soviet Film: Propaganda, Myth, Modernism",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A Survey of Soviet film from the 1920s to 1991, focusing on important directors, genres, themes, and styles. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "RUSS334 or CINE334.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: CINE334."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CINE334"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS336",
+    "name": "Soviet Cinema and Empire",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examination of the concepts of \"empire\" and \"nation\" through their representation in Soviet cinema. Taught in English.",
+    "gen_ed": [
+      [
+        "DSHU",
+        "DVUP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "RUSS336, CINE336, or FILM336.",
+      "formerly": "FILM336.",
+      "additional_info": "Cross-listed with: CINE336."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CINE336"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS341",
+    "name": "Museums, Masterworks, and Memes: Russian through Art",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines the visual cultures of the Russian-speaking world from the 18th century to the present, focusing on major artists and artworks in their historical, cultural, and sociopolitical contexts. Emphasizes development of Russian language skills through discussion, analysis, and creative engagement. Taught in Russian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "Must have completed RUSS202 or have equivalent proficiency at the Intermediate level, by permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "RUSS341, RUSS398V, or RUSS439V.",
+      "formerly": "RUSS439V, RUSS398V.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "RUSS202",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "have equivalent proficiency at the Intermediate level"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "by permission of instructor"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS357",
+    "name": "Soviet Cinema and Culture after Stalin",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides a survey of post-Stalin Soviet cinema and culture, from the early Thaw period, through the \"late socialist\" period (Stagnation and Glasnost), up to the collapse of the Soviet Union. Examines the complexities of Soviet culture and everyday life, exploring the role of cinema, literature, art, popular music, and television in a shifting Soviet socialist system, and the place of the individual within that system.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CINE329E, CINE357, RUSS357, or RUSS398F.",
+      "formerly": "CINE329E, RUSS398F.",
+      "additional_info": "Cross-listed with: CINE357."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CINE357"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS386",
+    "name": "Experiential Learning",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Restriction: Junior standing or higher; and permission of ARHU-School of Languages, Literatures, and Cultures department.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Contact the department to obtain section numbers."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS398A",
+    "name": "Selected Topics in Russian Language and Literature; Russian Politics and Society Today",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prereq: RUSS 201 or equivalent. Students who have taken courses with comparable content may contact the department. Taught by Dr. Evgeny Roshchin, a political scientist and the Maya Brin Resident for 2026-27. Explores the transformation of Russian politics and society over the past three decades, focusing on the evolution of the political regime, the erosion of political freedoms, and the changing relationship between the state and society. Examines how the war has reshaped Russia's political system, civil society, and relations with the outside world. Taught in English and Russian, with opportunities to engage with Russian-language materials and discussion. Conducted in Russian and English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS398D",
+    "name": "Selected Topics in Russian Language and Literature; New Waves of the Soviet Bloc",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with CINE359O. Credit granted only for RUSS398D or CINE359O. Considers the possibilities and challenges of cinema in a particular historical moment: the \"new waves\" of the \"Soviet bloc\" in the 1960s, from Poland, Czechoslovakia, Hungary, and Yugoslavia, to the Soviet Union itself, including the non-Russian republics. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS398F",
+    "name": "Selected Topics in Russian Language and Literature; Soviet Film: Soviet Cinema and Culture after Stalin",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with CINE329E.  Examines the complexities of Soviet culture and everyday life, exploring the role of art and culture in an ever-shifting Soviet socialist system, and the place of the individual within that system.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "RUSS398F or CINE329E Provides a survey of post-Stalin Soviet cinema and culture.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS398P",
+    "name": "Selected Topics in Russian Language and Literature; Russian Culture under Putin: Power, Protest, and War",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An examination of post-Soviet Russian society, politics, and culture th rough a wide range of media (in English translation), tracing Putin's consolidation of power and the emergence of dissident protest movements. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS398V",
+    "name": "Selected Topics in Russian Language and Literature; Museums, Masterworks, and Memes: Russian through Art",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines the visual cultures of the Russian-speaking world from the 18th century to the present, focusing on major artists and artworks in their historical, cultural, and sociopolitical contexts. Emphasizes development of Russian language skills through discussion, analysis, and creative engagement. Taught in Russian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "RUSS398V or RUSS439V.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS399",
+    "name": "Directed Study in Russian",
+    "dept_id": "RUSS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS401",
+    "name": "Advanced Russian Composition",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Approaches to argumentation, organization of information, contextualized grammar, appropriateness of lexical choice, genre, and register.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "RUSS302; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": "Not open to native speakers of Russian.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "RUSS302",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS402",
+    "name": "Practicum in Written Russian",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Designed to improve comprehension of functional varieties of written Russian and develop ability to present in written form concise syntheses of source texts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "RUSS401; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "RUSS401",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS404",
+    "name": "Practicum in Spoken Russian",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "To improve comprehension of rapidly spoken Russian of various functional styles and to develop ability to synthesize orally the content of spoken material.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in RUSS301, or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have completed or be concurrently enrolled in RUSS301, or students who have taken courses with comparable content may contact the department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS405",
+    "name": "Russian-English Translation I",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the principles of translation of a particular genre, and is typically diplomatic, business, or literary.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in RUSS302.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "RUSS302",
+      "min_grade": null,
+      "concurrent_ok": true,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS406",
+    "name": "Advanced Russian through Musical Culture",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced study of Russian, focusing on the development of cultural knowledge and intercultural competence through an exploration of the musical traditions of Russian-speaking peoples across ages, genders, social groups, and throughout historical epochs.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed RUSS301 or be concurrently enrolled in RUSS302.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students who have taken courses with comparable content may contact the department."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have completed RUSS301 or be concurrently enrolled in RUSS302"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS409L",
+    "name": "Selected Topics in Russian Language Study; Literature of the 1920s: Creating the New Soviet Person",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "RUSS202; or students who have taken courses with comparable content may contact the department. Introduces students to reading literary texts in Russian through a survey of literature from the 1920s, a key period that witnessed the creation of a post-revolutionary society. We will read and discuss worksby a diverse range of writers (Zoshchenko, Babel, Ilf & Petrov, Bulgakov, among others) and strive to understand the \"New Soviet Person.\" This is both a language and literature course; we will work towards developing Advanced-level proficiency while meaningfully engaging with these fascinating literary texts. Taught in Russian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS412",
+    "name": "Advanced Practice in Russian for Heritage Learners",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Practice in oral and written Russian for heritage students with or without formal education in Russian using authentic materials, including movies and cartoons. Taught in Russian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "By permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Please contact the instructor for more information, for placement advising, and for permission to enroll."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS439T",
+    "name": "Selected Topics in Russian Literature; Russian Literature of the 19th Century in Russian: Tolstoy's Anna Karenina",
+    "dept_id": "RUSS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Reading and close analysis of Tolstoy's novel. Taught in Russian.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "Completion of Russian 301 or equivalent, by permission.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Completion of Russian 301 or equivalent, by permission"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS499",
+    "name": "Independent Study in Russian",
+    "dept_id": "RUSS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "RUSS798",
+    "name": "Independent Study",
+    "dept_id": "RUSS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

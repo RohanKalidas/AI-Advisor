@@ -1,0 +1,139 @@
+[
+  {
+    "course_id": "CMNS100",
+    "name": "Becoming a Science Terp",
+    "dept_id": "CMNS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Introduces students to the College of Computer, Mathematical, and Natural Sciences (CMNS) and the University. In a small classroom setting taught by CMNS faculty/staff, students will explore their college transition with a focus on: academic success skills, navigating college and campus resources, diversity, identity and inclusion, and career exploration. Each section of the course will have a CMNS Peer Mentor teaching assistant.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Primary major must be in the College of Computer, Mathematical and Natural Sciences (CMNS); and must be first semester CMNS freshman student .",
+      "also_offered_as": null,
+      "credit_granted_for": "UNIV100 or CMNS100.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMNS208A",
+    "name": "Special Topics In College of Computer, Mathematical, and Natural Sciences; Peer Mentors",
+    "dept_id": "CMNS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "newly hired CMNS Peer Mentors.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMNS210",
+    "name": "Peer Mentoring Fundamentals",
+    "dept_id": "CMNS",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "A foundational course for newly hired CMNS Peer Mentors. The course introduces mentors to all components of their new student leadership role and provides hands-on training. As part of this course, CMNS Peer Mentors will learn and be assessed on CMNS academic policies, CMNS100: Becoming a Science Terp teaching assistant responsibilities, CMNS major curricula and four-year sample plans, graduation planning, and the training required to provide front desk support in the CMNS Office of Student Services.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must have permission of the College of Computer, Mathematical, and Natural Sciences.",
+      "also_offered_as": null,
+      "credit_granted_for": "CMNS208A or CMNS210.",
+      "formerly": "CMNS208A.",
+      "additional_info": "This course is restricted to students who are selected and hired for the CMNS Peer Mentoring position."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CMNS211",
+    "name": "Student Leadership and Development for Peer Mentors",
+    "dept_id": "CMNS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prepares CMNS Peer Mentors to succeed in their roles within the CMNS Office of Student Services by developing core leadership and professional skills. Through interactive sessions and hands-on training, students will explore mentorship strategies, leadership, communication, equity, and student support. This course empowers peer mentors to lead with confidence while gaining valuable experience for academic and professional growth.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "CMNS210.",
+      "coreqs": null,
+      "restrictions": "Must be a CMNS peer mentor.",
+      "also_offered_as": null,
+      "credit_granted_for": "EDUC388U or CMNS211.",
+      "formerly": null,
+      "additional_info": "Restricted to CMNS Peer Mentors."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CMNS210",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

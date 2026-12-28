@@ -1,0 +1,654 @@
+[
+  {
+    "course_id": "ENMT301",
+    "name": "Structural Dynamics",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to modeling and structural analysis of mechatronic structures subject to dynamic loading. It deals with preliminary analysis of primary structure for mechatronics components,  including such topics as load determination, torsion, bending, shear, buckling, fatigue and thermal analysis of thin-walled structures. Emphasis is placed on solving problems by finding the differential equations of motion of model systems and solving these equations analytically or numerically in Matlab.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENES220.",
+      "coreqs": null,
+      "restrictions": "Must be in the Mechatronics Engineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENES220",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT313",
+    "name": "Real Time Software Systems and Microprocessors",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Timing, synchronization and data flow; parallel, serial, and analog interfaces with sensors and actuators; microprocessor system architecture; buses; direct memory access (DMA); interfacing considerations. System simulation in CAD.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENMT322.",
+      "coreqs": null,
+      "restrictions": "Must be in the Mechatronics Engineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMT322",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT322",
+    "name": "Discrete Signal Analysis",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis techniques for simulating resonances and impedances in systems that couple physical interactions electrical, mechanical, magnetic and piezoelectric domains. Analysis applied to modeling the electro-magneto-mechano-acoustic domain interactions in traditional loudspeaker designs, and can be extended to the design of sensors, energy harvesters and actuators.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in MATH246.",
+      "coreqs": null,
+      "restrictions": "Must be in the Mechatronics Engineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MATH246",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT332",
+    "name": "Classical Control Theory",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the feedback control of dynamic systems. Laplace transforms and transfer function techniques; frequency response and Bode diagrams. Stability analysis via root locus and Nyquist techniques. Performance specifications in time and frequency domains, and design of compensation strategies to meet performance goals.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENMT301.",
+      "coreqs": null,
+      "restrictions": "Must be in the Mechatronics Engineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMT301",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT361",
+    "name": "Mechatronics and Controls I",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Basic instrumentation electronics including DC electronics, AC electronics, semiconductors, electro-optics and digital electronics. Sensing devices used to carry out experiments including meteorology, machine tool measurements, bridge circuits, optical devices, and introduction to computer based data acquisition.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in PHYS270 and PHYS271.",
+      "coreqs": null,
+      "restrictions": "Must be in the Mechatronics Engineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PHYS270",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS271",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT362",
+    "name": "Mechatronics and Controls Lab II",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Focuses on designing mechanical motion transmission systems, including gearing, couplings, belts, and lead screws.  Students will learn to measure and sense mechanical motion while selecting appropriate sensors and electromechanical actuators.  Topics include programmable logic controllers (PLCs), sequential controller design, and digital input/output systems.  Practical applications and case studies provide hands-on experience in integrating these components into functional systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENMT361.",
+      "coreqs": null,
+      "restrictions": "Must be in the Mechatronics Engineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMT361",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT372",
+    "name": "Robotic Systems",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "General domain knowledge. Manipulators, rovers, flight vehicles/quadcopters. Constraint considerations and analysis. Introduces the Robot Operating System (ROS) framework.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENMT380.",
+      "coreqs": null,
+      "restrictions": "Must be in the Mechatronics Engineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMT380",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT380",
+    "name": "Intro to Robotics",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces basic concepts for deployment of robotic systems in mechatronics. This course will introduce students to the elementary concepts in robotics, with emphasis on robotic manipulators. It will encompass both theory and laboratory components with programming on real manipulators.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENME202 or ENAE202; and minimum grade of C- in ENES221 and MATH246.",
+      "coreqs": null,
+      "restrictions": "Must be in the Mechatronics Engineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMT380 or ENME480.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENME202",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENAE202",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENES221",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH246",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT450",
+    "name": "Robotics Programming",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students continue to work within the Robot Operating System (ROS) as well as with many of the available tools commonly used in robotics. Lectures focus on theory and structure, whereas laboratory sections will focus on applications and implementations. Students learn how to create software and simulations, interface to sensors and actuators, and integrate control algorithms. Topics include ROS architecture, console commands, ROS packages, simulation environments, visualizations, autonomous navigation, manipulation, and robot vision.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENMT322.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMT322",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT471",
+    "name": "Advanced Manufacturing and Automation",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to manufacturing processes and the methods for automating them. Introduces computer-aided design to model parts and assemblies. Theory and practice of additive and subtractive manufacturing processes. Introduction to composite materials. Integrating automated machining into factories.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENMT372.",
+      "coreqs": null,
+      "restrictions": "Must be in the Mechatronics Engineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENMT471 or ENMT487.",
+      "formerly": "ENMT487.",
+      "additional_info": "Introduction to manufacturing processes and the methods for automating them. Introduces computer-aided design to model parts and assemblies. Theory and practice of additive and subtractive manufacturing processes.Introduction to composite materials. Integrating automated machining into factories."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMT372",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT473",
+    "name": "Motion Planning for Autonomous Systems",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Autonomous systems (e.g., aircraft, vehicles, manipulators, and robots) must plan long-term movement that respects environmental constraints such as obstacles, other actors, and wind; system constraints such as kinematics, dynamics, and fuel; as well as factors such as time and safety. Robust autonomy also requires dealing with environmental changes, new information, and uncertainty. This course provides an overview of such problems and the methods used to solve them.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENMT332.",
+      "coreqs": null,
+      "restrictions": "Must be in the Mechatronics Engineering program at the Universities at Shady Grove.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMT332",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT477",
+    "name": "Machine Learning in Mechatronics Engineering",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Machine learning (ML) principles along with their application to mechatronic systems are introduced. Different ML paradigms, such as supervised, unsupervised, and reinforcement learning are covered. Topics include data pre-processing and feature engineering, linear and polynomial regression, anomaly detection, deep learning for computer vision, and reinforcement learning. Students learn to model, control, and optimize mechatronic systems using ML models through weekly labs, programming assignments, and a hands-on final project.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the Mechatronics Engineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT483",
+    "name": "Mechatronic Systems I",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers the principles of mechatronic systems analysis and design. Students will learn performance analysis and optimization, design of systems including avionics, power, propulsion, human factors, structures, actuators and mechanisms, and thermal control. The course will also cover design processes and design synthesis. The course will conclude with students applying what they have learned so far with a project in mechatronic systems design.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENMT362.",
+      "coreqs": null,
+      "restrictions": "Must be in the Mechatronics Engineering degree program at the Universities at Shady Grove.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENMT362",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT488C",
+    "name": "Topics in Mechatronics Engineering",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT488P",
+    "name": "Topics in Mechatronics Engineering",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT488Z",
+    "name": "Topics in Mechatronics Engineering",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers the principles of mechatronic systems analysis and design. Students will learn performance analysis and optimization, design of systems including avionics, power, propulsion, human factors, structures, actuators and mechanisms, and thermal control. The course will also cover design processes and design synthesis. The course will conclude with students applying what they have learned so far with a project in mechatronic systems design. Prerequisites: Minimum grade of C- in ENMT380, ENMT362, and ENMT483.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENMT499",
+    "name": "Elective Research",
+    "dept_id": "ENMT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

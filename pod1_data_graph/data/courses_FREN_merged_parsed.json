@@ -1,0 +1,2153 @@
+[
+  {
+    "course_id": "FREN103",
+    "name": "Intensive Elementary French",
+    "dept_id": "FREN",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Covers speaking, reading, writing, listening, and culture of French-speaking world.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Must not be a native/fluent speaker of French."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have appropriate World Language Placement (WLP) score"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN203",
+    "name": "Intensive Intermediate French",
+    "dept_id": "FREN",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Covers speaking, reading, writing, listening, and culture of French-speaking world.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "FREN103; or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Must not be a native/fluent speaker of French."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "FREN103",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN204",
+    "name": "French Grammar and Composition",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Intensive study of French grammar and composition.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "FREN203; or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Not open to native/fluent speakers of French."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "FREN203",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN242",
+    "name": "Francophone Writers of Africa and the African Diaspora",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An analysis of the works and ideas of 20th and 21st century Francophone writers (Africa, the Caribbeans, France). Taught in English.",
+    "gen_ed": [
+      [
+        "DSHU",
+        "DVUP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN243",
+    "name": "Masterpieces in French and Francophone Cinemas",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course, taught in English, will present a large array of films directed by famous French directors (Jean Renoir, Robert Bresson, Jean-Luc Godard, Agnes Varda, etc..) and Francophone filmmakers (Arcand, Sembene) who were internationally known in their time and have had a considerable influence on today's filmmakers in the U.S. (Tarantino, Lynch, Lee, etc..) and abroad (Sissoko, Angelopoulos, VonTrier, ect..).",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "FREN243 or CINE298A.",
+      "formerly": null,
+      "additional_info": "Cross-listed with CINE298A."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CINE298A"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN250",
+    "name": "Introduction to Cultural and Textual Analysis",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to cultural and textual analysis of selected readings from various genres in French literature. Taught in French.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "FREN204; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "FREN250 or FREN250H.",
+      "formerly": null,
+      "additional_info": "Must not be a native/fluent speaker of French.   Cross-listed with FREN250H. Credit granted for FREN250 or FREN250H."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "FREN204",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "FREN250H"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN250H",
+    "name": "Introduction to Cultural and Textual Analysis",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to cultural and textual analysis of selected readings from various genres in French literature. Taught in French.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "FREN204; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "FREN250 or FREN250H.",
+      "formerly": null,
+      "additional_info": "Must not be a native/fluent speaker of French.   For general honors students only. Cross-listed with FREN250. Credit   granted for FREN250 or FREN250H."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "FREN204",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "FREN250"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN301",
+    "name": "Composition and Style",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Grammatical analysis, elements of style; range of written genres.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "FREN250; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Must not be a native/fluent speaker of French."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "FREN250",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN302",
+    "name": "Introduction to Translation",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Hands-on practice in translation to include a variety of formats and texts (for example, advertising, legal, technical, literary, journalistic, media...) into French and/or English. Includes an extensive overview of translation techniques, theories and approaches. Taught mainly in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202701
+    ],
+    "raw": {
+      "prereqs": "FREN301; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "FREN301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN306",
+    "name": "Commercial French I",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to commercial French including correspondence and business terminology. Emphasis on cross-cultural concepts needed for successful interaction within business settings. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "FREN301; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Taught in French."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "FREN301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN312",
+    "name": "France Today",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis and discussion of current events and institutions using various French media resources.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "FREN301; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": "Must not be a native/fluent speaker of French.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "FREN301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN313",
+    "name": "Current Issues in the French-Speaking World",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis and discussion of current events and institutions in the French-speaking world using various French-language media resources with an emphasis on countries and regions outside of France.",
+    "gen_ed": [
+      [
+        "DSHU",
+        "DVUP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "FREN301; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "FREN301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN351",
+    "name": "From Romanticism to the Age of Modernism and Beyond",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A survey of the chief authors and major movements of French literature from Pre-Romanticism to the present.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "FREN301; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Jointly offered with FREN 351H."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "FREN301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN351H",
+    "name": "From Romanticism to the Age of Modernism and Beyond",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A survey of the chief authors and major movements of French literature from Pre-Romanticism to the present.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "FREN301; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Cross-listed with FREN351."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "FREN301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "FREN351"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN352",
+    "name": "From the Age of Epic and Romance to the Enlightenment",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A survey of the chief authors and major movements of French literature from the Middle Ages to the end of the 18th century.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "FREN301; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "FREN301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN352H",
+    "name": "From the Age of Epic and Romance to the Enlightenment",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A survey of the chief authors and major movements of French literature from the Middle Ages to the end of the 18th century.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "FREN301; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "FREN301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN379A",
+    "name": "Microcourse in French Studies; Microcourse in French Theatre.",
+    "dept_id": "FREN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Students will stage a one-act play of contemporary relevance, chosen in consultation with the instructor, for the One Stage, Many Languages: A Contemporary Global Theatre Festival hosted by the School of Languages, Literatures, and Cultures in late April 2026. Acting encouraged but not required. The play will be performed in French with English overtitles. Course taught in French and English. Must have completed FREN103 or haveequivalent experience to enroll.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN386",
+    "name": "Experiential Learning",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisite: Permission of ARHU-School of Languages, Literatures, and Cultures department.  Restriction: Junior standing or higher.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN387",
+    "name": "Critical Writing on France and the French-Speaking World",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Intensive writing course based on focused study of issues and concerns drawn from French and Francophone literatures, films, and cultures. Elements of style, review of grammar. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "FREN301.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Not open to Native speakers.  Theme: Scripting Selves: Autobiography, Performance, and Society"
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "FREN301",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN399",
+    "name": "Directed Study in French",
+    "dept_id": "FREN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Supervised work under professor of student's choice with permission of instructor. Contact department for details.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN413",
+    "name": "Global Black France",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines the historical, economic, and cultural dimensions of France's involvement in the transatlantic slave trade and colonial slavery, and how these systems of exploitation continue to shape contemporary France identity today. From the 15th to the 21st centuries, France profited immensely from the enslavement of African peoples, the exploitation of colonial resources, and the systemic marginalization and dehumanization of Black communities. How do we understand the tensions between France's ideals of liberty, equality and fraternity and its dependence on colonial slavery? This course will explore how slavery and colonialism not only built France's wealth, global influence, and cultural capital but is deeply connected to French cultures and identities. Using an interdisciplinary approach, students will engage with historical texts as well as literature, art and films to understand the enduring legacies of slavery in France's economy, politics, and society. Taught in English.",
+    "gen_ed": [
+      [
+        "DSHU",
+        "DVUP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN414",
+    "name": "French for International Relations",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Historically, French has played a key role in the development and organization of International Relations. It remains an important tool for diplomats and an official working language of major international organizations. Students will be introduced to the French vocabulary and terminology specific to diplomatic discourse and the field of International Relations. Through French-speaking media analysis and simulated work-related situations in an international context, students will learn how to pitch a project, present a country situation, give a thematic presentation, and engage in successful negotiations. Students will also acquire the skills and proficiency to understand and produce professional documents used in the International Relations field. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "FREN387.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "FREN387",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN429G",
+    "name": "Studies in French Literature and Culture of the Renaissance; Gender in the French Renaissance",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prereq -- FREN387 Examines religious, sociopolitical, and literary constructions of gender  in Renaissance France. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN439L",
+    "name": "Studies in 17th Century French Literature and Culture; The Cultures of Absolutism in the Age of Louis XIV",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with FREN639L;   Focusing on documents produced during the \"grand siecle\" itself, we will examine the theory and practice of Louis's authoritarian initiatives as well as expressions of resistance to them, with a special emphasis on journalism and poetic literature.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "FREN387 Decamping from Paris to establish the royal court at Versailles, Louis XIV, the self-proclaimed \"Sun King,\" outlawed Protestantism, cultivated state control of the arts, and encouraged colonial expansion based on slave labor in the Americas.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "FREN639L or FREN439L.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "FREN387 Decamping from Paris to establish the royal court at Versailles"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Louis XIV"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "the self-proclaimed \"Sun King"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "\" outlawed Protestantism"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "cultivated state control of the arts"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "encouraged colonial expansion based on slave labor in the Americas"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN459V",
+    "name": "Studies in 19th Century French Literature and Culture; Victor Hugo: Life, Works, and Afterlives",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An advanced study of Victor Hugo s major works across genres (poetry, theatre, fiction) in their historical and cultural contexts, with particular attention to reception, legacy, and cross-cultural adaptations. Readings situate Hugo within Romantic aesthetics, the political upheavals of the nineteenth century (1830, 1848, exile), and debates on authorship, the public sphere, and social justice. Traces Hugo s afterlives through critical reception and global reworkings in translation, illustration, theatre, film, and musical adaptations. Primary texts may include selections from Hernani, Notre-Dame de Paris, Les Contemplations, and Les Miserables, alongside critical and media materials.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "FREN387.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "FREN387",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN469A",
+    "name": "Studies in 20th Century French Literature and Culture; God and Man: A Search for Meaning in a World at War",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prereq -- FREN387 Explores French literary responses to the first and second world wars focusing on the erosion of traditional spirituality and search for meaning in an altered world. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN475",
+    "name": "Exploring Exile, Immigration, and Identity in Francophone Literature, Film, and Media",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course considers the cultural production (literature, texts, films) that engages with immigration, exile and identity in the French-speaking world. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "FREN387.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "FREN387",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN480",
+    "name": "French Cinema: A Cultural Approach (in Translation)",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A study of French culture, civilization, and literature through the medium of film. Taught in English.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "FREN480, CINE420 or FILM420.",
+      "formerly": "FILM420.",
+      "additional_info": "Cross-listed with: CINE420."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CINE420"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN482",
+    "name": "Gender and Ethnicity in Modern French Literature",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Literature by women writers of France and other French speaking areas with a focus on the relationship between gender, ethnicity and writing. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN495H",
+    "name": "Honors Thesis Research",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The writing of a paper under the direction of a professor in this department and an oral examination. Required to fulfill the departmental honors requirement.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the departmental honors program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN499B",
+    "name": "Special Topics in French Studies; French for International Relations",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Historically, French has played a key role in the development and organization of International Relations. It remains an important tool for diplomats and an official working language of major international organizations. Students will be introduced to the French vocabulary and terminology specific to diplomatic discourse and the field of International Relations. Through French-speaking media analysis and simulated work-related situations in an international context, students will learn how to pitch a project, present a country situation, give a thematic presentation, and engage in successful negotiations. Students will also acquire the skills and proficiency to understand and produce professional documents used in the International Relations field. Taughtin French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "FREN387.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "FREN387",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN499G",
+    "name": "Special Topics in French Studies; Global Black France",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines the historical, economic and cultural dimensions of France s involvement in the transatlantic slave trade and colonial slavery. Also demonstrates how these systems of exploitation continue to shape contemporary France as well as other French territories such as Martinique, Guadeloupe and Guyana. Students will learn the role of slavery and colonialism in France s wealth, global influence and cultural capital incities such as Nantes, La Rochelle and Bordeaux.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "FREN387.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "FREN387",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN499L",
+    "name": "Special Topics in French Studies; The Structure of the French Language",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines the structure of the French language via its four linguistic sub-systems: phonology/phonetics, morphology, syntax, and semantics with reference to historical and sociolinguistic perspectives. No prior knowledge of linguistics assumed, although any background will be helpful. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN499T",
+    "name": "Special Topics in French Studies; The Question of Home in Francophone Middle Eastern Literature, Film, and Media",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prereq: FREN387 Focusing on Francophone literature, film, and other cultural forms from the Middle East and its diasporas, examines the question of home in relation to belonging, displacement, and identity. Exploring the poeticsand politics of home, we will consider how exile, war, migration,and loss reshape relationships to place, language, family, andcultural heritage, and how home is remembered, imagined, inherited, or reconstructed across borders and generations. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN601",
+    "name": "The History of the French Language",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN611",
+    "name": "The Structure of the French Language",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Phonology, morphology, syntax and semantics of modern French. Collection and critical analysis of language data.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN629D",
+    "name": "Special Topic in Sixteenth Century French Literature; Montaigne s Renaissance",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An advanced survey of the literature, culture, and history of Renaissance France through the lens of Michel de Montaigne s Essais. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN639L",
+    "name": "Special Topic in Seventeenth Century French Literature; The Cultures of Absolutism in the Age of Louis XIV",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with FREN439L;  Decamping from Paris to establish the royal court at Versailles, Louis XIV, the self-proclaimed \"Sun King,\" outlawed Protestantism, cultivated state control of the arts, and encouraged colonial expansion based on slave labor in the Americas. Focusing on documents produced during the \"grand siecle\" itself, we will examine the theory and practice of Louis's authoritarian initiatives as well as expressions of resistance to them, with a special emphasis on journalism and poetic literature.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "FREN639L or FREN439L.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN659F",
+    "name": "Special Topic in Nineteenth Century French Literature; Engaged Writing and Public Debate in the Nineteenth-Century Francophone Atlantic",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines forms of engaged writing and public debate across the nineteenth-century Francophone Atlantic, with attention to how literary and journalistic texts intervened in major political and moral controversies. We focus on debates around the abolition of slavery, the death penalty, women s rights, colonialism, and citizenship, and we consider the genresand media through which such arguments circulated (periodicals, pamphlets, speeches, petitions, fiction, and print polemics). Combines close reading with methods from media and cultural history, including work with archival materials and periodical research.Students will alsobe introduced to core practices of scholarly editing, annotation, and translation (in print and digital environments).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN665",
+    "name": "Contemporary French Theater",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines selected plays from French contemporary theater (20th-21st c.) with a particular focus on new trends in writing, performing, and staging as they reflect the crisis faced by playwrights in particular, and French society in general at the aesthetic, social, and political levels. Students will explore different approaches to the analysis of theater plays and familiarize themselves with the evolution of mise-en-scene throughout the 20th century until the present day.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN699A",
+    "name": "Seminar; Theories, Philosophies, and Revolutionary Texts of the Francophone World",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course focuses on the literature of Africa and the Caribbean written by revolutionary authors. The theme of revolution is at the forefront of all the novels we will read and is at the heart of our theoretical study. Reading theorists Jean-Paul Sartre, Frantz Fanon, Albert Memmi, Achille Mbembe, Felwin Saar, Maboula Soumohoro, and authors, Rachid Boudjedra, Ferdinand Oyono, Maryse Conde, Mariama Ba, among others, we will focus in particular on how these writers and philosophers from Algeria, Cameroon, Martinique, Morocco, Tunisia, and Senegal, and elsewhere, use the symbol of revolution as a metaphor or todescribe the violent news and events during the era of decolonization intheir countries. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN699O",
+    "name": "Seminar; The Algerian Novel",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Offers a survey of works by Algerian authors, spanning from 1900 to the present. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN699P",
+    "name": "Seminar; Travel Narratives from Lery to Tocqueville and Beyond",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Studies the transformations undergone by the travel narrative genre from  the early modern period onto the twenty-first century, as well as its influence on drama and novels. Readings will include works by Lery, Montaigne, Racine, Graffigny, Tocqueville, Beauvoir, and Rufin. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN699Q",
+    "name": "Seminar; From the Surreal to the Real: Studies of French Fiction of the 20th and 21st Centuries",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores the relationship between aesthetic innovations and political writing from the 1920s onwards through literary works and films by French writers, poets, filmmakers, and other creators. These works dialogue with the main artistic movements and political conflicts that shaped France during the 20th century, in particular the First and Second World Wars and their aftermath, the Algerian War and May 68. Encourages students to engage with a wide variety of materials (literary texts, newspaper articles, films, podcasts, documentaries, etc.) in order to explore socio-cultural, historical, literary, and artistic movements and philosophies such as Surrealism, Existentialism, Social Realism, and Postcoloniality.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN699T",
+    "name": "Seminar; The Question of Home in Francophone Middle Eastern Literature, Film, and Media",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Focusing on Francophone literature, film, and other cultural forms from the Middle East and its diasporas, this seminar examines the question ofhome in relation to belonging, displacement, and identity. Exploring the poetics and politics of home, we will consider how exile, war, migration, and loss reshape relationships to place, language, family, and cultural heritage, and how home is remembered, imagined, inherited, or reconstructed across borders and generations. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN699U",
+    "name": "Seminar; Francophone Caribbean Literature & Culture of the 20th and 21st Centuries",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Through the lenses of writers such as Maryse Conde, Aime Cesaire, Kettly  Mars, Evelyne Trouillot, Gisele Pineau and Fabienne Kanor this course proposes an interdisciplinary approach to study contemporary French Caribbean literatures and cultures. Examine the distinct yet interconnected histories and cultures of Haiti the world's first black republic and theFrench Departements d Outre-Mer (DROMs) of Martinique and Guadeloupe.A mong the themes we will discuss are religion, politics,immigration, gender equity and ecological disasters and climatejustice.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN699W",
+    "name": "Seminar; Transatlantic Mirror: French Writers look at America and the United States, 16th Century to 21st Century",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Studies the various ways in which French writers have described America and the United States since the discovery of the \"New World\". Particular attention will be paid to the political and sociological implications of their narratives, as well as to their invention of a continent and nation that constitutes a \"cultural mirror\". Readings will include works by Jean de Lery, Alexis de Tocqueville, Gustave de Beaumont, J.J. Servan-Schreiber, Simone de Beauvoir, J.F. Revel, Pap N'Diaye. Taught in French.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN709",
+    "name": "College Teaching of French",
+    "dept_id": "FREN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "FRIT and FRMS graduate students unless permission granted by instructor. Explores the theory and methodology of teaching French at the university level, combining practical study with hands-on experience.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN798",
+    "name": "Master's Independent Study",
+    "dept_id": "FREN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN799",
+    "name": "Master's Thesis Research",
+    "dept_id": "FREN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN889",
+    "name": "Doctoral Independent Study",
+    "dept_id": "FREN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "FREN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "FREN899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "FREN",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

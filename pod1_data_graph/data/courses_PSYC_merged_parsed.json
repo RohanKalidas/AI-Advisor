@@ -1,0 +1,5284 @@
+[
+  {
+    "course_id": "PSYC100",
+    "name": "Introduction to Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A basic introductory course intended to bring the student into contact with the major problems confronting psychology and the more important attempts at their solution.",
+    "gen_ed": [
+      [
+        "DSHS"
+      ],
+      [
+        "DSNS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Discussion sections do not meet until after first lecture. Research requirement: may involve participation in research.\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t Click here for course syllabus."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC123",
+    "name": "The Psychology of Getting Hired",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Designed to introduce students to the science behind the hiring process and to prepare individuals with the academic and practical training required.  Together we will explore psychological principles that influence the selection process and how individuals can apply them for the competitive edge that makes others Fear the Turtle!",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must not be in a Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Cannot be used in place of BMGT367 toward a degree program in the Robert H.  Smith School of Business degree program.   Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC200",
+    "name": "Statistical Methods in Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A basic introduction to quantitative methods used in psychological research.",
+    "gen_ed": [
+      [
+        "FSAR"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100; and 1 course with a minimum grade of C- from (MATH120, MATH136, or MATH140).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "PSYC majors, NEUR majors or Social Data Science - Psychology track."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC100",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH120",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH136",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH140",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC211",
+    "name": "R for Social Science",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "An introductory R course covering basic programming skills to implement statistical techniques. This course provides practical foundations for coding in R, including objects, functions, data wrangling, and visualizations. Students will learn how to read in, process, and analyze data in R. No prior programming experience is needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "SDSB210 or PSYC211.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: SDSB210."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "SDSB210"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC221",
+    "name": "Social Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The influence of social factors on the individual and on interpersonal behavior. Includes topics such as conformity, attitude change, personal perception, interpersonal attraction, and group behavior.",
+    "gen_ed": [
+      [
+        "DSHS"
+      ],
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC232",
+    "name": "Psychology of Racism",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores the causes, correlates, and consequences of racial prejudice in the United States and other national contexts. Using lecture, readings, and discussion, we will examine the psychological theory and research on what processes underlie and motivate racial prejudice; how racial prejudice is experienced by its targets; how racial prejudice pervades our culture and social institutions; and how racial prejudice is learned, maintained, and ultimately changed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Limited to Psychology majors; if spaces remain in the course, will open to all majors.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC234",
+    "name": "Living the Good Life: The Psychology of Happiness",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "What are the secrets to living a happy life? Can happiness be found within the context of war, a depressed economy, violence and other major stressors? Are some people born happier than others? This course will teach you the scientific process that psychologists use to study happiness (and related emotional variables) and give you the opportunity to practice applying that process in a number of ways. You will learn how we (a) gather and critically evaluate research findings in the existing literature, (b) integrate those findings into coherent and testable theories, (c) design and conduct valid scientific research that tests those theories and extends our knowledge, and (d) effectively communicate our theories and findings to a wide range of audiences. The result of the process is a more accurate and objective understanding of happiness, and that is what prepares you to apply your scientific understanding to explain and influence a wide range of outcomes.",
+    "gen_ed": [
+      [
+        "DSHS",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC234 or PSYC289D.",
+      "formerly": "PSYC289D.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC262",
+    "name": "Asian American Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An overview of how socio-cultural influences impact the development and psychological health of Asian Americans. Other topics include how minority group status, adaptation and identity development influence various aspects of psychological functioning; the role of historic systematic racism; and, how the COVID-19 pandemic has negatively impacted Asian Americans. Students develop a deeper understanding of the role of stereotypes and racism, acculturation, racial identity development, cultural values, gender socialization, behavioral norms, family roles, stressors and social support systems on the mental health, well-being and health of Asian Americans.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC262, AAST262 or PSYC489Z.",
+      "formerly": "PSYC489Z.",
+      "additional_info": "Cross-listed with: AAST262."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "AAST262"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC300",
+    "name": "Research Methods in Psychology Laboratory",
+    "dept_id": "PSYC",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "A general introduction and overview to the fundamental theoretical, conceptual, and practical issues in psychological research in both the laboratory and the field.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC200.",
+      "coreqs": null,
+      "restrictions": "Must be in Psychology program or Social Data Science - Psychology Track.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Restricted to PSYC majors, NEUR majors or Social Data Science - Psychology track.\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t Click here for course syllabus."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC302",
+    "name": "Fundamentals of Learning and Behavior",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Overview of the fundamental types of learning that occur without formal instruction. The course covers fundamentals of classical and instrumental conditioning as studied in a variety of species in addition to more modern theories of learning. We will then explore how these principles influence diverse processes such as memory, attention, extinction, categorization, motivation, and in some cases, how they are implemented in the brain and disrupted in disease.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100 and BSCI170.",
+      "coreqs": null,
+      "restrictions": "Restricted to psychology majors during the registration period; all other majors will be placed on a hold file.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Restricted to PSYC majors, or NEUR majors."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC100",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSCI170",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC303",
+    "name": "Professional Development for Psychology Majors",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "An investigation of various career and graduate school opportunities available to psychology majors. Students will learn about a wide range of career fields, will learn how to utilize available resources to pursue career goals, and will take steps to advance their professional identity and development.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC123; or permission from the instructor with a completed resume.",
+      "coreqs": null,
+      "restrictions": "Must have earned a minimum of 60 credits; and must be in the Psychology major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Restricted to PSYC majors; Must have earned a minimum of 60 credits."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC123",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission from the instructor with a completed resume"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC304",
+    "name": "Biological Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Biological Psychology is the study of the physiological basis of behavior. In this course, we will first cover the basic principles of brain organization and neural transmission. We will then introduce traditional and modern research techniques in the field of behavioral neuroscience.  The last portion of the course focuses on specific topics including psychopharmacology, learning and memory, emotion, stress, drug of abuse, neurological disorders (e.g., Alzheimer's disease and Parkinson's disease) and schizophrenia.",
+    "gen_ed": [
+      [
+        "DSNS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100 and BSCI170.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC301 or PSYC304.",
+      "formerly": "PSYC301.",
+      "additional_info": "PSYC majors."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC100",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSCI170",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC307",
+    "name": "Collective Behavior and Decision Making in Human and Animal Groups",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Overview of the fundamental principles underlying the organization of animal societies, mathematical models describing these phenomena, and applications to human societies and decision-making. Students will engage in discussions of case studies, analyze and evaluate mathematical simulations, and apply what they have learned from animal groups to practice solving problems currently facing human society.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "NEUR200, PSYC304 or PSYC221.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC207 or PSYC307.",
+      "formerly": "PSYC207.",
+      "additional_info": "Recommended: PSYC200 or equivalent statistics course."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "NEUR200",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC304",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC221",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC309D",
+    "name": "Special Topics in Psychology; Living the Moral Life: Introduction to Ethics for Psychology Students",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "PSYC majors. We will examine major ethical theories, as well as real-world ethical problems that you can encounter in your academic, professional, and personal lives. Examples include ethical challenges in medicine and other helping professions (privacy, informed consent, euthanasia), in research (plagiarism, fraud, conflict of interest), in the legal world (proportional punishment, death penalty), and at the societal level (responses to poverty and discrimination).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "PSYC100.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC309F",
+    "name": "Special Topics in Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Permission Required.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC309G",
+    "name": "Special Topics in Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC309P",
+    "name": "Special Topics in Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC309R",
+    "name": "Special Topics in Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC310",
+    "name": "Perception",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A survey of phenomena and theories of perception including psychological, anatomical, physiological, and environmental factors important in determining how we perceive the world. Historical background will be examined as well as contemporary research.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100 and BSCI170.",
+      "coreqs": null,
+      "restrictions": "Must be in the Psychology major, Neuroscience major, or Social Data Science major (Psychology track).",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Restricted to PSYC majors, NEUR majors or Social Data Science majors."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC100",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSCI170",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC330",
+    "name": "Child Psychopathology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Etiology, diagnosis, prevention and treatment of emotional disorders of childhood and adolescence.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100.",
+      "coreqs": null,
+      "restrictions": "Must be in Psychology program or Social Data Science - Psychology Track.",
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC309B or PSYC330.",
+      "formerly": "PSYC309B.",
+      "additional_info": "Restricted to PSYC majors or NEUR majors."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC334",
+    "name": "Psychology of Interpersonal Relationships",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Research, theory and their practical applications pertaining to the development, maintenance and dissolution of human relationships. Processes critical to successful relating (e.g., communication, bargaining, conflict resolution), and issues associated with troubled dyadic relations with equal partners (e.g., jealousy, spouse abuse, divorce).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "PSYC100.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "For PSYC majors only."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC336",
+    "name": "Psychology of Women",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A study of the biology, life span development, socialization, personality, mental health, and special issues of women.",
+    "gen_ed": [
+      [
+        "DSHS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC336, WMST336 or WGSS 336.",
+      "formerly": "WMST336.",
+      "additional_info": "Cross-listed with: WGSS336.  Students will be expected to meet face-to-face during class time to complete small groupwork on 5-6 Fridays during the semester."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "WGSS336"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC341",
+    "name": "Introduction to Memory and Cognition",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the basic concepts of cognitive psychology, the scientific study of mental processes. Topics will include perception, attention, memory, reasoning, and language, with an emphasis on how findings from cognitive psychology can inform real-life thinking (e.g., memory strategies for studying, pitfalls of multitasking, and how/why our memories can fail us).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC200 and PSYC300.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "PSYC majors, or NEUR majors."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC200",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC344",
+    "name": "Health Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An examination of how psychological, biological, and social factors impact physical health and well-being.  Students will use the biopsychosocial model to analyze topics including stress, health disparities, pain, addiction, disease states (e.g., cardiovascular disease, diabetes, cancer), and primary prevention.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": "Must be in the Psychology program; or must be in a major within the School of Public Health; or permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC489U or PSYC344.",
+      "formerly": "PSYC489U.",
+      "additional_info": "Restricted to PSYC majors or School of Public Health."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC100",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC353",
+    "name": "Adult Psychopathology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The nature, diagnosis, etiology, and treatment of mental disorders.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100.",
+      "coreqs": null,
+      "restrictions": "Must be in Psychology program or Social Data Science - Psychology Track.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Restricted to PSYC majors or NEUR majors."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC354",
+    "name": "Multicultural Psychology in the U.S.",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "What are the psychological implications of racism, sexism, homophobia and other structures of inequality in the United States? How do socio-cultural privilege and oppression influence individual and group thoughts, feelings, and behaviors? This course will take a current events focus to understanding multicultural and social justice issues in psychology with an emphasis on self-reflection, mental health, cross-cultural communication, and strategies for social change.",
+    "gen_ed": [
+      [
+        "DSHS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC355",
+    "name": "Developmental Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Survey of research and theory of psychological development from conception through childhood, stressing physiological, conceptual and behavioral changes, and the social and biological context in which individuals develop.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "PSYC majors or NEUR majors."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC361",
+    "name": "Survey of Industrial and Organizational Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A general survey of the field of industrial organizational psychology including such topics as organizational entry (recruitment, selection, training, socialization); organizational psychology (motivation, leadership, job attitudes); productivity in the workplace (performance appraisal, absenteeism, turnover), and the role that the larger environment plays in influencing work behaviors and work attitudes.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "PSYC majors."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC381",
+    "name": "Community Interventions: Domestic Violence I",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Study theories and research related to the dynamics and effects of intimate partner violence on women and children. Learn about community resources and interventions for survivors of domestic violence. Examine theoretical writings and research findings regarding the effects of gender, culture, race/ethnicity, and socioeconomic status on the experiences of intimate partner violence survivors and their children.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "PSYC100.",
+      "coreqs": null,
+      "restrictions": "Preference given to majors in Human Development, Psychology, and Women, Gender and Sexuality Studies.",
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC318D, PSYC381, WMST498A or WGSS498A.",
+      "formerly": "PSYC318D.",
+      "additional_info": "Students who successfully complete this course may be eligible to enroll in PSYC319 - a service learning class in which students volunteer in the community to work with children who have experienced domestic violence and/or homelessness.     Study theories and research related to the dynamics and effects of inti mate partner violence on women and children. Learn about community resources and interventions for survivors of domestic violence. Examine theoretical writings and research findings regarding the effects of gender, culture, race/ethnicity, and socioeconomic status on the experiences of intimate partner violence survivors and their children. Restricted to PSYC majors; Preference also given to WGSS and EDHD."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC389",
+    "name": "Experiential Learning",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "A course for undergraduate psychology majors to earn academic credit for an approved psychology-related internship experience. Information about the course may be obtained in BPS1121, or by contacting the instructor.  PSYC majors only.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC391",
+    "name": "Community Interventions: Domestic Violence II - Service Learning",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Apply knowledge gained in PSYC318D/PSYC318 to provide interventions to individuals who have experienced domestic violence. Critical analysis of interventions and related research. Ethical and cultural considerations in the provision of services are addressed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC381 or PSYC318D.",
+      "coreqs": null,
+      "restrictions": "Preference given to majors in Psychology; Women, Gender, and Sexuality Studies; and Human Development; and permission of BSOS-Psychology department.",
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC319D or PSYC391.",
+      "formerly": "PSYC319D.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC381",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC318D",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC403",
+    "name": "Animal Behavior",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Reviews the theoretical framework underlying the study of animal behavior. The genetic, hormonal and physiological basis of behavior, and the relation to ecological and evolutionary processes will be discussed using examples that range from invertebrate animals to humans.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC202 or NEUR200.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "PSYC and NEUR majors."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC202",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "NEUR200",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC404",
+    "name": "Introduction to Behavioral Pharmacology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Theoretical viewpoints on the interaction of drugs and behavior. Basic principles of pharmacology, the effects of drugs on various behaviors, experimental analysis of drug dependence and abuse, and neuropharmacology and behavior.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC202 or NEUR200.",
+      "coreqs": null,
+      "restrictions": "Must be in Psychology program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Restricted to PSYC majors, or NEUR majors."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC202",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "NEUR200",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC406",
+    "name": "Neuroethology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A merger between the disciplines of neuroscience and ethology (animal behavior) studies the behavioral functions of nervous systems using a comparative and evolutionary approach. Students will learn how the nervous system controls behavioral patterns in a variety of different organisms ranging from insects to mammals.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC301, PSYC202 or NEUR200.",
+      "coreqs": null,
+      "restrictions": "Must be in Psychology program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Restricted to students in PSYC and NEUR majors only."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC202",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "NEUR200",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC407",
+    "name": "Behavioral Neurobiology Laboratory",
+    "dept_id": "PSYC",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "In this lab course, you will collect behavioral and physiological data in humans using classic behavioral paradigms, design models of neural circuits that can explain those behaviors, record neural activity from the roach, and write lab reports describing your results and how they relate to patients with psychiatric illnesses.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "PSYC300; and (PSYC202 or NEUR200).",
+      "coreqs": null,
+      "restrictions": "Must be in Psychology program; and must have earned a minimum of 85 credits.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Restricted to PSYC majors, or NEUR majors; Must have earned a minimum of 85 credits."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PSYC202",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "NEUR200",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC409",
+    "name": "Topics in Neurosciences Seminar",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "NEUR minor. For students in the neuroscience minor. Research presentations on selected topics in neuroscience. Review and discussion of background readings related to research presentations take place on alternate weeks.  students in the neuroscience minor.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC411",
+    "name": "Introduction to Functional Magnetic Resonance Imaging",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to functional magnetic resonance imaging (fMRI). Students will be taught about formulating testable hypotheses with fMRI, utilizing basic methods in fMRI studies, and understanding existing limitations of fMRI studies in the literature.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC200 and PSYC300; and (PSYC202 or NEUR200).",
+      "coreqs": null,
+      "restrictions": "Must be in the Psychology major or Neuroscience major.",
+      "also_offered_as": null,
+      "credit_granted_for": "NACS728F or PSYC411.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PSYC200",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PSYC300",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PSYC202",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "NEUR200",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC413",
+    "name": "Developmental Social/Cognitive Neuroscience",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Developmental cognitive neuroscience is the study of how our brain allows for the acquisition, refinement, and maintenance of complex cognitive and social abilities. The field addresses questions such as: how do changes in the brain affect perceptual, cognitive, social, and affective development, and, in turn, how does experience shape brain development? This area is by definition interdisciplinary and thus topics will draw primarily from the fields of cognitive neuroscience and developmental psychology, as well as their intersection. Emphasis will be placed on discussion of current research, evaluation of how findings fit into the field's broader context, and new proposals of research in the field. Special attention will be paid to the question of how neuroscience methods can inform development. The goal of this course is to gain an understanding of current research, methods, and theories in developmental cognitive neuroscience.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC355 and PSYC300.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: PSYC341 or PSYC304 or NEUR200."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC355",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC414",
+    "name": "Science of Sleep and Biological Rhythms",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Sleep is a powerful, inescapable, misunderstood, and mysterious presence in our lives. The course will begin with a review of the basics of sleep and biological rhythms with a focus on the underlying neurobiology. The bulk of the semester will be in-depth discussions of topics in sleep and circadian rhythms primarily chosen by the students. A few examples: narcolepsy, sleep in primitive cultures, lucid dreaming, racial and cultural differences in sleep and sleep disorders, the biology of sleep and circadian rhythms during adolescence, CNS control of dreaming, sleep and states of consciousness, sleeping to remember vs. sleeping to forget, legal ramifications of parasomnias, e.g. sleepwalking, and the relationships between sleep deprivation and obesity.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC301, PSYC202, or NEUR200; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": "Must be in a major within the BSOS-Psychology department; and restricted to psychology majors during the registration period.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PSYC301",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PSYC202",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "NEUR200",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC417",
+    "name": "Data Science for Psychology and Neuroscience Majors",
+    "dept_id": "PSYC",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "A large number of industry and academic jobs require basic programming and data analysis skills. This class represents an introduction to both. Students will learn to program in R and will briefly be introduced to Python, the two most popular programming languages for data science. Common constructs shared by a variety of procedural programming languages will be emphasized. Basic statistics and probability theory will be reviewed from a computational perspective, and more advanced topics introduced. During the course, students will simulate toy data sets which they will then analyze knowing how the data came about, as well as work with real data. The class is highly hands-on with a large number of in-class lab and homework projects. Expect to work a lot and move quickly. Because of the hands-on nature of the class, the overall focus is more on application and execution rather than theory. However, some theory is covered at a high level so that students are aware of why they are doing something, rather than mindlessly writing code.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC200 and PSYC300; and (MATH120, MATH130, or MATH140).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC489D or PSYC417.",
+      "formerly": "PSYC489D.",
+      "additional_info": "PSYC majors, or NEUR majors; Must have earned a minimum of 85 credits."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PSYC200",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PSYC300",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH120",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH130",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH140",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC420",
+    "name": "Experimental Psychology: Social Psychology Laboratory",
+    "dept_id": "PSYC",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "A laboratory course to provide a basic understanding of experimental methods in social psychology and experience in conducting research on social processes.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC300 and PSYC221.",
+      "coreqs": null,
+      "restrictions": "Must be in Psychology program or Social Data Science - Psychology Track; and must have earned a minimum of 85 credits.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Restricted to PSYC majors or Social Data Science - Psychology track; Must have earned a minimum of 85 credits."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC221",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC425",
+    "name": "Psychology and Law",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the intersection of psychology and the criminal justice system, known as the field of legal psychology. The material covered will span the course of the criminal justice process and examine each aspect from a psychological perspective beginning with profiling and moving on to eyewitness memory and judgements through perpetrator memories and interrogation techniques. These aspects will be evaluated with a research lens as well as an applied outlook.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100, PSYC200, and PSYC300.",
+      "coreqs": null,
+      "restrictions": "Must be in Psychology program or Social Data Science - Psychology Track.",
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC325 or PSYC425.",
+      "formerly": null,
+      "additional_info": "Restricted to PSYC majors or Social Data Science - Psychology track."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC100",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC200",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC426",
+    "name": "Psychology of Adolescents' Close Relationships: Parents, Peers, and Romantic Partners",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An examination of the development of close relationships during adolescence, including those with parents, peers, and romantic partners. We consider core developmental themes including nature and nurture, stability and change, and individual differences, and discuss theory, research, and clinical applications. Students gain observational skills through discussing extensive video examples of social interactions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC355; or permission of the instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC426 or PSYC489B.",
+      "formerly": "PSYC489B.",
+      "additional_info": "PSYC students only."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC355",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of the instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC431",
+    "name": "Human and Animal Intelligence",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The study of intelligence touches upon a broad range of topics from cognition, animal behavior, philosophy, psychology, and linguistics. Through lectures, discussions, and critical evaluation of opposing arguments, we will investigate the construct of intelligence from an evolutionary perspective. An understanding of animal intelligence also has important applications for understanding cognition in general, the design of robotic controls, investigating human health, conserving endangered species, development of artificial intelligence, and assuring animal welfare.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC300.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC431 or PSYC489R.",
+      "formerly": "PSYC489R.",
+      "additional_info": "PSYC and NEUR majors only."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC432",
+    "name": "Counseling Psychology: Theories, Research, and Practice",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis of research and intervention strategies developed and used by counseling psychologists. Historical and current trends in content and methodology.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC200.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "PSYC majors. Note: Students will be expected to engage in asynchronous coursework Friday's during the semester."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC433",
+    "name": "Basic Helping Skills: Research and Practice",
+    "dept_id": "PSYC",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Theories and research regarding effective helping relationships, with a focus on applications to counseling and psychotherapy. Students will practice helping skills with each other and will conduct research projects evaluating their helping skills. Students should be willing to talk about personal issues in class. Attendance in labs is mandatory and contributes to the course grade; thus, students should only enroll in a lab section that they will be able to attend consistently.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC300.",
+      "coreqs": null,
+      "restrictions": "Must be in Psychology program; and must have earned a minimum of 85 credits; and must not have completed or be concurrently enrolled in EDCP 310.",
+      "also_offered_as": null,
+      "credit_granted_for": "EDCP210, EDCP310, or PSYC433.",
+      "formerly": null,
+      "additional_info": "Restricted to PSYC majors; Must have earned a minimum of 85 credits; Must not have completed or be concurrently enrolled in EDCP 210."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC436",
+    "name": "Introduction to Clinical Psychology: From Science to Practice",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Critical analysis of clinical psychology, with particular emphasis on current developments and trends.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC300.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "PSYC majors."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC437",
+    "name": "The Assessment and Treatment of Addictive Behaviors",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores the current research in assessment and treatment of addictive behaviors. Topics may include addictions in the areas of alcohol, drugs, nicotine, gambling, and eating.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC100; and 9 credits in PSYC courses.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "PSYC majors. This course focuses on issues surrounding diversity and the interactions of stigmatized and non-stigmatized individuals, with an emphasis on the context of work. We will cover issues related to diversity and discrimination from several different perspectives, including: the person(s) being stigmatized, the person(s) doing the stigmatizing, the bystander(s) witnessing stigmatization of others, and the organization."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC100",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "9 credits in PSYC courses"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC440",
+    "name": "Experimental Psychology: Cognitive Processes and Legal Applications",
+    "dept_id": "PSYC",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "A survey of the content, models, and methods in cognitive psychology with an emphasis on attention and encoding, recall, recognition, judgment, signal detection theory, and applying cognitive theories to situations in the legal system. Students integrate scientific theories with real-life legal situations. Course topics include research methodology in assessing and addressing cognitive mechanisms and how this understanding may help eyewitness and victim recall and recognition, perpetrator recall, assessing scientific theories of repression, and real life examples.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "PSYC100, PSYC200, PSYC300 and PSYC341.",
+      "coreqs": null,
+      "restrictions": "Must be in Psychology program or Social Data Science - Psychology Track; and must have earned a minimum of 85 credits.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Restricted to PSYC majors or Social Data Science -Psychology track; Must have earned a minimum of 85 credits."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC100",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC200",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC341",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC447",
+    "name": "Diversity in Organizations",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Overview and active discussion of issues related to diversity and discrimination in organizations from several different perspectives, including: the person(s) being stigmatized, the person(s) doing the stigmatizing, the bystander(s) witnessing stigmatization of others, and the organization. Course readings address each of these perspectives, along with an introductory unit that outlines key concepts of diversity.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "PSYC300.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC489E or PSYC447.",
+      "formerly": "PSYC489E.",
+      "additional_info": "PSYC majors."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC450",
+    "name": "Applying Psychology to the Workplace: Industrial Organizational Psychology Laboratory",
+    "dept_id": "PSYC",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "In this laboratory course, students use data analytic techniques, along with psychology theories and principles, to solve problems and provide recommendations to mock organizations. Along with learning theories in industrial-organizational psychology and statistical analysis, students will improve personal presentation skills that promote effective communication of information.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC300.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC459A",
+    "name": "Advanced Special Topics in Psychology; Discrepant Results in Mental Health Research",
+    "dept_id": "PSYC",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Pre-req: PSYC 300: Research Methods in Psychology Laboratory",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC464",
+    "name": "Psychology of Leaders in Work Organizations",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The psychological assumptions and implications of various theories of management and leadership. Selections and training; development of careers; influence processes; change of managerial behavior; and the impact of the larger environment, nature of product or service, and organization structure on managerial behavior.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "PSYC200 and PSYC361.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "PSYC majors."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC200",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC361",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC468H",
+    "name": "Field Experience and Special Assignments in Honors",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "students in the PSYC Honors program. Please email lkader@umd.edu for permission to register.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC469H",
+    "name": "Honors Thesis Proposal Preparation",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "undergraduate PSYC majors only.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC478",
+    "name": "Independent Study in Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Information about independent study may be obtained in BPS 1121.  PSYC majors (20010) only. The student must have completed 9 hours in PSYC with at least a 3.0 GPA in PSYC and a 2.8 overall GPA. Click here for more course information.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC479",
+    "name": "Special Research Problems in Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Information about research credit may be obtained in BPS 1121.   PSYC majors (20010) only. The student must have completed  9 hours in PSYC with at least a 3.0 GPA in PSYC and a 2.8 overall GPA. Click here for more course information.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC489A",
+    "name": "Advanced Special Topics in Psychology; The Nature and Biological Bases of Emotion",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "PSYC majors and NEUR majors. Multidisciplinary exploration of the current state of our scientific understanding of emotional states and traits, their biological roots, and their relevance to psychiatric disease, with a major focus on anxiety disorders, depression, and addiction. We will cover foundational knowledge in neuroscience and genetics, strengths and weaknesses of popular methods, classic and cutting-edge empirical work, and ongoing conceptual debates. We will discuss crucial discrepancies between the ways in which scientists, laypeople, and Hollywood conceptualize emotions. In addition to human neuroimaging and genomic-association studies, we will explore biological research that affords causal insights, including animal models, acute pharmacological challenges, neurofeedback, brain stimulation, and case studies of patients with circumscribed neural insults.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC489B",
+    "name": "Advanced Special Topics in Psychology; Environmental Psychology and Human Behavior",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites: PSYC100 AND PSYC300 OR PSYC304 OR PSYC355 Are you interested in how our environment shapes how we think, feel, and act? Are you passionate about climate action? Take the new seminar course Environmental Psychology across Development with Dr. Gard! Through readings, student-led class projects, and discussion, you will learn about how psychologists play a central role in understanding how the world around us shapes who we are as people, communities, and society.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC489C",
+    "name": "Advanced Special Topics in Psychology; Decoding the Brain: Machine Learning for Neuroscience",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with NEUR338A.  Prerequisites: DATA120 and NEUR200 with a C- or higher in both (or permission of the instructor) Analyze neuroscience data and integrate machine learning and AI techniques to probe cognition. This is an interdisciplinary course implementing modern data analysis techniques - from signal processing and classical machine learning to artificial neural networks - using Python programming to answer questions in neuroscience. Students will work withopen-source datasets, including EEG recordings of the Flanker task and FMRI data from the ABIDE dataset, with particular attention to behavioral analysis, brain decoding, and classifying neurodiversity. Ethics and course of bias will be considered throughout the course at all stages: data collection, analysis, model training, and interpretation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "NEUR338A or PSYC489C.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC489D",
+    "name": "Advanced Special Topics in Psychology; The Psychology of Autism Across the Lifespan",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC489E",
+    "name": "Advanced Special Topics in Psychology; Introduction to LGBTQIA+ Populations and Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the study of lesbian, gay, bisexual, transgender, queer, intersex, and asexual (LGBTQIA+) populations. Using an intersectional approach, students will develop a multidisciplinary understanding of the historical, social, psychological, cultural, and structural determinants of mental and physical health of LGBTQIA+ populations as well as learn about interventions that promote their health and resilience.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "PSYC300 Restricted to PSYC majors.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "PSYC300 Restricted to PSYC majors"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC489F",
+    "name": "Advanced Special Topics in Psychology; Cultural Experiences and Processes in Development and Psychopathology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Pre-req: PSYC 355: Developmental Psychology",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC489G",
+    "name": "Advanced Special Topics in Psychology; Hormones and Behavior",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with BSCI338N.  A comprehensive overview of the field of behavioral endocrinology, the study of the relationship between hormones and behavior, from a psychobiological perspective. Examine the major mammalian endocrine systems, how hormones influence sex determination, how hormones underlie  sex differences in brain structure and function, the role of hormones in parental and social behaviors, mood disorders, homeostasis, cognition, and stress. Both normal and abnormal hormonal pathologies will be discussed. Due to the physiological and experimental perspectives, much of the phenomenology will be based on research in species other than humans. This species comparative approach will reveal interesting \"ways of doing things\" that are intriguingly different from how \"humans do things.\"",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "C- or better in BSCI207, NEUR200, or PSYC202.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BSCI338N or PSYC489G.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BSCI207",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "NEUR200",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC202",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC489I",
+    "name": "Advanced Special Topics in Psychology; Psychology of Stress and Health in the Work Environment",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "PSYC majors.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC489L",
+    "name": "Advanced Special Topics in Psychology; Judgment and Decision Making",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC489O",
+    "name": "Advanced Special Topics in Psychology; ADHD: Attention-Deficit/Hyperactivity Disorder",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites: PSYC100 and PSYC300.  This course is designed to provide a deep understanding of the etiology, presentation and treatment of ADHD across the lifespan, from a developmental psychopathology perspective. Students will become familiar with the diagnostic criteria for ADHD, ways ADHD manifests across the lifespan, and associated impairment and co-occurring conditions, in addition to contextual risk and protective factors that influence long-term outcomes. Students will also be exposed to several well-validated, manualized interventions for individuals with ADHD across the lifespan and the supporting research, including a focus on cultural sensitivity and health disparities. Course goals will be accomplished via readings, videos, and most importantly critical thinking and discussion given the seminar format.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be a Psychology major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC489Q",
+    "name": "Advanced Special Topics in Psychology; Psychology of the Black Experience",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with AASP498X. Credit will be only granted for AASP498X or PSYC489Q.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC300 PSYC majors must take PSYC489Q in order to count towards their major requirements.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "PSYC300 PSYC majors must take PSYC489Q in order to count towards their major requirements"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC489T",
+    "name": "Advanced Special Topics in Psychology; The Psychology of Terrorism",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This seminar will cover classic and contemporary approaches to the psychology of terrorism. We will discuss theories of radicalization and deradicalization, as well as empirical data on the motivational, cultural and social aspects of becoming a violent extremist.  PSYC majors.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "PSYC300.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC489Y",
+    "name": "Advanced Special Topics in Psychology; RISK AND RESILIENCE ACROSS DEVELOPMENT",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides an overview of risk and resilience processes across the lifespan, with a particular focus on adaptation to environmental adversity (e.g., pollution, community violence) and protective (e.g., greenspace, community cohesion) factors. We consider adaptation across multiple levels of analysis, from biological markers to cognition and behavior. The course includes a deep discussion of the role of socioeconomic disadvantage and discrimination in producing environmental inequities.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC498H",
+    "name": "Advanced Psychology II (Honors)",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "students in the PSYC honors program. Please email lkader@umd.edu for permission to register.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC498O",
+    "name": "Advanced Psychology II (Honors)",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC499H",
+    "name": "Honors Thesis Research",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In addition to the department and instructor, the director of the honors program may be contacted to obtain a section number.  Permission may be obtained in BPS 1147.  undergraduate PSYC majors only.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "permission of the thesis advisor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "permission of the thesis advisor"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC601",
+    "name": "Quantitative Methods I",
+    "dept_id": "PSYC",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "A basic course in quantitative/mathematical analysis and statistical methods in psychology with an emphasis on conceptual understanding. Topics include issues in measurement, probability theory, statistical inference and hypothesis testing, parameter estimation, bivariate regression, and correlation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course PSYC200; or students who have taken courses with comparable content may contact the department. For PSYC majors only. For all non-psychology graduate students, written permission of the instructor and department is required."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC602",
+    "name": "Quantitative Methods II",
+    "dept_id": "PSYC",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "A continuation of PSYC 601. Topics include experimental design, analysis of variance, analysis of covariance, multiple regression, and general linear models.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC601.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "For all non-psychology graduate students, written permission of the instructor is required."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC601",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC603",
+    "name": "Introduction to Industrial and Organizational Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced survey of industrial-organizational psychology, including selection, training, motivation, group processes, leadership, organizational psychology, and organizational theory. Readings stressed and seminar time will be used for lectures, discussion and integration of the reading materials.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC603 or PSYC730.",
+      "formerly": "PSYC730.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC607",
+    "name": "Foundations of Cognition",
+    "dept_id": "PSYC",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Covers major topic areas in the field of human learning and cognition, with emphasis on information processes, mental representations, memory, reasoning, problem solving, and language.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC607 or PSYC798E.",
+      "formerly": "PSYC798E.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC611",
+    "name": "Advanced Developmental Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Systematic exploration of contemporary and classic theories of development focusing on the assumptions they make and research they generate.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC614",
+    "name": "Emotion: From Biological Foundations to Contemporary Debates in the Psychological Sciences",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Multidisciplinary exploration of the current state of our scientific understanding of emotional states and traits, their biological roots, and their relevance to psychiatric disease.  We will cover foundational knowledge in neuroscience and genetics, strengths and weaknesses of widely used methods, classic and cutting-edge empirical work, and ongoing conceptual debates.  We will also discuss crucial discrepancies between the ways in which scientists and laypeople conceptualize emotions.  In addition to human neuroimaging and genomic-association studies, we will explore biological research that affords causal insights, including animal models, acute pharmacological challenges, neurofeedback, and brain stimulation approaches, and case studies of patients with circumscribed neural insults.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC622",
+    "name": "Research Methods in Clinical Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines issues and strategies in conceptual systems, designs and methodologies of current research in clinical and community psychology. Readings include critical analyses of published research. Course requirements include preparation of a research proposal for a thesis level study.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC622 or PSYC718.",
+      "formerly": "PSYC718.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC623",
+    "name": "Child Development & Psychopathology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines the scientific and clinical literature relevant to developmental aspects of behavior across the lifespan and normal and pathological behavior in children and adolescents. Issues in developmental psychology and developmental psychopathology and consideration of processes initiated in childhood that manifest as pathology in adulthood are also considered.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor; and must be in one of the following programs (Psychology (Master's); Psychology (Doctoral)).",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC624",
+    "name": "Adult Psychopathology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines the scientific and clinical literature relevant to normal and pathological behavior in adults and associated nosological systems for categorizing psychopathology. Issues relevant to etiology, differential diagnosis, and treatment planning are also considered.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor; and must be in one of the following programs (Psychology (Master's); Psychology (Doctoral)).",
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC624 or PSYC719.",
+      "formerly": "PSYC719.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC625",
+    "name": "Clinical Assessment: Psychometric Principles, Testing and Behavior",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An examination of fundamental principles of psychological assessment; application of these principles to the development of evidence-based assessments of clinical conditions and associated behaviors; and application of evidence-based assessments to the evaluation and understanding of clinical conditions evaluated and treated in therapeutic settings.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of BSOS-Psychology department.",
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC625 or PSYC721.",
+      "formerly": "PSYC721.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC629B",
+    "name": "Clinical Laboratory; Assessment Practicum",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC629C",
+    "name": "Clinical Laboratory; Adult Therapy Practicum",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC629D",
+    "name": "Clinical Laboratory; Child and Adolescent Therapy Practicum",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC629E",
+    "name": "Clinical Laboratory; Diversity Training Therapy Practicum",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC629G",
+    "name": "Clinical Laboratory; Anti-Oppression Institute for Clinicians",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC630",
+    "name": "Behavioral and Cognitive Behavioral Intervention for Adults",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces students to the process of therapy with particular focus on behavioral focus on behavioral and cognitive behavioral internentions. Syllabus focuses on theory, research, client diversity, ehtics, and practical aspects of conducting therapy.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC680.",
+      "coreqs": null,
+      "restrictions": "Permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC630 or PSYC728.",
+      "formerly": "PSYC728.",
+      "additional_info": "Click  here for more course information."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC680",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC632",
+    "name": "Behavioral and Cognitive Behavioral Intervention for Children and Adolescents",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces students to the process of therapy with particular focus on behavioral and cognitive behavioral interventions in children and adolescents. Syllabus focuses on theory, research, client diversity, ethics and practical aspects of conducting therapy.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor; and must be in one of the following programs (Psychology (Master's); Psychology (Doctoral)).",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "PSYC789A.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC638",
+    "name": "Externship in Professional Psychology; Externship in Professional Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "For PSYC majors only.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC639",
+    "name": "Internship in Professional Psychology; Internship in Professional Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "For PSYC majors only.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC643",
+    "name": "Ethics, Diversity, and Professional Issues in Clinical Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An overview of the ethical and professional issues involved in psychological research, instruction, and practice, with special attention to advocacy and ethical decision making regarding a variety of primary, secondary, and tertiary clinical/community interventions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor; and must be in one of the following programs (Psychology (Master's); Psychology (Doctoral)).",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC644",
+    "name": "Basic Foundation of Clinical Interventions",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "General introduction to behavior theory and the basic behavioral principles that underlie behavior therapy. Provides an introduction to the philosophical, theoretical and empirical contributions of basic behavior analysis as they relate to behavior therapy, including examples of how behavior therapy is disconnected from its roots.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor; and must be in one of the following programs (Psychology (Master's); Psychology (Doctoral)).",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC651",
+    "name": "Writing and Critical Thinking",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A capstone experience to integrate knowledge learned throughout the program and improve critical thinking and research writing skills. This will be done through the production of a major research paper in an area relevant to the current or future career goals of the student and by emphasizing critical thinking skills.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Must be enrolled in and have successfully completed all courses in the first 4 terms of the Clinical Psychological Science MPS program."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC653",
+    "name": "The Business of Evaluation: Research Methods at Work",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will learn about the strengths and weaknesses of commonly employed research methods in business settings, including: longitudinal research, survey and interview (including focus groups) design, and sampling and weighting. Students will design and launch a research study that will answer a pressing business question.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC652.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Course builds from work completed in PSYC 652.    Students are also expected to commit to a two-term long project.  Students will work with a non-profit organization or local business to ask and answer a business question for the organization. Students will conclude this project in PSYC 654."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC652",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC654",
+    "name": "Advanced Analytical Thinking: Statistical Methods at Work II",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will delve deeply into issues of interpreting and questioning analytic results. Students will learn how to creatively present empirical results in ways that grab the attention of, and are clear to, a variety of stakeholders. Students will present group projects in two presentations, one to the rest of the class (technical audience) and one to an expert panel of practitioners. Finally, this course will introduce students conceptually to a number of advanced statistical methods, such as meta-analysis and structural equation modeling.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC652 and PSYC653.",
+      "coreqs": null,
+      "restrictions": "Must be in the Master of Professional Studies in Industrial/Organizational Psychology Program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC652",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC653",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC660",
+    "name": "Performance Management, Compensation, and Benefits",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course draws together content on organizational behavior, selection, assessment, development, employee relations, and compensation, among other topics. Students in this course will learn about how to align organizational reward systems, including selection, development, performance appraisal, feedback, and compensation systems. This course will pull from current organizational research and theory on issues ranging from work motivation, employee retention, and feedback processes to issues of organizational strategy and culture.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the Master of Professional Studies in Industrial/Organizational Psychology Program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC661",
+    "name": "Practicum in IO Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In this practicum, students will work on IO-related tasks in an organization and will have the opportunity to apply what they have learned in class to real-world problems. Students will write a reflection paper reviewing what skills they have applied - and developed - while completing this practicum.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC603, PSYC652, PSYC653, and PSYC654.",
+      "coreqs": null,
+      "restrictions": "Must be in the Master of Professional Studies in Industrial/Organizational Psychology Program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC652",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC653",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PSYC654",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC690",
+    "name": "Research in Counseling Psychology I",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Critical analysis of strategies, methodological, conceptual, and content trends.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "For Counseling Psychology majors only.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "EDCP778.",
+      "additional_info": "Cross-listed with: EDCP690."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "For Counseling Psychology majors only"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "EDCP690"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC691",
+    "name": "Research in Counseling Psychology II",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Critical analysis of trends and issues in counseling psychology science.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC691 or PSYC718.",
+      "formerly": "PSYC718.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC692",
+    "name": "Assessment in Counseling Psychology I",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Broad introduction to the construction of psychological tests and measures, and experience in test interpretation, with consideration of historical, legal, ethical, and cultural issues surrounding the assessment process.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "For Counseling Psychology majors only.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Cross-listed with: EDCP692.Restricted to PSYC and COSP majors"
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "EDCP692"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC693",
+    "name": "Assessment in Counseling Psychology II",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Supervised experience in administration, scoring, and interpreting major psychodiagnostic instruments used by counseling psychologists, as well as writing integrative assessment reports. Emphasis on hypothesis testing approach to assessment and on the counseling interview as an assessment tool.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC692.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC693 or PSYC722.",
+      "formerly": "PSYC722.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC692",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC700",
+    "name": "Theories and Strategies of Counseling Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the professional field, examination of pertinent scientific and philosophical backgrounds, and survey of the major theories, principles, and training models in counseling. Correlated laboratory analogue experiences in dydactic and group interrelationships.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "For Counseling Psychology majors only.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "EDCP789J.",
+      "additional_info": "Cross-listed with: EDCP700."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "For Counseling Psychology majors only"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "EDCP700"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC707",
+    "name": "Theory of Decision and Choice",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A study of algebraic and probabilistic models for decision and choice behavior, and related experimental procedures. Topics include: measurement of preference, subjective utility models for certain and uncertain outcomes, normative strategies, decision making styles, and group decision making.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "PSYC602.",
+      "coreqs": null,
+      "restrictions": "Permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "PSYC602",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC708",
+    "name": "Seminar in Psychometric Theory; Psychometric Theory",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Study of the current practices, trends, or recent developments in psycho metric theory.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC732",
+    "name": "Selection and Classification Issues in Organizations",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Consideration of societal, organizational and individual demands for appropriate use of individual differences in (primarily) initial placement of employees. Recruitment, and selection issues, the role of governmental regulations, and the role of individual factors in individual behavior are considered. Extensive coverage given to fundamental psycho-metric problems and the development of individual and organizational criteria of effectiveness.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC603; and (PSYC602; or students who have taken courses with comparable content may contact the department).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Or permission of instructor."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PSYC602",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "students who have taken courses with comparable content may contact the department"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC737",
+    "name": "Research Methods for Social and Organizational Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Conducting and evaluating research are among the most important activities undertaken in social and organizational psychology. Effectively accomplishing these tasks requires understanding fundamental principles and practices relevant to theory development (constructing and improving explanatory accounts for phenomena), research design (techniques and methods used to collect observations/data), and measurement (processes and techniques by which observations are assessed, quantified, and documented). This course aims to develop the requisite knowledge and critical thinking skills necessary to make informed decisions when performing and interpreting research in social and organizational psychology. Significant emphasis is placed on developing student thesis research and proposals.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PSYC603 or PSYC604; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PSYC603",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PSYC604",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC738L",
+    "name": "Seminar in Industrial/Organizational Psychology; Leadership, Followership, and Contexts",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course covers the history and currently dominant theories in the field of leadership. We will discuss the social influences, cognitive processes, and organizational contingencies that leaders use to influence others. Both the positive (e.g., transformational, authentic) and negative (e.g., abusive, toxic) aspects of leadership will be discussed as will issues of measurement.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC743",
+    "name": "Social Cognition",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores research and theorizing related to the cognitive processes at play while people navigate the social world, including the attribution of personal characteristics, errors and biases in social judgment, social information processing, person memory, motivated social cognition and cognition in groups.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC748M",
+    "name": "Seminar in Social Psychology; HUMAN MOTIVATION",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC789K",
+    "name": "Special Research Problems; Multilevel Theory and Dynamics",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This Ph.D. level seminar will explore and critically examine principles  methodologies, and analytical approaches for research involving complex  social/organizational systems and dynamics that span multiple levels of  analysis (e.g., time, individual, dyad, team, organization, society). Topics of discussion include historical foundations of research on social/organizational systems, methodologies and analytical tools for studying multilevel systems, and emerging techniques for representing dynamic phenomena in complex social/organizational systems. The goal of this course is to equip studetns with the requisite knowledge and skills for studying how human behavior, cognition, affect, and social interaction shape and are shaped over time in response to other actors and the environment, as well as how psychological, social, and organizational outcomes merge from these processes.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC798",
+    "name": "Graduate Seminar; Cultural Development and Resilient Adaptation",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course reviews the cultural risk, protective, and promotive factors that contribute to typical and atypical patterns of development.This course will provide a strong understanding of contemporary models of culture and will illuminate how cultural experiences and processes influence the emergence of adaptation and maladaptation at different levels of the human experience. Topics addressed in the course will include resilience, ethnic-racial socialization, identity, socioeconomic disadvantage, discrimination, racial inequality, acculturation, neurobiology, neuroscience, culturallysensitive interventions, representation and power in research,and appropriate research methods to use with racially and ethnically diversepopulations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC798B",
+    "name": "Graduate Seminar; Neurobiology of Behavior",
+    "dept_id": "PSYC",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "An introductory graduate level course in behavioral neuroscience that will consider what we can learn about brain and behavior from studies of  humans and non-human animals. It is designed for graduate students with little specific training in this area. Topics include an introducti on to the comparative and evolutionary approach to the study of human and animal behavior, the biobehavioral basis of sexuality and social behavior, the physiological basis of higher cortical functions in humans  including language, memory, and spatial perception, and an introduction  to neuropharmacology.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC798C",
+    "name": "Graduate Seminar; Research Methods in Developmental Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC798D",
+    "name": "Graduate Seminar; Secondary Data Analysis using Complex Survey Data",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This graduate-level applied statistical methods course  will guide students in breaking down barriers to engaging in secondary data analyses of large survey data. We will cover topics such as complex survey designs and recruitment approaches, generalizability, statistical power, preregistration, reproductivity. To accomplish these goals, students wilidentify one publicly available survey dataset and engage in secondary data anaylysis of a research question of their choosing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": "At least one graduate-level statistics course  Course Description: Large existing survey data are a powerful yet  underutilized resource for scientists interested in studying  human behavior.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "At least one graduate-level statistics course Course Description: Large existing survey data are a powerful yet underutilized resource for scientists interested in studying human behavior"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC798E",
+    "name": "Graduate Seminar; Foundations of Cognition",
+    "dept_id": "PSYC",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This course covers the systemic review of major topic areas in the field of human learning and cognition, with emphasis on information processes, mental representations, memory, reasoning, problem solving, and language.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PSYC607 or PSYC798E.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC798N",
+    "name": "Graduate Seminar; Neurobiology of drug relapse: from gene to behavior",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC798O",
+    "name": "Graduate Seminar; DIVERSITY IN ORGANIZATIONS",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC798P",
+    "name": "Graduate Seminar; Stereotyping and Prejudice",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Reviews the topics of stereotyping, prejudice, and discrimination from both perpetrators and targets perspectives. Topics will cover the psychological, social, and cultural processes that contribute to intergroup bias, responses to and consequences of intergroup bias, and how to intervene to reduce intergroup bias and its impact at the individual and structural level.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC798R",
+    "name": "Graduate Seminar; Development of the Social Brain",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with NACS728X.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "NACS728X or PSYC798R.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC798W",
+    "name": "Graduate Seminar; Psychology of Stress and Health in the Work Environment",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course is designed to provide students with a theoretical and practical understanding of occupational health psychology. Students can expect to critically examine topics related to stress, health, and wellbeing in the workplace. We will cover a wide range of traditional and contemporary topics in the field, such as workplace and non-workplace stressors and risks that affect employee wellbeing; workers' psychological, social, and health outcomes; and interventions to promote employee wellbeing and reduce injury and stress.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC798Y",
+    "name": "Graduate Seminar; Advanced Developmental Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Systematic exploration of contemporary and classic theories of development focusing on the assumptions they make and research they generate.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC798Z",
+    "name": "Graduate Seminar; Fundamentals of Social Psychology",
+    "dept_id": "PSYC",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Social psychology is the study of how people think, feel, and behave in the real or imagined presence of other people, and what reciprocal impact it has on others. It is a discipline at the interface of individual and society, with the potential to illuminate major social problems, violence, inequality, injustice, progress from the standpoint of the psychology of the individual. This graduate level Core Course in Social Psychology offers a view on several of social psychology s major domains of study. The aim of the course is to acquaint the participants with currently dominant conceptual paradigms, major topics of study and empirical methods aimed at testing social psychological hypotheses within those paradigms. Participants in the course will read a review and an empirical paper pertinent to the topic at hand, to be discussed in class.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC799",
+    "name": "Master's Thesis Research",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "For PSYC majors only. For all non-psychology graduate students, written permission of the instructor and department is required.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC819D",
+    "name": "Seminar in Personality and Development; Attachment Across the Lifespan",
+    "dept_id": "PSYC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "How are emotionally significant relationships formed, maintained, and transformed across the lifespan? This course examines attachment as a framework for understanding close bonds from infancy through adulthood, with attention to how attachment relationships organize security-seeking, caregiving, emotion regulation, and stress buffering. Drawing on developmental, social, clinical, biological, and evolutionaryperspectives, we will examine both species-typical development and individual differencesin attachment patterns, as well asquestions of stability andchange over time. Topics include the shift from parents to peers and romantic partners as attachment figures, adultattachment methodologies,links between attachment and psychopathology, and the implications of attachment research for prevention and intervention. This seminar is designed to beof interest to students interested in developmental and social psychology, cognitivepsychology,evolutionary psychology, counseling and clinical psychology, culture andcontext, biology, and neuroscience.Class projectsare designed to relateto students own research interests.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC888A",
+    "name": "Research Methods in Psychology; Developmental Seminar",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "PSYC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PSYC899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "PSYC",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "For PSYC majors only. For all non-psychology graduate students, written permission of the instructor and department is required.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

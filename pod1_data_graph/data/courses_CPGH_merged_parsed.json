@@ -1,0 +1,282 @@
+[
+  {
+    "course_id": "CPGH100",
+    "name": "College Park Scholars: Global Public Health First-Year Colloquium I",
+    "dept_id": "CPGH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Introductory colloquium: Examination of factors that determine the health status of populations around the world.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Global Public Health (CPGH) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPGH101",
+    "name": "College Park Scholars: Global Public Health First-Year Colloquium II",
+    "dept_id": "CPGH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Using case studies, students will examine necessary components to design successful public health interventions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPGH100.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Global Public Health (CPGH) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Case Studies in Global Public Health"
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPGH100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPGH200",
+    "name": "College Park Scholars: Global Public Health Second-Year Colloquium",
+    "dept_id": "CPGH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Building on knowledge and skills gained from the first-year colloquia, students will develop public health interventions that address a public health issue of a particular community.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CPGH101.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Global Public Health (CPGH) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPGH101",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPGH210",
+    "name": "College Park Scholars: Global Public Health Practicum Capstone",
+    "dept_id": "CPGH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "This final course in the Scholars GPH Program challenges students to synthesize their global and public health knowledge. This follows and is informed by  a hands-on experience outside of the classroom that students choose to complete with any number of organizations - in the DMV, on campus, out of state, or even abroad - that are conducting public health and/or global health work or research.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPGH200.",
+      "coreqs": null,
+      "restrictions": "Must be in College Park Scholars: Global Public Health program (CPGH).",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPGH200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPGH230",
+    "name": "College Park Scholars: Global Public Health - Internship Practicum",
+    "dept_id": "CPGH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Supervised internship project in an interest area related to global public health.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPGH200.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Global Public Health (CPGH) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Alternating face-to-face/online class meetings, see the instructor for details."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPGH200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPGH240",
+    "name": "College Park Scholars: Global Public Health Service-Learning Practicum",
+    "dept_id": "CPGH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Supervised Service-Learning project in an interest area related to global public health.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPGH200.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Global Public Health (CPGH) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Alternating face-to-face/online class meetings, see the instructor for details."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPGH200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPGH250",
+    "name": "College Park Scholars: Global Public Health Research Practicum",
+    "dept_id": "CPGH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Supervised research project in an interest area related to global public health.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPGH200.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Global Public Health (CPGH) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Alternating face-to-face/online class meetings, see the instructor for details."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPGH200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPGH270",
+    "name": "College Park Scholars: Global Public Health Education Abroad Practicum",
+    "dept_id": "CPGH",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Education abroad experience in an interest area related to global public health.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPGH200.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Global Public Health (CPGH) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPGH200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

@@ -1,0 +1,1675 @@
+[
+  {
+    "course_id": "ENFP101",
+    "name": "Introduction to Fire Protection Engineering",
+    "dept_id": "ENFP",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "This course will introduce students to the impact of fire on people, property and the environment and methods to mitigate the threat of fire.  Student teams will apply the principles of fire behavior and fire safety systems covered in the first half of the course to design, build and test a fire safe, small-scale apartment.  A final experiment will be conducted to provide an assessment of the complete designs of each team.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP108 or ENFP101.",
+      "formerly": "ENFP108.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP201",
+    "name": "Computer Programming and Numerical Methods in Fire Protection Engineering",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A broad range of numerical methods are illustrated and applications related to engineering problems are implemented with computer programming. The topics  include: finding roots of equations with bracketing and open methods; solving linear systems of equations with matrices, Gauss elimination, LU decomposition, and iterative methods; linear regression, polynomial interpolation; numerical integration and numerical differentiation; ordinary and partial differential equations. Additional topics such as optimization, eigenvalues, Fourier analysis, splines, and Romberg integration may be included.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MATH141.",
+      "coreqs": null,
+      "restrictions": "Must be in Engineering: Fire Protection program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MATH141",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP250",
+    "name": "Introduction to Life Safety Analysis",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to fire protection engineering and building regulation focusing on building safety systems, egress system design and evacuation modeling.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Permission of ENGR-Fire Protection Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP250 or ENFP251.",
+      "formerly": "ENFP251.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of ENGR-Fire Protection Engineering department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP300",
+    "name": "Fire Protection Fluid Mechanics",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Presents students with the fundamental properties of fluids and fluid movement. Both static and dynamic fluid problems will be considered with an emphasis on fire protection systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MATH246 and ENFP201; and must have completed or be concurrently enrolled in PHYS260, PHYS261.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE331, ENCE305, ENFP300, or ENME331.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH246",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENFP201",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PHYS260",
+              "min_grade": null,
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS261",
+              "min_grade": null,
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP310",
+    "name": "Water Based Fire Protection Systems Design",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to aqueous fire suppression. Discussion of key fluid dynamics and heat transfer processes in aqueous fire suppression. System design and performance analysis based on national standards, hydraulic theory and elementary fluid dynamics and heat transfer.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENFP300.",
+      "coreqs": "ENFP312.",
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENFP300",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [
+      "ENFP312"
+    ],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP312",
+    "name": "Heat and Mass Transfer",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fundamentals of heat and mass transfer. Conduction, convection, and radiation modes of heat transfer. Diffusion concepts and evaporation phenomena. Problem solving techniques with application to fire problems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENES232 and ENFP300.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP312 or ENME332.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENES232",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENFP300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP350",
+    "name": "Professional Development Seminar",
+    "dept_id": "ENFP",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "An integrative, upper level professional development seminar covering topics such as engineering ethics, professional licensing, codes and standards, intellectual property, career selection and various contemporary issues in fire protection engineering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Permission of ENGR-Fire Protection Engineering department.",
+      "coreqs": null,
+      "restrictions": "Junior standing or higher.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of ENGR-Fire Protection Engineering department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP405",
+    "name": "Structural Fire Protection",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Effects of elevated temperature on structural materials; steel, concrete, wood, gypsum, glass and reinforced plastics. Experimental evaluation of fire resistance of building assemblies. Analytical methods to evaluate fire resistance of structural members.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENES220.",
+      "coreqs": null,
+      "restrictions": "Must be in Engineering: Fire Protection program; and permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP405 or ENFP621.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENFP621."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENES220",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP410",
+    "name": "Special Hazard Suppression Systems",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis of application and theory of fire suppression systems. The key elements of fire suppression systems will be discussed along with how they interact for effective fire suppression design. Physical mechanisms for a variety of fire suppression approaches will be discussed including hose streams, sprinklers, water mist, foam, clean agents, and chemical agents.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENFP310 and ENFP312.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP410, ENFP610 or ENFP653.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENFP610."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENFP310",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENFP312",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP411",
+    "name": "Risk-Informed Performance Based Design",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Appraisal and measurement of fire safety. Application of systems analysis, probability theory, engineering economy and risk management in the identification and synthesis of components of fire protection engineering. Methods for the development of criteria for the design, evaluation and assessment of fire safety or component hazards.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Senior standing; or permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP413",
+    "name": "Human Response to Fire",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fractional effective dose (FED) methods for predicting time to incapacitation and death of fires for use in fire safety calculations. Physiology and toxicology of the fire effluent components, decomposition chemistry of common materials, standard experimental approaches. Predictive models of material production rates. People movement characteristics related to building evacuation. Formulation and application of evacuation models. Human behavior factors affecting response of people to fire situations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENFP250.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP413 or ENFP613.",
+      "formerly": null,
+      "additional_info": "Jointly offered with ENFP613."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENFP250",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP415",
+    "name": "Fire Dynamics",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Designed to give students a quantitative understanding of fire behavior.  The fundamentals of physics and chemistry of combustion are presented and used to derive key analytical relationships that describe fire growth.  Application of these relationships to the analysis of common fire scenarios is emphasized.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENFP312.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP415 or ENFP651.",
+      "formerly": null,
+      "additional_info": "Jointly offered with ENFP651."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENFP312",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP420",
+    "name": "Fire Assessment Methods and Laboratory",
+    "dept_id": "ENFP",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Experimental evaluation of ignition, flame spread, rate of heat release and smoke production of flammable gases, liquids, solids, and interior finish materials. Analytical and computer methods for the design, performance, and analysis of fire experiments. Preparation of laboratory reports.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Student must have senior standing; and minimum grade of C- in ENFP312.",
+      "coreqs": null,
+      "restrictions": "Must be in Engineering: Fire Protection program.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP320 or ENFP420.",
+      "formerly": "ENFP320.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Student must have senior standing"
+        },
+        {
+          "kind": "course",
+          "course_id": "ENFP312",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP425",
+    "name": "Enclosure Fire Modeling",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to enclosure fire dynamics through the development of fire modeling algorithms and the application of computer-based fire modeling techniques. The objectives of the course are: to provide a basic understanding of enclosure fire dynamics with an emphasis on a system-level viewpoint (i.e., a global description of the coupling between combustion dynamics, smoke filling, vent flows and heat transfer); and to provide an introduction to the zone modeling approach.  Topics covered include a review of the mathematical formulation of zone models, a discussion of numerical integration of the zone modeling equations (using MATLAB), and an introduction to zone modeling software used by professional engineers (e.g., CFAST).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENES232, ENFP300, and ENFP312.",
+      "coreqs": null,
+      "restrictions": "Must be in Engineering: Fire Protection program; and senior standing; and permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENES232",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENFP300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENFP312",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP426",
+    "name": "Computational Methods in Fire Protection",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to computer-based fire modeling: zone modeling and Computational Fluid Dynamics (CFD); documentation of input data, validation and verification tests.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: ENFP425."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP429",
+    "name": "Independent Studies",
+    "dept_id": "ENFP",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Senior standing. For ENFP majors only.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP440",
+    "name": "Smoke Management and Fire Alarm Systems",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis of hazard posed by smoke in buildings. Performance characteristics of smoke management systems. Review of analytical design aids. Functional analysis and design of fire detection and alerting systems. Examination and evaluation of code criteria, performance specifications and research.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Must have completed with a C- or better or concurrently be enrolled in ENFP300.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP440 or ENFP627.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENFP627."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have completed with a C- or better or concurrently be enrolled in ENFP300"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP461",
+    "name": "Think Tank",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Designed to have the student apply critical thinking in both engineering and business terms through a unique combination of student-driven, competition-based, long-term, targeted learning.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Junior standing in fire protection engineering."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP465",
+    "name": "Fire and Explosion Investigations",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course covers many aspects of fire and explosion investigation and reconstruction. Information on field techniques, applicable standards, and best practices are presented with an emphasis on how fire science and fire dynamics can be applied to forensic analysis. Experiments are performed and analyzed to demonstrate the concepts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Student should have senior standing.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP489N, ENFP629N, ENFP465 OR ENFP665.",
+      "formerly": "ENFP489N.",
+      "additional_info": "Jointly offered with: ENFP665."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Student should have senior standing"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP467",
+    "name": "Wildland Fires: Science and Applications",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the global problem of wildland fires with an overview of the social, political and environmental issues posed as well as detailed coverage of the science, technology and applications used to predict, prevent and suppress wildland fires.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENFP312.",
+      "coreqs": null,
+      "restrictions": "Must be in Engineering: Fire Protection program; and permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP489W, ENFP629W, or ENFP667.",
+      "formerly": "ENFP489W.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENFP312",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP489",
+    "name": "Special Topics",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "For ENFP majors only.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP601",
+    "name": "Introduction to Fire Protection Engineering",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The basic concepts of life safety, water-based fire protection systems, building construction, codes and standards along with tenability, fire behavior, and human behavior are introduced along with traditional and performance-based approaches for analyzing human response to fire. Students learn to analyze the egress systems and design basic water-based fire suppression systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Highly recommended to incoming graduate students to Fire Protection Engineering who have not earned a Bachelor's Degree in Fire Protection Engineering."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP610",
+    "name": "Advanced Special Hazard Suppression Systems",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Issues related to the suppression of fires and the design of fire suppression systems. Theoretical aspects of fire suppression and extinction are considered to provide the foundation for the practical design of different types of fire suppression systems. Focus on water-based and \"clean agent\" fire suppression systems, with emphasis on high challenge and special hazard applications. Systems using other agents are introduced, but are not addressed in detail.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP410, ENFP610 or ENFP653.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENFP410."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP613",
+    "name": "Advanced Life Safety Analysis",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fractional effective dose (FED) methods for predicting time to incapacitation and death of fires for use in fire safety engineering calculations. Physiology and toxicology of fire effluent components, decomposition chemistry of common materials, standard experimental approaches. Predictive models of material production rates. People movement characteristics related to building evacuation. Formulation and application of evacuation models. Human behavior factors affecting response of people to fire situations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP413 or ENFP613.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP619",
+    "name": "Graduate Seminar",
+    "dept_id": "ENFP",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP620",
+    "name": "Fire Dynamics Laboratory",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Laboratory experiments are designed to illustrate fire phenomena and test theoretical models. Diffusion flames, ignition and flame spread on solids, liquid pool fires, wood crib fires, fire plumes, compartment fires.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: ENFP415."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP621",
+    "name": "Analytical Procedures of Structural Fire Protection",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis procedures for structural components of wood, steel, concrete, composites. Structural capabilities, modifications under fire induced exposures. Calculations, computer models for predicting fire resistance ratings of structural components.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENFP312.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Cross-listed with ENFP621.  Credit only granted  for: ENFP405 or ENFP621."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENFP312",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP625",
+    "name": "Advanced Fire Modeling",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Validity, utility, reliability of current computer models. Applications of models in risk assessment, underwriting, loss prediction, hazard analysis. Development and validation of specific application models.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in: ENFP, ENGF, PMFP, Z049, Master of Engineering programs.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP626",
+    "name": "Computational Fire Modeling",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to Computational Fluid Dynamics (CFD)-based fire modeling; governing equations of turbulent reacting flows; numerical approaches to the treatment of turbulence (DNS, LES, RANS); numerical methods for partial differential equations; physical modeling of enclosure fires (turbulence, combustion, thermal radiation, pyrolysis, suppression). Development of sample programs (Matlab) and use of current CFD-based fire models (FDS).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENFP300 and ENFP312.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENFP300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENFP312",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP627",
+    "name": "Advanced Smoke Management and Fire Alarm Systems",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis of hazard smoke. Response analysis of smoke detectors based on characteristics of detectors and properties of smoke. Performance characteristics and limitations of smoke management systems. Capabilities and limitations of analytical design aids.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in ENFP, ENGF, PMFP, Z049, Master of Engineering programs.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP627 or ENFP440.",
+      "formerly": null,
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course ENFP300.  Jointly offered with: ENFP440."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP629",
+    "name": "Selected Topics",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP630",
+    "name": "Diffusion Flames and Burning Rate Theory",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Basic principles of diffusion flames for gaseous, liquid, and solid fuels. Droplet burning, B number, jet combustion, boundary layer combustion, generalized methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENFP312.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENFP312",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP649",
+    "name": "Special Problems",
+    "dept_id": "ENFP",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "permission of department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "permission of department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP651",
+    "name": "Advanced Fire Dynamics",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A review of the basic chemistry and physics necessary to understanding fire dynamics; and of the physics of heat transfer and turbulent fluid flow will be given. The nature and structure of premixed and diffusion flames will be presented.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in ENFP, ENGF, PMFP, Z049, Master of Engineering programs.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP629A, ENFP651 or ENFP415.",
+      "formerly": "ENFP629A.",
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course ENFP312.  Jointly offered with: ENFP415."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP653",
+    "name": "Advanced Fire Suppression",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Issues related to the suppression of fires and the design of fire suppression systems. Theoretical aspects of fire suppression and extinction are considered to provide the foundation for the practical design of different types of fire suppression systems. Focus on water-based and \"clean agent\" fire suppression systems, with emphasis on high challenge and special hazard applications. Systems using other agents are introduced, but are not addressed in detail.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP410, ENFP610, or ENFP653.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP655",
+    "name": "Smoke Control",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces the student to smoke control needs, design approaches and analytical methods. Students should develop an understanding of the performance characteristics and limitations of smoke control systems and the capabilities and limitations of analytical design aids. This course gives students an opportunity to integrate a broad range of information from previous courses with material from this course, such as fluid mechanics, heat transfer, and fire dynamics, and fire modeling. Students will review data from past experimental programs and apply computer model(s).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in ENFP, ENGF, PMFP, Z049, Master of Engineering programs.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP661",
+    "name": "Forensic Fire Analysis",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This on-line course addresses the forensic analysis of structural fire incidents in terms of enclosure fire dynamics and the impact of fire safety subsystems used to prevent or mitigate the consequences of fire. These subsystems include: ignition prevention, material flammability and flame spread, fire detection and alarm, fire suppression, smoke movement and management, structural fire protection and egress systems. Failures in these subsystems are addressed in terms of differences between expected and observed performance.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP629D or ENFP661.",
+      "formerly": "ENFP629D.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP662",
+    "name": "Performance Based Design",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The development of fire protection solutions can involve methods to comply with prescriptive requirements in codes or may incorporate some aspects which follow a performance-based approach. Following a description of the codes and standards process in the U.S., a review of the requirements for structural fire protection are discussed as an example, beginning with prescriptive approaches and ending with performance-based alternatives. The latter half of the course describes the methodology and motivation for performance-based design solutions. Case studies are presented to illustrate the design solutions achieved following the two approaches.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP629E or ENFP662.",
+      "formerly": "ENFP629E.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP663",
+    "name": "Advanced Fire Risk Modeling",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This on-line course addresses the fundamentals of fire risk modeling from both theoretical and applied perspectives.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP629R or ENFP663.",
+      "formerly": "ENFP629R.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP664",
+    "name": "Advanced Industrial Fire Safety",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This class is designed to introduce students to the basics of process safety with a focus on the methods and techniques that may be utilized when evaluating the existing or proposed safety protection solutions in industrial facilities. An emphasis is placed on properly identifying the hazards that are present, the risk exposure, and how best to address the risk. The foundation is laid by presenting the necessary background information on industrial processes and integrating this information with applicable fire/explosion safety science.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP489I, ENFP62 9I, ENFP464, or ENFP664.",
+      "formerly": "ENFP489I and ENFP629I.",
+      "additional_info": "Jointly offered with ENFP464."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP665",
+    "name": "Advanced Fire and Explosion Investigations",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course covers many advanced aspects of fire and explosion investigation and reconstruction. Information on field techniques, applicable standards, and best practices are presented with an emphasis on how advanced fire science and fire dynamics can be applied to forensic analysis. Experiments are performed and analyzed to demonstrate the concepts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in ENFP, ENGF, PMFP, Z049, Master of Engineering programs.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP629N, ENFP489N, ENFP465, or ENFP665.",
+      "formerly": "ENFP629N.",
+      "additional_info": "Jointly offered with: ENFP465."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP667",
+    "name": "Advanced Wildland Fires: Science and Applications",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the global problem of wildland fires with an overview of the social, political and environmental issues posed as well as detailed coverage of the science, technology and applications used to predict, prevent and suppress wildland fires.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in ENFP, ENGF, PMFP, Z049, Master of Engineering programs.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP489W, ENFP629W, or ENFP467.",
+      "formerly": "ENFP629W.",
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course ENFP312."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP671",
+    "name": "Material Flammability",
+    "dept_id": "ENFP",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the science and technology of polymeric materials. Standard methods for assessment of fire hazards associated with these materials are reviewed.  Fundamental mechanisms defining polymer combustion in various scenarios are elucidated.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fire Protection Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENFP629M or ENFP671.",
+      "formerly": "ENFP629M.",
+      "additional_info": "Recommended: Completion of ENFP415 or ENFP651 and ENFP320 or ENFP420 recommended."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENFP799",
+    "name": "Master's Thesis Research",
+    "dept_id": "ENFP",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

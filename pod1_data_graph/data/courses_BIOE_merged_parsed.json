@@ -1,0 +1,3483 @@
+[
+  {
+    "course_id": "BIOE120",
+    "name": "Biology for Engineers",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the functions and interactions of biological systems from a quantitative perspective. Introduction to the modern experimental techniques and methods of data analysis. Roles for bioengineers in biology, and the role of biology in bioengineering will be elucidated.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in MATH140.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MATH140",
+      "min_grade": null,
+      "concurrent_ok": true,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE121",
+    "name": "Biology for Engineers Laboratory",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Bioengineering encompasses numerous sub-disciplines that apply engineering principles to analyze biological systems and that utilize engineering design strategies to solve biological and biomedical problems. This course is aimed at providing students with the opportunity to learn how biology and engineering can synergistically contribute to our understanding of such problems, and to gain hands-on experience in basic techniques relevant to Bioengineering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in BIOE120.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BIOE120",
+      "min_grade": null,
+      "concurrent_ok": true,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE221",
+    "name": "Academic and Career Planning",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Provides practical tools to help Bioengineering majors think critically about their goals and career paths. Guides Bioengineering students through accessing useful resources both on- and off-campus.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE120 and (BIOE121 or a minimum of 60 credits).",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BIOE121",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "a minimum of 60 credits"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE232",
+    "name": "Bioengineering Thermodynamics",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A quantitative introduction to thermodynamic analysis of bioengineering systems. Bioengineering encompasses a wide range of applications from nanoscale interactions (e.g. reactions between molecules), to cellular interactions (e.g. membrane electrical currents), to overall balances on organisms, all the way to large scale manufacturing. Each of these applications (and many others not mentioned) involve energy interactions which is the domain of thermodynamics. The basic laws of thermodynamics will be introduced and explained through a series of examples related to bioengineering systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PHYS261 and PHYS260.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE232, ENES232, ENME232, or ENME320.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PHYS261",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS260",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE241",
+    "name": "Biocomputational Methods",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to programming and computational analysis in bioengineering using MATLAB. Emphasizes modeling of biological systems, biomedical data analysis, and engineering problem-solving. Includes an introduction to machine learning with applications such as biomedical signal classification and pattern recognition.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in MATH140.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MATH140",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE246",
+    "name": "Differential Equations for Bioengineering",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will learn to solve differential equations, including linear first order differential equations, higher order differential equations, and partial differential equations. In addition, students will learn to apply differential equations to concepts in bioengineering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in MATH243 .",
+      "coreqs": null,
+      "restrictions": "Permission of the Fischell Department of Bioengineering.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MATH243",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE331",
+    "name": "Biofluids",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Principles and applications of fluid mechanics with a focus on bioengineering topics. Content includes conservation of mass, momentum, and energy, as well as the application of these fundamental relations to hydrostatics, control volume analysis, internal and external flow, and boundary layers. Mass transfer via diffusion and convection is also introduced. Applications to biological and bioengineering problems such as tissue engineering, bioprocessing, imaging, and drug delivery.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENES102, BIOE120, BIOE241, BIOE246, and MATH241; and must have completed with a minimum grade of C- or be concurrently enrolled in BIOE232.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE331, ENCE305, ENFP300 or ENME331.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENES102",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BIOE120",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BIOE241",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BIOE246",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH241",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have completed with a minimum grade of C- or be concurrently enrolled in BIOE232"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE340",
+    "name": "Quantitative Physiology",
+    "dept_id": "BIOE",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Human physiology from a systems perspective is integrated with quantitative methods to inform modeling approaches and bioengineering designs. A laboratory component is included.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BSCI330 or (BSCI331 and BSCI332); and minimum grade of C- in BIOE331.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE340, BSCI440, or BSCI450.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BSCI330",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "BSCI331",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "BSCI332",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE331",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE371",
+    "name": "Linear Systems and Ordinary Differential Equations for Bioengineering Applications",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This class utilizes fundamentals in linear systems, including eigenvalues and eigenvectors, as well as linear differential equations, to study various problems in bioengineering and biological systems, with a particular emphasis on feedback, stability, controllability, and control design.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601
+    ],
+    "raw": {
+      "prereqs": "BIOE241; and must have completed or be concurrently enrolled in MATH246.",
+      "coreqs": null,
+      "restrictions": "Permission on ENGR-Fischell Department of Bioengineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE241",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH246",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE372",
+    "name": "Biostatistics for Experimental Design and Data Analysis",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course will instruct students in the fundamentals of probability and statistics through examples in biological phenomenon, the design of bioengineering experiments, and clinical data analysis. Fundamentals covered in the course include probability distributions, hypothesis testing, power analysis, regression analysis, and correlation analysis.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE120 and BIOE241.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE372 or STAT464.",
+      "formerly": null,
+      "additional_info": "Recommended: MATH246."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE241",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE386",
+    "name": "Bioengineering Design and Teamwork",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Focuses on the engineering design process, including needs finding, problem definition, inclusive design, and prototyping. Students will join an existing senior capstone design team and contribute to the project. This elective is designed to be taken directly prior to BIOE485, and will collaborate with the students and projects in that course. Students who complete BIOE386 may have the option to continue their capstone project in BIOE485.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE120 and BIOE241; and must have earned a minimum of 60 credits.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BIOE120",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BIOE241",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have earned a minimum of 60 credits"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE389C",
+    "name": "Special Projects in Bioengineering; Bioengineering Design Competitions",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "BIOE389 cannot be used as a technical elective towards the BIOE curriculum requirements.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE389F",
+    "name": "Special Projects in Bioengineering; iGEM Research Seminar",
+    "dept_id": "BIOE",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Cross-listed with BSCI338F.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BSCI338F or BIOE389F.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE389M",
+    "name": "Special Projects in Bioengineering; Research Skills and Professional Development for MARC Scholars",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "students in the Maximizing Access to Research Careers (MARC) Program. The course will provide instruction and opportunities for development in research skills and scientific communication, along with individualized preparation towards graduate school and a career in biomedical research.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE389O",
+    "name": "Special Projects in Bioengineering; Medical Innovation",
+    "dept_id": "BIOE",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Prerequisites: BIOE437, BIOE457  This course will provide engineering students with the opportunity to leverage their technical skills to contribute to a multidisciplinary teaclinical challenge. Students will receive an introduction to the innovatcentered design, and design thinking, then work with physicians and mediidentify a clinical challenge and brainstorm solutions and lead design and prototyping efforts using CAD models, basic electronics, and prototyp Students must be able to provide their own transportation to University of Maryland Baltimore for in-person sessions during the class time on 1/25, 2/1, 2/22, 3/22, 4/5, and 5/3.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of the Fischell Department of Bioengineering.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE399",
+    "name": "Independent Study in Bioengineering",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "permission of department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "permission of department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE399H",
+    "name": "Independent Study in Bioengineering",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE404",
+    "name": "Biomechanics",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Quantitative analysis of human movement using engineering mechanics and computational methods. Topics include kinematics, dynamics, inverse dynamics, joint biomechanics, anthropometry, and motion/force measurement, with hands-on labs and project-based learning focused on biomechanical modeling and analysis.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENES102, (MATH243 or MATH246), BIOE120, and BIOE241.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENES102",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH243",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH246",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE241",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE411",
+    "name": "Tissue Engineering",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A review of the fundamental principles involved in the design of engineered tissues and organs. Both biological and engineering fundamentals will be considered.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE120 and either BSCI330 or (BSCI331 and BSCI332); and must have earned a minimum of 60 credits.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "BIOE120",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "other",
+                  "course_id": null,
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": "either BSCI330"
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "BSCI331",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "BSCI332",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have earned a minimum of 60 credits"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE413",
+    "name": "Stem Cell Engineering",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides an introduction to the role of stem cells in tissue growth and development, the engineering of stem cells and their environments for regenerative medicine applications, and disease modeling. Topics covered will include basic stem cell biology and mechanobiology; experimental methods for growing, differentiating, studying, and characterizing stem cells; stem cell integration into engineered microenvironments (e.g., tissue scaffolds and biomaterials, organ-on-chip devices, 3D-printed biomaterials); stem cell engineering in clinical applications and disease models; and ethical, commercialization, and regulatory issues in the field of stem cell engineering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed with a minimum grade of C- or be concurrently enrolled in BIOE340; and must have earned a minimum of 60 credits.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE413 or BIOE613.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: BIOE613."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Must have completed with a minimum grade of C- or be concurrently enrolled in BIOE340"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have earned a minimum of 60 credits"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE414",
+    "name": "Macroscale Biomechanics",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An overview of current problems in movement biomechanics. After taking this course, students will be able to 1) Describe the engineering tools needed to study human movement 2) Recognize a variety of clinical research and practice, and 3) Use the framework provided by the course to pursue their own self-teaching and research on these topics.  Topics covered include muscle mechanics, joint mechanics, EMG and EEG signal applications, ultrasonography and elastography, anthropometry, human movement 3-D kinematics, inverse dynamics, forward dynamics, work, power and energy.  Biomechanics tools will be used to investigate clinical problems. Students will also do research projects on related topics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE120, BIOE241, ENES102, and (MATH243 or MATH246).",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE414 or BIOE614.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: BIOE614."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE241",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENES102",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH243",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH246",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE415",
+    "name": "Engineering Design for Global Health",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Many medical technologies are not available in low and middle-income countries due to the cost, infrastructure, and medical expertise required to implement and sustain them. There is tremendous potential to increase access to health care through developing more affordable biomedical technologies, but effective design requires deep understanding of the problem. The goal of this course is to introduce the human-centered design framework and how it can be applied to design new biomedical technologies to solve challenges in global health.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE120; and must have earned a minimum of 60 credits.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE415, BIOE615, BIOE489Y, or BIOE689I.",
+      "formerly": "BIOE489Y.",
+      "additional_info": "Jointly offered with: BIOE615."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have earned a minimum of 60 credits"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE420",
+    "name": "Bioimaging",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers the fundamental principles of major biomedical imaging techniques, including X-ray Imaging, Computer Tomography (CT), Magnetic Resonance Imaging (MRI), Ultrasound Imaging, Nuclear Medicine Imaging (SPECT/PET/CT), Optical Coherent Tomography (OCT), and Optical and Hyperspectral Imaging. The course will explore the underlying concepts of imaging system architectures, image reconstruction algorithms, and software implementation. Additionally, it will discuss the clinical interpretation of biomedical images and newer ways to use images for bio-related applications for diagnosis and analysis.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE120, BIOE241, and BIOE246.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE241",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE246",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE437",
+    "name": "Computer-Aided Design in Bioengineering",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to Computer-Aided Design (CAD). Lecture topics will summarize design methodology, review best-practices in hardware development, and discuss engineering applications. The course will culminate in a student-selected project leveraging CAD.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE120 or must be in Engineering: Bioengineering program.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE437, ENME414, or ENME272.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must be in Engineering: Bioengineering program"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE442",
+    "name": "Python: Introduction to Programming and Data Analysis",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides an introduction to structured programming, computational methods, and data analysis techniques with the goal of building a foundation allowing students to confidently address problems in research and industry. Fundamentals of programming, algorithms, and simulation are covered from a general computer science perspective, while the applied data analysis and visualization portion makes use of the Python SciPy stack.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE120 and BIOE241.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE241",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE447",
+    "name": "Clinical Experiences in Bioengineering",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An immersion experience in the clinical settings in which biomedical engineering strategies, technologies, and practices are applied.  An emphasis will be placed on both clinical problems and engineering solutions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "BIOE221.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE489O or BIOE447.",
+      "formerly": "BIOE489O.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BIOE221",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE453",
+    "name": "Biomaterials",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examination of the structure and function of natural biomaterials, and cell-extracellular matrix interactions. Study physical properties of synthetic biomaterials for biomedical applications. Understanding molecular level interactions between biomolecules and biomaterials to design novel biomaterials with desirable characteristics. Application of biomaterials as implants, drug delivery systems, biosensors, engineered materials such as artificial skin and bone growth scaffolds will be covered.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE120 and CHEM231; must have earned a minimum of 60 credits.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE453, CHBE457, or ENMA425.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BIOE120",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHEM231",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have earned a minimum of 60 credits"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE457",
+    "name": "Biomedical Electronics & Instrumentation",
+    "dept_id": "BIOE",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Students learn fundamental concepts of electronics, assembly of electronic components into functional circuits, and integration of functional electronic devices and circuits into a system. In the lab component, students will learn to assemble and evaluate circuits and systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE120, BIOE241, BIOE246, PHYS260, and PHYS261.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE241",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE246",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS260",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS261",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE461",
+    "name": "Synthetic Biology and Biological Engineering",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students are introduce to the scientific foundation and concepts of synthetic biology and biological engineering. Current examples that apply synthetic biology to fundamental and practical challenges will be emphasized. The course will also address the societal issues of synthetic biology, and briefly examine interests to regulate research in this area.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE120, must have earned a minimum of 60 credits.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have earned a minimum of 60 credits"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE462",
+    "name": "Therapeutic Development and Delivery",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The ultimate purpose of the pharmaceutical and biotechnology industries is the development and delivery of therapeutics. This course covers fundamentals of engineering and the pharmaceutical sciences related to therapeutics, including basic pharmaceutics/drug delivery, pharmacokinetics, biomolecular kinetics, and regulatory issues. Specific focus is placed on biotherapeutics, including antibodies and protein engineering,RNA and DNA therapeutics (gene therapy and RNAi), extracellular vesicle biotechnology (exosomes), and cell-based therapies, including stem cells. The use of delivery technologies to enable therapeutics (e.g. nanomedicine) will also be discussed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed with a minimum grade of C- or be concurrently enrolled in BIOE340.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have completed with a minimum grade of C- or be concurrently enrolled in BIOE340"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE464",
+    "name": "Introduction to Computational Molecular Bioengineering",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Designed to introduce students to the principles, methods, and software used for simulation and modeling of macromolecules of biological interest such as proteins, lipids, and polysaccharides. Along with experiment and theory, computational modeling provides new tools for analysis, explanation and prediction. The course is also useful for students who plan to use experimental techniques as their primary approach, but who will employ computational modeling as a tool to obtain integrative understanding of complex systems. Finally, the course should be valuable as an introductory overview for students planning to conduct their thesis research in computational modeling of biological systems. Class topics: Basic statistical thermodynamics, Force fields, Molecular dynamics/ monte carlo methods, Conformational analysis, Fluctuations & transport properties, Free-energy calculations, Multiscale modeling.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE232, BIOE372, and BIOE442; and minimum grade of C- in BIOE371 or BIOE246; or permission of Fischell Department of Bioengineering.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BIOE232",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BIOE372",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BIOE442",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "BIOE371",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "BIOE246",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of Fischell Department of Bioengineering"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE474",
+    "name": "Biopharmaceutical Process Development and Manufacturing",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers the fundamental steps involved in process development and manufacturing of biopharmaceuticals. An overview of different classes of biopharmaceuticals as well as manufacturing requirements for clinical development and regulatory approval will be provided. In depth coverage of manufacturing steps including cell culture, purification and formulation as well as drug product manufacturing, analysis and stability will be covered. Scientific literature will be used to highlight current challenges and novel solutions in each step of the manufacturing process. Scale up considerations, GMP requirements and process economics will also be introduced.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE120 and must have earned a minimum of 60 credits.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE474, BIOE674, CHBE474, BIOE489T, or BIOE689E.",
+      "formerly": "BIOE489T.",
+      "additional_info": "Jointly offered with: BIOE674."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have earned a minimum of 60 credits"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE485",
+    "name": "Capstone Design I: Entrepreneurship, Regulatory Issues, and Ethics",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is the first part of a two-semester senior capstone design course which covers principles involved in engineering design, design approaches, economics of design, ethics in engineering, and patent regulations. It also helps students learn team work and write design project proposals under the mentorship of a faculty advisor.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE221; and must have completed or be concurrently enrolled in BIOE457 and BIOE340; and must have earned 21 credits in BIOE courses.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and senior standing; and must be in Engineering: Bioengineering program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: BIOE372. A Fearless Ideas Course from the Academy for Innovation & Entrepreneurship (AIE): http://ter.ps/iamFEARLESS  Click here for more information on the Fearless Ideas Courses."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE221",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BIOE457",
+              "min_grade": null,
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BIOE340",
+              "min_grade": null,
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have earned 21 credits in BIOE courses"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE486",
+    "name": "Capstone Design II",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is the second part of the senior capstone design course. This part is independent instruction where faculty mentoring each project team works with students to order supplies, fabricate their proposed design under BIOE485, test the design, write the report and present it to their fellow seniors and board of faculty mentors. Students are taught to convert the blue print of a design to actual device and test it.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed BIOE485 in the immediately preceding semester.",
+      "coreqs": null,
+      "restrictions": "Senior standing; and must be in Engineering: Bioengineering program; and permission of ENGR-Fischell Department of Bioengineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE486 or ENBE486.",
+      "formerly": "ENBE486.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "BIOE485 in the immediately preceding semester"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE488A",
+    "name": "Research Methods in Bioengineering; Molecular Biology",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course prepares students for a broad range of opportunities by delivering a practical, hands-on laboratory experience that mirrors the real world of research. Students will independently investigate a novel topic related to biomedicine; learn the science and theory behind commonresearch methods; and apply those fundamental techniques, protocols, assays, and technologies to their own experiments. Some of the techniques utilized in the course include: microbiology, protein quantification assays, molecular cloning, PCR, DNA sequencing, novel drug discovery andscreening. This course is designed to prove the same valuable experienceand guidance you would receive in a research lab.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BIOE120, BIOE121, and BSCI330.",
+      "coreqs": null,
+      "restrictions": "Permission of department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE121",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSCI330",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE488B",
+    "name": "Research Methods in Bioengineering; Biotechnology",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites: BIOE120, BIOE121, and BSCI330.  This course prepares students for a broad range of opportunities by delivering a practical, hands-on experience appropriate for a student interested in biotechnology. Students will gain exposure to: recombinant DNA, cell culture, transfection/transformation, and molecular biology assayssuch as: PCR/sequencing, gels/blots, reporter gene expression. This course provides students with a working research laboratory environment experience.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "permission of department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE488C",
+    "name": "Research Methods in Bioengineering; Modeling in Bioengineering using COMSOL",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites: BIOE371 or BIOE246. This course introduces students to bioengineering modeling and simulation using COMSOL Multiphysics, with applications spanning tissue mechanics, fluid flow, transport phenomena, and bioelectric fields. Emphasis is placed on building, solving, and analyzing multiphysics models that address bioengineering problems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE489B",
+    "name": "Special Topics in Bioengineering; Engineering Cancer",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE489F",
+    "name": "Special Topics in Bioengineering; CFD/FEA Applications in Bioengineering",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites: BIOE120, BIOE121, MATH241, BIOE241; recommended: BIOE489C.Covers Computational Fluid Dynamics (CFD) and Finite Element Analysis (FEA) as applicable to Bioengineering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE489H",
+    "name": "Special Topics in Bioengineering; BIOE Honors Seminar",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE489J",
+    "name": "Special Topics in Bioengineering; Advanced Manufacturing Laboratory (AML)",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An interdisciplinary course designed to provide students with an overview of key processes, technology, and manufacturing techniques involved in fabricating advanced devices and systems. Students will be exposed to state-of-the-art fabrication technologies including soft lithography, 3Dprinting, hybrid manufacturing, material functionalization, and systems integration. In addition to developing a theoretical understanding in the classroom, students will gain hands-on fabrication and characterization experience of systems that can interface with complex environments.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "BIOE457.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENEE419M, ENMA489M, or BIOE489J.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BIOE457",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE489N",
+    "name": "Special Topics in Bioengineering; Network Neuroscience and Dynamic Analysis",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites: BIOE241, BIOE372. This course explores the emerging interdisciplinary field of network neuroscience, integrating principles from neuroscience, systems engineering, data science, and neural engineering. Students will delve into mathematical models of network connectivity-both classical and modern-and apply these models to functional neuroimaging data. The course includes hands-on analysis of EEG, LFP, and fMRI data from public databases, emphasizing practical data handling, analytical skills, and collaborative research through interdisciplinary team projects",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE489Q",
+    "name": "Special Topics in Bioengineering; Engineering Approaches to Photomedicine",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prereqs: BIOE120, BIOE121, BIOE241, and MATH246. Introduces students to the fundamentals of photophysics, photochemistry, and photobiology. Engineering of selective photosensitizers, optically active nanomedicine and alternative light sources for photodynamic therapy, photothermal therapy, and imaging will be covered. Other light-based therapies, including laser surgery, low-level light therapy,and light-activated tissue repair and regeneration, will also befeatured. The course will briefly cover radiation, magnetic, and ultrasound-based technologies to highlight other extrinsic activation mechanisms for drugdelivery and phototherapy. Students will have the opportunity to review and present research articles on these emerging phototherapies and participate in lab experiments to gain a greater awareness of current advancements and refine skills in literature review.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE489R",
+    "name": "Special Topics in Bioengineering; Protein Engineering",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BIOE120 and BIOE232.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CHBE497, BIOE489R, or ENCH648P.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE232",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE602",
+    "name": "Cellular and Tissue Biomechanics",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the fundamentals of biomechanics including force analysis, mechanics of deformable bodies, stress and strain, multiaxial deformations, stress analysis, and viscoelasticity. Biomechanics of soft and hard tissues.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE605",
+    "name": "BIOE Graduate Studies I",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Introduction to the bioengineering graduate program.  Students gain exposure to departmental research through lab rotation and to current research in the field through seminar. Students will also gain preparation and guidance on other first-year academic requirements.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in ENGR: PhD Only-Bioengineering (Doctoral) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE606",
+    "name": "BIOE Graduate Studies II",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Second semester continued acclimation to the bioengineering graduate program. Students gain exposure to departmental research through lab rotation and to current research in the field through seminar.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in ENGR: PhD Only-Bioengineering (Doctoral) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE608",
+    "name": "Bioengineering Seminar Series",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in one of the following programs (ENGR: PhD Only-Bioengineering (Master's); ENGR: PhD Only-Bioengineering (Doctoral)).",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE610",
+    "name": "Mathematical Methods in Bioengineering",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "From diffusion problems to light-matter interactions, students will learn basic skills needed to create mathematical models in bioengineering. Students will first be exposed to simplified problems in analytical form, and then more complex problems with the help of computer software programs.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE612",
+    "name": "Physiological Evaluation of Bioengineering Designs",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Bioengineering designs of biomaterials, biomedical devices, imaging and drug delivery agents, tissue engineering, prosthesis (among others), offer the opportunity to improve health care. This course is aimed at providing knowledge to lead bioengineering designs on the basis of biocompatibility and to provide tools to assess their patho-physiological impact in biological systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE614",
+    "name": "Macroscale Biomechanics",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An overview of current problems in movement biomechanics. Topics covered include muscle mechanics, joint mechanics, EMG and EEG signal applications, ultrasonography and elastography, anthropometry, human movement 3-D kinematics, inverse dynamics, forward dynamics, work, power and energy. Biomechanics tools will be used to investigate clinical problems. Students will also do research projects on related topics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE689X, BIOE489Z, BIOE414, or BIOE614.",
+      "formerly": "BIOE689X.",
+      "additional_info": "Jointly offered with: BIOE414."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE651",
+    "name": "Applied Mathematics in Bioengineering",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will use and learn mathematical concepts that are directly relevant to their career as a bioengineer. They will apply these concepts to various bioengineering applications while also learning industry-relevant analytical software.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Restricted to Master's of Engineering - Bioengineering students; or permission of Fischell Department of Bioengineering.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE651 or BIOE658M.",
+      "formerly": "BIOE658M.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE654",
+    "name": "Physiology for Bioengineers",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Bioengineering-based designs of biomaterials, biomedical devices, imaging and drug delivery agents, tissue engineering, and prosthesis (among others), offer the opportunity to improve health care. This course is aimed at providing biological knowledge to lead bioengineering designs on the basis of biocompatibility and to provide tools to assess their patho-physiological impact in biological systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Restricted to Master's of Engineering - Bioengineering students; or permission of Fischell Department of Bioengineering.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE654 or BIOE658P.",
+      "formerly": "BIOE658P.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE658B",
+    "name": "Special Topics in Bioengineering (M.Eng.); Introduction to Medical Image Analysis",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces fundamental topics of medical image analysis, including image enhancement, filtering, feature extraction, segmentation, registration, classification. Topics will be discussed in the context of both traditioanl and deep learning approaches. The course also covers performance metrics and evaluation techniques used by experts in the image analysis communitAlong with digital image processing, this course will review medical imaging modalities, their mechanisms of action, and best practices for modality specific image file types and formats. Students introduced to these topics will learn industry-relevant software and practice digital image processing in MATLAB and Python based environments.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "For Master of Engineering students only or with permission of department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE658C",
+    "name": "Special Topics in Bioengineering (M.Eng.); Introduction to Bioinformatics",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Restrictions: Permission of the Fischell Department of Bioengineering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE658E",
+    "name": "Special Topics in Bioengineering (M.Eng.); Biomedical Device Development",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "For Master of Engineering students only or with permission of department.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE658E or BIOE689W.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE658I",
+    "name": "Special Topics in Bioengineering (M.Eng.)",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Prerequisites: BIOE651 and BIOE658J Restrictions: Permission of the Fischell Department of Bioengineering. Instructs students in the fundamentals of machine learning methods through examples in the biological phenomenon and clinical data analysis. This course is designed to share knowledge of real-world data science and aid to learn complex machine learning theory, algorithms, and coding libraries in a simple way. Students will learn machine learning theory, but they will also get hands-on practice building theirmodels using programming tools such as Python and R.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE658J",
+    "name": "Special Topics in Bioengineering (M.Eng.); Introduction to Programming and Data Analysis using Python",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Aims to provide an introduction to structured programming, computational methods, and data analysis techniques, with the goal of equipping students with a foundation that allows them to confidently tackle problems in research and industry. The course begins with basic programming concepts such as data types, operators, logical flow control, debugging, and computational complexity using Python. It then delves into more advanced topics such as dynamic programming, algorithms, and object-oriented programming. Students will also be introduced to effective tools and libraries for data analysis and visualization. Towards the end of the course, there will be an overview of machine learning, artificial intelligence, neural networks, and convolution neural networks, along with some useful libraries and modules.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "For Master of Engineering students only or with permission of department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE658K",
+    "name": "Special Topics in Bioengineering (M.Eng.); Applied Computer Vision",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites: BIOE651 and BIOE658J. Introduction to the basics and modern deep learning models in the Artificial Intelligence field of computer vision. The course emphasizes applications of computer vision in medical imaging. Computer vision techniques will be demonstrated using software packages implementing bioimage informatics methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE658R",
+    "name": "Special Topics in Bioengineering (M.Eng.); Regulatory Affairs in Medical Product Development",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "For Master of Engineering students only or with permission of department. Credit will only be granted for ANTH627 or BIOE658R. An introductory course on regulations associated with the development and production of medical devices and pharmaceuticals.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE679F",
+    "name": "Special Topics in Translational Engineering and Medicine; Cancer Engineering",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This graduate-level course integrates principles of bioengineering, cancer biology, and translational medicine to design next-generation technologies for cancer prevention, diagnosis, and therapy. Topics include biomaterials and nanotechnology, molecular and cellular engineering, imaging and theranostics, tumor mechanobiology, systems andcomputational modeling, and AI-driven design. Emphasis is placed on innovation at the interface of engineering and oncology to enable precision medicine and the development of the cancer engineering workforce. Explores the convergence of bioengineering and oncology to design and translate innovative technologies for cancer prevention, diagnosis, and therapy.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE679Y",
+    "name": "Special Topics in Translational Engineering and Medicine; Matrix Biology in Regenerative Medicine",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE689",
+    "name": "Special Topics in Bioengineering",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE689A",
+    "name": "Special Topics in Bioengineering; Engineering Approaches to Photomedicine",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students are introduced to the fundamentals of photophysics, photochemistry, and photobiology. Engineering of selective photosensitizers, optically active nanomedicine and alternative light sources for photodynamic therapy, photothermal therapy, and imaging will be covered. Other light-based therapies, including laser surgery, low-level light therapy, and light-activated tissue repair and regeneration, will also be featured. The course will briefly cover radiation, magnetic, and ultrasound-based technologies to highlight other extrinsic activation mechanisms for drug delivery and phototherapy. Students will have the opportunity to review and present research articles on these emerging phototherapies and participate in lab experiments to gain a greater awareness of current advancements and refine skills in literature review.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE489Q or BIOL689A.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE689B",
+    "name": "Special Topics in Bioengineering; .                                                           Engineering Living Materials",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE689C",
+    "name": "Special Topics in Bioengineering; Systems Medicine",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites: MATH246 and BIOE232; or students who have taken courses with comparable content may contact the department. Students will learn the fundamentals of a physiological system, then create simple basic principles or laws to explain why the system is built the way it is. why it goes wrong or becomes pathologic, and which new strategies might treat them. In particular, we will study diabetes, autoimmune diseases, lung fibrosis, and cancer.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE689E",
+    "name": "Special Topics in Bioengineering; Model-Based Public Policy",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Equivalent of differential equations, experience in coding is preferable. The first part of the class will be dedicated to learning what public policy is, a few case studies will be reviewed. In particular, we will analyze cases where the use of models can be contrasted with public policy without models. The use of different models used in public policy will be discussed. The course will focus on learning agent based modeling (ABM), which has been used in many areas of science, including social and health sciences. Specific examples will be presented and students will create a model for a specific policy need.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE689F",
+    "name": "Special Topics in Bioengineering; Spatial Biology: Bioinformatics, Omics, and Technology",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Restrictions: Permission of the Fischell Department of Bioengineering Introduction to modern spatial biology methods, beginning with clinical motivations and pathology, moving to the materials, imaging, and chemistries that enable spatial methods, and ending with spatial omics analysis and bioinformatics. This course will cover clinical and engineering background and theory, and practical spatial omics programming and analysis.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE689J",
+    "name": "Special Topics in Bioengineering; Therapeutic Development and Delivery",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE689L",
+    "name": "Special Topics in Bioengineering; Advanced Principles of Synthetic Biology",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE689M",
+    "name": "Special Topics in Bioengineering; Bioprinting in Regenerative Medicine",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers the fundamentals of tissue engineering and regenerative medicine, with an emphasis on the role of biomaterials and stem cells. With this foundation, the course will then consider fundamentals of bioprinting, and how bioprinted constructs may be used in regenerative medicine applications.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE689N",
+    "name": "Special Topics in Bioengineering; Network Neuroscience and Dynamic Analysis",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Offered with NACS728Z. Credit granted only for BIOE689N or NACS728Z. This course explores the emerging interdisciplinary field of network neuroscience, integrating principles from neuroscience, systems engineering, data science, and neural engineering. Students will delve into mathematical models of network connectivity both classical and modern and apply these models to functional neuroimaging data. The course includes hands-on analysis of EEG, LFP, and fMRI data from public databases, emphasizing practical data handling, analytical skills, and collaborative research through interdisciplinary team projects.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE689T",
+    "name": "Special Topics in Bioengineering; Advanced Biomaterials",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of the Fischell Department of Bioengineering.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE689W",
+    "name": "Special Topics in Bioengineering; Mastering Scientific Writing: From Grants to Publications",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "5estrictions: Permission of the Fischell Department of Bioengineering. Will equip students with essential skills for effective scientific communication. The course covers the distinctions between scientific and other writing styles, persuasive and factual writing, storytelling, and scientific grammar. Students learn to craft clear and concise sentences, structure their work logically, formulate hypotheses, and communicate science to both scientific and lay audiences. Through hands-on practice,feedback, and expert guidance, the goal is to enhance scientific writing abilities for publishing, presentations, and science communication.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE689X",
+    "name": "Special Topics in Bioengineering; Macroscale Biomechanics",
+    "dept_id": "BIOE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Topics covered include muscle mechanics, joint mechanics, EMG and EEG signal applications, ultrasonography and elastography, anthropometry, human movement 3-D kinematics, inverse dynamics, forward dynamics, work, power and energy. Biomechanics tools will be used to investigate clinical problems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE799",
+    "name": "Master's Thesis Research",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "BIOE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOE899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "BIOE",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

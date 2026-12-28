@@ -1,0 +1,1392 @@
+[
+  {
+    "course_id": "BUFN400",
+    "name": "Introduction to Financial Markets and Financial Datasets",
+    "dept_id": "BUFN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides an overview of financial concepts and markets and datasets. Company financial statements will be used to review concepts including earnings, cash flow, accruals, investment, dividends, etc. The course will introduce concepts related to portfolio theory and asset pricing. It will introduce the fundamentals of the stock market and market microstructure, including bid ask spreads and market liquidity. Advanced topics include event studies, high frequency trading, Over The Counter (OTC) bond markets, and more specialized institutional arrangements including repo markets and foreign currency exchange markets.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "STAT400, STAT401, STAT410, or STAT420.",
+      "coreqs": null,
+      "restrictions": "Must be in the Computational Finance (#BU04) minor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: CMSC320, CMSC351, MATH240, and MATH241; and should have extensive familiarity with Python including Pandas, Numpy, Scipy, Matplotlib; and familiarity with probability and statistics, econometric modeling."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "STAT400",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "STAT401",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "STAT410",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "STAT420",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN401",
+    "name": "Option Theory and Derivatives",
+    "dept_id": "BUFN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Will introduce Option Theory and the concept of a derivative financial contract whose value is based on some underlying asset, e.g., a stock or bond or commodity. Option theory based pricing models are a cornerstone of modern finance. Unlike the Capital Asset Pricing Model (CAPM) that determines an appropriate rate of return, option theory primarily relies on arbitrage arguments, and the probability that an option will be exercised during some time interval. Option theory has been very successful empirically. Common derivative types include stock and bond and index options, futures contracts, forward contract and swaps.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BUFN400.",
+      "coreqs": null,
+      "restrictions": "Must be in Computational Finance (#BU04) minor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN400",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN402",
+    "name": "Portfolio Management",
+    "dept_id": "BUFN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The fundamentals of portfolio management, including asset allocation, investing strategies, and risk management. The class describes some of the main strategies used by hedge funds and provides methodologies to analyze them. The strategies are illustrated using real financial data, and students learn to apply tools for performance measurement, portfolio optimization (quadratic programming), factor models, predictive regression analysis, backtesting, and managing transaction costs.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BUFN400.",
+      "coreqs": null,
+      "restrictions": "Must be in the Computational Finance (#BU04) minor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "For Computational Finance Minors only."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN400",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN403",
+    "name": "Capstone Computational Finance Projects",
+    "dept_id": "BUFN",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is a semester-long capstone project to be completed by student groups. The projects will range from academic research projects (co-mentored by a finance or computer science faculty member) or an industry focused project (co-mentored by an industry coach). Each project must address an interesting real world challenge faced by a researcher, an analyst or a financial regulator.  The project would ideally use a real dataset. Teams can create their own datasets or re-purpose existing datasets. There will be credit given to teams who create or curate their own datasets. The project should apply methodology based in machine learning, information / data management, including NLP and text analytics. The project must include a visual analytics component so that the results from the project can be presented and explained to the user.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CMSC320; and (BUFN401 or BUFN402; or permission of the Computational Finance Minor faculty directors).",
+      "coreqs": null,
+      "restrictions": "Must be in the Computational Finance (#BU04) minor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CMSC320",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "BUFN401",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "BUFN402",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of the Computational Finance Minor faculty directors"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN610",
+    "name": "Financial Management",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "The fundamental concepts and techniques used to evaluate corporate decisions. Topics include the time value of money, valuation of common securities, investment decisions, capital budgeting, capital structure, and the weighted average cost of capital. The objectives are to develop the ability to make investment decisions, manage project finances, and analyze financial decisions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUSI640, BUFN610, or BMGT610.",
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN620",
+    "name": "Capital Markets",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Covers modern theories and techniques for analyzing investments in different securities. Introduces mathematical and statistical models to price securities and guide investment decisions. The main topics covered are portfolio theory, pricing models, market efficiency, fixed income investment, and options.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN740 or BUFN620.",
+      "formerly": "BUFN740.",
+      "additional_info": "Smith School of Business.  For Master of Finance students only."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN630",
+    "name": "Valuation in Corporate Finance",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "An advanced corporate finance course focusing on valuation. The main objective is to apply the concepts covered in the introductory finance class through real-life applications (cases) and use valuation estimates to guide and communicate investment decisions. The topics include building Pro Forma statements and forecasting future cash flows, dynamic cash flow models, estimating the cost of capital, implementing the Weighted Average Cost of Capital (WACC) and Adjusted Present Value (APV) methods, and using real options techniques (binomial and Black and Scholes models as well as Monte Carlo simulations) to value companies and projects.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BUFN610.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN630, BUFN714, BUFN750, BUFN753, or BMGT730.",
+      "formerly": "BUFN750.",
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN640",
+    "name": "Financial Data Analytics",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Introduces the skills and computing languages for analyzing financial data and testing financial models. Covers topics such as the ordinary least square regression (OLS) estimator, its properties and applications, statistical inference, and univariate and multivariate analysis. The focus is on working with data and applying econometric models to financial applications such as estimating asset pricing models, portfolio choice, and the efficient frontier. The course will use Python programming language, Google Colab environment, and matching learning packages.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN758N of BUFN640.",
+      "formerly": "BUFN758N.",
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN650",
+    "name": "Machine Learning in Finance",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "A hands-on course on applications of cutting-edge machine learning methods to financial modeling. It builds on the Financial Analytics class to introduce students to a wide variety of machine learning techniques ranging from lasso regression to deep learning and TensorFlow. The course provides the basic ideas and intuition behind these methods, a more formal understanding of how and why they work, and opportunities to experiment with machine-learning algorithms and apply them to big data modeling in finance. It will use the Python programming language, Google Colab environment, and machine learning packages.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BUFN640.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN758O or BUFN650.",
+      "formerly": "BUFN758O.",
+      "additional_info": "Smith School of Business.  Cross-listed with BDBA848E. Credit only granted for BUFN650 or BDBA848E ."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN640",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BDBA848E"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN660",
+    "name": "Derivative Securities",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Introduces standard derivative contracts, including forwards and futures, swaps, and options. Covers the mathematical foundation of valuing derivative contracts, the use of static and dynamic replication strategies, and the concept of no-arbitrage. Derivative securities on various underlying assets (equities, indices, commodities, foreign exchange, etc.) are analyzed using different application contexts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BUFN610.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN660, BUFN726, BUFN761 or BUFN773.",
+      "formerly": "BUFN761.",
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN670",
+    "name": "Financial Mathematics",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Introduction to the mathematical models used in finance and economics with emphasis on pricing derivative instruments. Topics include elements from basic probability theory, distributions of stock returns, elementary stochastic calculus, Ito's Lemma, arbitrage pricing theory, and continuous time portfolio theory. Particular focus is on the financial applications of these mathematical concepts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN710",
+    "name": "Financial Strategy for Corporations",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "An advanced course in corporate finance, focusing on the issues that firms face when they plan to raise external capital from financial markets. The focus is on the financing problems faced by mid-market to large firms and on capital raised from public markets. The forms of external finance vary from simple debt or equity to more complex securities that bundle with an element of risk management.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BUFN610; or permission of BMGT-Robert H.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN751 or BUFN710.",
+      "formerly": "BUFN751.",
+      "additional_info": "Smith School of Business.  Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BUFN610",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of BMGT-Robert H"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN712",
+    "name": "Financial Restructuring",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Focuses on identifying ways to increase firm value through corporate restructuring. Specific topics include: mergers and tender offers, spin-offs, carve-outs, divestitures, takeover defense strategies, leveraged buy-outs, and international acquisitions. Additionally, the theory, practice and empirical evidence related to each of these topics will be covered. Emphasis will be placed on valuation analysis and strategic considerations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BUFN610.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN712 or BUFN752.",
+      "formerly": "BUFN752.",
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN717",
+    "name": "Entrepreneurial Finance and Private Equity",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "An advanced topics course in Corporate Finance. The major emphasis is how financiers help growing firms - and in particular young start-ups - using different types of securities at different points in the industry's and firm's life. Financing arrangements and securities studied will include private equity funds and private financings placements, Venture Capital (VC) and preferred equity, Investment Banks through Initial Public Offerings (IPOs), Private equity finds, debt and leveraged buyouts. Students will learn additional techniques that will help them understand how financiers value firms and how to understand, plan and value different financing strategies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BUFN610.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN755 or BUFN717.",
+      "formerly": "BUFN755.",
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN721",
+    "name": "International Investment",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Addresses international stock markets, portfolio theory, international interest rates, exchange rates and exchange rate derivatives (options, forwards, and futures), exchange rate swaps and exchange rate exposure (operating, translation, and transaction), foreign investment strategy.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BUFN610.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN721 or BUFN770.",
+      "formerly": "BUFN770.",
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN726",
+    "name": "Institutional Asset Management",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Examines how money is managed by organizations such as university endowments, pension funds, mutual funds, hedge funds, and private equity funds. Involves a mixture of finance and economics and emphasizes the incentives professional money managers face within the context of the organizational structure in which they operate. Particular attention is paid to compensation structures and monitoring mechanisms.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BUFN610.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN660, BUFN726, BUFN761 or BUFN773.",
+      "formerly": "BUFN773.",
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN730",
+    "name": "Advanced Financial Modeling and Equity Analysis",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Provides in-depth analysis of public equities, with a focus on financial statement analysis, financial forecasting and ultimately valuation. Students will apply the primary valuation techniques used in industry to estimate market values for equities. Additionally, students learn how to stress test their financial models and interpret outcomes.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BUFN610.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN760 or BUFN730.",
+      "formerly": "BUFN760.",
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN732",
+    "name": "Fixed Income Analysis",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Describes important financial instruments which have market values that are sensitive to interest rate movements. Develops tools to analyze interest rate sensitivity and value fixed income securities. Defines and explains the vocabulary of the bond management business.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BUFN610.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN732 or BUFN762.",
+      "formerly": "BUFN762.",
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN734",
+    "name": "Portfolio Management",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Provides training that is important in understanding the investment process - the buy side of the financial world. Specifically, the objective is to provide graduate-level instruction in the following topics, both in theory and in using financial markets data to test the basic theory and practice of portfolio choice and equilibrium pricing models and their implications for efficient portfolios.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BUFN610.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN734 or BUFN763.",
+      "formerly": "BUFN763.",
+      "additional_info": "Smith School of Business.  Cross-listed with BDBA848F. Credit only granted for BDBA848F or BUFN734."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BDBA848F"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN736",
+    "name": "Quantitative Investment Strategies",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Provides an introduction to quantitative techniques of selecting equities, as used commonly among long-short equity hedge funds and other quantitative equity asset management companies. Statistical factor models are developed to locate stocks with higher expected returns, based on the observable characteristics of the stocks. Implementation issues, including statistical estimation, backtesting and portfolio construction, are covered, as is performance evaluation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BUFN610.",
+      "coreqs": null,
+      "restrictions": "Must be in a major in BMGT-Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN764 or BUFN736.",
+      "formerly": "BUFN764.",
+      "additional_info": "Smith School of Business; or must be in Business and Management (Master's) program.   Cross-listed with BDBA848G. Credit only granted for BUFN736 or BDBA848G"
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BDBA848G"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN741",
+    "name": "Advanced Capital Markets",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This course covers modern theories and techniques for investments and asset pricing. The main topics covered are: portfolio theory, pricing models, market efficiency, fixed income investment, forwards and futures, and options.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BUFN620; or permission of BMGT-Robert H.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN758P or BUFN741.",
+      "formerly": "BUFN758P.",
+      "additional_info": "Smith School of Business.  Smith School of Business.  For Master of Quantitative Finance students only."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BUFN620",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of BMGT-Robert H"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN742",
+    "name": "Financial Engineering",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Introduces and applies various computational techniques useful in the management of equity and fixed income portfolios and the valuation of financial derivatives and fixed income securities. Techniques include Monte Carlo Simulation and binomial/lattice pricing models. Emphasis is on bridging theory with the design of algorithms and models that can be directly applied in practice.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BUFN610.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN742 or BUFN766.",
+      "formerly": "BUFN766.",
+      "additional_info": "Smith School of Business.  Cross-listed with BDBA848A. Credit granted only for BUFN742 or BDBA848A."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BDBA848A"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN744",
+    "name": "Fixed Income Derivatives",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Surveys fixed income assets and related securities such as Exchange-traded bond options; bonds with embedded options; floating rate notes; caps, collars, and floors; floating rate notes with embedded options. Also surveys advanced tools for interest-rate and fixed-income portfolio management, including the use of derivative securities, and the application of binomial trees for analysis of options, and a sound understanding of stochastic yield curves.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BUFN610; and BUFN732.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN765 or BUFN744.",
+      "formerly": "BUFN765.",
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BUFN610",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BUFN732",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN745",
+    "name": "Financial Programming",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This course introduces basic and innovative statistical modelling methods for financial markets, and equips students with analytical and programming tools for modelling and analyzing financial data. Examples of applications include portfolio management and risk management.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BUFN650.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": "BUFN758E or BUFN745.",
+      "formerly": "BUFN758E.",
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BUFN650",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN746",
+    "name": "Enterprise and Credit Risk Management",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Surveys the theory and practice of credit risk identification, measurement and mitigation along with understanding the principles of enterprise risk governance and risk-adjusted returns. The course examines how to develop credit loss distributions via Monte Carlo simulation or copula methodologies for consumer assets such as mortgages, credit cards and auto loans, developing commercial loan scorecards for rating credit risk. Pricing and use of various credit structures such as credit default swaps, collateralized debt obligations and credit-linked notes is examined.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BUSI640; and BUFN740.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BUSI640",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BUFN740",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN747",
+    "name": "Asset-Liability and Nonfinancial Risk Management",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This course surveys risks and techniques associated with asset-liability and nonfinancial risks including market and interest rate risk, liquidity risk, operational risk and model risk, among others. Techniques such as portfolio value-at-risk (VaR) are used in realistic empirical examples to illustrate the methods. Key rate duration, principal components analysis and analytical and simulation-based VaR techniques are used to estimate interest rate risk exposure for financial firms. Hedging these risks using various financial derivative products such as options, swaps and futures contracts is explored. Operational risk is estimated leveraging Poisson loss distributions and model risk and validation techniques are reviewed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BUSI640; and BUFN740.",
+      "coreqs": null,
+      "restrictions": "Must be admitted to the appropriate graduate business program; or permission of the Masters Programs Office at the Robert H.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Smith School of Business."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BUSI640",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BUFN740",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN758C",
+    "name": "Special Topics in Finance; Climate Modeling and Analytics Tools",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN758D",
+    "name": "Special Topics in Finance; Big Data in Finance",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN758F",
+    "name": "Special Topics in Finance; Corporate & Public Policy Issues in Finance",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN758J",
+    "name": "Special Topics in Finance; Carbon Accounting and Financial Disclosures",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN758L",
+    "name": "Special Topics in Finance; FinTech and Cryptocurrency",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN758T",
+    "name": "Special Topics in Finance; Portfolio Analysis, Investment Strategies and Climate",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Cross-listed with BDBA848C.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BDBA848C or BUFN758T.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN758X",
+    "name": "Special Topics in Finance; Market Microstructure",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN758Z",
+    "name": "Special Topics in Finance; Global Equity Fund",
+    "dept_id": "BUFN",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BUFN759",
+    "name": "Independent Study in Finance",
+    "dept_id": "BUFN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "By Department Permission Only.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

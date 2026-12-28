@@ -1,0 +1,565 @@
+[
+  {
+    "course_id": "PORT103",
+    "name": "Intensive Elementary Portuguese",
+    "dept_id": "PORT",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Covers speaking, reading, writing, listening, and culture of Portuguese-speaking world.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Must have appropriate World Language Placement  (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have appropriate World Language Placement (WLP) score"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT203",
+    "name": "Intensive Intermediate Portuguese",
+    "dept_id": "PORT",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Covers speaking, reading, writing, listening, and culture of Portuguese-speaking world.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: PORT103; or must have appropriate World Language Placement  (WLP) score."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT205",
+    "name": "Intermediate Reading and Conversation in Portuguese I",
+    "dept_id": "PORT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Development of spoken Portuguese at intermediate level based on written assignments and exams on readings in a variety of genres.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: PORT203."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT207",
+    "name": "Intermediate Reading and Conversation in Portuguese II",
+    "dept_id": "PORT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced practice of oral and written Portuguese. Reading and discussions of texts, review of grammar, and vocabulary practice.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PORT205; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Native/fluent speakers of Portuguese interested in this class should contact tlima@umd.edu."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PORT205",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT234",
+    "name": "Issues in Latin American and Caribbean Studies I",
+    "dept_id": "PORT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Interdisciplinary study of major issues in Latin America and the Caribbean, including Latin America's cultural mosaic, migration and urbanization. Democratization and the role of religions. Taught in English.",
+    "gen_ed": [
+      [
+        "DSHS"
+      ],
+      [
+        "DSHU",
+        "DVUP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "LASC234, PORT234, SPAN234, or LACS234.",
+      "formerly": "LASC234.",
+      "additional_info": "Cross-listed with: LACS234, SPAN234."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "LACS234",
+      "SPAN234"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT235",
+    "name": "Issues in Latin American and Caribbean Studies II",
+    "dept_id": "PORT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Major issues shaping Latin American and Caribbean societies including the changing constructions of race, ethnicity, gender and class as well as expressions of popular cultures and revolutionary practices. Taught in English.",
+    "gen_ed": [
+      [
+        "DSHS"
+      ],
+      [
+        "DSHU",
+        "DVUP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "LASC235, PORT235, SPAN235, or LACS235.",
+      "formerly": "LASC235.",
+      "additional_info": "Cross-listed with: LACS235, SPAN235."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "LACS235",
+      "SPAN235"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT332",
+    "name": "Brazilian Cinema",
+    "dept_id": "PORT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Brazilian films from the late 1950s to the present with a special view to the relationship between cinema, society, historical dates, and social changes in Brazil. Taught in English.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PORT332 or CINE332.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: CINE332."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CINE332"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT380",
+    "name": "Beyond Stereotypes: Identity, Power, Representation in Brazil",
+    "dept_id": "PORT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In recent decades, Brazil has undergone a profound reckoning with its national identity. Mainstream discourse has historically portrayed the country as a racial democracy, where diverse groups intermingled to form a harmonious and equitable society. However, this self-fashioned myth has been eroded as competing narratives struggle to define who belongs, how power is distributed, and whose voices are represented in Brazil's diverse cultural landscape. In this course, students examine how race, class, and gender have been re-conceptualized and contested, contributing to a reexamination of Brazilian culture, national identity, and society in the 21st century. We will explore how minority-led social movements and cultural production have challenged dominant narratives and exposed underlying power hierarchies. Through critical analysis of film, literature, music, and cultural theory, we will assess the country's evolving self-narrative.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT386",
+    "name": "Experiential Learning",
+    "dept_id": "PORT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Restriction: Permission of ARHU-School of Languages, Literatures, and Cultures department; and junior standing or higher.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT388Y",
+    "name": "Special Topics in Brazilian Studies; Advanced Grammar",
+    "dept_id": "PORT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is a Big Ten Academic Alliance CourseShare course. The instructor is at the University of Illinois, but you enroll and receive credit for it at Maryland. Click here for more course information.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT388Z",
+    "name": "Special Topics in Brazilian Studies; Studies in Luso-Brazilian Culture",
+    "dept_id": "PORT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This is a Big Ten Academic Alliance CourseShare course. The instructor is at the University of Illinois, but you enroll and receive credit for it at Maryland. Click here for more course information.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT399",
+    "name": "Independent Study in Portuguese",
+    "dept_id": "PORT",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT405",
+    "name": "Portuguese for Spanish Speakers",
+    "dept_id": "PORT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Intensive basic grammar, reading and auditory comprehension. Native or acquired fluency in Spanish required.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Must have native or acquired fluency in Spanish."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT410",
+    "name": "Tropical Dreams: Nature and Art in Brazil",
+    "dept_id": "PORT",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Ideas, images, and representations of the tropics have historically portrayed them as exotic, lush, underdeveloped, and resource-rich places. This course interrogates how concepts of tropicality and nature have influenced the culture, politics, and society of a particular country: Brazil. We examine how nature, a key concept in tropicality, has been represented and understood in different terms throughout history and how these representations have informed environmental discourses and attitudes. Furthermore, we critically analyze how racialized notions of the tropics that shaped structures of oppression have been constructed, perpetuated, and contested. Our objects of analysis will consist of artistic depictions of the tropical world in addition to films, music, literature, and critical thought.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PORT409A, SPAN609A, LACS448Y, or PORT410.",
+      "formerly": "PORT409A.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PORT699",
+    "name": "Independent Study of Portuguese",
+    "dept_id": "PORT",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

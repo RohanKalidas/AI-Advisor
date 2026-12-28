@@ -1,0 +1,523 @@
+[
+  {
+    "course_id": "GBHL200",
+    "name": "Introduction to Global Health",
+    "dept_id": "GBHL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Designed to introduce you to global health. Global health challenges are immensely complex and underscore the multiple interconnections among social, economic, environmental, and biotechnological dimensions of health problems worldwide. Global health encompasses health care systems, medical practices, and ideas about illness in cross-cultural contexts, as well as issues of health development, global health inequity, racism and other -isms, and human rights issues. We will explore theoretical frameworks and practical perspectives shaping the global health ecosystem domestically, internationally, and virtually.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "GBHL200 or MIEH400.",
+      "formerly": "MIEH400.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GBHL210",
+    "name": "Careers in Global Health",
+    "dept_id": "GBHL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Designed to introduce you to the global health careerscape: the various paths, current and emerging trends, possible employers, and essential skills for future professionals. We will use campus and external resources for career exploration as you identify opportunities to build your professional network and gain experience. Prepare to engage in future global health experiential learning through research, internships, study abroad or field work",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must have earned fewer than 90 credits.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Sophomore standing."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GBHL310",
+    "name": "Introduction to Global Health Literacy",
+    "dept_id": "GBHL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The ability to access, understand, appraise, and use information is critical for the improved health and well being of populations around the world. This course will address how population health is affected by politics, culture, geography, and/or social determinants of health, with a focus on contemporary global health challenges including climate-related disasters and pandemic preparedness. Students will explore and gain skills related to health communication and education.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed Fundamental Studies: Academic Writing.",
+      "coreqs": null,
+      "restrictions": "Must have earned a minimum of 30 credits; and must not not have taken HLTH431.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Enrolled in or completed SPHL100 or GBHL200."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have completed Fundamental Studies: Academic Writing"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GBHL386",
+    "name": "Global Health Experiential Learning",
+    "dept_id": "GBHL",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Supervised internship, independent study, or field work in global health conducted with oversight from faculty in the UMD Global Health program.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in GBHL200 and GBHL210.",
+      "coreqs": null,
+      "restrictions": "Must have earned a minimum of 60 credits; and Permission of SPH-Global, Environmental, and Occupational Health department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Upper level Global Health major courses. Permission of Global Health program required."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "GBHL200",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "GBHL210",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GBHL389",
+    "name": "Global Health Research",
+    "dept_id": "GBHL",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Permission of department required.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GBHL399",
+    "name": "Global Health Internship",
+    "dept_id": "GBHL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prior approval of the Global Health program required.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GBHL442",
+    "name": "Impact of Climate Change on Water & Food Security in Cameroon",
+    "dept_id": "GBHL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This collaborative Global Public Health Classroom course with the University of Maryland and University of Buea, Cameroon, explores the intricate relationships between climate change, water resources, and food security, with a focus on African women and children's vulnerabilities. Students collaborate across borders and time zones to complete projects in data analysis, project design, and policy evaluation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "Enrolled in or completed Fundamental Studies Professional Writing (FSPW).",
+      "coreqs": null,
+      "restrictions": "Must have earned at least 60 credits.",
+      "also_offered_as": null,
+      "credit_granted_for": "GBHL442 or GBHL449A or GBHL642.",
+      "formerly": "GBHL449A.",
+      "additional_info": "This is a Global Classrooms course, developed in partnership with the Office of International Affairs (OIA) to provide virtual opportunities for global engagement.   Jointly offered with: GBHL642.    Learn more about Global Classrooms: go.umd.edu/gc-umd."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Enrolled in or completed Fundamental Studies Professional Writing (FSPW)"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GBHL449A",
+    "name": "Advanced Global Health Classroom; Impact of Climate Change on Water and Food Security in Cameroon",
+    "dept_id": "GBHL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Additional course information: This is a Global Classrooms course, developed in partnership with the Office of International Affairs (OIA). This collaborative Global Public Health Classroom course with the University of Maryland and University of Buea, Cameroon, explores the intricate relationships between climate change, water resources, and food security, with a focus on African women and children's vulnerabilities. Students will attend live lectures and complete projects in data analysis, project design, and policy evaluation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "Enrolled in or completed Fundamental Studies Professional Writing.",
+      "coreqs": null,
+      "restrictions": "Must have completed a minimum of 60 credits.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Enrolled in or completed Fundamental Studies Professional Writing"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GBHL450",
+    "name": "Global Health Governance and Diplomacy",
+    "dept_id": "GBHL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analyze contemporary approaches to managing global health challenges by exploring how countries and other global stakeholders work together to address global health challenges. Our specific focus will be infectious and non-communicable disease pandemics and humanitarian emergencies. Assigned course materials and analytical lenses will draw from a myriad of fields, including international relations, economics, and post-colonialism.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must have completed 45 credits \\.",
+      "also_offered_as": null,
+      "credit_granted_for": "GBHL450 or GBHL650.",
+      "formerly": null,
+      "additional_info": "Recommended: Previous coursework in global health, politics or policy (GBHL200 or GVPT200 or GVPT282 or GFPL102) strongly recommended.  Jointly offered with: GBHL650."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GBHL497",
+    "name": "Global Health Capstone",
+    "dept_id": "GBHL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In this seminar course, Global Health majors in their final semester integrate and apply interdisciplinary knowledge, skills, and perspectives to address a global health challenge. Capstone projects may focus on research, system, policy analysis; or intervention development and assessment. Students will align their global health interests with their career goals, preparing for their next academic or professional steps.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in GBHL200, GBHL210, EPIB301 and EPIB315; and must have completed or be enrolled in second GBHL Experiential Learning course.",
+      "coreqs": null,
+      "restrictions": "Global Health major in final semester; and must have earned more than 100 credits.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "GBHL200",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "GBHL210",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "EPIB301",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "EPIB315",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have completed or be enrolled in second GBHL Experiential Learning course"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GBHL642",
+    "name": "Impact of Climate Change on Water & Food Security in Cameroon",
+    "dept_id": "GBHL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This collaborative Global Public Health Classroom course with the University of Maryland and University of Buea, Cameroon, explores the intricate relationships between climate change, water resources, and food security, with a focus on African women and children's vulnerabilities. Students collaborate across borders and time zones to complete projects in data analysis, project design, and policy evaluation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Student in a graduate program in the School of Public Health; or permission of the GEOH Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "GBHL642, GBHL649A, GBHL442 or GBHL449A.",
+      "formerly": "GBHL649A.",
+      "additional_info": "This is a Global Classrooms course, developed in partnership with the Office of International Affairs (OIA) to provide virtual opportunities for global, engagement.  Jointly offered with: GBHL442.    Learn more about Global Classrooms: go.umd.edu/gc-umd."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GBHL649A",
+    "name": "Graduate Global Health Classroom; Impact of Climate Change on Water and Food Security in Cameroon",
+    "dept_id": "GBHL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This collaborative course with the University of Maryland and University of Buea, Cameroon, explores the intricate relationships between climate change, water resources, and food security, with a focus on African women and children's vulnerabilities. Students will attend live lectures and complete projects in data analysis, project design, and policy evaluation. This is a Global Classrooms course, developed in partnership with the Office of International Affairs (OIA).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GBHL650",
+    "name": "Global Health Governance and Diplomacy",
+    "dept_id": "GBHL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analyze contemporary approaches to managing global health challenges by exploring how countries and other global stakeholders work together to address global health challenges. Our specific focus will be infectious and non-communicable disease pandemics and humanitarian emergencies. Assigned course materials and analytical lenses will draw from a myriad of fields, including international relations, economics, and post-colonialism.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Enrolled in a graduate program, permission of the GEOH Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "GBHL450 or GBHL650.",
+      "formerly": null,
+      "additional_info": "Recommended: Prior coursework in global public health.  Jointly offered with: GBHL450."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

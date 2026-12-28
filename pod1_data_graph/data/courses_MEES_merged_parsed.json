@@ -1,0 +1,2923 @@
+[
+  {
+    "course_id": "MEES412",
+    "name": "Applied Bayesian Statistics",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This seminar will explore the practices of Bayesian network and graphical model to high dimensional inter-disciplinary environmental data. Through hands-on experience and real studies from Bayesian perspectives, students will learn the basics of evaluating Bayesian network and graphical analyses, and interpreting and communicating the results. Case studies involving ecological and environmental science will be used to illustrate Bayesian analyses. The statistical programming language R and software packages such as OpenBUGS, JAGS, and STAN will be used in illustrating Bayesian models.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES608R, MEES612, or MEES412.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: MEES612. Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES423",
+    "name": "Comparative Animal Physiology",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Introduces students to the many biochemical and physiological mechanisms that allow different species to inhabit a variety of ecosystems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Undergraduate Biochemistry or Physiology. Jointly offered with: MEES623."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES432",
+    "name": "Physiological Ecology of Animals",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An examination of the influence of environmental constrains on animal function and energetic efficiency in the context of abiotic conditions in the habitats occupied by individuals.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "BSCI361; or students who have taken courses with comparable content may contact the department; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES498E, MEES698E, MEES432, or MEES632.",
+      "formerly": "MEES498E.",
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BSCI361",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES484",
+    "name": "Marine Microbial Ecology",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The primary goal of this course is to become familiar with the diversity, ecology, and biogeochemical roles of Bacteria, Archaea, microbial Eukaryotes, viruses, and fungi in the marine environment. The course will also cover the latest discoveries in molecular microbial ecology. Each main topic will begin with a lecture and will be followed by a paper discussion. For the paper discussions, each student will present selected papers specified in the syllabus (or by consensus with the course instructors). Students will also participate in class discussions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES484 or MEES684.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: MEES684. Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES498I",
+    "name": "Topics in Marine-Estuarine-Environmental Sciences; Chesapeake Bay Health",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Jointly offered with MEES698I.  Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES498I or MEES698I.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES498Q",
+    "name": "Topics in Marine-Estuarine-Environmental Sciences; Global Climate Change",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES498T",
+    "name": "Topics in Marine-Estuarine-Environmental Sciences; Marine and Environmental Biotechnology",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with MEES698T.  Offered synchronously to all MEES partner institutions via video. Please  contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES498T or MEES698T.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES601",
+    "name": "Applied Environmental Science",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Designed to promote an appreciation of interdisciplinarity in natural and social sciences and to provide exposure to how science can influence and inform ongoing policy and management debates. The course addresses the role of science and scientists in providing information to policy makers and managers on complex environmental challenges.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES601 or MEES609A.",
+      "formerly": "MEES609A.",
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES602",
+    "name": "R Programming Basics",
+    "dept_id": "MEES",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "R Programming- Part 1 Module (Basics)",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES708X or MEES602.",
+      "formerly": "MEES708X.",
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES603",
+    "name": "Responsible Conduct of Research",
+    "dept_id": "MEES",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Explores the \"rules of the road\" for being a scientist. Using a case study approach, the seminar will cover concepts of how science is regulated, what constitutes misconduct, how research is planned, conducted, and reported authorship and data ownership, and the ethical treatment of human and animal subjects. The course will focus mainly on mentor-trainee interactions and diversity in the sciences.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES608B or MEES603.",
+      "formerly": "MEES608B.",
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES607",
+    "name": "Quantitative Methods in Environmental Sciences",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to mathematical approaches and solutions (both analytical and numerical) that cut across environmental disciplines. Also introduces the Matlab programming language.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of the Marine-Estuarine Environmental Sciences program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES608O",
+    "name": "Seminar in Marine-Estuarine-Environmental Sciences; Topics in OMICS: From Environmental Studies to Human Health",
+    "dept_id": "MEES",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES608R",
+    "name": "Seminar in Marine-Estuarine-Environmental Sciences; Applied Bayesian Statistics",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Students should have taken MEES 698B or equivalent course before registering for this course, students are encouraged to discuss with the instructor.  Offered synchronously to all MEES partner institutions. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES608R or MEES612.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES609",
+    "name": "Professional Development in Marine Estuarine Environmental Science; UNIX Command Line for Environmental Scientists",
+    "dept_id": "MEES",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please  contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES609B",
+    "name": "Professional Development in Marine Estuarine Environmental Science; Job Skills 101",
+    "dept_id": "MEES",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES609C",
+    "name": "Professional Development in Marine Estuarine Environmental Science; Skills for Team Science",
+    "dept_id": "MEES",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Pleasecontact the instructor(s) for access and logistical information asneed ed",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES609D",
+    "name": "Professional Development in Marine Estuarine Environmental Science; Multivariate analysis in environmental science",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES609E",
+    "name": "Professional Development in Marine Estuarine Environmental Science; Machine Learning in Python for Environmental Science",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES609F",
+    "name": "Professional Development in Marine Estuarine Environmental Science; UNIX Command Line for Environmental Scientists",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES611",
+    "name": "Estuarine Systems Ecology",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A broad systems perspective on the important components and processes of estuarine ecosystems, with quantitative and/or mathematical treatment toward development of representative models for estuarine dynamics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES612",
+    "name": "Applied Bayesian Statistics",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This seminar will explore the advanced practices of Bayesian network and graphical model to high dimensional inter-disciplinary environmental data. Through hands-on experience and real studies from Bayesian perspectives, students will learn the basics of evaluating Bayesian network and graphical analyses, and interpreting and communicating the results. Case studies involving ecological and environmental science will be used to illustrate Bayesian analyses. The statistical programming language R and software packages such as OpenBUGS, JAGS, and STAN will be used in illustrating Bayesian models.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES412, MEES608R or MEES612.",
+      "formerly": "MEES608R.",
+      "additional_info": "Recommended: MEES 698B or equivalent course, students are encouraged to discuss with the instructor.  Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES613",
+    "name": "Environmental Statistics I",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Extends the quantitative training for students in the environmental sciences. It will explore the basic practices of statistics to inter-disciplinary environmental data. The goal is to train students with the statistical knowledge and tools needed to conduct statistical analysis in their own research. The statistical programming language R is used in class, to complete homework sets, and to analyze online data.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES698B or MEES613.",
+      "formerly": "MEES698B.",
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES615",
+    "name": "Scientific Writing and Communication",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This professional development course will provide graduate students with a solid foundation in the fundamental concepts of scientific writing and communication to both scientists and citizens. Main topics will include the peer-review process and paper structure, how to develop strong editing and review skills, and how to craft effective research and outreach talks. Additional topics will include scientific ethics and application of communication skills to proposals, networking, job applications, and interviews. Students must agree to write new text for each writing assignment.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must have completed first year of graduate study; or permission of the instructor; and must have permission of the Marine Estuarine Environmental Sciences (MEES) Program.",
+      "also_offered_as": null,
+      "credit_granted_for": "MEES608D or MEES615.",
+      "formerly": "MEES608D.",
+      "additional_info": "Offered synchronously to all MEES partner institutions via video.     Please contact the instructor(s) for access and logistical information as needed.Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES617",
+    "name": "Hydrological Effects of Land Use Change",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Detailed examination of the catchment-scale hydrological effects attributable to major land use and land cover alterations, including both anthropic and non-anthropic disturbances.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "Statistics course and hydrology course or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Statistics course and hydrology course or permission of instructor"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES620",
+    "name": "Environment, Health, and Society",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will obtain foundational knowledge of core theories and methods that integrate cultural and socio-economic research into environmental science. Key topics include: coupled natural and human systems, cultural models of the environment, social networks, ecological economics, political ecology, environmental justice, and science communication.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ANTH620 or MEES620.",
+      "formerly": null,
+      "additional_info": "Offered over the interactive video network. Cross-listed with: ANTH620.  Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "ANTH620"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES621",
+    "name": "Biological Oceanography",
+    "dept_id": "MEES",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Population and community ecology of estuarine and marine systems; coastal and estuarine processes are emphasized in the context of oceans in general. Field and lab trips required.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES623",
+    "name": "Comparative Animal Physiology",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Introduces students to the many biochemical and physiological mechanisms that allow different species to inhabit a variety of ecosystems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Undergraduate Biochemistry or Physiology. Jointly offered with: MEES423.Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES627",
+    "name": "Biogeochemistry",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A detailed examination of Earth's biogeochemical cycles, with an emphasis on major elements and carbon cycling through globally important biomes. Topics include biogeochemical cycles of organic carbon and nutrients in terrestrial, lacustrine, wetland, and marine systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES627 or MEES698K (Spring 2023).",
+      "formerly": "MEES698K.",
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please  contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES631",
+    "name": "Fish Ecology",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Study of the interrelationships between individuals, their communities and environment. Explores the environmental biology of fish, feeding ecology, energetics and growth, population biology, reproduction and life history, and population and community interactions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES632",
+    "name": "Physiological Ecology of Animals",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An examination of the influence of environmental constrains on animal function and energetic efficiency in the context of abiotic conditions in the habitats occupied by individuals.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES698E, MEES498E, MEES432, MEES632.",
+      "formerly": "MEES698E.",
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES637",
+    "name": "Zooplankton Ecology",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A quantitative investigation of zooplankton ecology, emphasizing population dynamics and modeling, feeding, behavior, food-webs, and bio-physical interactions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MEES621; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES698G, MEES637.",
+      "formerly": "MEES698G.",
+      "additional_info": "Offered synchronously to all MEES partner institutions. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MEES621",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES640",
+    "name": "Interconnected Earth Systems:  Land, Ocean, and Estuary",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Explores the interconnected physical and biogeochemical systems of land, estuary, and ocean with cross cutting themes of human impacts and global change. Broad concepts will be combined with targeted interactive case studies to demonstrate how these systems are linked by humans, climate, and water.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES644",
+    "name": "Hydrological Systems Modeling and Applications",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course examines hydrological systems modeling and its applications to water resources and environmental management. Topics include hydrologic and water quality modeling, remote sensing, groundwater management, river basin planning, data assimilation, uncertainty analysis, and optimization methods. Students will explore machine learning, artificial intelligence, biodiversity modeling, and integrated approaches to climate, land, energy, water, and socioeconomic systems. Emphasis is placed on applying computational and systems-based modeling techniques to complex environmental challenges and resource management decisions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: MEES617 or equivalent; consult with instructor.Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES650",
+    "name": "Advanced Wetland Ecology",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Plant and animal communities, biogeochemistry, and ecosystem properties of wetlands. Lectures are supplemented by field trips (normally 2 days total during the semester) and in-class labs. Hands-on activities and exercises include identification of wetland plant species, wetland mapping and delineation, and collection and analysis of field data on wetland vegetation, soil, and hydrology. Wading boots (at least hip length) are strongly recommended.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "BIOM301; and ENST360 or other ecology equivalent; or permission of AGNR-Environmental Science and Technology department; or permission of CMNS-Marine & Estuarine-Environmental Science Program).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENST450, ENST650, or MEES650.",
+      "formerly": null,
+      "additional_info": "Wading boots (at least hip length) are strongly recommended.  Cross-listed with: ENST650. Jointly offered with: ENST450, MEES650."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOM301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "ENST360",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "other",
+                  "course_id": null,
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": "other ecology equivalent"
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of AGNR-Environmental Science and Technology department"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of CMNS-Marine & Estuarine-Environmental Science Program)"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "ENST650"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES660",
+    "name": "Ecological Systems",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the field of ecology is provided for matriculating graduate students and prepares them for more advanced concepts. Students will be exposed to ecology both in theory and practice through lectures, readings, and quantitative exercises, round table debates and discussions with current practitioners.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES661",
+    "name": "Physics of Estuarine and Marine Environments",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "General introduction to the physical oceanography of estuarine and marine systems. Physical characteristics of seawater, heat and mass transport, major ocean currents, basic dynamical oceanography, surface waves, tides, turbulence, sediment transport, estuarine circulation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students must have completed one year of physics coursework; and must have completed one year of calculus coursework. Offered synchronously to all MEES partner institutions via video. Please  contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES662",
+    "name": "Plants and Global Change",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This course examines the physiological and ecological responses of plants to global environmental change across terrestrial, freshwater, estuarine, and marine ecosystems. Topics include the effects of rising temperatures, elevated carbon dioxide, altered precipitation patterns, nutrient loading, biological invasions, pathogens, and disturbances on plant growth, distribution, biodiversity, and ecosystem function. Emphasis is placed on understanding plant responses from the cellular to ecosystem level through the integration of plant physiology, genetics, biogeochemistry, community ecology, and earth system science. Students will critically evaluate primary scientific literature and explore the implications of plant responses for ecosystem processes and future environmental change.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please  contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES663",
+    "name": "Ecological Genomics",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Next-generation sequencing has revolutionized ecology and evolutionary biology enabling genome-wide studies of genetic diversity and gene expression to understand how species adapt to current environments and respond to global change. In multi-species contexts, we now have the tools to understand the importance of interspecific gene flow in adaptation, determine the role of genetic diversity in community composition, and characterize the diversity and function of cryptic organisms, such as microbes, in communities and ecosystems.  This course covers key topics in ecological genomics at the individual, population, interspecific, community and ecosystem levels.  The course consists of lectures, student-led discussions of primary literature on genomic applications to contemporary environmental problems, and hands-on experience manipulating and analyzing real genomic data sets with the latest bioinformatic tools in UNIX/Linux and R.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Offered synchronously to all MEES partner institutions. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES680",
+    "name": "Cell and Molecular Biology for the Environmental Scientist- From Genes to Ecosystems",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces environmental scientists to the methods and approaches that are the foundations for today's breakthroughs in molecular and cellular biology. Detailed examination of papers published in the last few years along with online background materials will be used to reinforce the connection of key concepts to experimentation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Offered synchronously to all MEES partner institutions via video.      e Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES682",
+    "name": "Fishery Science and Management",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Aquatic production and fisheries yields. Introduction to fish population dynamics and assessment methods. Effects of fishing on resource potential yields. Causes of fluctuations in resource abundance. An emphasis on the relationship between science and management.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES684",
+    "name": "Marine Microbial Ecology",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The primary goal of this course is to become familiar with the diversity, ecology, and biogeochemical roles of Bacteria, Archaea, microbial Eukaryotes, viruses, and fungi in the marine environment. The course will also cover the latest discoveries in molecular microbial ecology. Each main topic will begin with a lecture and will be followed by a paper discussion. For the paper discussions, each student will present selected papers specified in the syllabus (or by consensus with the course instructors). Students will also participate in class discussions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES687",
+    "name": "Next Generation Sequence and Analysis",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Provides a general background to sequence analysis and then move through a series of student-directed tutorials, mostly on the command line, working with datasets for the final thesis. Students who do not have data will be provided with comparable sequence files to gain fluency. The goal is to provide students with hands-on experience with Next-Generation sequence datasets and tailor the instruction to further enhance research.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES618C or MEES687.",
+      "formerly": "MEES618C.",
+      "additional_info": "Offered synchronously to all MEES partner institutions via video.    Please contact the instructor(s) for access and logistical information as needed.Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698A",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Astrobiology: Using the Evolution of Life on Earth to Predict Life on Other Ocean Worlds",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please  contact the instructor(s) for access and logistical information as needed",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698C",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Spatial Ecology in R",
+    "dept_id": "MEES",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Credits Only Granted for MEES614 or MEES698C Offered synchronously to all MEES partner institutions via video. Pleasecontact the instructor(s) for access and logistical information asneed ed",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698E",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Ecosystem Restoration",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Jointly offered with GEOL453 and GEOL789L. Overview of critical ecosystem functions across biomes/geologic settings emphasizing tradeoffs in restoration designs. Case studies illuminate structure's influence over biophysical and biogeochemical processes supporting ecosystems; then show how properties of physical, chemical, and ecosystem processes can be altered by different restoration strategies, to optimize ecosyst em services and habitat quality. Includesa semester research project.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698I",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Chesapeake Bay Health",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Jointly offered with MEES498I.  Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES498I or MEES698I.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698K",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Introduction to GIS",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please  contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698M",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Modeling Chemical Equilibrium in Natural Waters",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698N",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Emerging Nitrogen Technology and Sustainability Challenges from Farm to Fork",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698Q",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Global Climate Change",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698R",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Stable Isotopes in Environmental Research",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Offered synchronously to all MEES partner institutions. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698T",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Marine and Environmental Biotechnology",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with MEES498T.  Offered synchronously to all MEES partner institutions via video. Please  contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES498T or MEES698T.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698U",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Fire and Ecosystems",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698V",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Environmental Field Methods",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698W",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Chemistry of Natural Water",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with ENCE651.  Application of principles from chemical thermodynamics and kinetics to the study and interpretation of the chemical composition of natural waters is rationalized by considering metal ion solubility controls, pH, carbonate equilibria, adsorption reactions, redox reactions and the kinetics of oxygenation reactions which occur in natural water environments.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE651 or MEES698W.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698X",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Global Environmental Remote Sensing",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Offered synchronously to all MEES partner institutions. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES698Y",
+    "name": "Special Topics in Marine-Estuarine-Environmental Sciences; Science for Environmental Management",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES699",
+    "name": "Special Problems in Marine-Estuarine-Environmental Sciences",
+    "dept_id": "MEES",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES699C",
+    "name": "Special Problems in Marine-Estuarine-Environmental Sciences; Readings in Chesapeake Bay Biogeochemistry",
+    "dept_id": "MEES",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES702",
+    "name": "Advanced R Programming",
+    "dept_id": "MEES",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Advanced R Programming- Part 2 Module",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES708Y or MEES702.",
+      "formerly": "MEES708Y .",
+      "additional_info": "Recommended: MEES602.  Offered synchronously to all MEES partner institutions via video."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES708T",
+    "name": "Advanced Topics in Marine-Estuarine-Environmental Science; Science Visualization",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES712",
+    "name": "Advanced Population Dynamics and Assessment",
+    "dept_id": "MEES",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Quantitative and modeling skills, including understanding of population dynamics and responses of populations to exploitation and management actions.  Coverage of population models of production, mortality, stock and recruitment, age and growth, and harvesting, and methods for using these models to provide management advice.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MEES607 or BIOM601; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES698D or MEES712.",
+      "formerly": "MEES698D.",
+      "additional_info": "Offered synchronously to all MEES partner institutions via video. Please  contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MEES607",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BIOM601",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES713",
+    "name": "Environmental Statistics II",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will extend statistical training to advanced topics of time series analysis and spatial statistics. After taking this course, students will be familiar with a variety of state-of-the-art approaches for qualitative analysis of time- and space-dependent data. Students will become competent users of these methods by practicing them in class and in their homework assignments using the statistical programming language R.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES708M or MEES713.",
+      "formerly": "MEES708M.",
+      "additional_info": "Offered synchronously to all MEES partner institutions.    Please contact the instructor(s) for access and logistical information as needed.Offered synchronously to all MEES partner institutions via video. Please  contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; Emerging nitrogen technology and sustainability challenges from farm to fork",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please  contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718B",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; Synthesizing and communicating an overview of the Chesapeakeand Watershed",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718C",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; Developing and Comparing The Environmental and Climate Context for Research Sites",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718D",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; The Science and Practice of Carbon Mitigation",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718G",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; Emerging Nitrogen Technology and Sustainability Challenges  From Farm to Fork",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please  contact the instructor(s) for access and logistical information as needed. Credits Granted only for MEES698N or MEES718G.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718L",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; Iron Addition to the Ocean: Climate Fix or Climate Disaster",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718M",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; Coastal Environment and Community Health",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718N",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; Emerging Nitrogen Technology and Sustainability Challenges from Farm to Fork",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718O",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; Tools for Time-Series Analysis in a Data-Rich World",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718P",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; Bridging Physics and Ecology Through Eco-Geomorphic Modeling",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718S",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; Conservation Corridors: Reconnecting Ecological Systems Above and Below the Waterline",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video. Please contact the instructor(s) for access and logistical information as needed",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718U",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; Ecosystem Services and Urban Estuaries",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions via video.  Please contact the instructor(s) for access and logistical information  as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718W",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; Advancing Diversity, Equity, and Inclusion in Environmental Science",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES718X",
+    "name": "Study Groups on Issues in Marine Estuarine Enviornmental Sciences; Environmental impacts of technology-critical elements (TCEs)in a changing global economy",
+    "dept_id": "MEES",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Offered synchronously to all MEES partner institutions. Please contact the instructor(s) for access and logistical information as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES753",
+    "name": "Sediment Dynamics in Coastal and Estuarine Environments",
+    "dept_id": "MEES",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Focuses on sediment dynamics along the land-sea continuum, from intertidal to nearshore regions. The first part of the course develops relevant sediment-transport theories and equations used in the second part to examine coastal landscapes and features, including sediment/vegetation interactions. Integration of field observations and modeling approaches will be emphasized throughout the course, as will human impacts and responses to climate change.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MEES640 or MEES660; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MEES698G or MEES753.",
+      "formerly": "MEES698G.",
+      "additional_info": "Offered synchronously to all MEES partner institutions.     Please contact the instructor(s) for access and logistical information as needed.Offered synchronously to all MEES partner institutions via video. Please  contact the instructor(s) for access and logistical information as needed"
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MEES640",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MEES660",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES799",
+    "name": "Masters Thesis Research",
+    "dept_id": "MEES",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "MEES",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MEES899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "MEES",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

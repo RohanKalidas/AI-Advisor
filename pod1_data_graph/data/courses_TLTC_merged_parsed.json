@@ -1,0 +1,188 @@
+[
+  {
+    "course_id": "TLTC310",
+    "name": "Leadership in Collaborative Learning Groups",
+    "dept_id": "TLTC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Experiential learning opportunity that applies principles of leadership, peer mentoring, and learning theory to the planning and facilitation of peer-led collaborative learning sessions. Incorporates research, reasoning, evidence, and feedback to develop a reflective practice.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Restricted to students selected to participate in the Guided Study Sessions through the Teaching and Learning Transformation Center.",
+      "also_offered_as": null,
+      "credit_granted_for": "HESI318N or TLTC310.",
+      "formerly": "HESI318N.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "TLTC333",
+    "name": "Fundamentals of Academic Peer Mentoring",
+    "dept_id": "TLTC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "How should scientific research influence the way we study and advance the academic performance of others? Learn about the scholarship of teaching and learning and develop the applied skills to support active learning as an academic peer mentor. Whether or not you ultimately pursue a career as an educator, the more effectively you can coach and support the performance of other people, and the more successful you will be. Guided online and face-to-face participation will culminate in a portfolio of your teaching activities and professional development.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "This course is intended to be taken only once, in a student's first semester as an AMP. Students must be working as an AMP in order to register for TLTC333. If you have any questions about this requirement, please email tltc-amp@umd.edu.\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t Click here for more course information."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "TLTC399",
+    "name": "Independent Study in Academic Peer Mentoring",
+    "dept_id": "TLTC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Repeatable to 6 credits. Earn academic credit for the time spent supporting a course in TLTC's Academic Peer Mentoring Program (AMP). Click here for more course information.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in TLTC333.",
+      "coreqs": null,
+      "restrictions": "Permission of TLTC required - enrollment restriction.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "TLTC333",
+      "min_grade": null,
+      "concurrent_ok": true,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "TLTC499A",
+    "name": "Independent Study in Teaching and Learning",
+    "dept_id": "TLTC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Contact department for information to register for this course.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed TLTC333.",
+      "coreqs": null,
+      "restrictions": "Permission of TLTC department required.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "TLTC333",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "TLTC798",
+    "name": "University Teaching and Learning",
+    "dept_id": "TLTC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]
