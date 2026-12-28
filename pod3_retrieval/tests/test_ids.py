@@ -1,6 +1,7 @@
 import json
 import pytest
-from pod3_retrieval.ids import RequirementMatcher, extract_course_ids, extract_ids, normalize_course_ids
+from pod3_retrieval.ids import (RequirementMatcher, extract_course_ids, extract_ids, guessed_numbers,
+                                normalize_course_ids)
 
 NAMES = {
     "cs-lower-core": "CS lower level core",
@@ -208,3 +209,24 @@ def test_upper_level_phrase_narrowed_to_named_track():
 def test_cs_major_phrase_alone_still_expands_major():
     m = RequirementMatcher.from_dir()
     assert "cs-ulc-credits" in m.match("What are the CS major requirements?")
+
+
+@pytest.mark.parametrize("question, rewritten, history, expected", [
+    ("can i take 250", "Can I take CMSC250?", [], ["250"]),                     # the model guessed
+    ("can i take 250", "Can I take 250?", [], ["250"]),                         # the model left it alone
+    ("is my 250 or your 250 ok", "Is CMSC250 ok?", [], ["250"]),
+    ("250 prereqs?", "What are the prerequisites for CMSC250?", [], ["250"]),
+    ("can i take 250 or 351", "Can I take CMSC250 or CMSC351?", [], ["250", "351"]),
+    ("after MATH141 can I take 250?", "Can I take CMSC250 after MATH141?", [], ["250"]),
+    ("can i take cmsc 250", "Can I take CMSC250?", [], []),
+    ("can i take cs 250", "Can I take CMSC250?", [], []),
+    ("can i take CMSC330 or 351", "Can I take CMSC330 or CMSC351?", [], []),
+    ("can i take BSCI330", "Can I take BSCI330?", [], []),
+    ("ok so can i take 250", "Can I take CMSC250?", ["what is CMSC250?"], []),   # already named in chat
+    ("ok so can i take 250", "Can I take CMSC250?", ["what is CMSC351?"], ["250"]),
+    ("which 400-level courses can i take", "Which 400-level CMSC courses can I take?", [], []),
+    ("do i need 120 credits", "Are 120 credits required?", [], []),
+    ("should i graduate in 2028", "Can I graduate in 2028?", [], []),
+])
+def test_guessed_numbers(question, rewritten, history, expected):
+    assert guessed_numbers(question, rewritten, history) == expected

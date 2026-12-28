@@ -83,6 +83,9 @@ Rules:
   being considered, or being compared.
 - Do not invent course IDs, completed courses, student details,
   or academic information.
+- Never guess a department. Many departments use the same course number, so if the user
+  writes only a number ("can I take 250?") and neither the question nor the history says which
+  department, keep the bare number in the rewrite. Do not assume CMSC.
 - Do not include unrelated older conversation details.
 - If the question is already clear and standalone, preserve its meaning and intent.
 - A standalone question explicitly identifies its subject and asks a clear question without needing previous conversation context. Treat it as a new request, even when it mentions a course discussed earlier.

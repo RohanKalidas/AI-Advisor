@@ -32,7 +32,7 @@ from contract import Answer, Message, PrereqEvaluator, Retriever, StudentProfile
 from pod3_retrieval.answer import generate_answer
 from pod3_retrieval.evidence import Evidence, merge_evidence
 from pod3_retrieval.fetchers import RecordStore, fetch_check, fetch_lookup, fetch_search
-from pod3_retrieval.ids import RequirementMatcher, extract_ids, normalize_course_ids
+from pod3_retrieval.ids import RequirementMatcher, extract_ids, guessed_numbers, normalize_course_ids
 from pod3_retrieval.llm import LLMClient, LLMUnavailable
 from pod3_retrieval.router import RouteResult, rewrite_and_route
 
@@ -53,6 +53,17 @@ REQUIRED_ENV_KEYS = ("LLM_API_KEY", "PINECONE_API_KEY")
 UNAVAILABLE_TEXT = (
     "The advisor's language model is unavailable right now. Please try again in a moment."
 )
+
+
+def which_department(numbers: list[str]) -> Answer:
+    """Ask for the department instead of guessing it. No full course ID in the text: it goes into the
+    chat history, where it would look like the student had named that course."""
+    which = " and ".join(numbers)
+    verb, noun = ("are", "those courses") if len(numbers) > 1 else ("is", "that course")
+    return Answer(status="insufficient_evidence",
+                  text=f"Which department {verb} {which} in? Different departments use the same course numbers, "
+                       f"so please add the department code for {noun}, like CMSC or MATH.")
+
 
 Router = Callable[[str, Optional[list[dict]]], RouteResult]
 
@@ -159,6 +170,10 @@ class PodThreeAdvisor:
             return Answer(text=OFF_TOPIC_TEXT, status="off_topic")
 
         query = normalize_course_ids(routed["rewritten_query"])
+        if routes != ["search"]:       # a topic search doesn't depend on one course
+            guessed = guessed_numbers(normalized, query, [m.text for m in history or []])
+            if guessed:
+                return which_department(guessed)
 
         try:
             evidence = self._fetch_all(routes, query, profile)

@@ -187,3 +187,19 @@ def test_off_topic_anywhere_in_routes_is_off_topic():
     adv, _ = make(["off_topic"], llm=llm)
     assert adv.answer("weather?").text == OFF_TOPIC_TEXT
     assert llm.calls == []
+
+
+def test_number_without_department_asks_instead_of_guessing():
+    llm = FakeLLM()
+    adv, _ = make("check", llm=llm, rewritten="Can I take CMSC351?")
+    ans = adv.answer("can i take 351?")
+    assert ans.status == "insufficient_evidence" and "Which department is 351 in?" in ans.text
+    assert "CMSC351" not in ans.text         # it goes into history, where it would look like the student said it
+    assert llm.calls == [] and adv.evaluator.calls == []
+
+
+def test_department_given_in_the_follow_up_is_answered():
+    adv, _ = make("lookup", rewritten="What is CMSC351?")
+    first = adv.answer("what is 351?")
+    history = [Message(role="user", text="what is 351?"), Message(role="assistant", text=first.text)]
+    assert adv.answer("CMSC", history=history).status == "answered"

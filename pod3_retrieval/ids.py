@@ -137,6 +137,66 @@ def extract_course_ids(text: str) -> list[str]:
     return list(seen)
 
 
+# Any department's course ID, unlike COURSE_ID_PATTERN.
+_ANY_COURSE_ID = re.compile(r"(?<![A-Za-z0-9])([A-Za-z]{4})\s*(\d{3}[A-Za-z]{0,2})(?![A-Za-z0-9])")
+# A course number with no department: "250" in "can I take 250?". Not "400-level", "120 credits" or "400s".
+_BARE_NUMBER = re.compile(
+    r"(?<![A-Za-z0-9.$/-])([1-8]\d{2}[A-Za-z]?)(?![A-Za-z0-9%+])(?!\.\d)"
+    r"(?![\s-]*(?:or\s+(?:higher|above)\s+)?(?:level|credit|cr\b|hour|student|word|point|day|minute|page))", re.IGNORECASE)
+# Words that name a department without its code, so "cs 250" is not a bare number.
+_SUBJECT_WORDS = {
+    "CMSC": ("cmsc", "cs", "comp sci", "compsci", "computer science"),
+    "MATH": ("math",),
+    "STAT": ("stat", "stats", "statistics"),
+}
+
+
+def bare_course_numbers(question: str) -> list[str]:
+    """Course numbers written without a department, in order ("take 250 or MATH240" -> ["250"])."""
+    rest = _ANY_COURSE_ID.sub(lambda m: m.group(0) if _is_word(m.group(1)) else " ", question)
+    return list(dict.fromkeys(m.group(1).upper() for m in _BARE_NUMBER.finditer(rest)))
+
+
+def _is_word(prefix: str) -> bool:
+    """True for ordinary four-letter words that can sit before a number: "take 250" is not a course ID."""
+    return prefix.lower() in _FOUR_LETTER_WORDS
+
+
+_FOUR_LETTER_WORDS = frozenset(
+    "take took does then than with have need want pass know like into from over both also been done skip "
+    "drop only just this that what when will plan fail find show tell good hard easy next make "
+    "goes gets your were each once even same much many must they them here used uses ".split())
+
+
+def guessed_numbers(question: str, rewritten: str, history: Iterable[str] = ()) -> list[str]:
+    """Bare course numbers in the question whose department nobody gave. Many departments share a
+    number, so "can I take 250?" must not quietly become CMSC250.
+
+    A department counts as given if the question names it ("CMSC330 or 351", "cs 250"), or if
+    the conversation already named that exact course."""
+    numbers = bare_course_numbers(question)
+    if not numbers:
+        return []
+    said = {(d.upper(), n.upper()) for text in history for d, n in _ANY_COURSE_ID.findall(text)}
+    words = " " + re.sub(r"[^a-z]+", " ", question.lower()) + " "
+    found = {}
+    for d, n in _ANY_COURSE_ID.findall(rewritten):
+        if not _is_word(d):
+            found.setdefault(n.upper(), []).append(d.upper())
+    out = []
+    for n in numbers:
+        depts = found.get(n, [])
+        given = depts and all(
+            (d, n) in said or any(f" {w} " in words for w in _SUBJECT_WORDS.get(d, (d.lower(),))) for d in depts)
+        # "CMSC330 or 351": the ID pattern consumed "CMSC330", so look for its department too.
+        if not given and depts:
+            named = {d.upper() for d, _ in _ANY_COURSE_ID.findall(question) if not _is_word(d)}
+            given = all((d, n) in said or d in named for d in depts)
+        if not given:
+            out.append(n)
+    return out
+
+
 def _norm(text: str) -> str:
     """Lowercase, turn punctuation/hyphens into spaces, drop simple plural 's'.
 
