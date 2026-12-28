@@ -149,19 +149,40 @@ def _met(course_id, min_grade, have):
     return grade_meets(grade, min_grade)
 
 
+def _is_placement(text):
+    """True for math placement wording, like "must have math eligibility of MATH140"."""
+    return "math eligibility" in (text or "").lower()
+
+
+def _placement_course(text):
+    """The course a placement phrase names ("must have math eligibility of MATH140" -> MATH140), or None."""
+    m = re.search(r"math eligibility of ([A-Z]{4}\d{3}[A-Z]?)", text or "", re.I)
+    return m.group(1).upper() if m else None
+
+
+def _attempted(node, have):
+    """True if the student has any course this prerequisite tree names on record, whatever the grade."""
+    if node.kind == "course":
+        return node.course_id in have
+    return any(_attempted(ch, have) for ch in node.children)
+
+
 def _has_other(node):
-    """True if a prerequisite tree has a part code can't check, other than a permission requirement
-    (those can still be planned, with a warning)."""
+    """True if a prerequisite tree has a part code can't check, other than a permission or math
+    placement requirement (those can still be planned, with a warning)."""
     if node is None:
         return True
     if node.kind == "other":
-        return not any(w in (node.text or "").lower() for w in ("permission", "approval"))
+        return not (_is_placement(node.text)
+                    or any(w in (node.text or "").lower() for w in ("permission", "approval")))
     return any(_has_other(ch) for ch in node.children)
 
 
 def _prereq_courses(node, have, courses, prefer=lambda cid: True):
     """Course ids that would have to be added so this prerequisite tree can be met.
-    Unparsed trees and 'other' nodes add nothing; the evaluator reports those as unknown."""
+    Unparsed trees and 'other' nodes add nothing; the evaluator reports those as unknown.
+    "MATH115, or math eligibility of MATH140" assumes the student places in, unless they have already
+    attempted MATH115; validate warns about that assumption."""
     if node is None or node.kind == "other":
         return []
     if node.kind == "course":
@@ -171,6 +192,8 @@ def _prereq_courses(node, have, courses, prefer=lambda cid: True):
     options = [_prereq_courses(ch, have, courses, prefer) for ch in node.children]   # any_of
     if any(not o and ch.kind != "other" for o, ch in zip(options, node.children)):
         return []                                                                # one branch already met
+    if any(ch.kind == "other" and _is_placement(ch.text) for ch in node.children) and not _attempted(node, have):
+        return []                                                                # assume the placement route
     for o in options:                                      # first branch we can actually schedule
         if o and all(cid in courses and prefer(cid) for cid in o):
             return o
@@ -317,6 +340,11 @@ class Planner:
                     if res.status == "not_eligible":
                         issues.append(Issue(severity="error", code="PREREQ_UNMET", course_id=pc.course_id,
                                             message=f"{pc.course_id} prerequisites not met by {sem.label} ({kinds})"))
+                    elif res.status == "unknown" and all(_is_placement(b.text) for b in res.blockers):
+                        level = next(filter(None, (_placement_course(b.text) for b in res.blockers)), pc.course_id)
+                        issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
+                                            message=f"{pc.course_id} assumes your math placement is {level} or "
+                                                    "higher. Check your placement result before registering"))
                     elif res.status == "unknown":
                         issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
                                             message=f"{pc.course_id} prerequisites cannot be checked by code ({kinds})"))
@@ -426,7 +454,16 @@ class Planner:
             if best is None:
                 break                                      # more courses a term wouldn't help
             _, caps, semesters, left = best
-        return self.validate(profile, Plan(semesters=semesters), max_credits=req.max_credits_per_term)
+        plan = self.validate(profile, Plan(semesters=semesters), max_credits=req.max_credits_per_term)
+        # Never drop a needed course silently: a plan missing one must not look fine.
+        dropped = [Issue(severity="error", code="REQUIREMENT_UNMET", course_id=cid,
+                         message=f"{cid} is needed but couldn't be scheduled by "
+                                 f"{_label(terms[-1]) if terms else 'graduation'}")
+                   for cid in left]
+        dropped += [Issue(severity="warning", code="RULE_UNVERIFIED", course_id=cid,
+                          message=f"{cid} is needed but isn't in the catalog data, so it isn't in this plan")
+                    for cid in wanted if cid not in self.courses]
+        return plan.model_copy(update={"issues": plan.issues + dropped})
 
     def _schedule(self, profile, assumed, remaining, unlocks, terms, req, caps):
         """Place courses term by term, at most caps[term] CMSC courses and max_credits_per_term credits
@@ -442,10 +479,11 @@ class Planner:
             for rank, _, cid in ranked:
                 course = self.courses[cid]
                 res = self.evaluator.check(cid, snapshot)
-                only_permission = (res.status == "unknown"
-                                   and all(b.kind == "permission_required" for b in res.blockers))
+                only_permission = (res.status == "unknown"       # or only math placement
+                                   and all(b.kind == "permission_required" or _is_placement(b.text)
+                                           for b in res.blockers))
                 if res.status != "eligible" and not only_permission:
-                    continue                    # unknown is never eligible, except when only permission is missing
+                    continue                    # unknown is never eligible, except permission or placement
                 if only_permission and _prereq_courses(course.prereq_tree, done, self.courses):
                     continue                    # "X and Y, or permission": wait until X and Y are done
                 if total + course.credits_min > req.max_credits_per_term:
