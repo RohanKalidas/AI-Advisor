@@ -15,7 +15,7 @@ from pod3_retrieval.config import load_env
 
 load_env()   # the GEMINI_* settings below are read at import time
 
-DEFAULT_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")   # fallback set, GEMINI_MODEL in .env
+DEFAULT_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")   # fallback set, GEMINI_MODEL in .env
 DEFAULT_TIMEOUT_MS = int(os.getenv("GEMINI_TIMEOUT_MS", "20000"))   # 20 seconds given
 RETRYABLE = {429, 500, 503}
 MAX_ATTEMPTS = int(os.getenv("GEMINI_MAX_ATTEMPTS", "2"))

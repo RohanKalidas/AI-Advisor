@@ -168,7 +168,8 @@ def test_math_plans_meet_their_own_rules():
 
 def test_major_without_rules_says_so_instead_of_an_empty_plan():
     plan = _real(["Psychology-major"])
-    assert plan.semesters == [] and plan.status == "invalid"
+    assert _ids(plan) == [] and plan.status == "invalid"
+    assert any(s.gen_eds for s in plan.semesters)          # Gen Eds are the same for every major
     assert "doesn't have the degree requirements for Psychology yet" in plan.issues[0].message
 
 

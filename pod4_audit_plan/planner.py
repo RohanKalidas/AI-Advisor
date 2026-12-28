@@ -13,6 +13,7 @@ from collections import Counter
 
 from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, PlannedCourse, PlannedSemester,
                       Requirement, StudentProfile, TakenCourse, pool_matches)
+from pod4_audit_plan.gen_ed import REQUIREMENT_NEEDS, GenEdPlanner, as_taken, remaining
 from pod1_data_graph.evaluator import PrereqEvaluatorImpl, GRADES, grade_meets, is_permission, _rank
 
 HONORS_RE = re.compile(r"[A-Z]{4}\d{3}H")   # honors version of a course, e.g. MATH141H
@@ -397,6 +398,7 @@ class Planner:
         self.courses = {c.course_id: c for c in courses}
         self.requirements = requirements
         self.evaluator = PrereqEvaluatorImpl(courses)
+        self.gen_ed = GenEdPlanner(self.courses) if any(r.category == "gen_ed" for r in requirements) else None
 
     def validate(self, profile: StudentProfile, plan: Plan, max_credits: float = 18) -> Plan:
         issues, out = [], []
@@ -445,6 +447,7 @@ class Planner:
                                             if unread else f"{pc.course_id} prerequisites cannot be checked by code ({kinds})"))
                 total += credits
                 fixed.append(pc.model_copy(update={"credits": credits, "offering_confirmed": confirmed}))
+            total += sum(g.credits for g in sem.gen_eds)
             if total > max_credits:
                 issues.append(Issue(severity="error", code="CREDIT_LIMIT",
                                     message=f"{sem.label}: {total:g} credits exceeds the limit of {max_credits:g}"))
@@ -462,7 +465,8 @@ class Planner:
             elif cat is not None:
                 credit_map[t.course_id] = cat.credits_min  # never overstate earned credits
         status = {}
-        
+        gen_ed_missing = self._gen_ed_needs(profile, out).missing_codes() if self.gen_ed else set()
+
         for req in _specific_first(self.requirements):
             if req.program is not None and req.program not in profile.programs:
                 continue
@@ -474,6 +478,9 @@ class Planner:
                 if st == "satisfied" and not getattr(req, "allow_overlap", False):
                     have -= consumed
                     
+            if req.requirement_id in REQUIREMENT_NEEDS and req.verified and self.gen_ed:
+                # Met only by courses the student has or named; a slot still waits for them to choose.
+                st = "unverified" if gen_ed_missing & set(REQUIREMENT_NEEDS[req.requirement_id]) else "satisfied"
             status[req.requirement_id] = st
             
             if st == "unverified":
@@ -504,9 +511,11 @@ class Planner:
         missing = [p for p in profile.programs if p.endswith("-major") and p not in known]
         if missing and not any(r.category == "major" for r in applies):
             names = ", ".join(p.removesuffix("-major").replace("-", " ") for p in missing)
-            return Plan(issues=[Issue(severity="error", code="REQUIREMENT_UNMET",
-                                      message=f"TerpAdvisr doesn't have the degree requirements for {names} yet, "
-                                              "so it can't build a plan. Course and prerequisite questions still work")])
+            gen_eds, extra_issues = self._add_gen_eds(req, [], terms)
+            return Plan(semesters=gen_eds, issues=[Issue(
+                severity="error", code="REQUIREMENT_UNMET",
+                message=f"TerpAdvisr doesn't have the degree requirements for {names} yet, so this isn't a full plan. "
+                        "Course and prerequisite questions still work")] + extra_issues)
         dept = _major_dept(applies)
         must = {cid for r in applies if r.rule.kind in ("course", "all_of")
                 for cid in _pick_courses(r.rule, have, plannable, dept=dept or "")}      # courses every plan includes
@@ -558,6 +567,8 @@ class Planner:
             if best is None:
                 break                                      # more courses a term wouldn't help
             _, caps, semesters, left = best
+        semesters, gen_ed_issues = self._add_gen_eds(req, semesters, terms, dept, applies)
+        short += gen_ed_issues
         plan = self.validate(profile, Plan(semesters=semesters), max_credits=req.max_credits_per_term)
         # Never drop a needed course silently: a plan missing one must not look fine.
         dropped = [Issue(severity="error", code="REQUIREMENT_UNMET", course_id=cid,
@@ -569,6 +580,27 @@ class Planner:
                     for cid in wanted if cid not in self.courses]
         dropped += short
         return plan.model_copy(update={"issues": plan.issues + dropped})
+
+    def _gen_ed_needs(self, profile, semesters):
+        major = [r for r in self.requirements if r.category == "major" and r.program in profile.programs]
+        required = {cid for r in major if r.rule.kind in ("course", "all_of") for cid in _named(r.rule)}
+        return remaining(list(profile.courses) + as_taken(semesters), self.courses, _major_dept(major), required)
+
+    def _add_gen_eds(self, req, semesters, terms, dept=None, applies=()):
+        """Slots for the Gen Eds this student still needs. Returns (semesters, issues)."""
+        if self.gen_ed is None or not terms:
+            return semesters, []
+        profile = req.profile
+        taken = {t.course_id for t in profile.courses} | {t.course_id for t in as_taken(semesters)}
+        slots = self.gen_ed.slots(self._gen_ed_needs(profile, semesters), dept, taken, profile.interests)
+        earned = sum(t.credits or 0 for t in {t.course_id: t for t in profile.courses}.values())
+        semesters, left = self.gen_ed.add_to(semesters, terms, _label, slots, earned, req.max_credits_per_term)
+        if not left:
+            return semesters, []
+        # A warning, not an error: the student may already have credit the audit rows don't show.
+        return semesters, [Issue(severity="warning", code="CREDIT_LIMIT",
+                                 message=f"These Gen Eds don't fit by {_label(terms[-1])}: "
+                                         f"{'; '.join(s.label for s in left)}. Check your audit for any you already have")]
 
     def _fill_pools(self, applies, have, wanted, plannable, extra):
         """Add courses to `wanted` for rules like "two more 400-level STAT courses", after every

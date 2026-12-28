@@ -132,7 +132,7 @@ def _other_major(title: str) -> tuple[list[str], list[str]]:
     if not known:
         slug = re.sub(r"[^A-Za-z]+", "-", major).strip("-")
         return [f"{slug}-major"], [f"TerpAdvisr doesn't have the {major} degree requirements yet. Course and "
-                                   "eligibility questions work, but it can't build a plan"]
+                                   "eligibility questions work, but a plan will only cover Gen Eds"]
     program, tracks = known
     for name, track in tracks.items():
         if name in track_text.lower():

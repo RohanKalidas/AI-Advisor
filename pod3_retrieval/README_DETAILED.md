@@ -101,11 +101,11 @@ Create `pod3_retrieval/api.env`:
 ```env
 PINECONE_API_KEY=your_pinecone_api_key
 LLM_API_KEY=your_gemini_api_key
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
 - Every module reads the Gemini key from `LLM_API_KEY`. `GEMINI_API_KEY` is not used anywhere.
-- One `GEMINI_MODEL` value drives both the router and the answer client. If it is unset, the defaults differ: `router.py` falls back to `gemini-3.5-flash-lite` and `llm.py` to `gemini-2.5-flash`. Free-tier models change often, so check AI Studio for one that's currently free.
+- One `GEMINI_MODEL` value drives both the router and the answer client. Both fall back to `gemini-3.5-flash-lite` if it is unset. Free-tier models change often, so check AI Studio for one that's currently free.
 - Optional tuning for `GeminiClient` (applies to the router too): `GEMINI_TIMEOUT_MS` (default `20000`) and `GEMINI_MAX_ATTEMPTS` (default `2`).
 - You never need to load `api.env` yourself. `config.load_env()` loads it, and `llm.py`, `router.py`, `retrieval.py`, `ingest_courses.py`, `app/main.py`, the Streamlit app and the live test scripts all call it on import. Variables already exported in your shell take precedence over the file. New scripts should call `pod3_retrieval.config.load_env()` instead of `load_dotenv` with their own path.
 
