@@ -1,0 +1,357 @@
+[
+  {
+    "course_id": "UMEI005",
+    "name": "Advanced English as a Foreign Language",
+    "dept_id": "UMEI",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "Semi-intensive course for the nearly proficient non-native speaker of English needing additional language instruction prior to undertaking full-time academic study. Speaking and listening skills; improvement of reading speed and comprehension; and development of writing skills. Special fee required for this course. This course does not carry credit towards any degree at the University and does not count in the retention plan.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "UMEI006",
+    "name": "English Pronunciation",
+    "dept_id": "UMEI",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Individualized class for the non-native speaker of English. Diagnosis of individual pronunciation problems. Practice in the correct pronunciation of English sounds and improvement of ability to speak English with proper stress and intonation patterns. Special fee required for this course. This course does not carry credit towards any degree at the University and does not count in the retention plan.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must have graduate standing.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "UMEI007",
+    "name": "Advanced Writing for International Students",
+    "dept_id": "UMEI",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A writing skills course for the non-native speaker of English with a good command of spoken English. This course does not carry credit towards any degree at the University and does not count in the retention plan.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must have graduate standing.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "UMEI012",
+    "name": "Integrated English: Intermediate",
+    "dept_id": "UMEI",
+    "credits_min": 5.0,
+    "credits_max": 5.0,
+    "description": "English as a Second Language course for students at the intermediate level.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Placement exam; and permission of EDUC-Dean-Maryland English Institute department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Placement exam"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of EDUC-Dean-Maryland English Institute department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "UMEI013",
+    "name": "Integrated English: Advanced",
+    "dept_id": "UMEI",
+    "credits_min": 5.0,
+    "credits_max": 5.0,
+    "description": "English as a Second Language for students at the advanced level.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Placement exam; and permission of EDUC-Dean-Maryland English Institute department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Placement exam"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of EDUC-Dean-Maryland English Institute department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "UMEI028A",
+    "name": "Special Topics in English as a Second Language",
+    "dept_id": "UMEI",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "UMEI028E",
+    "name": "Special Topics in English as a Second Language",
+    "dept_id": "UMEI",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "UMEI506",
+    "name": "English Pronunciation",
+    "dept_id": "UMEI",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Individualized class for the English learner, focused on maximizing clarity and communication skills to promote learning in a UMD classroom. Particular focus on two elements of American English: stress and intonation patterns in phrases and sentences when explaining academic concepts; pronunciation of individual sounds as needed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must have graduate standing.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "UMEI507",
+    "name": "Advanced Writing",
+    "dept_id": "UMEI",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A writing skills course at the graduate level focused on academic writing conventions of an American university, including general principles and research writing. Focus on producing clear and efficient writing, along with peer and self-editing strategies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

@@ -1,0 +1,5456 @@
+[
+  {
+    "course_id": "ENCE100",
+    "name": "Introduction to Civil and Environmental Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "An overview of the department of Civil and Environment Engineering. Students are introduced to the undergraduate curriculum and will be exposed to other undergraduate and graduate students at various points in their program. The course blends panel presentations by seniors and graduate students, faculty and practitioners with a project and book review to be performed by the students.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE200",
+    "name": "Civil Engineering Graphics for Design and Construction",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the basic principles and fundamentals of civil design, plan interpretation, and plan creation. Development of the knowledge and skills to analyze existing sites, environmental features, and characteristics used to develop a site properly. Introduction of the use of Computer-Aided Drafting (CAD) software in the context of civil and environmental engineering design and applications.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508
+    ],
+    "raw": {
+      "prereqs": "ENES100, MATH141, and ENES102; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENES100",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH141",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENES102",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE201",
+    "name": "Engineering Information Processing",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Exploration of algorithms for solving problems in several important areas of numerical computing: roots of equations; matrix algebra and the systems of linear equations; function approximation, numerical differentiation and integration; and ordinary differential equations. Issues of solution accuracy, robustness, and efficiency are also considered. Numerical techniques are presented in the context of engineering applications, and example problems are solved using a variety of computer-based tools (primarily MATLAB).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENES220 and MATH241; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": "MATH246.",
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE201 or ENCE203.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENES220",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH241",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [
+      "MATH246"
+    ],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE202",
+    "name": "Engineering Drawings and Design for Civil and Environmental Engineers",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides students with the knowledge and skills to read, interpret, and create civil engineering drawings using computer-aided drafting. Emphasis is placed on engineering calculations related to slopes, inverts, and contours. In addition, students will develop core skills in data visualization, basic programming logic, and professional communication. The course integrates teamwork exercises and real-world scenarios to enhance students' understanding of constructability and design communication. By the end of the course, students will create a complete engineering drawing package.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENES100, ENES102, and MATH141.",
+      "coreqs": null,
+      "restrictions": "Permission of the ENGR-Civil & Environmental Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE202 or ENCE200.",
+      "formerly": "ENCE200.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENES100",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENES102",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH141",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE203",
+    "name": "Data Models and Numerical Computing for Civil Engineers",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces students to numerical methods and scientific computing with a focus on civil engineering applications. Through hands-on programming with Python, students will learn to model and analyze civil infrastructure systems. Topics include numerical solutions to linear and nonlinear equations, matrix operations, function approximation, numerical differentiation and integration, and the solution of ordinary differential equations. The course also explores the management and processing of real-world data for modern civil systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- or better in ENES220 and MATH241.",
+      "coreqs": null,
+      "restrictions": "Permission of the ENGR-Civil & Environmental Engineering Departmen.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE201 or ENCE203.",
+      "formerly": "ENCE201.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENES220",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH241",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE205",
+    "name": "Biology for Civil and Environmental Engineers",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the functions and interactions of biological systems in civil and environmental engineering systems in the context of societal issues. The course includes an introduction to biotechnological principles from a quantitative perspective, modern experimental techniques in biotechnology and methods of data analysis. Roles for civil and environmental engineers in society seen from a biotechnological perspective, and the role of biotechnology in civil and environmental engineering will be elucidated. The role of biotechnology in other engineering disciplines will also be discussed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MATH140 or equivalent.",
+      "coreqs": null,
+      "restrictions": "Must be in the Civil Engineering program; or permission of the Civil and Environmental Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE120 or ENCE205.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH140",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "equivalent"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE215",
+    "name": "Engineering for Sustainability",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Engineers have a key role to play in planning, designing, building, and ensuring a sustainable future. In this class, a problem-based approach is used to examine fundamentally-based analyses and approaches for engineering as sustainable society, with a focus on sustainable use of energy and materials, sustainable infrastructure solutions, atmospheric sustainability and sustainable water supply, and human population growth and resource consumption and its implications for sustainability.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CHEM135; or students who have taken courses with comparable content may contact the department; and permission of ENGR-Civil & Environmental Engineering Department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHEM135",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "students who have taken courses with comparable content may contact the department"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering Department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE300",
+    "name": "Fundamentals of Engineering Materials",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Behavior, physical, mechanical and chemical properties, design and performance of civil engineering materials, including aggregates, cement, concrete, asphalt binders and mixtures, plastics and geosynthetics, timber, metals and alloys. Modified and advanced highway materials (polymer and rubber modified mixtures, high performance concrete, composites, smart materials). Laboratory testing with hands-on experience on aggregates, Portland cement concrete, asphalt mixtures, timber and metals as per SUPERAVE, ACI design methods, and ASTM standards and specifications.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENES220; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "students in the College of Engineering."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENES220",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE302",
+    "name": "Probability and Statistics for Civil and Environmental Engineers",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Statistics is the science of data. Civil Engineers must often make decisions based on incomplete, variable or uncertain information. In addition, modern methods of design and analysis need to account for variability in natural, engineered and human systems. After successful completion of this class, a student should have facility and familiarity with established basic techniques for managing data, modeling variability and uncertainty, communicating about data and decisions, and supporting or defending a decision or judgment based on uncertain or incomplete data.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MATH246 and ENCE201; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "students in the College of Engineering."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH246",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENCE201",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE303",
+    "name": "Probability and Statistics for Civil and Environmental Engineers",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course introduces students to the principles of probability, statistics, and simulation as they relate to variability and uncertainty in engineering. Students will explore key topics such as probability distributions, parameter estimation, hypothesis testing, and Monte Carlo simulations. The course emphasizes applying these concepts to real-world engineering decisions, where students will evaluate uncertainties, simulate outcomes, and formulate informed decisions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- or better in ENCE203 and MATH243.",
+      "coreqs": null,
+      "restrictions": "Permission of the ENGR-Civil & Environmental Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE303 or ENCE302.",
+      "formerly": "ENCE302.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE203",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH243",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE305",
+    "name": "Fundamentals of Engineering Fluids",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The theoretical bases for fluid statics and dynamics, including the conservation of mass, energy and momentum. Modeling of hydraulic systems are introduced. Emphasis on pipe flow and open-channel hydraulics, with real-world applications.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENES220, PHYS260, and PHYS261; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE331, ENCE305, ENFP300, or ENME331.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENES220",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS260",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS261",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE310",
+    "name": "Introduction to Environmental Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the physical, chemical and biological systems relating to the quality of water, land and air environments. Fundamental principles will be emphasized, current environmental pollution problems will be examined and methods of pollution abatement discussed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "PHYS260 and ENCE215; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PHYS260",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENCE215",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE312",
+    "name": "Engineering Economics and Project Management",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides students with an understanding of engineering economics and project management in the context of civil engineering projects. Through project-based learning, students will explore the financial and managerial aspects of project delivery, from initial concept to project completion. Topics include cash flow analysis, time value of money, economic decision-making, project scheduling, cost estimation, and risk management. By the end of the course, students will develop the skills to analyze, plan, and manage civil engineering projects, balancing economic viability with technical performance, quality, and safety. The course emphasizes real-world application, integrating industry standards and regulatory requirements.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENCE202; and must have completed or be concurrently enrolled in ENCE303.",
+      "coreqs": null,
+      "restrictions": "Permission of the ENGR-Civil & Environmental Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE202",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENCE303",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE320",
+    "name": "Introduction to Project Management",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Principles and techniques of managing engineering projects from the initiation, through planning, execution, monitoring & control, then finally closeout.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508
+    ],
+    "raw": {
+      "prereqs": "Permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": "Must be in a major in ENGR-A James Clark School of Engineering.",
+      "also_offered_as": null,
+      "credit_granted_for": "BMGT485, ENCE320, ENCE325, INST408O or INST453.",
+      "formerly": null,
+      "additional_info": "Restricted to students in the College of Engineering."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of ENGR-Civil & Environmental Engineering department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE325",
+    "name": "Introduction to Construction Project Management",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Learn the basic topics in sourcing, planning, financing, designing, contracting, constructing and operating buildings and other facilities in the built infrastructure. Topics include construction economics, design constructability reviews, construction process planning, contracts and procurement strategies, project scheduling and resource utilization, site layout planning, project cost and quality controls, temporary structures, environmental sustainability, project handover procedures, facility operation and management, IT-based tools for construction project and resource management.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in a major in ENGR-A.",
+      "also_offered_as": null,
+      "credit_granted_for": "BMGT485, ENCE320, ENCE325, INST408O or INST453.",
+      "formerly": null,
+      "additional_info": "James Clark School of Engineering; or must be in a major in ARCH-School of Architecture, Planning, & Preservation; or must be in the Construction Project Management minor. And permission of ENGR-Civil & Environmental Engineering department."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE340",
+    "name": "Fundamentals of Geotechnical Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introductory study of soils in civil engineering. Soil origin, phase relationships and classification schemes. Soil hydraulics: capillary, effective stress, permeability and seepage considerations. Basic stress distribution theories and soil consolidation-settlement analysis. Integration of shear strength evaluation with slope stability analysis. If time permits, topics such as applications in geoenvironmental engineering will be covered.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENES220; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENES220",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE353",
+    "name": "Introduction to Structural Analysis",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The basic tools of structural analysis and design. Design loads. Equilibrium of external and internal forces. Shear and moment diagrams in beams and frames. Truss analysis. Influence line diagrams. The slope-deflection method and method of consistent deformation. Matrix stiffness methods for beams, frames and trusses.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Permission of ENGR-Civil & Environmental Engineering department; and (MATH246 and ENES220).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Permission of ENGR-Civil & Environmental Engineering department"
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH246",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENES220",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE360",
+    "name": "Analysis of Civil Engineering Systems",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to systems approach and systems analysis in civil and environmental engineering. Introduction to systems analysis tools that facilitate engineering management decision making including optimization and computer simulation. Introduction to linear and nonlinear mathematical optimization including linear and integer programming, elementary nonlinear programming and dynamic programming.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENCE201 and MATH140; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENCE201",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH140",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE365",
+    "name": "Materials in Civil Infrastructure",
+    "dept_id": "ENCE",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "This project-based course introduces students to the behavior, design, and performance of materials used in civil infrastructure. Through experimental labs and real-world case studies, students gain hands-on experience testing the mechanical and physical properties of key civil engineering materials, such as concrete, asphalt, aggregates, and stabilized materials. Students will design experiments, collect and analyze data, and apply statistical tools (e.g., regression, ANOVA). Working in teams, students will deliver technical reports and assess sustainability considerations, contributing to solutions for infrastructure challenges in buildings, pavements, foundations, and bridges.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENES220; and must have completed or be concurrently enrolled in ENCE303.",
+      "coreqs": null,
+      "restrictions": "Permission of the ENGR-Civil & Environmental Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE300 or ENCE365.",
+      "formerly": "ENCE300.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENES220",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENCE303",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE367",
+    "name": "Civil Engineering Systems Optimization",
+    "dept_id": "ENCE",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "This project-based course introduces undergraduate civil engineering students to systems analysis, modeling, optimization, and the quantitative techniques used in problem-solving and decision-making. The following major topics are covered: deterministic modeling and optimization, linear programming, Integer programming, and network problems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in MATH243; and must have completed or be concurrently enrolled in ENCE303.",
+      "coreqs": null,
+      "restrictions": "Permission of the ENGR-Civil & Environmental Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE367 or ENCE360.",
+      "formerly": "ENCE360.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH243",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENCE303",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE370",
+    "name": "Introduction to Transportation Engineering and Planning",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Engineering problems of transportation by highways, airways, pipelines, waterways, and railways. Transportation modes and technologies, vehicle dynamics, basic facility design, traffic stream models, capacity analysis, transportation planning, evaluation and choice, and network analysis.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENCE201, PHYS260, and PHYS261; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENCE201",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS260",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS261",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE401",
+    "name": "Statistical and Machine Learning Models for Natural Hazards Prediction",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Infrastructure and other engineered systems are exposed to a variety of natural hazards, such as precipitation, high winds, storm surge, and earthquake-induced ground shaking. Assessment of the risks involves the development of models to predict hazard severity. While these models may involve a range of techniques, this course centers on prediction models that involve statistical and machine-learning approaches. Specifically, this course will focus on the practical application of statistical and machine learning regression models, including data processing, model specification, model development, and model assessment within the context of natural hazard predictions. Models selected for consideration in this course are informed by present-day practices for multiple types of natural hazards.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENCE203 or experience with a programming language (e.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE401, ENCE489X, ENCE601, or ENCE689X.",
+      "formerly": "ENCE489X.",
+      "additional_info": "g., Python, R, MATLAB); ENCE303 or another course that provides the relevant probability/statistics required content; and permission of the ENGR-Civil and Environmental Engineering department. Jointly offered with: ENCE601."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENCE203",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "experience with a programming language (e.g., Python, R, MATLAB)"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENCE303",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "another course that provides the relevant probability/statistics required content"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of the ENGR-Civil and Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE402",
+    "name": "Simulation and Design of Experiments for Engineers",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Review of statistics and hypothesis testing, sample design and design of experiments, generation of discrete and continuous distributions and their applications. Introduction of simulation languages and simulation of discrete and continuous engineering systems. Output analysis, model validation and sensitivity and reliability analysis.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENCE303; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE303",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE410",
+    "name": "Risk Analysis in Engineering and Economics",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers quantitative risk analysis and management using probability theory and statistics starting with system definition, hazard and scenario identification, likelihood estimation and consequence assessment, and finishes with economic valuation and microeconomics for informing decision making. Students will learn uncertainty, risk; natural and anthropogenic hazards and fundamental risk methods; analytical and empirical reliability and resilience estimation for components and systems; consequence, severity and loss analysis and accumulation including property and life; risk-cost-benefit tradeoffs and analysis; microeconomics and socioeconomics in risk analysis for informing decisions; and expert-opinion elicitation; among other.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENCE303 or equivalent; and permission of the Civil and Environmental Engineering Department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE410, ENCE620, ENCE489L, ENRE648M or ENSE698R.",
+      "formerly": "ENCE489L.",
+      "additional_info": "Jointly offered with: ENCE620."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENCE303",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of the Civil and Environmental Engineering Department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE411",
+    "name": "Environmental Engineering Science",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces the analytical techniques available to assess performance of engineering processes as they relate to water, soil, and air treatment and quality. The basic principles of environmental management, economics of waste treatment, by-product reutilization, and energy cycles are introduced and discussed. Alternative technologies are introduced and evaluated mostly by assessing their potential to reduce waste, minimize energy use, and promote sustainability. Students' activities include, a weekly lab to provide hands-on experience with environmental quality measurements and treatment techniques; on-site visits to regional industries that undertake sustainable practices; and a final research project where experimental design and laboratory techniques are used to assess interactions between technologies and natural systems and their potential for reducing environmental impacts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENCE205 and ENCE310; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENCE205",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENCE310",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE412",
+    "name": "Environmental Engineering Unit Operations",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examination of unit operations and processes encountered in environmental engineering field. Fundamental principles learned from previous classes will be applied into the design and operation of unit operations and processes, particularly in the area of water and wastewater treatment. Similar processes will be applied to air pollution control, solid waste disposal and hazardous waste treatment.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENCE305 and ENCE310; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENCE305",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENCE310",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE415",
+    "name": "Infrastructure Sustainability & Condition Assessment",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Infrastructure Sustainability is essential for long-term economic growth and environmental and social well-being. It fosters resilience to climate change, reduces environmental impact by promoting recycling and reuse practices, creates jobs, lowers costs and improves public health. This course will introduce the principles of sustainability, sustainability metrics applied to civil infrastructure and rating approaches. Students will be exposed to Life Cycle Analysis, LCA, a critical element of sustainability assessment. Another vital step in developing sustainable solutions and identifying feasible alternative strategies is the condition assessment of the civil infrastructure. Thus, this course will cover the alternative methods of assessing the civil infrastructure through Non-Destructive Evaluation methods, NDEs.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of the Civil and Environmental Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE415 or ENCE615.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENCE615."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE417",
+    "name": "Bioremediation: Principles and Applications",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course introduces the scientific and engineering principles of (bio)remediation and their applications for removing (in)organic contaminants from contaminated sites to substantially reduce the risk to human beings and biota. Building upon previous coursework in the topics of microorganisms and chemistry, the content of this course will cover the major themes including biochemical transformation of important contaminants, the microbial ecology of (bio)remediation in the field, overview of (bio)remediation techniques and the factors affecting selection of remedy approaches, feasibility assessment and design of (bio)remediation systems, and discussion of actual cases in the application of (bio)remediation technology to contaminated sites. Students will explore both traditional and emerging (bio)remediation technologies through lectures, case studies, and project-based learning.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of the Civil and Environmental Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE417 or ENCE617.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENCE617."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE421",
+    "name": "Legal Aspects of Architectural and Engineering Practice",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Learn the basic structure of the US legal system and court procedures and legal principles relevant to architectural and engineering design and construction contracts including principles of ethical, legal and professional conduct of engineers and architects.Topics include: contracts for design and construction, sales and warranties, torts and product liability, business agency and government agencies, professional liability of architects and engineers, labor laws, expert testimony, mediation and arbitration, tangible property including real estate, intellectual property including trademarks, patents and copyrights, insurance and sureties.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in a major in ENGR-A.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "James Clark School of Engineering; or must be in the Construction Project Management minor; or must be in the Project Management Minor. And permission of ENGR-Civil & Environmental Engineering department."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE422",
+    "name": "Project Cost Accounting and Economics",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Learn: the fundamentals of accounting; project cost accounting principles as they apply to project management; project cost accounting; and the fundamentals of engineering economics.Topics include: project feasibility analysis; reading and analyzing financial statements; cash management; cash flow analysis; depreciation and taxes; and impact on profitability; the principles of activity based costing; net present value analysis; the framework for project performance measurement, cost performance indices, and earned value analysis.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": "Must be in a major in ENGR-A.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "James Clark School of Engineering; or must be in the Construction Project Management Minor; or must be in the Project Management Minor.A Partnership for Action Learning in Sustainability (PALS) course where students apply classroom learning to actual community needs."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of ENGR-Civil & Environmental Engineering department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE423",
+    "name": "Project Planning, Estimating & Scheduling",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Learn the fundamentals of project planning, estimating, and scheduling. Understand the concepts of planning; to reduce uncertainty, improve efficiency of the operation, to set and meet objectives, and to provide a basis for monitoring and controlling the work.  Be introduced to: the concepts of resource definition, assignment and management, and;  the basics of project estimating (pricing) methods including global pricing strategies, types of estimates, pricing processes, overhead and profit, and project financing.Learn the basics of project scheduling including; bar charts, network-based methodologies, and linear scheduling techniques.  Emphasis is placed on Critical Path Method (CPM) scheduling, a network based methodology.  Be exposed to the use of scheduling software and will actually develop a CPM schedule for an actual construction project as part of a semester project.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in a major in ENGR-A.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "James Clark School of Engineering; or must be in the Construction Project Management Minor; or must be in the Project Management Minor. And permission of ENGR-Civil & Environmental Engineering department."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE424",
+    "name": "Communication for Project Managers",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Learn the fundamentals of communications for project managers. Emphasis is on interpersonal and group communications; through voice, electronic, and written messages; project cycle and reports and presentations during this cycle; and communications for employment.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": "Must be in a major in ENGR-A.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE424 or ENCE614.",
+      "formerly": null,
+      "additional_info": "James Clark School of Engineering; or must be in the Construction Project Management minor; or must be in the Project Management minor. Jointly offered with: ENCE614."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of ENGR-Civil & Environmental Engineering department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE426",
+    "name": "Construction Documentation and BIM Applications in Engineering and Construction",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Learn the basics of construction documentation methods, with particular emphasis on Building Information Modeling (BIM). Topics include: the fundamentals of assembly, coordination, and maintenance of construction documents and implementation of BIM techniques in the design and construction processes, and; a review of Autodesk, Revit, and Navisworks and other leading BIM software.  Lectures from project management faculty supplemented by guest lecturers from the construction industry.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": "Must be in a major in ENGR-A.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "James Clark School of Engineering; or must be in the Construction Project Management Minor; or must be in the Project Management Minor."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of ENGR-Civil & Environmental Engineering department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE430",
+    "name": "Introduction to Infrastructure and Resilience",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Develops system-level skills for the planning, design, maintenance, and operation of resilient infrastructure systems. Through this course, we will discuss a variety of infrastructure systems, both public and private, and their role in communities before and after disasters. The themes of the course will be grounded in the four phases of emergency management (mitigation, preparedness, response, and recovery) and the role that infrastructure plays in each. Through these application areas, we will study a variety of conceptual, analytical, and computational models that support informed decision-making for these systems under uncertainty.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in (ENCE303 or ENCE302); and must have completed with a minimum grade of C- or be concurrently enrolled in ENCE367 or ENCE360; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE632 or ENCE430.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENCE632."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENCE303",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENCE302",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "ENCE367",
+                  "min_grade": "C-",
+                  "concurrent_ok": true,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ENCE360",
+                  "min_grade": "C-",
+                  "concurrent_ok": true,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "students who have taken courses with comparable content may contact the department"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE431",
+    "name": "Hydrologic Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to basic principles of hydrologic science including the hydrologic cycle, rainfall, surface runoff and streamflow. Special emphasis is placed on hydrologic engineering design of stormwater management and flood control facilities. Design projects are used to illustrate design practices.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENCE305; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE305",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE432",
+    "name": "Ground Water Hydrology",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Concepts related to the development of the ground water resources, hydrology, hydrodynamics of flow through porous media, hydraulics of wells and basin-wide ground water development. Fundamentals of ground water pollution are introduced.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENCE305; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "students in the College of Engineering."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE305",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE433",
+    "name": "Assessment of Natural Hazards for Engineering Applications",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Ensuring the resilience of infrastructure and other engineered systems requires an assessment of the natural hazards to which the systems are exposed. Probabilistic natural hazard assessment evaluates how likely a location is to experience hazard events (e.g., hurricanes or earthquakes) and how likely those events are to cause various impacts (e.g., large surges, intense rainfall, high winds, or ground shaking). This course will review the basic science of natural hazards and provide the foundational concepts of probability and statistics required for developing models to assess the frequency and severity of natural hazards. This course will present methodologies for assessment of multiple types of natural hazards (e.g., seismic, precipitation, riverine, coastal, and wind hazards).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "ENCE302.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE433 or ENCE633.",
+      "formerly": null,
+      "additional_info": "Jointly offered with ENCE633."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENCE302",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE434",
+    "name": "Urban Water and Networked Infrastructure Systems",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course examines urban water and networked systems, with emphasis on their modeling, analysis, management, and system-level performance. Topics include urban watersheds and hydrologic processes; drinking-water distribution, urban drainage, and wastewater networks; reliability, resilience, risk, asset management, and interdependencies across natural and engineered systems; foundational graph theory and complex-network analysis; and computational methods including supervised and unsupervised machine learning, neural networks, and graph neural networks. Students will use Python to analyze urban water and other networked natural-engineered systems and complete a research-oriented project integrating domain knowledge with data-driven and AI-based methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE434 or ENCE634.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENCE634."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE441",
+    "name": "Foundation Design",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Critical review of classical lateral earth pressure theories, analysis of retaining walls and reinforced earth walls, subsurface explorations, bearing capacity and settlement of shallow foundations, design of deep foundations that includes both pile foundations and drilled shafts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENCE340; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "students in the College of Engineering."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE340",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE444",
+    "name": "Experimental Methods in Geotechnical Structural Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In the geotechnical engineering part of the course, major soils testing and their interpretation including classification, compaction, strength, and compressibility will be undertaken. The structural engineering part of this course covers test planning, loading apparatus, instrumentation, data acquisition and data analysis, as well as basic aspects of structural testing techniques and shake-table test.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENCE353 and ENCE340; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENCE353",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENCE340",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE451",
+    "name": "Design of Timber Structures",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Mass timber refers to a family of engineered wood products of large section size that provide the construction industry with a sustainable and viable alternative to steel and concrete. This course introduces students to the design of mass timber structures, a cutting-edge and eco-friendly building technology. Topics include the analysis and design of dimensional lumber and mass timber components such as Cross-Laminated Timber (CLT) and Glued Laminated Timber (Glulam). Specific focus areas include: Tension members; Beams (flexural members); Columns; Floor diaphragms; Shear walls; Connections; Fire-resistance design and acoustic considerations in the design. The course adopts a project-based learning approach to foster practical understanding and application.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE689W, ENCE451 or ENCE612.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENCE612."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE453",
+    "name": "Computer-Aided Structural Analysis",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Computer-aided analysis of structural systems. Unified matrix formulation of stiffness and flexibility methods. Slope deflection method. Evaluation of truss, frame, and grid systems. Non-prismatic and curved elements. Error analysis and determination of ill-conditions. Introduction to finite element methods; formulation of simple two-dimensional elements. In laboratory, use and development of CAD software.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "ENCE353; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE353",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE454",
+    "name": "Design of Concrete Structures",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Combined bending and compression, development and anchorage of reinforcement, deflections, design of slabs including one-way and two-way, design of footings, retaining walls, introduction to prestressed concrete, design of multi-story buildings.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENCE353; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "ENCE451.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE353",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE455",
+    "name": "Design of Steel Structures",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Behavior and design of members subjected to fatigue, and combined bending and compression; plate girders, composite beams, open-web joists and connections. Methods of allowable stress design, and load and resistance factor design. Elements of plastic analysis and design. Framing systems and loads for industrial buildings and bridges.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENCE353; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE353",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE465",
+    "name": "Civil and Environmental Engineering Design I",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Provides students an opportunity to develop their skills in project scoping and the development of design proposals. The fundamental concepts are taught using analytical and computational methods, which are necessary for designing and analyzing the sustainability of various engineering processes and technologies. The course provides the methods and skills for understanding the human-environment-infrastructure interactions needed to develop a design proposal.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENCE201 and ENCE215.",
+      "coreqs": null,
+      "restrictions": "Permission of the ENGR-Civil & Environmental Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE201",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENCE215",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE467",
+    "name": "Civil and Environmental Engineering Design II",
+    "dept_id": "ENCE",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This experiential course provides structured and unstructured time for groupwork as part of the senior capstone design course sequence. The course builds on skills acquired throughout a student's academic career extending a project defined and scoped in ENCE465. The objective of this course is to provide students with hand's on experience similar to the experience encountered by new engineers working in professional engineering and construction practice. The course offers students an opportunity to develop the leadership and groupwork skills needed to meet professional expectations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENCE465; and must have completed or be concurrently enrolled in ENCE302 and ENCE305.",
+      "coreqs": null,
+      "restrictions": "Permission of the ENGR-Civil & Environmental Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE465",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENCE302",
+              "min_grade": null,
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENCE305",
+              "min_grade": null,
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE470",
+    "name": "Highway Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Highway location and design, highway engineering economics, traffic engineering, traffic measurement devices and technologies. Includes discussion of technological advances in traffic flow and capacity, such as signal systems, corridor control, automatic driver information, incident detection and autonomous vehicle operation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENCE302 and ENCE370; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "students in the College of Engineering."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENCE302",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENCE370",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE471",
+    "name": "Green Global Challenge",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course provides a unique opportunity to explore the grand engineering challenges facing our planet through the lens of the UN Sustainable Development Goals. Students will engage in interdisciplinary teams to design solutions to address these challenges. The experience will culminate in submitting projects to and participating in the Green Challenge at the Danish Technical University (DTU) in Denmark in June. Students from all engineering disciplines and students from other STEM disciplines, who are excited to explore interdisciplinary solutions to the world's challenges are encouraged to apply.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "PHYS161 or equivalent; and permission of the ENGR-Civil and Environmental Engineering Department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE489J or ENCE471.",
+      "formerly": "ENCE489J.",
+      "additional_info": "Recommended: ENES232 or background in thermodynamics."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PHYS161",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of the ENGR-Civil and Environmental Engineering Department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE472",
+    "name": "Transportation Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Transportation engineering concepts including transportation systems analysis, airport systems, airline and airport operations, marine transportation and urban public transportation systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENCE302 and ENCE370; and permission of ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENCE302",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENCE370",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE482",
+    "name": "Innovations in Materials and Technologies for Future Civil Infrastructure",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The future of civil infrastructure depends on novel materials that are stronger, smarter, and more sustainable, as well as new construction technologies that are faster, more reliable, and less labor-intensive. This course explores the latest breakthroughs in civil engineering materials and technologies. Students will explore how cutting-edge materials and construction technologies are transforming the civil engineering practice. Through lectures, assignments, hands-on demonstrations, and projects, students gain the skills to innovate, design, and implement next-generation materials and technologies that help to tackle the urgent challenges in sustainable and digital civil infrastructure.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENCE300; and permission of the ENGR-Civil & Environmental Engineering department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE482 or ENCE682.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENCE682."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE300",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of the ENGR-Civil & Environmental Engineering department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE489",
+    "name": "Special Problems in Civil Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE489C",
+    "name": "Special Problems in Civil Engineering; Ground Water Extraction and Use in the Developing World",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Overview of ground water as a water resource, its availability, quality and extraction in various developing countries. The role of a consultant in adapting modern technologies to developing ground water as a viable water resource.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE489F",
+    "name": "Special Problems in Civil Engineering; Infrastructure Sustainability & Condition Assessment with NDEs",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Cross-listed with ENCE689F. Credit granted only for ENCE489F or ENCE689F.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE489H",
+    "name": "Special Problems in Civil Engineering; Innovations in Materials and Technologies for Future Civil Infrastructure",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Cross-listed with ENCE689H. Credit granted only for ENCE489H or ENCE689H.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE489J",
+    "name": "Special Problems in Civil Engineering; Green Global Challenge",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE489L",
+    "name": "Special Problems in Civil Engineering; Risk Analysis in Engineering and Economics",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with ENCE620, ENRE648M, and ENSE698R.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE489L, ENCE620, ENRE648M, or ENSE698R.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE489S",
+    "name": "Special Problems in Civil Engineering; AI/ML & Applied Deep Learning in Civil Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "This course introduces undergraduate and graduate civil engineering students to artificial intelligence, machine learning, and deep learning  methods and their applications in transportation engineering, infrastructure assessment, and construction materials.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE489T",
+    "name": "Special Problems in Civil Engineering; Transportation Engineering, Economics, and Policy",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Recommended: AREC326, ECON306 or ECON326.  The transportation system moves people and goods around the world, but transportation has downsides: harming local air quality, contributing to climate change, causing traffic accidents, and wasting people's time on congested roads. Mitigating these downsides will require new policies, new technologies, and new decisions by households and businesses. Focusing on the US transportation system, students will apply an integrated economics, policy, and engineering perspective to analyze transportation's most pressing challenges. Students are expected to have some background in one of the three disciplines--economics, engineering, or policy--but not all three. The beginning of the semester will include tutorials for students without much economics or engineering background.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BMGT230, ECON230, ECON321, ENCE302, or PLCY304; or permission of the instructors.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AREC466, ENCE489T, or ENCE689T.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BMGT230",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ECON230",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ECON321",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENCE302",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PLCY304",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of the instructors"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE489W",
+    "name": "Special Problems in Civil Engineering; Design of Mass Timber",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE489X",
+    "name": "Special Problems in Civil Engineering; Statistical and Machine Learning Models for Natural Hazards Prediction",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with ENCE689X.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE489X or ENCE689X.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE601",
+    "name": "Statistical and Machine Learning Models for Natural Hazards Prediction",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Infrastructure and other engineered systems are exposed to a variety of natural hazards, such as precipitation, high winds, storm surge, and earthquake-induced ground shaking. Assessment of the risks involves the development of models to predict hazard severity. While these models may involve a range of techniques, this course centers on prediction models that involve statistical and machine-learning approaches. Specifically, this course will focus on the practical application of statistical and machine learning regression models, including data processing, model specification, model development, and model assessment within the context of natural hazard predictions. Models selected for consideration in this course are informed by present-day practices for multiple types of natural hazards.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of the ENGR-Civil department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE401, ENCE489X, ENCE601, or ENCE689X.",
+      "formerly": "ENCE689X.",
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate courses ENCE203 and ENCE303.  Jointly offered with: ENCE401."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE602",
+    "name": "Project Procurement Management",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fundamental concepts and techniques for project acquisition and procurement are presented. Students are introduced to the PMBOK Guide six-step procurement process and expected to develop an in-depth understanding of project evaluation, planning, financing, contracting, negotiation, and procurement execution. It will also cover emerging methods, principles, and practices in infrastructure project procurement, including Public-Private Partnerships, Carbon project procurement, and Clean Development Mechanism.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE604",
+    "name": "Sustainabilty Fundamentals for Project Managers",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Addresses the fundamentals of sustainability for project managers including best practices of modern sustainable construction and project management. Commercial and residential buildings consume about 40 percent of the energy used in the United States. The course therefore emphasizes the application of the sustainable development goals to the built environment, including the practical operational aspects of sustainable facility project management and sustainable construction by contractors. The course also will cover the fundamental concepts of sustainable project development and the move towards economic prosperity, environmental protection, and social equity, taking all three dimensions into account to achieve sustainability. Project managers need to take responsibility for more sustainable development of organizations, facilities, and projects.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE607",
+    "name": "Mastering Agile Project Management",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Learn how and why Agile project management is the fastest growing and most successful project management philosophy today. Learn the mechanics of how to design and facilitate projects using pure Agile Scrum and Lean Kanban techniques; The tradeoffs of using hybrid techniques such as Lean Startup, Scaled Agile for the Enterprise, and Disciplined Agile Development. Then go beyond these frameworks to the science beneath with the essential principles to ensure you get the best benefits of Agile project management methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE613",
+    "name": "Structural Dynamics",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis of the dynamic response of structrues and structural components subjected to impact load, transient load, and ground excitations; study of single degree-of-freedom and multi degree-of-freedom systems in classical closed form solution and approximate numerical solution; solution in the frequency domain and the use of finite element method.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "ENCE653.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE614",
+    "name": "Communications for Project Managers",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Learn the fundamentals of communications for project managers. Emphasis is on interpersonal and group communications; through voice, electronic, and written messages; project cycle and reports and presentations during this cycle; and communications for employment.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be enrolled in the A.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE424 or ENCE614.",
+      "formerly": null,
+      "additional_info": "James Clark School of Engineering or the School of Architecture. Jointly offered with: ENCE424."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE615",
+    "name": "Infrastructure Sustainability & Condition Assessment",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Infrastructure Sustainability is essential for long-term economic growth and environmental and social well-being. It fosters resilience to climate change, reduces environmental impact by promoting recycling and reuse practices, creates jobs, lowers costs and improves public health. This course will introduce the principles of sustainability, sustainability metrics applied to civil infrastructure and rating approaches. Students will be exposed to Life Cycle Analysis, LCA, a critical element of sustainability assessment. Another vital step in developing sustainable solutions and identifying feasible alternative strategies is the condition assessment of the civil infrastructure. Thus, this course will cover the alternative methods of assessing the civil infrastructure through Non-Destructive Evaluation methods, NDEs.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of the Civil and Environmental Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE415 or ENCE615.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENCE415."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE617",
+    "name": "Bioremediation: Principles and Applications",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course introduces the scientific and engineering principles of (bio)remediation and their applications for removing (in)organic contaminants from contaminated sites to substantially reduce the risk to human beings and biota. Building upon previous coursework in the topics of microorganisms and chemistry, the content of this course will cover the major themes including biochemical transformation of important contaminants, the microbial ecology of (bio)remediation in the field, overview of (bio)remediation techniques and the factors affecting selection of remedy approaches, feasibility assessment and design of (bio)remediation systems, and discussion of actual cases in the application of (bio)remediation technology to contaminated sites. Students will explore both traditional and emerging (bio)remediation technologies through lectures, case studies, and project-based learning.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of the Civil and Environmental Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE617 or ENCE417.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENCE417."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE620",
+    "name": "Risk Analysis in Engineering and Economics",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers quantitative risk analysis and management using probability theory and statistics starting with system definition, hazard and scenario identification, likelihood estimation and consequence assessment, and finishes with economic valuation and microeconomics for informing decision making. Students will learn uncertainty, risk; natural and anthropogenic hazards and fundamental risk methods; analytical and empirical reliability and resilience estimation for components and systems; consequence, severity and loss analysis and accumulation including property and life; risk-cost-benefit tradeoffs and analysis; microeconomics and socioeconomics in risk analysis for informing decisions; and expert-opinion elicitation; among others.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of the Civil and Environmental Engineering Department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE410, ENCE620, ENCE489L, ENRE648M or ENSE698R.",
+      "formerly": "ENRE648M and ENSE698R.",
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course ENCE303.  Jointly offered with: ENCE410."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE622",
+    "name": "Construction Automation & Robotics",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Covers advanced technologies leading to redesign and partial or full automation of selected construction processes utilizing industrial robotics. Lectures and presentations will cover topics such as basic robotic technology (robot kinematics and dynamics, industrial manipulators, mobility bases, end effectors, sensors, control systems, and robot task programming), design of automated construction processes, selection of means and methods for automated construction processes, robot ergonomics and safety, calculation of costs and benefits of construction robots in selected applications, engineering and economic feasibility of automation and robotics in the construction industry.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE623",
+    "name": "Introduction to Advanced Scheduling",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A Combination of lecture and hands-on use of software to develop advanced knowledge and skills necessary to master advanced scheduling techniques for project management and control will be used. No software purchase is necessary.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENCE423 or ENCE662.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE623 or ENCE688S.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE423",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENCE662",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE627",
+    "name": "Project Risk Management",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to identifying, analyzing, assessing, and managing risks inherent to engineering projects. Includes: probability modeling, choice and value theory, schedule and cost risk, risk mitigation and transfer, and contract considerations of project risk. Examples are drawn from construction, software development, systems integration, and other large engineering projects; and cover probability basics, subjective probability, statistical data analysis, introduction to decision theory, Monte Carlo simulation, value of information, and risk-based decision making.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must not have completed ENCE627.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE630",
+    "name": "Environmental and Water Resource Systems I",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Application of statistical and systems engineering techniques in the analysis of information necessary for the design or characterization of environmental or hydrologic processes; emphasis on the fundamental considerations that control the design of information collection programs, data interpretation, and the evolution of simulation models used to support the decision-making process.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE632",
+    "name": "Introduction to Infrastructure and Resilience",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Develops system-level skills for the planning, design, maintenance, and operation of resilient infrastructure systems. Through this course, we will discuss a variety of infrastructure systems, both public and private, and their role in communities before and after disasters. The themes of the course will be grounded in the four phases of emergency management (mitigation, preparedness, response, and recovery) and the role that infrastructure plays in each. Through these applications areas, we will study a variety of conceptual, analytical, and computational models that support informed decision-making for these systems under uncertainty.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENCE302; and ENCE360.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE688U, ENCE632, ENCE489U or ENCE430.",
+      "formerly": "ENCE688U.",
+      "additional_info": "Or students who have taken courses with comparable content may contact the department."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE302",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENCE360",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE633",
+    "name": "Assessment of Natural Hazards for Engineering Applications",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Ensuring the resilience of infrastructure and other engineered systems requires an assessment of the natural hazards to which the systems are exposed. Probabilistic natural hazard assessment evaluates how likely a location is to experience hazard events (e.g., hurricanes or earthquakes) and how likely those events are to cause various impacts (e.g., large surges, intense rainfall, high winds, or ground shaking). This course will review the basic science of natural hazards and provide the foundational concepts of probability and statistics required for developing models to assess the frequency and severity of natural hazards. This course will present methodologies for assessment of multiple types of natural hazards (e.g., seismic, precipitation, riverine, coastal, and wind hazards).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "ENCE302.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE633 or ENCE433.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENCE433."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENCE302",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE634",
+    "name": "Urban Water and Networked Infrastructure Systems",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course examines urban water and networked systems, with emphasis on their modeling, analysis, management, and system-level performance. Topics include urban watersheds and hydrologic processes; drinking-water distribution, urban drainage, and wastewater networks; reliability, resilience, risk, asset management, and interdependencies across natural and engineered systems; foundational graph theory and complex-network analysis; and computational methods including supervised and unsupervised machine learning, neural networks, and graph neural networks. Students will use Python to analyze urban water and other networked natural-engineered systems and complete a research-oriented project integrating domain knowledge with data-driven and AI-based methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE634 or ENCE434.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENCE434."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE640",
+    "name": "Advanced Soil Mechanics",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the use of elastic theory in stress and displacement solutions to geotechnical engineering (soil and rock mechanics). The effect of soil moisture (at rest) relative to effective stress principles, capillary and frost. Exact and numeric techniques for the analysis for soil seepage under isotropic and anisotropic conditions. Classical settlement (consolidation) and compressiblility theories, including finite difference solution for vertical and radial drainage.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ENCE340; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE340",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE641",
+    "name": "Advanced Foundations Systems",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Review of soil properties and subsurface exploration, evaluation and design of shallow foundations, including settlement and bearing capacity of spread footings and mats. Discussion of methods of soil improvement. Analysis and design of deep foundations including single pile, pile load testing, pile group actions, and drilled shaft foundations for both vertical and horizontal loads. Load and resistance factor design concepts will be presented.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "ENCE340; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENCE340",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE645",
+    "name": "Geotechnics of Waste Disposal",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fundamental aspects of geotechnical engineering that apply to problems of waste containment and remediation, basic principles of containment systems, compacted clay liners and clay mineralogy, hydraulic conductivity of compacted soils, methods of laboratory and field hydraulic conductivity measurements, design of waste containment systems, landfill stability and settlement, geosynthetic liners, waste compatibility, contaminant transport through liners, leachate collection systems, gas collection systems, covers and caps.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE489X, ENCE645, or ENCE688X.",
+      "formerly": "ENCE688X.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE647",
+    "name": "Slope Stability and Seepage",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Theoretical and practical aspects of seepage effects, and groundwater flow, review of shear strength principles, flow through porous media, hydraulic conductivity, flow nets, determination of water pressure, seepage forces and quantity of seepage, laboratory and field tests for shear strength, infinite slopes, block analysis, method of slices, seismic analysis of slopes, effective and total stress analysis, computer program for slope stability analysis, slope stability problems in waste disposal, construction excavations, reinforced embankments, embankments on soft ground.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENCE340.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE489A, ENCE647, or ENCE688A.",
+      "formerly": "ENCE688A.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENCE340",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE650",
+    "name": "Process Dynamics in Environmental Systems",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The fundamentals of heterogeneous equilibria, rates of environmental reactions, and flow and material transport or presented. Applications of these principles will be presented to small and large scale environmental problems involving liquid, gas, and solid phases. Both natural and engineered environmental systems will be examined.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "ENCE636.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE651",
+    "name": "Chemistry of Natural Waters",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Application of principles from chemical thermodynamics and kinetics to the study and interpretation of the chemical composition of natural waters is rationalized by considering metal ion solubility controls, pH, carbonate equilibria, adsorption reactions, redox reactions and the kinetics of oxygenation reactions which occur in natural water environments.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE633 or ENCE651.",
+      "formerly": "ENCE633.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE652",
+    "name": "Microbiological Principles of Environmental Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An examination of microbiological principles directly affecting humans and the surrounding environment. Special emphasis is given to the understanding of microbial physiology and in environmental engineering related to water and land systems including aerobic and anaerobic treatment processes involved in nutrient/waste recycling as well as impact of xenobiotic compounds on processes water, soil and sediment.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE637 or ENCE652.",
+      "formerly": "ENCE637.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE655",
+    "name": "Environmental Behavior of Organic Pollutants",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the scientific data needed and methods currently available to assess the environmental risk of organic chemicals. Applications of principles from chemical thermodynamics will be used to study phase-transfer processes of organic pollutants in the environment (solid/water, solid/air, water/air). Physical-chemical properties of organic pollutants will be used to estimate partitioning.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENCE651.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENCE651",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE661",
+    "name": "Project Cost Accounting and Finance",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course reviews the fundamentals of accounting; examines project cost accounting principles, applications, and impact on profitability; examines the principles of activity based costing; covers the elements involved in cash management; introduces the framework for how projects are financed and the potential impact financing has on the projects; and a framework for evaluating PC based systems and what resources are needed for an effective project cost system.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE662",
+    "name": "Introduction to Project Management",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to project management including: overview and concepts of project management (principles, body of knowledge, strategies); planning successful projects (defining, specifying, delivery options, scheduling, budgeting); implementing (organizing the team, work assignments, team building, effective leadership); executing (performance measurement, maintaining the schedule, adjustments/mid-course corrections, record keeping, status reporting, communications, managing conflict, time management); and closeout(performance measurement, maintaining the schedule, adjustments/mid-course corrections, record keeping, status reporting, communications, managing conflict, time management).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE664",
+    "name": "Legal Aspects of Engineering Design and Construction",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines ways in which the legal system affects the design and construction process. Focuses on contract types and the relationships between the parties in different delivery systems. Covers basics of procurement protocols along with negotiating techniques and strategies. Topics include contract law, the relationships between the parties, tort and negligence law, and the statutory principles affecting construction.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Weekly video conference after 7:50 p.m."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE665",
+    "name": "Management of Project Teams",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Experience has shown that really excellent project managers are not only technically competent but that they have above average skills in human relations and communications. The course will prepare project managers to optimize the utilization of their most important resource: people. Relying primarily on a wide range of research and experience in the Project Team, this course will help guide project managers in building the other skills needed to be truly successful in the competitive Project Team.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE666",
+    "name": "Cost Engineering and Control",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analytical techniques to estimate and control project costs, including site investigation, quantity takeoff, work analysis, and bid preparation. Systematic cost control as related to job production and historical data. Includes the fundamentals of different types of cost estimating, the appropriate use of each, and examination of popular software. This course is designed to help students develop the ability to utilize techniques of cost estimating, cost and schedule control and project management as they apply to engineering and construction work. Students will understand why it is crucial to understand the various types of cost estimating and the appropriate use of each, activity-based costing, conceptual estimating and budgeting, unit cost estimating, parametric estimating, detailed estimating, learning curves and progress functions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE670",
+    "name": "Highway Traffic Characteristics and Measurements",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The study of the fundamental traits and behavior patterns of road users and their vehicles in traffic. The basic characteristics of the pedestrian, the driver, the vehicle, traffic volume and speed, stream flow and intersection operation, parking, and accidents.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE672",
+    "name": "Regional Transportation Planning",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Factors involved and the components of the process for planning statewide and regional transportation systems, encompassing all modes. Transportation planning studies, statewide traffic models, investment models, programming and scheduling.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE673",
+    "name": "Urban Transportation",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The contempory methodology of urban transportation planning. The urban transportation planning process, interdependence between the urban transportation system and the activity system, urban travel demand models, evaluation of urban transportation alternatives and their implementation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE674",
+    "name": "Urban Transit Planning and Rail Transportation Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Basic engineering components of conventional and high speed railroads and of air cushion and other high speed new technology. The study of urban rail and bus transit. The characteristics of the vehicle, the supporting way, and the terminal requirements will be evaluated with respect to system performance, capacity, cost, and level of service.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE675",
+    "name": "Airport Planning and Design",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The planning and design of airports including site selection, runway configuration, geometric and structural design of the landing area, and terminal facilities. Methods of financing airports, estimates of aeronautical demand, air traffic control, and airport lighting are also studied.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE677",
+    "name": "OR Models for Transportation Systems Analysis",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fundamental skills and concepts of the quantitative techniques of operations research including: mathematical modeling, linear programming, integer programming, network optimization (shortest paths, minimum spanning trees, minimum cost network flows, maximum flows), heuristics, and basics of probabilistic modeling. Emphasis on the application of these techniques to problems arising in transportation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE682",
+    "name": "Innovations in Materials and Technologies for Future Civil Infrastructure",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The future of civil infrastructure depends on novel materials that are stronger, smarter, and more sustainable, as well as new construction technologies that are faster, more reliable, and less labor-intensive. This course explores the latest breakthroughs in civil engineering materials and technologies. Students will explore how cutting-edge materials and construction technologies are transforming the civil engineering practice. Through lectures, assignments, hands-on demonstrations, and projects, students gain the skills to innovate, design, and implement next-generation materials and technologies that help to tackle the urgent challenges in sustainable and digital civil infrastructure.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of the ENGR-Civil and Environmental Engineering department.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE482 or ENCE682.",
+      "formerly": null,
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course ENCE300.  Jointly offered with: ENCE482."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688B",
+    "name": "Advanced Topics in Civil Engineering; Probability Graphical Models",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688D",
+    "name": "Advanced Topics in Civil Engineering; Multiphysics Modeling for Geotechnical and Geoenvironmental Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites:  ENCE 340 or equivalent. This course focuses on the application of computational modeling techniques with a strong emphasis on the finite element method (FEM) to solve complex problems in geotechnical and geoenvironmental engineering. Students will learn to analyze stress-deformation, fluid flow, and coupled multiphysics processes in porous geomaterials. The emphasis will be on analyzing and modeling of stress-strain behavior in saturated and unsaturated soils, consolidation and unsaturated flow processes, waste containment and landfill barrier system performance, and coupled flow phenomena in climate-resilient and sustainable geosystems. Additional topics include data-informed modeling, machine learning integration, and AI-enhanced simulations for geotechnical and geoenvironmental applications.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688E",
+    "name": "Advanced Topics in Civil Engineering; Bioremediation",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688F",
+    "name": "Advanced Topics in Civil Engineering; Teaching and Learning Practicum",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688G",
+    "name": "Advanced Topics in Civil Engineering; Survey Methods and Data Analytics for Transportation",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "This course will cover the fundamentals of survey instrument design, including sampling procedures, and will expose students to key transportation data sources. These include the National Household Travel Survey, Sated Preference data, and large-scale data derived from passenger and freight trajectories.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688I",
+    "name": "Advanced Topics in Civil Engineering; Discrete Choice Analysis",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course introduces the theory and practice of discrete choice analysis, with a particular emphasis on applications in transportation and related fields. The course covers econometric approaches to modeling individual choice behavior, including the formulation, estimation, interpretation, and application of discrete choice models. Students willllearn the theoretical foundations of random utility models and gain hands-on experience applying these methods to real-world datasets.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688K",
+    "name": "Advanced Topics in Civil Engineering; Flow in Open Channels and Conveyance Structures",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688M",
+    "name": "Advanced Topics in Civil Engineering; Pavement Engineering: Design, Materials, and Emerging Technologies with AI/ML Applications",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course introduces the principles and practices of pavement engineering, with a special emphasis on integrating artificial intelligence (AI) and machine learning (ML) into pavement evaluation, design, and management. Students will gain a strong foundation in pavement materials, structural design, and mechanistic-empirical methods, while exploring advanced computational tools for predictive modeling, image-based condition assessment, and intelligent pavement management.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688N",
+    "name": "Advanced Topics in Civil Engineering; Railway Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688O",
+    "name": "Advanced Topics in Civil Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688P",
+    "name": "Advanced Topics in Civil Engineering; Data Mining and Machine Learning for the Build Environment",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688T",
+    "name": "Advanced Topics in Civil Engineering; Disaster Resilience Seminar",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "This seminar with address varied topics in identifying, analyzing, assessing, and managing engineered systems resilient to natural, anthropogenic, and other hazards. This seminar series comprises guest lectures and internal faculty and student presentations on topics related to disaster resilience. Examples are drawn from foundational concepts; hazard science; planning, engineering, and design; risk and resilience assessment; and implementation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688W",
+    "name": "Advanced Topics in Civil Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688X",
+    "name": "Advanced Topics in Civil Engineering; Fundamentals of Probability and Statistics for Civil Engineering Research",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites: Calculus, linear algebra, basic knowledge of coding language (MATLAB, R, or Python). This class provides graduate students in civil engineering with the foundational knowledge of probability and statistics needed to embark on more advanced study. The approach to probability and statistics is tailored to the problems typically encountered in civil engineering applications. In addition, this course allows students to enhance their skills in processing, visualizing, and analyzing data using widely accepted coding environments.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE688Y",
+    "name": "Advanced Topics in Civil Engineering; Research Methods Seminar",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Intended for PhD and MSc students engaged in or contemplating dissertation or thesis research. It is strongly recommended for PhD candidates to develop their research topic and build strong research capability. The course provides a sound understanding of the enterprise of engineering research, from selecting a thesis topic, to the development of a research proposal, to planning and executing a research plan, to writing a dissertation and publishable articles. Students will review published research reports, conduct a literature survey, and write a preliminary research proposal. Students will carry out assignments involving design of small experiments, and learn how to statistically analyze data and report results. The course comprises lectures from PM faculty and guest lecturers. See instructor for details pertaining to in-person class meetings.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE689",
+    "name": "Seminar",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Majors only. Other majors require permission of department.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE689F",
+    "name": "Seminar; Infrastructure Sustainability & Condition Assessment with NDEs",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Cross-listed with ENCE489F. Credit granted only for ENCE689F or ENCE489F.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE689H",
+    "name": "Seminar; Innovations in Materials and Technologies for Future Civil Infrastructure",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Cross-listed with ENCE489H. Credit granted only for ENCE689H or ENCE489H.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE689T",
+    "name": "Seminar; Transportation Engineering, Economics, and Policy",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The transportation system moves people and goods around the world, but transportation has downsides: harming local air quality, contributing to climate change, causing traffic accidents, and wasting people's time on congested roads. Mitigating these downsides will require new policies, new technologies, and new decisions by households and businesses. Focusing on the US transportation system, students will apply an integrated economics, policy, and engineering perspective to analyze transportation's most pressing challenges. Students are expected to have some background in one of the three disciplines--economics, engineering, or policy--but not all three. The beginning of the semester will include tutorials for students without much economics or engineering background.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AREC466, ENCE489T, or ENCE689T.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE689W",
+    "name": "Seminar; Design of Mass Timber",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE689X",
+    "name": "Seminar; Statistical and Machine Learning Models for Natural Hazards Prediction",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with ENCE489X.  Infrastructure and other engineered systems are exposed to a variety of natural hazards, such as precipitation, high winds, storm surge, and earthquake-induced ground shaking. Assessment of the risks these hazards pose to engineered systems often involves the development of models to predict hazard severity. While hazard severity prediction models may involve a range of techniques, this course centers on prediction models that involve statistical and machine-learning approaches. Specifically, this course will focus on the practical application of statistical and machine learning regression models, including data processing, model specification, model development, and model assessment within the context of natural hazard predictions. Models selected for consideration in this course (e.g., linear/non-linear models, tree-based approaches, neural networks,and Gaussian process regression) are informed by present-day practices for multiple types of natural hazards.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENCE489X or ENCE689X.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE710",
+    "name": "Steel Structures I",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Moment connections of beams and columns. Wind bracing connections. Plate girders. Floor systems for buildings. Strengthening of beams and trusses. Corrosion control. Fatigue and fracture.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "ENCE656.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE713",
+    "name": "Concrete Structures I",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The behavior and strength of reinforced concrete members under combined loadings, including the effects of creep, shrinkage and temperature. Mechanisms of shear resistance and design procedures for bond, shear and diagonal tension. Elastic and ultimate strength analysis and design of slabs. Columns in multistory frames. Applications to reinforced concrete structures.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "ENCE753.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE715",
+    "name": "Earthquake Engineering",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Review of SDOF and MDOF structural dynamics; characteristics of earthquakes; philosophies of seismic design; elastic and inelastic response spectra; design for ductility; principles of capacity design; design of structural systems requiring special performance criteria.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "ENCE755.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE741",
+    "name": "Earth Retaining Structures",
+    "dept_id": "ENCE",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to types and uses of earth retaining structures, and lateral earth pressure concepts and theories. Analysis and design of retaining walls and shoring structures and their bracing systems. These include conventional retaining walls, mechanically stabilized earth walls, cantilever and anchored sheet piling, cellular cofferdams, braced cuts, soil nailing, and the design of tiebacks and anchors. Load and resistance factor design concept will be presented.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE799",
+    "name": "Master's Thesis Research",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Majors only. Other majors require permission of department.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "ENCE",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENCE899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "ENCE",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "Majors only. Other majors require permission of department.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

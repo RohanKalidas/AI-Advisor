@@ -1,0 +1,1445 @@
+[
+  {
+    "course_id": "MUED155",
+    "name": "Fundamentals for the Classroom Teacher",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The fundamentals of music theory and practice, related to the needs of the classroom and the kindergarten teacher.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in one of the following programs (Early Childhood Education; Elementary Education) ; or must be a Pre-Elementary Education major; or must be a Pre-Early Childhood Education major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED186",
+    "name": "Pre-professional Experiences I",
+    "dept_id": "MUED",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "An orientation into the role of the music teacher in the school and community. On-site school visits at elementary, middle and high school levels form the basis for discussion and exploration of all facets of the music education profession.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Fulfills the College of Arts and Humanities requirement for ARHU158."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED187",
+    "name": "Pre-Professional Experiences II",
+    "dept_id": "MUED",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Regular on-site school visitation at elementary, middle and high school levels arranged to expand student understandings and reflections of music instruction in classroom settings.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MUED186.",
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MUED186",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED213",
+    "name": "String Technique and Pedagogy I",
+    "dept_id": "MUED",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "A study of violin, viola, cello and bass technique and pedagogy; beginning level. Emphasizes group process playing and teaching.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED215",
+    "name": "Woodwind Technique and Pedagogy",
+    "dept_id": "MUED",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Playing experience on instruments of the woodwind family. Historical and acoustical background. Basic concepts of teaching. Methods and materials. Techniques of individual and class instruction.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ARHU-School of Music department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED216",
+    "name": "Percussion Technique and Pedagogy",
+    "dept_id": "MUED",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Playing experience on percussion instruments. Historical and acoustical background. Scoring for percussion. Principles of improvisation. Basic concepts of teaching. Methods and materials. Techniques of individual and class instruction.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED217",
+    "name": "Brass Instrument Technique and Pedagogy",
+    "dept_id": "MUED",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Playing experience on instruments of the brass family. Historical and acoustical background. Principles of improvisation. Basic concepts of teaching. Methods and materials. Techniques of individual and class instruction.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED305",
+    "name": "Marching Band Techniques",
+    "dept_id": "MUED",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Designed to aid the student in learning how to prepare, organize, teach, and rehearse the contemporary high school marching band. Through class discussions, practical assignments, guest lecturers and audio/visual aids, students will gain a command of the terminology, pedagogy, and structure of a marching ensemble and its potential.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": "MUED499M or MUED305.",
+      "formerly": "MUED499M.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED311",
+    "name": "Teaching Elementary Instrumental Music I",
+    "dept_id": "MUED",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Prepare instrumental-emphasis music education majors to synthesize the knowledge and skills that will enable them to teach fundamental musical skills at the elementary level.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MUED187.",
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MUED187",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED320",
+    "name": "Teaching Secondary Instrumental Music I",
+    "dept_id": "MUED",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Prepare instrumental-emphasis music education majors to synthesize the knowledge and skills that will enable them to extend secondary-level musical skill through planned instruction and development of teaching materials.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MUED187.",
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MUED187",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED322",
+    "name": "Teaching General Music I",
+    "dept_id": "MUED",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Teaching General Music I is designed as a fundamental music methods course for students who are preparing for a career in general music. This course will focus on developmentally appropriate teaching practices for building musicianship in a general music setting.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MUED187 and MUED186.",
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": "MUED222 or MUED322.",
+      "formerly": "MUED222.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MUED187",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MUED186",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED333",
+    "name": "Classroom Vocal Pedagogy",
+    "dept_id": "MUED",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "An introduction to the fundamentals of group vocal pedagogy for the choral and general classroom teacher, including the teaching of posture, breathing, resonance, registration, articulation and foreign language diction as appropriate to needs of the child or adolescent singer in K-12 classroom settings.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MUED187 and MUED186.",
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MUED187",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MUED186",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED342",
+    "name": "Technology for Music Education",
+    "dept_id": "MUED",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Technology has profoundly remade nearly every facet of music, musicianship, and audience experience, including the education of music students. From the impact of recording, to the informational revolution of the internet, to the global economy, technology has accelerated the rate of change in our society and will likely continue to play a central role in the evolution of humanity. This course explores the broad dimensions of technology as they impact the lives of teachers and students in music education.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": "MUED342 or MUED499T.",
+      "formerly": "MUED499T.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED411",
+    "name": "Teaching Elementary Instrumental Music II",
+    "dept_id": "MUED",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Prepare instrumental-emphasis music education majors to synthesize the knowledge and skills that will enable them to develop and/or maintain an exemplary curricular-oriented, research-based, comprehensive elementary instrumental music program.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MUED320 and MUED311.",
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MUED320",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MUED311",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED420",
+    "name": "Teaching Secondary Instrumental Music II",
+    "dept_id": "MUED",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Prepare instrumental-emphasis music education majors to synthesize the knowledge and skills that will enable them to develop and/or maintain an exemplary, curricular-oriented, research-based, comprehensive secondary instrumental program.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MUED320 and MUED311.",
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MUED320",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MUED311",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED422",
+    "name": "Teaching General Music II",
+    "dept_id": "MUED",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Designed as an advanced music methods course and field experience for students who are preparing for a career in general music. The field experience is a practicum that is co-supervised by the university instructor and a general music educator.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MUED322.",
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MUED322",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED433",
+    "name": "Teaching Choral Music",
+    "dept_id": "MUED",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Preparation for teaching choral classes through the integration of conducting technique, vocal pedagogy, knowledge of repertoire, and the application of appropriate instructional strategies in the context of peer teaching and field experience assignments.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MUED422.",
+      "coreqs": null,
+      "restrictions": "Must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": "MUED472 or MUED433.",
+      "formerly": "MUED472.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MUED422",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED474",
+    "name": "Field Experiences: Pre-Student Teaching",
+    "dept_id": "MUED",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Field experiences to fulfill teaching requirements in K-12 music teacher education program.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MUED420 and MUED411; or (MUED433 and MUED422).",
+      "coreqs": null,
+      "restrictions": "Permission of ARHU-School of Music department; and senior standing.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MUED420",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MUED411",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MUED433",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MUED422",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED484",
+    "name": "Student Teaching in Elementary School: Music",
+    "dept_id": "MUED",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "Fulfills elementary teaching requirements in K-12 music teacher education program. Limited to music education majors who have previously applied.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": "MUED494.",
+      "restrictions": "Permission of ARHU-School of Music department; and must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [
+      "MUED494"
+    ],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED494",
+    "name": "Student Teaching in Secondary School: Music",
+    "dept_id": "MUED",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "Fulfill secondary teaching requirements in K-12 music teacher education program. Limited to music education majors who have previously applied.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": "MUED484.",
+      "restrictions": "Permission of ARHU-School of Music department; and must be in Music Education program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students must pay a $750.00 student teaching fee."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [
+      "MUED484"
+    ],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED499B",
+    "name": "Workshops, Clinics, Institutes; Music, Belonging, and Social Change",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED669",
+    "name": "Domain Project in Music Education I",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED672",
+    "name": "Advanced Instrumental Methods in Music Education",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Teaching instrumental music in the K-12 setting, including recruiting, literature selection, curriculum, rehearsal techniques, and pedagogical approaches.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ARHU-School of Music department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED679",
+    "name": "Domain Project in Music Education II",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED689",
+    "name": "Domain Project in Music Education III",
+    "dept_id": "MUED",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED690",
+    "name": "Research Methods in Music and Music Education",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The application of methods of research to problems in the fields of music and music education. The preparation of bibliographies and the written exposition of research projects in the area of the student's major interest.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED692",
+    "name": "Foundations and Perspectives of Music Education",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to historical, sociological, and philosophical perspectives of music education.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ARHU-School of Music department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED697",
+    "name": "Curriculum & Assessment in Music Education",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Theoretical and practical knowledge related to curriculum,assessment, and evaluation in music education. Course topics include: a) aspects of philosophy,sequencing, and design in music curricula; b) reliability, validity, and fairness in assessment; c) planning for and designing assessment of student knowledge and skills; d) policy, procedures, and outcomes associated with music teacher evaluation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED698D",
+    "name": "Current Trends in Music Education; Marching Band Techniques",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED698Q",
+    "name": "Current Trends in Music Education; Qualitative and Mixed Methods Research in Music Education",
+    "dept_id": "MUED",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED698T",
+    "name": "Current Trends in Music Education",
+    "dept_id": "MUED",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED698V",
+    "name": "Current Trends in Music Education; Vocal Pedagogy for the Choral Conductor",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED699B",
+    "name": "Workshops, Clinics, Institutes; Music, Belonging, and Social Change",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED699T",
+    "name": "Workshops, Clinics, Institutes",
+    "dept_id": "MUED",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED729",
+    "name": "Doctoral Colloquium in Music Education",
+    "dept_id": "MUED",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED780",
+    "name": "Seminar in Music Teacher Education",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Development of knowledge and skills necessary for music teacher educators. Topics include history of and reform movements in music teacher education, recruitment, education and certification of music teachers and inservice programs.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be enrolled in PhD music education program or permission of division.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED785",
+    "name": "Teaching Music in Higher Education",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prepare students for music faculty positions in higher education institutions. The course readings, discussions, assignments, and experiences are aimed to develop the knowledge, skills, and dispositions necessary to be a successful member of the faculty at a variety of institutions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MUED790",
+    "name": "Design and Analysis of Research in Music Education",
+    "dept_id": "MUED",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced applications of quantitative and qualitative social science research paradigms to research problems in the field of music education. Topics include the formation of researchable questions; the design of experimental, quasi-experimental, descriptive, and qualitative research studies; and the analysis and interpretation of research data.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students must have completed a college-level statistics course."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

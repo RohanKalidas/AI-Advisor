@@ -1,0 +1,2924 @@
+[
+  {
+    "course_id": "PHIL100",
+    "name": "Introduction to Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the literature, problems, and methods of philosophy either through a study of some of the main figures in philosophic thought or through an examination of some of the central and recurring problems of philosophy.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL101",
+    "name": " AI and the Human Experience",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Broad overview of key concepts in artificial intelligence (AI) from the perspective of the humanities. Topics may include: the ethics and safety of AI deployment, AI and social justice, AI creativity and art, AI rationality, and the opportunities AI technology presents for advancing scientific understanding and enhancing human well-being. Students will also be introduced to a range of modern AI technologies, such as recommender systems, large-language models, facial recognition, and predictive analytics, critically addressing discussing both their positive impacts and potential negative consequences.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL209M, PHIL101 or HCAI 101.",
+      "formerly": "PHIL209M and PHIL101.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL121",
+    "name": "Programming for AI 1",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Designed for students with little to no prior programming experience to build a solid foundation in Python programming and the problem-solving skills essential for working with AI. Students will learn variables, data types, conditionals, loops, functions, input/output, and basics of object-oriented programming. Practical skills include setting up a development environment, using Jupyter notebooks, and version control with Git. Students will actively write, analyze, test, and debug code in and out of class. Beyond coding, students will learn to state problems clearly, break them into parts, track down mistakes, and evaluate AI-generated solutions. This is the first course in a two-course sequence introducing students to important topics in programming, specifically tailored for Artificial Intelligence (AI) applications.",
+    "gen_ed": [
+      [
+        "FSAR"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "HCAI121 or PHIL121.",
+      "formerly": "PHIL121.",
+      "additional_info": "This is the first course in a two-sequence set of courses on Programming for AI.   Designed for students with little to no prior programming experience to build a solid foundation in Python programming and the problem-solving skills essential for working with AI. Students will learn variables, data types, conditionals, loops, functions, input/output, and basics of object-oriented programming. Practical skills include setting up a development environment, using Jupyter notebooks, and version control with Git. Students will actively write, analyze, test, and debug code inand out of class. Beyond coding, students will learn to state problemsclearly, break them into parts, track down mistakes, and evaluate AI-generated solutions. This is the first course in a two-course sequence introducingstudents to important topics in programming, specifically tailored for Artificial Intelligence (AI) applications."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL140",
+    "name": "Contemporary Moral Issues",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The uses of philosophical analysis in thinking clearly about such widely debated moral issues as abortion, euthanasia, homosexuality, pornography, reverse discrimination, the death penalty, business ethics, sexual equality, and economic justice.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL170",
+    "name": "Introduction to Symbolic Logic",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course will introduce the basic concepts and techniques of modern symbolic logic, with an emphasis on developing skills in two areas: first, translating between ordinary language and logical notation; second, establishing the validity or invalidity of arguments using the methods of truth tables, deductions, and countermodels. Although the subject of symbolic logic was developed by mathematicians and philosophers for their own special purposes (which we will discuss), logical concepts and techniques have found applications in a variety of disciplines, including computer science, economics, law, linguistics, and psychology. We may also consider some of these applications.",
+    "gen_ed": [
+      [
+        "FSAR"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL202",
+    "name": "Know Thyself: Wisdom Through Cognitive Science",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "How do we improve our decision making? Cognitive science demonstrates that self-knowledge isn't as easy as we think, and that there are numerous biases and fallacies that impact our decision-making in ways that are hard for us to be aware of. In this course you will learn what some of these are and how they have been discovered, and you will explore potential strategies for avoiding these fallacies and for making wiser choices.",
+    "gen_ed": [
+      [
+        "DSHS"
+      ],
+      [
+        "DSHU",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL209N or PHIL202.",
+      "formerly": "PHIL209N.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL203",
+    "name": "The Rights and Wrongs of Killing People",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Virtually everyone thinks it's permissible to kill people only in special circumstances. But why is killing usually wrong? Is it ever acceptable to kill an innocent human being intentionally? This course raises these and related questions and examines cases such as terrorism, suicide, abortion, euthanasia, the death penalty, war. Except for a brief discussion of animals, all the controversies considered deal with killing and causing death to human beings.",
+    "gen_ed": [
+      [
+        "DSHU",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL209J or PHIL203.",
+      "formerly": "PHIL209J.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL205",
+    "name": "Are Sports Ethical?",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Things happen routinely in sports that would seem morally unacceptable in other context: violence between the participants, attempts to trick the referee, fans hoping that some players would do embarrassingly badly, spectators feeling anger towards whole nations. Nonetheless, all of this may seem reasonable and even justifiable within a sporting context. This course will investigate the ethical structure of sports, and what it tells us about the ethics of everyday life. Philosophy will provide the primary disciplinary context, but we will also think about sociological, legal and anthropological perspectives on sports. Issues will include the nature of sportsmanship, what types of violence in sports are acceptable, drug use in sports, what it means to be a fan (for example, asking why loyalty to your team is valuable) and how our view of sports interacts with our view of nations. By the end of the course you should have gained familiarity with a variety of ethical concepts and a sensitivity to the ethical issues in sports. You should also find that by thinking about morality in the context of sports, you will look at larger ethical issues in new ways.",
+    "gen_ed": [
+      [
+        "DSHU",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL205, PHIL209G, or HONR229E.",
+      "formerly": "HONR229E.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL209F",
+    "name": "Philosophical Issues; Fairness",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Discussions about fairness have long been central to game theory, social  choice theory, political philosophy, and ethics. These fields examine equitable resource distribution, just decision-making, and conflict resolution that respects everyone s rights and interests. The rise of AI---especially machine learning---extends these concerns to algorithms that may amplify existing biases. This course investigates how fairness shapes individual and collective choices and how it is incorporated into both human and automated decision-making systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL209L",
+    "name": "Philosophical Issues; Programming for AI 2",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introductory course on core topics essential for understanding and working with AI, including Python programming, logic, probability, and statistics. Students will develop practical skills using NumPy, SciPy, pandas, and Matplotlib for numerical computation, data manipulation, andvisualization. Beyond coding, students will learn to connect mathematical concepts to computational problems, analyze algorithm efficiency, and evaluate AI-generated solutions. This course is recommended for studentswho have either taken Programming for AI 1, or who have some familiaritywith programming already and an interest in logic and mathematics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL209M",
+    "name": "Philosophical Issues; AI and the Human Experience",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course offers a broad overview of key concepts in artificial intelligence (AI) from the perspective of the humanities. Topics include: central applications, the ethics of AI deployment, the way it interacts with social justice, the space for AI creativity and art, the degree to which AI systems are rational, and the opportunities AI technology presents for advancing scientific understanding and enhancing human well-being. Throughout the course, students will explore fundamental questions about AI, as well as its historical development. They will also be introduced to a range of modern AI technologies, such as recommender systems, large-language models, facial recognition, and predictive analytics, discussing both their positive impacts and potential negative consequences.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL210",
+    "name": "Philosophy of the Universe",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An exploration of how philosophy can help us understand our place in the cosmos. The course covers a variety of topics at the intersection of science and philosophy, such as: How does the world we observe emerge from the microscopic world science tells us about? What are laws of nature? What is time? What is life? The emphasis is not on leading students to particular conclusions about these topics. Instead, it is to learn how to ask these questions critically and to understand what would count as relevant evidence for an answer.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL209U or PHIL210.",
+      "formerly": "PHIL209U.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL211",
+    "name": "AI & ETHICS",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to a major subfield of contemporary Philosophy, namely applied ethics, and the experience of using some major tools in the practice of philosophy more generally, namely, the construction and formal evaluation of arguments, conceptual analysis, the use of thought experiments, and clear, direct and persuasive writing. Learning how to execute the latter will involve an intense iterative process. The substantive focus of the course will be the ethical evaluation of Artificial Intelligence (AI) in some of its current and potentially future incarnations. We'll examine algorithmic opacity, algorithmic bias and decision-making, autonomous weapons systems, human-robot interaction, and artificial moral agents, in order to uncover what, if any, ethical issues they give rise to.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL209D or PHIL211.",
+      "formerly": "PHIL209D.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL220",
+    "name": "Bioethics: Regulating Right and Wrong",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Bioethicists formulate ethical guidelines. They answer questions such as: When life-saving health resources are scarce, who should get them? Should we increase supply of one such resource, kidneys, by buying them from living \"donors\"? If drug trials in developing countries benefit patients who consent to participate, are the trials ethical, even if the same research would be forbidden in the US? If a sick person aims to hasten her death, how, if at all, might her doctor permissibly help her? In this course, students construct and defend ethical rules in four domains: research ethics, allocation of scarce resources, markets in organs, and physician-assisted dying.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ],
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL209A or PHIL220.",
+      "formerly": "PHIL209A.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL236",
+    "name": "Philosophy of Religion",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A philosophical study of some of the main problems of religious thought: the nature of religious experience, the justification of religious belief, the conflicting claims of religion and science, and the relation between religion and morality.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL236 or RELS236.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: RELS236."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "RELS236"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL245",
+    "name": "Political and Social Philosophy I",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A critical examination of such classical political theories as those of Plato, Hobbes, Locke, Rousseau, Mill, Marx, and such contemporary theories as those of Hayek, Rawls, and recent Marxist thinkers.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL250",
+    "name": "Philosophy of Science I",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Main issues in the philosophy of science. Special attention to the ways scientific developments have influenced the philosophy of science and how philosophy of science has influenced scientific progress. Case studies of selected historical episodes in which science and philosophy have interacted significantly, focusing on the physical, biological, or social sciences.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL271",
+    "name": "Symbolic Logic",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course provides students with a thorough treatment of the basic concepts and techniques of modern symbolic logic, through classical first-order logic with identity.  We will concentrate on the construction of natural deduction proofs and on the evaluation of logical statements in semantic models. Along the way, we will study some of the concepts from set theory (sets, functions, relations) used in the definition of semantic models for logical systems.  We may also introduce some alternative, or non-classical logics. Although the subject of symbolic logic was developed by mathematicians and philosophers for their own special purposes (which we will discuss), logical concepts and techniques have found applications in a variety of disciplines, including computer science, economics, law, linguistics, and psychology. We may also consider some of these applications.",
+    "gen_ed": [
+      [
+        "FSAR"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: PHIL170."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL308F",
+    "name": "Studies in Contemporary Philosophy; .                                                           Concepts of AI",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL310",
+    "name": "Ancient Greek and Roman Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A study of the origins and development of philosophy in ancient Greece and Rome, focusing on Socrates, Plato, Aristotle, the Epicureans, and Stoics.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL310, CLAS310, or PHPE308Y.",
+      "formerly": null,
+      "additional_info": "Recommended: At least one PHIL course. Cross-listed with: CLAS310, PHPE308Y. Cross-listed with PHPE308Y and CLAS310. Credit only granted for PHIL310, PHPE308Y, or CLAS310."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CLAS310",
+      "PHPE308Y"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL318G",
+    "name": "Studies in Epistemology/Metaphysics; Philosophy and Emotion",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In this class, we'll be discussing the metaphysics and epistemology of emotion. Topics include: the temporality of emotions, how emotions change over time and the relationship between emotions and rationality. Some reference will be made to cognitive science as well as AI ('affective computing.') Readings from classic philosophy sources as well as from literature.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL318R",
+    "name": "Studies in Epistemology/Metaphysics; Equalities and Inequalities in Ethics, Economics and Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with PHPE308J.  In this course, we look into some of the ways in which philosophers and economists have discussed the concepts of equality and inequality and why they are or are not morally significant. Writers such as Sen, Piketty, Parfit, Temkin, Dworkin, Anderson and others will be discussed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL318R or PHPE308J.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL320",
+    "name": "Knowing Oneself and Knowing the World: Early Modern Philosophy from Descartes to Kant",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A study of major philosophical issues of the 16th, 17th, and 18th centuries through an examination of such philosophers as Descartes, Spinoza, Leibniz, Cavendish, Locke, Berkeley, Hume and Kant",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: At least one PHIL course."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL328J",
+    "name": "Studies in the History of Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to modern Jewish philosophy, focusing in particular on the efforts of modern Jewish philosophers to reconceptualize their religious tradition along the lines of modern philosophy. Philosophers to be studied in this course include Baruch Spinoza, Moses Mendelssohn, Hermann Cohen, Franz Rosenzweig, Martin Buber, Hannah Arendt, Leo Strauss, and Emmanuel Levinas. Cross-listed with JWST419F and JWST419F. Credit granted only for PHIL328J, JWST619F, or JWST419F.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL338C",
+    "name": "Studies in Value Theory; Sexual Ethics",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with PHPE308Z.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL338C or PHPE308Z.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL338F",
+    "name": "Studies in Value Theory; Philosophy of Gender",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL338R",
+    "name": "Studies in Value Theory; Life's Meaning",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course will introduce students to a range of questions concerning life's meaning. What is the meaning of life? Does it have a single meaning or any meaning(s) at all? What kind of meaning is even at issue when we inquire into life's meaning? Is a meaningful life a good life? Are things like pleasure, knowledge, beauty, or achievements ingredients of a good life? Why if so? If life can be meaningful, then it seems like it makes sense to want it to never end- it makes sense to want to be immortal. But does it? Could an immortal life be a meaning ful life? If not, then that seems to suggest that death isn't so bad. But death also seemsquite bad! What is it about death that makes it bad? Is it possible to make sense of death in a philosophically rigorous way? These are some of the many questions that will be explored in this course, using texts and tools from the intellectual tradition of contemporary analytic Western philosophy.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL338T",
+    "name": "Studies in Value Theory; Philosophy of Tax Law",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with PHPE308T. Credit granted only for PHIL338T or PHPE308T. In this class we will critique and construct philosophical arguments in support or in opposition to real, contemporary tax policy or proposals, investigating philosophical topics like: the entitlement to pre-tax income, the deontology of property rights, state and individual duties toward the very young and the very old, and varied conceptions of vertical and horizontal equity. Constitutional and Historical topics include: Hylton vs. the United States, the 16th Amendment, The Hyde Amendment, and Moore vs. the United States. Applied topics include: The State and Local Tax Deduction; Corporate Taxes; The Earned Income Credit; Tax treatment of investment income - including capital gains and distributions; Individual & Employer-Sponsored Retirement Arrangements; 529 Accounts; the effect of marriage on taxes; Social Security Tax; The Estate Tax; the Step-Up Cost Basis vs. the Carryover Cost Basis for inherited securities; Grantor trusts; Excise tax; and Reparations (e.g. for slavery) handled within the tax code. We will also consider various proposals for tax incentives aimed at resolving the falling birthrate.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL341",
+    "name": "Ethical Theory",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A critical examination of classical and contemporary systems of ethics, such as those of Aristotle, Kant, Mill, and Rawls.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "6 credit hours in philosophy.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: At least one PHIL course."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "6 credit hours in philosophy"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL344",
+    "name": "Philosophy of Race",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A survey of philosophical arguments involving race and racism. Guiding questions will include: How have philosophers and scientists conceived of the concept of race? Is race a coherent concept? Does it help us explain differences in performance and behavior? What makes racism, racial prejudice, and discrimination wrong? What is the point of equality? Do we owe reparations to victims of racism?",
+    "gen_ed": [
+      [
+        "DVUP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL344 or PHIL308Y.",
+      "formerly": "PHIL308Y.",
+      "additional_info": "Cross-listed with PHPE308O. Credit only granted for PHIL344 or PHPE308O."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "PHPE308O"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL347",
+    "name": "Philosophy of Law",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examination of fundamental concepts related to law, e.g. legal systems, law and morality, justice, legal reasoning, responsibility.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL347 or PHIL447.",
+      "formerly": "PHIL447.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL360",
+    "name": "Philosophy of Language",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The nature and function of language and other forms of symbolism from a philosophical perspective.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "1 course from the following: LING311, PHIL170, PHIL218, or PHIL250; or permission of ARHU-Philosophy department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "LING350 or PHIL360.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: LING350. Cross-listed with LING350. Credit granted only for PHIL360 or LING350."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "1 course from the following: LING311, PHIL170, PHIL218, or PHIL250"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ARHU-Philosophy department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "LING350"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL362",
+    "name": "Theory of Knowledge",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Some central topics in the theory of knowledge, such as perception, memory, knowledge, and belief, skepticism, other minds, truth, and the problems of induction.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "PHIL462.",
+      "additional_info": "Recommended: At least one PHIL course."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL364",
+    "name": "Metaphysics",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The study of some central metaphysical concepts and issues including the nature and validity of metaphysical thinking, universals, identity, substance, time, God, and reality.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": "PHIL464.",
+      "additional_info": "Recommended: At least one PHIL course."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL366",
+    "name": "Philosophy of Mind",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to core issues in the philosophy of mind, focusing especially on the basic metaphysical question of dualism versus physicalism.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: At least one PHIL course."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL370",
+    "name": "Logical Theory I: Metatheory",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course is an introduction to logical \"metatheory\", that is, to logical reasoning about logic systems themselves.  Topics include alternative alternative proof-theoretic presentations of logical systems as well as soundness and completeness theorems for propositional and first-order logic.  Along the way, we will deepen our understanding of the elementary set-theoretic concepts underlying first order logic. Other topics may include basic results in the semantics of first order logic (such as the Craig interpolation theorem, the Beth definability theorem, or the Lowenhein-Skolem theorem).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: PHIL271 or CMSC250; or permission of the instructor."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL386",
+    "name": "Experiential Learning",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Restriction: Permission of ARHU-Philosophy department; and junior standing or higher.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Consult Director of Undergraduate Studies: Rachel Singpurwalla. Prerequisites: 12 credit hours of philosophy and 3.0 GPA. Carries no credit toward philosophy major."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL408F",
+    "name": "Topics in Contemporary Philosophy; A Gentle Introduction to Machine Learning",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with PHPE408J.  This course will introduce students to the main ideas behind machine learning. This includes both the theoretical underpinnings of and the practical tools used to implement machine learning algorithms. Along theway we will touch on a number of philosophical and ethical issues that arise when using machine learning tools. The course will be self-contained. However, while the course does not have any math or programming prerequisites, the course will include programming exercises and will discuss a number of mathematical ideas.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL408F or PHPE408J.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL408J",
+    "name": "Topics in Contemporary Philosophy; The Ethics of Migration:  Borders, Immigrants, and Emigrants",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with PHPE408Z and PHIL408M. Credit granted only for PHIL408J or PHPE408Z or PHIL408M. Immigration is a defining issue of our time, at the heart of political debates across the globe. The key question here is, should nations welcome more migrants or impose stricter border controls? The debates on this question often focus on empirical questions: how immigration affects wages, economic growth, and social well-being. But immigration also raises fundamental ethical and normative questions: Do states have a moral right to close their borders? Is there a human right to migrate? Or perhaps individuals have a moral duty to stay or to leave their home country? In this course we will explore the rich philosophical literature from recent decades on these and on related questions.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL408M",
+    "name": "Topics in Contemporary Philosophy; The Ethics of Migration:  Borders, Immigrants, and Emigrants",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL408P",
+    "name": "Topics in Contemporary Philosophy; Philosophy of Psychiatry",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL408Q",
+    "name": "Topics in Contemporary Philosophy; Fairness",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL409J",
+    "name": "Advanced Studies in Contemporary Philosophy; Social Ontology",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Social ontology - Participants in this course will inquire into the nature of various categories of social significance. All of the readingsfor this course will be contemporary articles or books in the analytic, Western tradition. No content familiarity will be assumed; some familiarity with philosophy s aims and methods will be. Any open minded individual with an interest in metaphysics and the social world around them will find themselves at home in this seminar.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL412",
+    "name": "The Philosophy of Plato",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A critical study of selected dialogues.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL412 or PHPE408J.",
+      "formerly": null,
+      "additional_info": "Recommended: At least two PHIL courses.Cross-listed with PHPE408J."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "PHPE408J"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL414",
+    "name": "The Philosophy of Aristotle",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A critical study of selected portions of Aristotle's writings.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: At least two PHIL courses."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL418O",
+    "name": "Topics in Epistemology/Metaphysics; Heidegger: Ontology, Temporality and Truth",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In this course, we will be reading Martin Heidegger's Being and Time, along with some other essays of his. The focus of the class will be Heidegger's concept of ontology and his critique of other views. We willlook at his views of the self and of being with others and what roletemporal concepts play in understanding the different aspects of existence. We will also discuss his concepts of truth and language. Some familiarity with the history of philosophy would be useful.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL428D",
+    "name": "Topics in the History of Philosophy; Political Realism",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL428J",
+    "name": "Topics in the History of Philosophy; Kantian Ethics",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with PHPE408Q.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL428J or PHPE408Q.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL428K",
+    "name": "Topics in the History of Philosophy; The Ethics of Migration:  Borders, Immigrants, and Emigrants",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL438",
+    "name": "Topics in Value Theory; Advanced Bioethics",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL438F",
+    "name": "Topics in Value Theory; AI Ethics",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL438G",
+    "name": "Topics in Value Theory; .                                                           Just War Theory",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL438K",
+    "name": "Topics in Value Theory; Philosophical Anarchism",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Phil anarchism and political normativity - On one way of understanding it, philosophical anarchism is the striking view in political philosophythat there are no actual governments or states with legitimateauthority. Indeed, arguments for philosophical anarchism pointtoward the even more striking claim that it is not even possible for a state tohave legitimate authority. Participants in this seminar will explore such arguments as they are found in contemporary political philosophy inthe Anglophone, analytic tradition. Along the way, participants will also explore related questions about the nature of legitimate authority and political normativity more generally. What is legitimate authority? How can political obligations, reasons, and the like, be explained? Are such explanations distinct from explanations of moral obligations, reasons, and so on? Prior familiarity with political philosophy will notbe expected of participants in this seminar. Anyone with an interestin political philosophy, normative ethics, metaethics, explanation, and metaphysics are likely to feel at home in this seminar.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL438L",
+    "name": "Topics in Value Theory; Philosophy and Law",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL438V",
+    "name": "Topics in Value Theory; .                                                           The Theory of Voting",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL443",
+    "name": "Moral Psychology",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Philosophers often stress reasoning as the appropriate source for practical and moral action. Would a realistic view of human psychology undermine this assumption? This course will examine recent philosophical and empirical work on the relevance of emotion and/or intuition to rationality, moral worth, and moral judgment.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "2 courses in PHIL.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL408P or PHIL443.",
+      "formerly": "PHIL408P.",
+      "additional_info": "Recommended: PHIL341 is strongly recommended for background on the historical authors that the readings make reference to."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "2 courses in PHIL"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL445",
+    "name": "Contemporary Political Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Major trends in contemporary political philosophy: liberal, libertarian, communitarian, socialist, feminist.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL445 or PHPE408R.",
+      "formerly": null,
+      "additional_info": "Recommended: At least two courses in Philosophy or Political Science.Crosslisted with PHPE408R."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "PHPE408R"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL446",
+    "name": "Law, Morality, and War",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An exploration of fundamental moral and legal issues concerning war.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL470",
+    "name": "Logical Theory II: Incompleteness and Undecidability",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces the formal theory of computation, and then presents the the central limitative results of modern first-order logic: Church's undecidability theorem and Godel's first and second incompleteness theorems.  The primary focus of the course is a thorough technical study of these fundamental results, but we will also discuss some of the philosophical issues they raise. Further topics may include second-order logic.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "PHIL370; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PHIL370",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL478",
+    "name": "Topics in Philosophical Logic",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL498F",
+    "name": "Topical Investigations; Topical Investigation",
+    "dept_id": "PHIL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Prerequisite:Two courses in philosophy or permission of the department.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL498G",
+    "name": "Topical Investigations; Topical Investigation",
+    "dept_id": "PHIL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Prerequisite:Two courses in philosophy or permission of the department.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL640",
+    "name": "Value Theory",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A basic course in value theory for beginning graduate students, covering  a number of topics in depth, to provide a springboard for further study  and research in the area.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL660",
+    "name": "Metaphysics, Mind, and Language",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A basic course on selected issues in metaphysics, philosophy of mind, and philosophy of language for beginning graduate students, covering a number of topics in depth, to provide a springboard for further study and research in the area.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL788G",
+    "name": "Research in Philosophy; Research in Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL788I",
+    "name": "Research in Philosophy; Research in Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL799",
+    "name": "Master's Thesis Research; Masters Thesis Research",
+    "dept_id": "PHIL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL808B",
+    "name": "Seminar in the Problems of Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL808J",
+    "name": "Seminar in the Problems of Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL808K",
+    "name": "Seminar in the Problems of Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL808L",
+    "name": "Seminar in the Problems of Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This seminar consists of three self-contained units, each devoted to a distinct topic in philosophy of language. Each unit runs four weeks witha fixed structure. The first meeting covers foundations and classic papers. The second focuses on the most important recent contribution: a core paper or an excerpt from a recent book. The third and fourth meetings take up further contributions and recent responses. Here are the units with the recent contribution explicitly indicated. Unit 1. Polysemy. Many words seem to have several distinct but related meanings: a book can be heavy (the physical object) and also boring (thecontent). What does it mean for a word to have multiple, related meanings, and what follows for the theory of meaning? (Liebesman & Magidor, Pr operty Versatility and Copredication ; Pietroski, ConjoiningMeanings) Unit 2. Question-sensitive semantics for desire ascriptions. Whether \"Ann wants to take the train\" sounds true seems to depend on which alternatives are being considered. Is the meaning of  want  sensitive to a background question or set of options, and how should the semantics of desire relate to decision theory? (Phillips-Brown, \"What Does Decision Theory Have to Do with Wanting?\"; Blumberg & Hawthorne,  \"Desire\") Unit 3. Update and underspecification. Speakers often use context- sensitive expressions without settling exactly what they mean, and communication still seems to go fine. How does a conversation update when what is said is left underspecified, and what does this show about the relationship between meaning, context, and communication? (Egan & Sundell, \"All Update Is Goat Update\"; King, Felicitous Underspecification) The seminar is open to students at all levels of technical background.  Units 1 and 3 are approachable with no formalism at all. Unit 2 is more technical, but exposure to basic ideas in semantics and decision theory will be enough, and those will be",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL808M",
+    "name": "Seminar in the Problems of Philosophy; Topics in Metaphysics",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Permission will only be given to students with substantial philosophical background.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "open to graduate students in philosophy or to those who receive permission from the instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "open to graduate students in philosophy or to those who receive permission from the instructor"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL808Q",
+    "name": "Seminar in the Problems of Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL808V",
+    "name": "Seminar in the Problems of Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL828C",
+    "name": "Seminar in the History of Philosophy",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL848B",
+    "name": "Seminar in Ethics",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL878B",
+    "name": "Seminar in Cognitive Studies",
+    "dept_id": "PHIL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL888",
+    "name": "Professional Mentoring for Doctoral Students",
+    "dept_id": "PHIL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL889",
+    "name": "Pedagogical Mentoring for Doctoral Students",
+    "dept_id": "PHIL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "PHIL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "PHIL899",
+    "name": "Doctoral Dissertation Research; Doctoral Dissertation Research",
+    "dept_id": "PHIL",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

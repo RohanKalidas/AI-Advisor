@@ -19,7 +19,7 @@ is nothing to cite, it says there isn't enough evidence instead of guessing.
 - **A four-year plan** from your audit, checked term by term for prerequisites, typical offerings,
   credit limits, and at most two CS courses a term unless more are needed to graduate on time.
 
-**Coverage:** every CMSC, MATH and STAT course offered from Spring 2025 to Fall 2026 (355 courses), and
+**Coverage:** every course in all 221 departments offered from Spring 2025 to Spring 2027 (9,640 courses), and
 150 requirement rules covering the CS major and its tracks, the Math major and three of its tracks, gen eds,
 Honors, College Park Scholars and FIRE.
 
@@ -64,10 +64,10 @@ without any keys, run `ADVISOR_FAKE=1 uvicorn app.main:app --port 8000`, which s
 Optional settings in `api.env`: `GEMINI_MAX_ATTEMPTS` (retries, default 2) and `GEMINI_TIMEOUT_MS`
 (default 20000). `api.env` is gitignored; never commit real keys.
 
-## Add every department's courses
+## Update the course data
 
-Only CMSC, MATH and STAT courses are in the repo so far. This downloads and parses all departments from
-umd.io, then loads them into search. It takes several minutes:
+When umd.io lists a new term, add it to `TERMS` in `pod1_data_graph/pull_all.py`, then download every
+department again and load the courses into search. It takes several minutes:
 
     python -m pod1_data_graph.pull_all
     python -m pod3_retrieval.ingest_courses

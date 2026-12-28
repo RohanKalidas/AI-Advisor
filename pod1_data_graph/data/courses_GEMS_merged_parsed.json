@@ -1,0 +1,791 @@
+[
+  {
+    "course_id": "GEMS101",
+    "name": "Introduction to Team Research",
+    "dept_id": "GEMS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the basic concepts and tools needed to evaluate and conduct research. It sets the stage for the research lifecycle and teaches students what they need to know and do before embarking on research endeavors. Students will engage in the early stages of the research process and navigate the consumption and analysis of primary literature while working on interdisciplinary teams. They will undergo the iterative process of identifying gaps in the literature and think creatively about how a team of undergraduates could contribute to solving the world's grand challenges while recognizing constraints such as feasibility, timelines, budgets, novelty, and more. Students will learn skills for collaboration and navigating interdisciplinary teams and together will author and communicate components of a preliminary research proposal.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the Gemstone program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS102",
+    "name": "Research Topic Exploration and Team Formation",
+    "dept_id": "GEMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Under the guidance of staff and visiting speakers, students will develop research topics that they will pursue for the remainder of their participation in the Gemstone program, and form into interdisciplinary teams around these topics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the Gemstone program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS104",
+    "name": "Topics in Science, Technology and Society (STS)",
+    "dept_id": "GEMS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An examination of how cultural, economic, political and social forces shape scientific and technological systems and, conversely, how scientific and technological systems have affected the culture, economies, organization and politics of societies. Students in the course will form small teams to carry out semester-long research on socio/technical topics related to the course theme chosen for that specific semester.",
+    "gen_ed": [
+      [
+        "DSHS"
+      ],
+      [
+        "DSHU"
+      ],
+      [
+        "DSSP",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "GEMS100.",
+      "coreqs": null,
+      "restrictions": "Must be in the Gemstone program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "GEMS100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS202",
+    "name": "Team Dynamics and Research Methodology",
+    "dept_id": "GEMS",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This experiential course is designed to foster an understanding of effective team dynamics and basic research methodology. It will teach skills applicable to Gemstone team research and the writing of a team thesis. Upperclass Gemstone students serve as discussion facilitators. Students participate in their Gemstone teams and develop a draft of their team thesis proposal.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "GEMS100, GEMS102, and GEMS104.",
+      "coreqs": "GEMS296.",
+      "restrictions": "Must be in the Gemstone program; and sophomore standing or higher.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "GEMS100",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "GEMS102",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "GEMS104",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [
+      "GEMS296"
+    ],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS208A",
+    "name": "Special Topics in Leadership and Team Development; Team Dynamics and Research Methodology: First Time Section Leader",
+    "dept_id": "GEMS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the Gemstone program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS208B",
+    "name": "Special Topics in Leadership and Team Development; Team Dynamics and Research Methodology: Returner Section Leader",
+    "dept_id": "GEMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the Gemstone program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS208C",
+    "name": "Special Topics in Leadership and Team Development; Introduction to Gemstone: First Time Section Leader",
+    "dept_id": "GEMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "These classes are scheduled in the Ellicott building.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the Gemstone program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS208D",
+    "name": "Special Topics in Leadership and Team Development; Introduction to Gemstone; Returner TA",
+    "dept_id": "GEMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS208E",
+    "name": "Special Topics in Leadership and Team Development; Research Topic Exploration Teaching Freshmen First Time Section Leader",
+    "dept_id": "GEMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS208F",
+    "name": "Special Topics in Leadership and Team Development; Research Topic Exploration Teaching Freshmen: Returner Section Leader",
+    "dept_id": "GEMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS208J",
+    "name": "Special Topics in Leadership and Team Development; Gems Camp",
+    "dept_id": "GEMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS208K",
+    "name": "Special Topics in Leadership and Team Development; GEMS Connect",
+    "dept_id": "GEMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS208P",
+    "name": "Special Topics in Leadership and Team Development; Gemstone Leadership Council",
+    "dept_id": "GEMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS208Q",
+    "name": "Special Topics in Leadership and Team Development; Facilitator TA",
+    "dept_id": "GEMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS296",
+    "name": "Team Project Seminar I",
+    "dept_id": "GEMS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "This is the first of six seminars during which Gemstone students carry out multidisciplinary research with the guidance of a faculty mentor. The teams develop their working relationship, start their literature search, define their research question, and set short & long term goals.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "GEMS100, GEMS102, and GEMS104.",
+      "coreqs": "GEMS202.",
+      "restrictions": "Must be in the Gemstone program with sophomore standing in a research team.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "GEMS100",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "GEMS102",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "GEMS104",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [
+      "GEMS202"
+    ],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS297",
+    "name": "Team Project Seminar II",
+    "dept_id": "GEMS",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This is the second of six seminars during which Gemstone students carry out interdisciplinary research with the guidance of a faculty mentor. The team develops its website, prepares and presents its research proposal and begins its research project.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the Gemstone program with sophomore standing in a research team.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS396",
+    "name": "Team Project Seminar III",
+    "dept_id": "GEMS",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This is the third of six seminars during which Gemstone students carry out interdisciplinary research with the guidance of a faculty mentor. The team presents its progress at the Gemstone Colloquia.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "GEMS297.",
+      "coreqs": null,
+      "restrictions": "Must be in the Gemstone program with junior standing in a research team.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "GEMS297",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS397",
+    "name": "Team Project Seminar IV",
+    "dept_id": "GEMS",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This is the fourth of six seminars during which Gemstone students carry out interdisciplinary research with the guidance of a faculty mentor. The team further develops its website. Also they will prepare and present the team project in the poster session of Undergraduate Research Day.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "GEMS396.",
+      "coreqs": null,
+      "restrictions": "Must be in the Gemstone program with junior standing in a research team.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "GEMS396",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS496",
+    "name": "Project Writing Seminar",
+    "dept_id": "GEMS",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "This is the fifth of six seminars during which Gemstone students carry out research with the guidance of a faculty mentor. The team finishes the analysis of their data and writes and edits its team thesis.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "GEMS397.",
+      "coreqs": null,
+      "restrictions": "Must be in the Gemstone program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "GEMS397",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GEMS497",
+    "name": "Team Thesis Defense",
+    "dept_id": "GEMS",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Gemstone teams will complete the team research project and thesis. The team will formally present the thesis to experts in the area of interest at a Team Thesis Conference before final submission.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "GEMS396.",
+      "coreqs": null,
+      "restrictions": "Must be in the Gemstone program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "GEMS396",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

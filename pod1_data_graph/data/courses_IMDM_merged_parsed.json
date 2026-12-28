@@ -1,0 +1,720 @@
+[
+  {
+    "course_id": "IMDM101",
+    "name": "Introduction to Immersive Media",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the basic practices, concepts and issues in Immersive Media Design. Conducted as a hybrid studio/lecture course, students will work collaboratively in teams to complete both research and practical projects, including surveying current artists and practice in immersive media; completing studio-based interactive projects that fuse computational media into physical objects; and working in teams to ideate and execute large scale, immersive media works.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must not have earned more than 60 credits; or permission of IMDM - Immersive Media Design program.",
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC101 or IMDM101.",
+      "formerly": "CMSC101.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM127",
+    "name": "Creative Coding for Digital Media",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the principles of Computer Science supported by exercises in computer programming with an emphasis on creative coding, algorithmic image creation and manipulation, and interactive experiences. Students will make use of both exploratory coding approaches, and problem/solution-driven approaches, to design and implement software with visual and auditory output. The course also includes an introduction to a wide variety of issues relating to computer science and software, including software design and construction, problem-solving, and fundamental questions about the nature, limitations, and ethical use of computers and algorithms.  It also explores how creativity tools can be used and as well as providing some insight into how they are implemented.  The course is targeted to students with a broad diversity in backgrounds and interests. No prerequisites are assumed beyond high school algebra.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must not have completed any courses from CMSC131-499 course range; and must not be concurrently enrolled in CMSC131.",
+      "also_offered_as": null,
+      "credit_granted_for": "IMDM127 or CMSC125.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM150",
+    "name": "Digital Media Theory and Culture",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the fundamental structures and themes of digital culture in contemporary society. This course will provide you with a theoretical grounding in which to understand the current landscape of digital media culture, design and art. As an introductory course for the Immersive Media Design major, the focus will be on contextualizing immersive digital media such as virtual reality, augmented reality, immersive projection, and electronic art installation through reading, writing and discussion. Students will have opportunities to experience a range of these technologies first hand.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the Immersive Media Design program; or permission of IMDM - Immersive Media Design program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM227",
+    "name": "Introduction to Computational Media",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Comprehensive introduction to programming for visual, auditory and tactile art. Introduction to basic programming constructs, algorithms, data structures, and data transformations for creating and managing multimedia content, and conducting user interaction. Emphasis on programming and software design including the interfaces between hardware and software in multimedia devices, creating graphical user interfaces, and basic graphics and sound rendering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in IMDM101; and minimum grade of C- in CMSC131 or (IMDM127 and CMSC122).",
+      "coreqs": null,
+      "restrictions": "Must be in the Immersive Media Design program or Permission of IMDM - Immersive Media Design program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "IMDM101",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CMSC131",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "IMDM127",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CMSC122",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM290",
+    "name": "Collaborative Studio I: Image + Time",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Concept-driven and team-based collaborative studio course in which students work together in groups to create intellectually engaging and technically innovative works of Immersive Media Design. Student teams will combine their skill sets, technical and artistic, to produce creative works that combine image manipulation, generative images, creation, image and animation output technologies, video and audio recording, manipulation and production, and other forms of digital media assets that can be integrated into immersive media pipelines such as virtual reality, augmented reality, and other interactive forms. In working collaboratively, student teams will use team and assest management processes and tools that reflects contemporary practices in the fields of art, design, software, and the creative industries.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in IMDM227 and ARTT255.",
+      "coreqs": null,
+      "restrictions": "Restricted to Immersive Media Design Students.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "IMDM227",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ARTT255",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM327",
+    "name": "Computational Virtual Reality",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to mechanisms and programming for virtual reality, augmented reality, and related technologies.  Covers elements of a standard VR system, including creating, managing and rendering visual and audio VR content, tracking orientation and positions of head mounted display (HMD) and controller, rendering stereo imagery for VR headsets, and implementing approaches for user interactivity.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in IMDM227 and CMSC132.",
+      "coreqs": null,
+      "restrictions": "Must be in the Immersive Media Design, Computing program; or Permission of IMDM - Immersive Media Design program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "IMDM227",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CMSC132",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM350",
+    "name": "Advanced Digital Media Theory",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Advanced theories and concepts pertinent to the fields of immersive media design, new media art, design, and cultural technology.  Also looks at ways in which contemporary societal norms are being shaped by game culture, social and mobile media, AR/VR escapism, network aesthetics, hacktivism, open-source culture, neural networks, artificial intelligence, and machine learning, among others.  This course addresses the broad range of ways in which the accelerating pace of technological advances influence how we mediate the world around us and examines the environmental, social, political, and ethical implications of its use.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in IMDM150.",
+      "coreqs": null,
+      "restrictions": "Must be in the Immersive Media Design, Emerging Creatives program; or Permission of IMDM - Immersive Media Design program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "IMDM150",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM351",
+    "name": "Professional Practices and Portfolio Development for Immersive Media Design",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course prepares students in Immersive Media and related fields  to successfully transition from the classroom to internships, graduate school, and professional careers. Students will develop a polished portfolio, a professional resume, social media profiles, a personal brand, and career action plan while learning how to communicate the value of their interdisciplinary skills. Through portfolio critiques, employer presentations, informational interviews, and mock networking experiences, students build the confidence and professional skills needed to launch careers in immersive media, XR, game development, design, visualization, creative technology, and fine art careers.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of Immersive Media Design program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "This course prepares students in Immersive Media and related fields to successfully transition from the classroom to internships, graduate school, and professional careers. Students will develop a polished portfolio, a professional r\u001asum\u001a, social media profiles, a personal brand, and career action plan while learning how to communicate the value of their interdisciplinary skills. Through portfolio critiques, employer presentations, informational interviews, and mock networking experiences, students build the confidence and professional skills needed to launch careers in immersive media, XR, game development, design, visualization, creative technology, and fine art careers."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM390",
+    "name": "Collaborative Studio II: Experiential Computing",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A concept-driven, team-based collaborative studio course connecting inquiry, knowledge, and practice. Students will work together to create experiential works of immersive media. This course moves beyond the technical applications of software and emphasizes innovative thinking, social engagement, and problem-solving. Student teams will draw upon their unique skills to create works that participants can inhabit in a way that can only be achieved using new and emerging technologies. The process starts with small-scale \"sketch\" creation and evolves into larger-scale compelling works of immersive media. Teams will need to organize research methods and goals, engage in production, and explore how to communicate, display, and document their work. As projects develop, feedback will be provided through periodic presentations, peer-critique sessions, and instructor reviews.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in IMDM290.",
+      "coreqs": null,
+      "restrictions": "Must be in the Immersive Media Design program or Permission of IMDM - Immersive Media Design program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "IMDM290",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM399A",
+    "name": "Independent Study",
+    "dept_id": "IMDM",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM490",
+    "name": "Senior Capstone I",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The first course in a two-semester senior capstone sequence. During IMDM490 students will research, design and prototype a large-scale immersive media design project, in preparation for fully implementing and exhibiting the project in IMDM491 Capstone II. Students will have the opportunity to apply design and technical skills they have acquired in previous courses as well as focus on the organizational and production skills needed for a substantial, longer term project to achieve an artistic or technical goal.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in IMDM290.",
+      "coreqs": null,
+      "restrictions": "Must be in Immersive Media Design major Computing or Emerging Creatives track; and must have earned a minimum of 86 credits.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "IMDM290",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM491",
+    "name": "Senior Capstone II",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The second course in a two-semester senior capstone sequence. During IMDM491 students will continue to design, prototype and realize a large-scale immersive media design project intended for public exhibition. In doing so, students will adapt and improve their project in response to critical feedback from instructors and peers, to find an exhibition venue, and to market the project through public relations, social networking, and other strategies of promotion.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in IMDM490.",
+      "coreqs": null,
+      "restrictions": "Must be in the Immersive Media Design program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "IMDM490",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM498",
+    "name": "Special Topics in Immersive Media",
+    "dept_id": "IMDM",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "We will explore methods for quantifying dance's kinesthetic data using motion capture technologies and other physical sensors, before focusing on translating those data into immersive visual and embodied interfaces.The goal of which is to create new ways of archiving, understanding, andexperiencing dance. Throughout the course, we will thus ask importantepistemic and cultural questions about choreographic design's role in shaping alternative ways of knowing and experiencing dance via creative mediation. Choreographers and designers are encouraged to enroll. We will be using TouchDesigner and Arduino software where prior coding experience may be useful but not mandatory.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM498G",
+    "name": "Special Topics in Immersive Media; Immersive Visual and Embodied Interfaces for Dance",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "We will explore methods for quantifying dance's kinesthetic data using motion capture technologies and other physical sensors, before focusing on translating those data into immersive visual and embodied interfaces.The goal of which is to create new ways of archiving, understanding, andexperiencing dance. Throughout the course, we will thus ask importantepistemic and cultural questions about choreographic design's role in shaping alternative ways of knowing and experiencing dance via creative mediation. Choreographers and designers are encouraged to enroll. We will be using TouchDesigner and Arduino software where prior coding experience may be useful but not mandatory.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM498I",
+    "name": "Special Topics in Immersive Media; Introduction to Motion Capture: Marker-Based and Markerless Techniques and Applications",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prerequisites: Minimum grade of C- in CMSC131 or IMDM127. This course provides an in-depth understanding of motion capture (mocap)  systems with hands-on experience with marker-based and markerless motion capture systems, including Vicon Shogun, Nexus, and Captury. Students will apply mocap technology in building interactive projects in VR/AR, animation, gaming, and robotics, focusing on the strengths and limitations of each system. Special emphasis will be placed on understanding the strengths and limitations of both systems and selecting the appropriate technology or combination for different applications.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the Immersive Media Design program; or permission of IMDM - Immersive Design program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM498J",
+    "name": "Special Topics in Immersive Media; Digital Storyboarding",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will learn how to break down a scene into actions, build a beatboard, learn basic principles of frame composition, and formulate animage-system to support the film's theme and motifs. They will create storyboards and turn them into video boards. Part of the work will be done on existing written material, and part on materials written by the students. At the end of the course, the participants will be able to storyboard their scenes. Knowledge of drawing and sketching is not a requirement.  Cross-listed with CINE319I. Credit will be only granted for CINE319I or IMDM498J.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of instructor"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM498K",
+    "name": "Special Topics in Immersive Media; Sound and Music",
+    "dept_id": "IMDM",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course provides an engaging exploration of sound and music principles specifically designed for Immersive Media Design. Students will start with foundational techniques in sound recording and advance to sophisticated hardware considerations that are essential for high-quality audio production in digital environments. The curriculum emphasizes the technical and computational aspects of sound in immersive contexts, covering algorithms for playback systems, synchronization, spatialization of audio, and the creation of generative audio systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "IMDM499A",
+    "name": "Independent Undergraduate Research",
+    "dept_id": "IMDM",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

@@ -1,0 +1,596 @@
+[
+  {
+    "course_id": "EREC240",
+    "name": "Introduction to Economics and the Environment",
+    "dept_id": "EREC",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Costs and social impacts of pollution and human crowding in the modern environment. The economic, legal and institutional causes of these problems. Public policy approaches to solutions and the costs and benefits of alternative solutions.",
+    "gen_ed": [
+      [
+        "DSHS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AREC240, AREC241, AREC250, EREC240, or EREC241.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: AREC240."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "AREC240"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EREC405",
+    "name": "Economics of Production",
+    "dept_id": "EREC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The use and application of production economics in analysis of firm and policy decisions. Production functions, cost functions, multiple product and joint production, and production processes through time.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "ECON326 or AREC326; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AREC405 or EREC405.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: AREC405."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ECON326",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "AREC326",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "AREC405"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EREC422",
+    "name": "Econometric Analysis in Agricultural and Environmental Economics",
+    "dept_id": "EREC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course offers a hands-on introduction to econometrics. Students will explore the linear regression model from the ground up by analyzing real-world datasets and learning how to distinguish causation from correlation. They will gain practical experience using econometrics to address important questions in agricultural economics and environmental economics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "1 course from ECON230, ECON321, or BMGT230.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ECON422, ECON424, EREC422 or AREC422.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: AREC422."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ECON230",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ECON321",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BMGT230",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "AREC422"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EREC454",
+    "name": "The Economics of Climate Change",
+    "dept_id": "EREC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The role of economics in the formation of climate policy; basic concepts of environmental economics including efficiency, externalities, and policy instruments; economic models of intertemporal decisions and decision making in the face of uncertainty. Applied economic analysis of specific issues and current policy initiatives.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "1 course with a minimum grade of C- from (AREC326, ECON306, ECON326); and 1 course with a minimum grade of C- from (ECON230, ECON321, BMGT230, STAT401).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AREC454, EREC454 or ECON484.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: AREC454, ECON484."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "AREC326",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ECON306",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ECON326",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ECON230",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ECON321",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BMGT230",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "STAT401",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "AREC454",
+      "ECON484"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EREC456",
+    "name": "Energy and Environmental Economics",
+    "dept_id": "EREC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Economic theory and empirical methods are used to study problems of energy, the environment, and the economy. It examines the extraction, production, and use of energy and market institutions and regulatory approaches used to correct market failures. Topics covered include: oil and natural gas markets, management and design of electricity markets, renewable energy, non-market valuation , climate change, and transportation policies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "1 course with a minimum grade of C- from (AREC326, ECON306, ECON326); and 1 course with a minimum grade of C- from (ECON230, ECON321, BMGT230, STAT401).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AREC456, EREC456 or ECON486.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: AREC456, ECON486."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "AREC326",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ECON306",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ECON326",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ECON230",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ECON321",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BMGT230",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "STAT401",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "AREC456",
+      "ECON486"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EREC466",
+    "name": "Transportation Engineering, Economics, and Policy",
+    "dept_id": "EREC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The transportation system moves people and goods around the world, but transportation has downsides: harming local air quality, contributing to climate change, causing traffic accidents, and wasting people's time on congested roads. Mitigating these downsides will require new policies, new technologies, and new decisions by households and businesses. Focusing on the US transportation system, students will apply an integrated economics, policy, and engineering perspective to analyze transportation's most pressing challenges. Students are expected to have some background in one of the three disciplines--economics, engineering, or policy--but not all three. The beginning of the semester will include tutorials for students without much economics or engineering background.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "BMGT230, ECON230, ECON321, ENCE302, or PLCY304; or permission of the instructors.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AREC466, EREC466 or ENCE489T.",
+      "formerly": null,
+      "additional_info": "Recommended: AREC326, ECON306 or ECON326. Cross-listed with: AREC466."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BMGT230",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ECON230",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ECON321",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENCE302",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PLCY304",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of the instructors"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "AREC466"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EREC481",
+    "name": "Environmental Economics",
+    "dept_id": "EREC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An exploration of the use of economic incentives for protection of the environment and the determination of appropriate (or efficient) level of environmental quality. Also covers the choice of policy instruments for the attainment of environmental standards.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "1 course with a minimum grade of C- from (AREC326, ECON306, ECON326); and 1 course with a minimum grade of C- from (ECON230, ECON321, BMGT230, STAT401).",
+      "coreqs": null,
+      "restrictions": "Must be in one of the following programs (Agricultural and Resource Economics; Agricultural and Resource Economics: Agribusiness; Agricultural and Resource Economics: Environmental and Resource Economics; Economics Bachelor of Arts; Environmental Science & Policy-Env Economics; Social Data Science-Economics; Economics minor).",
+      "also_offered_as": null,
+      "credit_granted_for": "ECON481, EREC481 or AREC481.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: AREC481, ECON481."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "AREC326",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ECON306",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ECON326",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ECON230",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ECON321",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BMGT230",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "STAT401",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "AREC481",
+      "ECON481"
+    ],
+    "fetched_on": "2026-12-28"
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "course_id": "CPSN100",
+    "name": "College Park Scholars: International Studies First-Year Colloquium I",
+    "dept_id": "CPSN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Introductory colloquium: Examination of issues related to international studies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars International Studies (CPSN) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPSN101",
+    "name": "College Park Scholars: International Studies First-Year Colloquium II",
+    "dept_id": "CPSN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Introductory colloquium II: Continued examination of issues related to international studies.",
+    "gen_ed": [
+      [
+        "DVCC"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPSN100.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars International Studies (CPSN) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "When paired with the successful completion of CPSN 100, students will earn Diversity/Cultural Competence General Education credits."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPSN100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPSN200",
+    "name": "College Park Scholars: International Studies Second-Year Colloquium I",
+    "dept_id": "CPSN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "This sophomore colloquium aims to help prepare College Park Scholars International Studies students with practical, translatable knowledge and capabilities that are required to enter and contribute constructively to addressing pressing challenges as global citizens. Building on their previous two colloquiua, students are (1) introduced to practical realities of developing projects, programs, and policies to address the world's grand challenges, including those associated with exposures to new settings, cultures, and issues; (2) trained in hard skills necessary to design, plan, implement, and evaluate projects and policies effectively and ethically; (3) instructed in practical, efficient research with applied relevance; and (4) exposed to strategies of entrepreneurship and innovation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "CPSN101.",
+      "coreqs": null,
+      "restrictions": "Must be enrolled in the College Park Scholars International Studies (CPSN) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPSN101",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPSN230",
+    "name": "College Park Scholars: International Studies - Internship Practicum",
+    "dept_id": "CPSN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Supervised internship project in an area related to international studies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPSN101.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars International Studies (CPSN) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPSN101",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPSN240",
+    "name": "College Park Scholars: International Studies - Service-Learning Practicum",
+    "dept_id": "CPSN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Supervised Service-Learning project in an area related to international studies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPSN101.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars International Studies (CPSN) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPSN101",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPSN250",
+    "name": "College Park Scholars: International Studies - Research Practicum",
+    "dept_id": "CPSN",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Supervised research in an area related to international studies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPSN101.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars International Studies (CPSN) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPSN101",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

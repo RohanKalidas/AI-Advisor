@@ -1,0 +1,880 @@
+[
+  {
+    "course_id": "GREK101",
+    "name": "Elementary Ancient Greek I",
+    "dept_id": "GREK",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Study of basic grammar, development of reading facility, and introduction to Athenian life and culture in the fifth century B.C.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "A student who has had two units of Greek in high school may register for GREK101 for purposes of review but not for credit. Classical and New Testament Greek. Class will meet online; 5 examinations in person on UMD campus, dates will be announced in syllabus."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK102",
+    "name": "Elementary Ancient Greek II",
+    "dept_id": "GREK",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Continuing development of basic grammar and reading skills; study and discussion of central aspects of Greek culture.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "GREK101; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Class will meet online; 5 exams in person at UMD to be announced in syllabus."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "GREK101",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK111",
+    "name": "Elementary Modern Greek I",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the language and culture of modern Greece. Students begin to acquire the basic tools of the language and to communicate, in simple everyday situations. This is the first of our two-semester sequence in Elementary Modern Greek and contributes to the fulfillment of the Global Engagement requirement of the College of Arts and Humanities.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must not be a native speaker of Greek.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK112",
+    "name": "Elementary Modern Greek II",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "It is designed for students who have already completed the first semester course (GREK111) and/or those whose level of proficiency in Greek is not advanced enough for the intermediate level. Like GREK111, an introduction is provided to the language and culture of modern Greece. Students acquire the basic tools of the language and learn to communicate in simple, everyday situations. This is the second of our two-semester sequence in Elementary Modern Greek and contributes to the fulfillment of the Global Engagement requirement of the College of Arts and Humanities.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "GREK111; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "GREK111",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK201",
+    "name": "Intermediate Ancient Greek",
+    "dept_id": "GREK",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Advancing beyond the basic skills developed in GREK 101 and GREK 102; review of selected grammatical concepts; continuous reading of passages from Greek literature.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "GREK102; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "GREK102",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK211",
+    "name": "Intermediate Modern Greek I",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A continuation of the study of basic structures and the development of fluency in functional, spoken and written communication. This is the first of our two-semester sequence in Intermediate Modern Greek and contributes to the fulfillment of the Global Engagement requirement of the College of Arts and Humanities.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "GREK112; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "GREK112",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK212",
+    "name": "Intermediate Modern Greek II",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A continuation in the development of fluency in spoken and written communication along with the exploration of syntactic and grammatical structures. Comprehension and vocabulary enrichment are further developed through selected readings from Modern Greek prose and poetry. This is the second of our two-semester sequence in Intermediate Modern Greek and contributes to the fulfillment of the Global Engagement requirement of the College of Arts and Humanities.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "GREK211; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "GREK211",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK301",
+    "name": "Scenes from Athenian Life",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Makes the transition from study of Greek grammar to reading. Focus on selected aspects of life in Athens: marriage, friendship, the courts, festival, theatre. Reading short works by three authors: Lysias, Plato, and a playwright (e.g., Menander). Readings are in ancient Greek.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "GREK301 or GREK351.",
+      "formerly": "GREK351.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK398",
+    "name": "Advanced Modern Greek",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Pre-requisite: GREK212 or permission of ARHU-Classics department.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK399A",
+    "name": "Topics in Advanced Modern Greek Language and Culture; Advanced Modern Greek II",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Aims to teach students to excel in communicative skills and read, understand, and write advanced texts related to a wide variety of themes and situations. Also, special topics are introduced from various literary genres, enhancing language, history, and culture.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK401",
+    "name": "Intermediate Ancient Greek",
+    "dept_id": "GREK",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "The third and last part of the introductory sequence to ancient Greek, the language shared by Homer, Aristophanes, Aristotle, Hippocrates, Ptolemy, Archimedes, Euclid, and Paul the Apostle, among many others whose ideas and influence have shaped our world.  Students will conclude their review of the major points of grammar. strengthen their reading comprehension with select texts of Classical and New Testament (Koine) Greek, and learn about basic aspects of Athenian life and culture in the fifth century BC.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Restricted to Graduate Students.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "This course is restricted to Graduate Students; please consult with the DGS of Classics.  Jointly offered with: GREK201.   Undergraduates who wish to study intermediate Greek should register for GREK201."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK411",
+    "name": "Modern Greek Literature and History",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Students will study historical and political events in Greece during the 19th and 20th centuries through the viewpoint of the man of letters.  Poetry, prose, plays, and essays reflect national emancipation, social reconstruction, and political struggles. Readings and discussion are in Modern Greek.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Students must have earned a grade of C- or better in a 300-level Modern Greek course.",
+      "coreqs": null,
+      "restrictions": "Permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "GREK311 or GREK411.",
+      "formerly": "GREK311.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Students must have earned a grade of C- in a 300-level Modern Greek course"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK415",
+    "name": "Homer",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Extensive readings in Greek from the Iliad or the Odyssey, with special attention to the features of Homeric style and the relationship between the two epics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "Permission of ARHU-Classics department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Extensive readings in Greek from the Iliad or the Odyssey, with special attention to the features of Homeric style and the relationship between the two epics."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of ARHU-Classics department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK472",
+    "name": "History and Development of the Greek Language",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Mastery of ancient Greek through grammar review, prose composition, and analysis of historical developments in Greek writers' modes of expression.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK488J",
+    "name": "Greek Readings; Greek Readings: Tragedy and Comedy",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK488K",
+    "name": "Greek Readings; .                                                            GREEK HISTORIANS",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK499",
+    "name": "Independent Study in Greek Language and Literature",
+    "dept_id": "GREK",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK604",
+    "name": "Homer",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The extensive and intensive reading of Homer, with concentration on one of his two epics. Discussion of the language, artistic qualities, and thought of the poems, and of modern views concerning their orgin and literary qualities.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "Permission of ARHU-Classics department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Extensive readings in Greek from the Iliad or the Odyssey, with special attention to the features of Homeric style and the relationship between the two epics."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of ARHU-Classics department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK606",
+    "name": "Greek Historians",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Survey of the Greek historians, concentrating on Herodotus and Thucydides, contrasting the two historians in the areas of subject, methods of research, composition, and achievement.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK672",
+    "name": "History and Development of the Greek Language",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Mastery of ancient Greek through grammar review, prose composition, and analysis of historical developments in Greek writers' modes of expression.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK688J",
+    "name": "Special Topics in Greek Literature; Greek Readings: Tragedy and Comedy",
+    "dept_id": "GREK",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK699",
+    "name": "Independent Study in Greek Literature",
+    "dept_id": "GREK",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "GREK799",
+    "name": "Master's Thesis Research",
+    "dept_id": "GREK",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "course_id": "HCAI101",
+    "name": " AI and the Human Experience",
+    "dept_id": "HCAI",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Broad overview of key concepts in artificial intelligence (AI) from the perspective of the humanities. Topics may include: the ethics and safety of AI deployment, AI and social justice, AI creativity and art, AI rationality, and the opportunities AI technology presents for advancing scientific understanding and enhancing human well-being. Students will also be introduced to a range of modern AI technologies, such as recommender systems, large-language models, facial recognition, and predictive analytics, critically addressing discussing both their positive impacts and potential negative consequences.",
+    "gen_ed": [
+      [
+        "DSHU"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHIL209M, PHIL101 or HCAI 101.",
+      "formerly": "PHIL209M and PHIL101.",
+      "additional_info": "Cross-listed with PHIL101. Credit granted only for HCAI101 or PHIL101."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "PHIL101"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HCAI400",
+    "name": "Fairness",
+    "dept_id": "HCAI",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fairness is a recurring theme in game theory, social choice theory, political philosophy, and ethics. Today, as AI systems influence critical decisions--from loan approvals to criminal risk assessments--it is crucial to understand when algorithms are fair. This course is divided into four parts, each focused on different ways that fairness considerations influence individual and group decision-making: 1. Fairness norms and social preferences; 2. Fair division; 3. Fair representation; and 4. Algorithmic fairness.   By the end of the course, students will be able to identify fairness trade-offs, analyze competing fairness criteria, and evaluate both human and algorithmic decision-making systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "PHPE308M, PHIL209F, PHIL408Q, or HCAI400.",
+      "formerly": "PHIL209F.",
+      "additional_info": "Cross-listed with PHIL408Q and PHPE308M. Credit granted only for HCAI400, PHIL408Q, or PHPE308M."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "PHIL408Q",
+      "PHPE308M"
+    ],
+    "fetched_on": "2026-12-28"
+  }
+]

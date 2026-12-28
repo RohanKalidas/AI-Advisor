@@ -1,0 +1,410 @@
+[
+  {
+    "course_id": "HLSC100",
+    "name": "Students in the University: Integrated Life Sciences",
+    "dept_id": "HLSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "In a small classroom setting, Integrated Life Sciences students learn about academic resources on and off campus.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the Honors College Integrated Life Sciences program.",
+      "also_offered_as": null,
+      "credit_granted_for": "EDCP108O, HLSC100, HONR100, or UNIV100H.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HLSC102",
+    "name": "Service-Learning in the Life Sciences",
+    "dept_id": "HLSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "The Integrated Life Sciences (ILS) Honors Program includes a rigorous academic curriculum, a research requirement, a living-learning component, and a service-learning experience.  Service has been a tradition since 2012 and was initiated by our students, who wanted service incorporated as part of the ILS mission and values.  Our students have contributed more than 6,000 hours of their time and talent to campus and local organizations, and this experiential learning has provided an opportunity to apply classroom studies to the real world.  In general, these service experiences are directly relevant to their future careers as life scientists, because they contribute to improved access for all people to quality health care, to engaging STEM education, and/or to sustainable environments. The service-learning experience is introduced in the fall semester of the first year of ILS in HLSC100, and completed with a 1-credit course in the spring.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "HLSC100.",
+      "coreqs": null,
+      "restrictions": "Must be in the Honors College Integrated Life Sciences program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "HLSC100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HLSC227",
+    "name": "Topics in Scientific Integrity and Medical Ethics",
+    "dept_id": "HLSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Explores ethical issues related to scientific research and integrity as well as issues surrounding medical ethics such as use of limited resources, euthanasia, and physician-assisted suicide.  This is a topics class, so we won't be going into detail of philosophical arguments, but we may bring them up as relevant. Moreover, especially as applied to medical ethics, there may be no \"right\" answer.  Instead, we would like you to be able to think critically about the issue, and make a moral argument (as opposed to a logistical argument).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in a major in UGST-HCOL-Integrated Life Sciences Program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HLSC280",
+    "name": "Integrative and Quantitative Concepts in Biology",
+    "dept_id": "HLSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Designed for entering students enrolled in the Honors College Integrated Life Sciences (ILS) program, this course uses an active learning approach to emphasize inquiry, critical thinking, quantitative reasoning, and hands-on data analysis. This course will cover a variety of bioinformatic related topics, including genome assembly and scaffolding, sequence alignment algorithms, epigenetics, a bioinformatic examination of the central dogma in molecular biology, gene finding, proteomic analysis, the evolution of molecules, cells and organisms, molecular switches, and biological networks.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "BSCI170.",
+      "coreqs": null,
+      "restrictions": "Must be in the Honors College Integrated Life Sciences program.",
+      "also_offered_as": null,
+      "credit_granted_for": "HLSC208 or HLSC280.",
+      "formerly": "HLSC208.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BSCI170",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HLSC322",
+    "name": "Principles of Genetics and Genomics",
+    "dept_id": "HLSC",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Principles and mechanisms of heredity and gene expression, with a focus on the application of genomics to contemporary medicine, biotechnology, and societal issues.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CHEM131, CHEM132, BSCI160, BSCI170, and either BSCI180 or (BSCI161 and BSCI171); or must have completed BSCI170, (BSCI180 or BSCI171), and two semesters of Chemistry.",
+      "coreqs": null,
+      "restrictions": "Must be in a major in UGST-HCOL-Integrated Life Sciences Program.",
+      "also_offered_as": null,
+      "credit_granted_for": "HLSC322 or BSCI222.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHEM131",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHEM132",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BSCI160",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BSCI170",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "BSCI180",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "all_of",
+                  "course_id": null,
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI161",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI171",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
+                  "text": null
+                }
+              ],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BSCI170",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "BSCI180",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "BSCI171",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "two semesters of Chemistry"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HLSC329",
+    "name": "Teaching Practicum in the Life Sciences",
+    "dept_id": "HLSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HLSC374",
+    "name": "Mathematical Modeling in Biology",
+    "dept_id": "HLSC",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Students will learn empowering mathematical techniques through the understanding of biological models. Models are chosen from a variety of biological disciplines. Mathematical skills that will be developed along the way include: solving non-linear difference equations, eigenvector analysis, and the implementation of these algorithms as computer models.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "MATH131, MATH136, or MATH141.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BSCI374, BSCI474, or HLSC374.",
+      "formerly": "BSCI474.",
+      "additional_info": "The HLSC374 version of this course is restricted to students in the Honors College Integrated Life Sciences program.  Cross-listed with: BSCI374.   (Sponsoring Dept.: BIOL) Applies as an upper-level laboratory course to Biological Sciences Specialization Areas: CEBG, ECEV, GENB, and PHNB. Students must pay a $40.00 laboratory materials fee."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH131",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH136",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH141",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BSCI374"
+    ],
+    "fetched_on": "2026-12-28"
+  }
+]

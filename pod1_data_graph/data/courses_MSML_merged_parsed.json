@@ -1,0 +1,637 @@
+[
+  {
+    "course_id": "MSML601",
+    "name": "Probability and Statistics",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides a solid understanding of the fundamental concepts of probability theory and statistics. The course covers the basic probabilistic concepts such as probability space, random variables and vectors, expectation, covariance, correlation, probability distribution functions, etc. Important classes of discrete and continuous random variables, their inter-relation, and relevance to applications are discussed. Conditional probabilities, the Bayes formula, and properties of jointly distributed random variables are covered. Limit theorems, which investigate the behavior of a sum of a large number of random variables, are discussed. The main concepts random processes are then introduced. The latter part of the course concerns the basic problems of mathematical statistics, in particular, point and interval estimation and hypothesis testing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in one of the following in-person or online programs: MS in Data Science; MS in Applied Machine Learning; MS in Artificial Intelligence; MS in Bioinformatics and Computational Biology; or Data Science Professional Studies Certificate Program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOI601, DATA601, MSAI601 or MSML601.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: DATA601, BIOI601, MSAI601."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "DATA601",
+      "BIOI601",
+      "MSAI601"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MSML602",
+    "name": "Principles of Data Science",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the data science pipeline, i.e., the end-to-end process of going from unstructured, messy data to knowledge and actionable insights. Provides a broad overview of what data science means and systems and tools commonly used for data science, and illustrates the principles of data science through several case studies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in one of the following in-person or online programs: MS in Data Science; MS in Applied Machine Learning; MS in Artificial Intelligence; MS in Bioinformatics and Computational Biology; or Data Science Professional Studies Certificate Program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOI602, DATA602, MSAI602, MSML602 or CMSC641.",
+      "formerly": "CMSC641.",
+      "additional_info": "Cross-listed with: DATA602, BIOI602, MSAI602."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "DATA602",
+      "BIOI602",
+      "MSAI602"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MSML603",
+    "name": "Principles of Machine Learning",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A broad introduction to machine learning and statistical pattern recognition. Topics include: Supervised learning: Bayes decision theory, discriminant functions, maximum likelihood estimation, nearest neighbor rule, linear discriminant analysis, support vector machines, neural networks, deep learning networks. Unsupervised learning: clustering, dimensionality reduction, PCA, auto-encoders. The course will also discuss recent applications of machine learning, such as computer vision, data mining, autonomous navigation, and speech recognition.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in one of the following in person or online programs: (Data Science Professional Studies Post-Baccalaureate Certificate, Master of Science in Data Science, or Master of Science in Machine Learning).",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOI603, DATA603, MSAI603, MSML603, MSQC603 or CMSC643.",
+      "formerly": "CMSC643.",
+      "additional_info": "Cross-listed with: DATA603, BIOI603."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "DATA603",
+      "BIOI603"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MSML604",
+    "name": "Introduction to Optimization",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Focuses on recognizing, solving, and analyzing optimization problems. Linear algebra overview: vector spaces and matrices, linear transformations, matrix algebra, projections, similarity transformations, norms, eigen-decomposition and SVD. Convex sets, convex functions, duality theory and optimality conditions. Unconstrained optimization: 1D search, steepest descent, Newton's method, conjugate gradient method, DFP and BFGS methods, stochastic gradient descent. Constrained optimization: projected gradient methods, linear programming, quadratic programming, penalty functions, and interior-point methods. Global search methods: simulated annealing, genetic algorithms, particle swarm optimization.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the MS in Applied Machine Learning in-person or online program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MSML605",
+    "name": "Computing Systems for Machine Learning",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Programming, software and hardware design and implementation issues of computing systems for machine learning. Topics in the programming/software domain will include: basic Python program structure, variables and assignment, built-in data types, flow control, functions and modules; basic I/O, and file operations. Classes, object-oriented programming and exceptions. Regular expressions, database access, network programming and sockets. Introduction to the Numpy, Scipy and Matplotlib libraries. Topics in the hardware domain include computer architecture, CPUs, single- and multi-core architectures, GPUs, memory and I/O systems, persistent storage, and virtual memory. Parallel processing architectures, multiprocessing and cluster processing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in one of the following in-person or online programs: MS in Applied Machine Learning or MS in Artificial Intelligence.",
+      "also_offered_as": null,
+      "credit_granted_for": "MSML605 or MSAI605.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MSML606",
+    "name": "Algorithms and Data Structures for Machine Learning",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides both a broad coverage of basic algorithms and data structures. Topics include sorting, searching, graph and string algorithms; greedy algorithm, branch-and-bound, dynamic programming and job scheduling; Arrays, linked lists, queues, stacks, and hash tables;  Algorithm complexity, best/average/worst case analysis. Applications selected from machine learning problems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MSML610",
+    "name": "Advanced Machine Learning",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The course will cover advanced methods and techniques of machine learning. Topics include Bayesian learning, expectation-maximization algorithms, hidden Markov models, probabilistic graphical models, latent variable modeling, and Markov logic networks. Applications to computer vision and information security will be emphasized.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MSML612",
+    "name": "Deep Learning",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides an introduction to the construction and use of deep neural networks: models that are composed of several layers of nonlinear processing. The class will focus on the main features in deep neural nets structures. Specific topics include backpropagation and its importance to reduce the computational cost of the training of the neural nets, various coding tools available and how they use parallelization, and convolutional neural networks. Additional topics may include autoencoders, variational autoencoders, convolutional neural networks, recurrent and recursive neural networks, generative adversarial networks, and attention-based models. The concepts introduced will be illustrated by examples of applications chosen among various classification/clustering questions, computer vision, natural language processing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "DATA603, MSML603, or MSAI603.",
+      "coreqs": null,
+      "restrictions": "Must be in one of the following in-person or online programs: MS in Data Science; MS in Applied Machine Learning; or MS in Artificial Intelligence; and must have 12 graduate level credits in program.",
+      "also_offered_as": null,
+      "credit_granted_for": "DATA612, MSAI612 or MSML612.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: DATA612, MSAI612."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "DATA603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MSML603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MSAI603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "DATA612",
+      "MSAI612"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MSML635",
+    "name": "Reinforcement Learning",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides a broad introduction to reinforcement learning and sequential decision-making methods. Topics include: Foundations of reinforcement learning: Markov decision processes, Bellman equations, dynamic programming, policy evaluation and improvement, Monte Carlo methods, temporal-difference learning, Q-learning, and SARSA. Function approximation and deep reinforcement learning: value function approximation, deep Q-networks, policy gradient methods, actor-critic architectures, and model-based reinforcement learning. Additional topics may include multi-agent reinforcement learning, imitation learning, inverse reinforcement learning, exploration versus exploitation strategies, hierarchical reinforcement learning, and safe reinforcement learning. The course will also discuss recent applications of reinforcement learning, such as robotics, autonomous navigation, game playing, intelligent control systems, resource optimization, adaptive decision-making systems, and applications to training of large language models.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "MSAI601 and MSAI603.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MSAI635 or MSML635.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: MSAI635."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MSAI601",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MSAI603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "MSAI635"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MSML640",
+    "name": "Computer Vision",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to basic concepts and techniques in computer vision. Topics include low-level operations such as image filtering, correlation, edge detection and Fourier analysis. Image segmentation, texture and color analysis. Perspective, cameras and 3D reconstruction of scenes using stereo and structure from motion. Deep learning for object detection, recognition and classification in images and video.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "BIOI603, DATA603, or MSML603.",
+      "coreqs": null,
+      "restrictions": "Must be in one of the following in-person or online programs: MS in Data Science; MS in Applied Machine Learning; or Ms in Artificial Intelligence; and must have 12 graduate level credits in program.",
+      "also_offered_as": null,
+      "credit_granted_for": "MSML640, MSAI640 or DATA640.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: DATA640, MSAI640."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOI603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "DATA603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MSML603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "DATA640",
+      "MSAI640"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MSML641",
+    "name": "Natural Language Processing",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces fundamental concepts and techniques involved in getting computers to deal more intelligently with human language. Focused primarily on text (as opposed to speech), the class will offer a grounding in core NLP methods for text processing (such as lexical analysis, sequential tagging, syntactic parsing, semantic representations, text classification, unsupervised discovery of latent structure),  key ideas in the application of deep learning to language tasks, and consideration of the role of language technology in modern society.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "DATA603, MSML603, or MSAI603.",
+      "coreqs": null,
+      "restrictions": "Must be in one of the following in-person or online programs: MS in Data Science; MS in Applied Machine Learning; or MS in Artificial Intelligence; and must have 12 graduate level credits in program.",
+      "also_offered_as": null,
+      "credit_granted_for": "DATA641, MSAI641 or MSML641.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: DATA641, MSAI641."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "DATA603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MSML603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MSAI603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "DATA641",
+      "MSAI641"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MSML642",
+    "name": "Robotics",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Machine learning can expand the capabilities of robotic systems including UAV, and applies to a variety of robotic system functions including planning, control, and perception. Robot Learning covers the application of learning techniques including Reinforcement Learning, Learning from Demonstration, Evolutionary, and Robot Shaping that may be used with a variety of machine learning paradigms. A variety of paradigms are available to generate models (e.g., CMAC, lazy learning, LWR, RBF, deep networks). These learning techniques and paradigms are then combined with traditional robotic control approaches (e.g., motor schema, behavior-based, direct and inverse methods) to create controllers to control the robots while operating in real-world environments. This course will explore applying machine learning techniques, paradigms, and control design to robotic systems including UAV. Students will construct a simulation environment for robot system by using machine learning methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "DATA603, MSML603, or MSQC603.",
+      "coreqs": null,
+      "restrictions": "Must be in one of the following in-person or online programs: MS in Data Science or MS in Applied Machine Learning; and must have 12 graduate level credits in program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "DATA603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MSML603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MSQC603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MSML650",
+    "name": "Cloud Computing",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Presents the state of the art in cloud computing technologies and applications. Topics will include: telecommunications needs, architectural models for cloud computing, cloud computing platforms and services. Data center networking, server, network and storage virtualization technologies, and containerization. Cloud operating and orchestration systems. Security, privacy, and trust management; resource allocation and quality of service; interoperability and internetworking.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MSML650 or DATA650.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: DATA650."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "DATA650"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "MSML651",
+    "name": "Big Data Analytics",
+    "dept_id": "MSML",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The challenges, tools and methods to design and implement machine learning algorithms for very large datasets, and the configuration and operation of distributed computing platforms to execute them. Topics include scalable learning techniques, data streaming and data flow analytics, machine learning on large graphs. Massively parallel computing models such as map-reduce, and techniques to reduce the memory, disk storage and/or communication requirements of parallel machine learning algorithms. SQL and no-SQL database systems, distributed file systems, key-value stores, document databases, graph databases and large dataset visualization.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

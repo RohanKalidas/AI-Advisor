@@ -1,0 +1,1790 @@
+[
+  {
+    "course_id": "EPIB301",
+    "name": "Epidemiology for Public Health Practice",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An examination of the discipline of epidemiology and its application to public health issues and practices, covering current epidemiological concepts and methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be enrolled in a major in SPHL-School of Public Health; and must have earned a minimum of 45 credits.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB301H",
+    "name": "Epidemiology for Public Health Practice",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An examination of the discipline of epidemiology and its application to public health issues and practices, covering current epidemiological concepts and methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Public Health Science program; or must be in Community Health program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "And must have earned a minimum of 45 credits."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB315",
+    "name": "Biostatistics for Public Health Practice",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An examination of biostatistical concepts and procedures as they relate to contemporary issues in public health. Focus on applications, hands-on-experience, and interpretations of statistical findings in public health research.",
+    "gen_ed": [
+      [
+        "FSAR"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in EPIB301.",
+      "coreqs": null,
+      "restrictions": "Must be enrolled in the Public Health Science, Public Health Practice, or Global Health majors.",
+      "also_offered_as": null,
+      "credit_granted_for": "EPIB300 or EPIB315.",
+      "formerly": "EPIB300.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "EPIB301",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB330",
+    "name": "Introduction to Infectious Disease Epidemiology",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces students to the study of infectious disease through the application of epidemiologic methods. Students will review how infectious diseases impact global health, and examine epidemiological concepts related to infectious disease. These concepts include infectious disease transmission, prevention and control; study design; and outbreak and epidemic investigations. Infectious disease topics of concern to public health professionals will be covered including the COVID-19 pandemic, sexually transmitted infections, foodborne infections, healthcare-acquired infections and neglected tropical diseases, and future trends in the field of infectious diseases.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "EPIB301.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "EPIB301",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB399",
+    "name": "Epidemiology and Biostatistics Independent Study",
+    "dept_id": "EPIB",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB445",
+    "name": "AI and Ethics in Public Health",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course examines how artificial intelligence can be designed, evaluated, and governed to improve population health while ensuring fairness, accountability, and responsible use across the global setting. Using real world case studies and a structured framework \"AI-Y: An AI checklist for Population Health in the Global Context\", students will assess risks such as bias, inequity, and governance, and develop practical strategies for responsible, policy relevant AI use.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "EPIB445 or EPIB645.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: EPIB645."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB463",
+    "name": "Introduction to Programming in R",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to basic programming in R; including principles, data analysis tasks such as the calculation of summary statistics and the creation of graphs; and the implementation of statistical analysis concepts such as T-tests, ANOVA and correlation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "EPIB315.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "EPIB463 or EPIB695.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: EPIB695."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "EPIB315",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB610",
+    "name": "Foundations of Epidemiology",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the discipline of epidemiology and its applications to health issues and practices. Basic epidemiologic concepts and methods will be covered.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in a School of Public Health graduate program; or permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "EPIB610 or HLTH720.",
+      "formerly": "HLTH720.",
+      "additional_info": "Recommended: A prior introductory undergraduate statistics or biostatistics course is recommended."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB611",
+    "name": "Intermediate Epidemiology",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Analysis of epidemiologic methods as applied to epidemiologic research, analysis of bias, confounding, effect modification issues, overview of design, implementation, and analysis of epidemiologic studies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of B- in EPIB610.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "EPIB610",
+      "min_grade": "B-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB612",
+    "name": "Epidemiologic Study Design",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Application of epidemiologic study designs, analytic methods used for analysis of cohort, case-control, cross-sectional, and clinical trials research.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of B- in EPIB611.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "EPIB611",
+      "min_grade": "B-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB620",
+    "name": "Chronic Disease Epidemiology",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Overview of prevalence and risk factors for major chronic diseases. Discussion of methodological issues unique to specific chronic disease.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in SPHL602; or EPIB610.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "SPHL602",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "EPIB610",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB622",
+    "name": "Social Determinants of Health",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Overview of the major social variables that affect public health, including socioeconomic status, poverty, income distribution, race, social networks/support, community cohesion, psychological stress, gender, and work and neighborhood environment.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in SPHL602; or EPIB610.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "SPHL602",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "EPIB610",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB637",
+    "name": "Social Epidemiologic Methods in Health Equity Research",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides students with the knowledge and skills to design and implement social epidemiology studies related to investigating health inequities. Presents an overview of drivers of health inequities (e.g., racism, socioeconomic status) and conceptual and methodological challenges in empirically investigating these social determinants of health including issues related to confounding, selection bias, measurement error, and evaluation of mechanisms. Covers methodological approaches that can be used to address these challenges including instrumental variable analyses, difference-in-differences, mediation analyses using inverse odds ratio weighting, and qualitative analyses. This knowledge will be applied to exploring research questions of your choice.  The course will foster a co-learning environment and recognize the value and strength of interdisciplinary perspectives. Curiosity and critical thinking are encouraged and supported.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of B- in SPHL602 or EPIB610; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "SPHL602",
+              "min_grade": "B-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "EPIB610",
+              "min_grade": "B-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB642",
+    "name": "Obesity Epidemiology: Hormones and Cancer",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course provides an overview of the epidemiology, prevention and treatment of obesity with a focus on associations with cancer and hormonal mechanisms.  This course will integrate public health disciplines including epidemiological methods, molecular biology, behavior and clinical science to discuss the causes and consequences of obesity, particularly cancer.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "Students must have completed either SPHL602 or EPIB610 Foundations of Epidemiology (or equivalent).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "BS/MPH students who have completed EPIB301 may enroll. Students from other departments must request departmental permission to register."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Students must have completed (SPHL602 or EPIB610) Foundations of Epidemiology (or equivalent)"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB643",
+    "name": "Lifecourse Epidemiology: Methods, Pathways, and Applications for Healthier Lives",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Through lectures, readings, class exercises and discussion, this class provides a critical survey of Lifecourse epidemiology and its application to the public's health. In this class we will systematically survey both seminal and current literature on lifecourse epidemiology along with key related topics ranging from cellular to societal function. We consider the debates and controversies that ensued following publication of many of the groundbreaking papers and the subsequent revisions and evolution of the field in the context of these controversies. The second half of the class surveys the current state of science of Lifecourse epidemiology. We conclude this course by focusing on the growing literature on paternal influences within the Lifecourse perspective as well as opportunities for promoting health over the generations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of B- in SPHL602 or EPIB610; or equivalent.",
+      "coreqs": null,
+      "restrictions": "Must be in a program within the Department of Epidemiology and Biostatistics; or must have permission from the Department of Epidemiology and Biostatistics.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "SPHL602",
+              "min_grade": "B-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "EPIB610",
+              "min_grade": "B-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "equivalent"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB644",
+    "name": "Systematic Reviews and Meta-Analyses",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course will offer students the principles and methods of conducting systematic reviews and meta-analyses, key approaches in evidence-based decision-making. Students will gain knowledge on the step by step process of conducting systematic reviews including how to develop clear research questions, to design and register review protocols, to conduct comprehensive searches for relevant studies, to critically review and synthesize primary research studies and to review the quality and bias of included studies using established tools. Students will also learn how to perform quantitative synthesis using meta-analytic techniques.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Students must have completed EPIB610, 611 and EPIB 650 with a grade of B or better.",
+      "coreqs": null,
+      "restrictions": "Students from departments other than EPIB must request departmental permission to register.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Students must have completed EPIB610"
+        },
+        {
+          "kind": "course",
+          "course_id": "EPIB611",
+          "min_grade": "B",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "EPIB650",
+          "min_grade": "B",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB645",
+    "name": "AI and Ethics in Public Health",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course examines how artificial intelligence can be designed, evaluated, and governed to improve population health while ensuring fairness, accountability, and responsible use across the global setting. Using real world case studies and a structured framework \"AI-Y: An AI checklist for Population Health in the Global Context\", students will assess risks such as bias, inequity, and governance, and develop practical strategies for responsible, policy relevant AI use.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "EPIB445 or EPIB645.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: EPIB445."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB650",
+    "name": "Biostatistics I",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Basic statistical concepts and procedures for Public Health. Focuses on applications, hands-on-experience, and interpretations of statistical findings.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in a School of Public Health graduate program; or permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "EPIB650 or HLTH651.",
+      "formerly": "HLTH651.",
+      "additional_info": "Recommended: A prior introductory undergraduate statistics or biostatistics course is recommended."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB651",
+    "name": "Applied Regression Analysis",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to important statistical methods used in public health research, including nonparametric hypothesis testing, ANOVA, simple and multiple linear regression, logistic regression, and categorical data analysis.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of B- in EPIB650.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: EPIB697 or previous experience working with SAS is highly recommended."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "EPIB650",
+      "min_grade": "B-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB652",
+    "name": "Categorical Data Analysis",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Methods for analysis of categorical data as applied to public health research, including contingency tables, logistic regression, multicategory logic models, loglinear models, and models for matched-pairs.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "EPIB651.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: EPIB697 or previous experience working with SAS is highly recommended."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "EPIB651",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB653",
+    "name": "Applied Survival Data Analysis",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Overview of statistical methods for anlayzing censored survival data, including the Kaplan-Meier estimator, the log-rank test, Cox PH model.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "EPIB651.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "EPIB651",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB655",
+    "name": "Longitudinal Data Analysis",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Statistical models for drawing scientific inferences from longitudinal data, longitudinal study design, repeated measures and random effects to account for experimental designs that involve correlated responses, handling of missing data.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "EPIB651.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "EPIB651",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB660",
+    "name": "Analysis of National Health Survey Data",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides background on how features such as stratification, clustering, and unequal sample selection probabilities can invalidate the assumptions underlying traditional statistical techniques, those implicitly assuming a simple random sampling with replacement design. Application using the SURVEY family of SAS/STAT procedures (Version 9.4 or later).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "EPIB650; or permission from Instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: EPIB697."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "EPIB650",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission from Instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB664",
+    "name": "Missing Data Analysis",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Missing data is a common problem in almost all scientific fields. Students will learn the different patterns and mechanisms of missing data, common procedures to handle missingness including weighting procedure, imputation-based procedure and model-based procedure. Useful and popular imputation methods and tools will be introduced. Numerous real data examples will be included to help students understand and solve the real world problem with missing data for different study designs.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of B- in EPIB650 and EPIB651; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Previous experience with at least one statistical software (e.g. SAS, R, STATA)."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "EPIB650",
+              "min_grade": "B-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "EPIB651",
+              "min_grade": "B-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB668",
+    "name": "Foundations of Machine Learning in Public Health",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB674",
+    "name": "Statistical Foundations of Machine Learning in Public Health: From Classical to Deep Learning",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This graduate-level course in machine learning focuses on modern techniques for analyzing complex and massive data sets. Emphasis is placed on applications, computational methods, and the theoretical foundations of machine learning.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "EPIB650 and EPIB651 or equivalent.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Familiarity with R and some experience with Python is expected.  This requirement can be met through other relevant courses or experience, with the consent of the instructor."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "EPIB650",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "EPIB651",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB684",
+    "name": "Epidemiologic Research Using Healthcare Databases",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Teaches students how to use health data, like electronic health records (EHR), hospital discharge records, and administrative claims (e.g., Medicare), for epidemiologic studies. Students will gain an understanding of how health data are generated through healthcare utilization and claims for reimbursement sent to payors from physicians, hospitals, and pharmacies. Students will also learn about coding nomenclature, including ICD-10-CM diagnosis codes, ICD-10-CM and CPT procedure codes, and medication coding systems. Students will be given access to a sample of health data to learn how to identify patient populations, identify comorbidities and other measures of health and healthcare utilization, and conduct studies on healthcare utilization and outcomes. Students will also learn about current hot topics in health data, including common data models, how social determinants of health can impact health data and introduce bias, risk prediction and AI, and data linkage.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "A minimum grade of B- in EPIB610; or equivalent; and a minimum grade of B- in EPIB697; or previous programming experience in SAS through other courses and/or activities with permission from the instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "EPIB610",
+              "min_grade": "B-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "EPIB697",
+              "min_grade": "B-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "previous programming experience in SAS through other courses and/or activities with permission from the instructor"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB685",
+    "name": "Causal Inference in Epidemiology",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Public health and epidemiologic research are largely focused on asking causal questions (e.g., \"Does X cause disease Y?\"); however, most observational studies do not have appropriate study designs and analytic approaches to generate causal conclusions. This course will introduce students to causal inference fundamentals and methodology, with a focus on how to generate and analyze data to make causal inferences. This course will review the differences between association and causation, how to develop causal research questions, the underlying assumptions needed for causal inference, and how to design and analyze studies with causal questions. Applied examples and hands-on exercises will be used throughout the course to help students master the concepts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of B- in EPIB611 or equivalent; and minimum grade of B- in EPIB651 or equivalent; or permission from instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: EPIB612 or equivalent and previous programming experience through coursework (e.g., EPIB695, EPIB697) or other activities."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "EPIB611",
+              "min_grade": "B-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "EPIB651",
+                  "min_grade": "B-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "other",
+                  "course_id": null,
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": "equivalent"
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission from instructor"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB695",
+    "name": "Introduction to R for Health Data Analysis",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A hands-on introduction to the statistical package R for health data management and analysis. The first part of the course focuses on basic and essential data manipulation and visualization using R. The second part emphasizes the use of R in statistical analyses, including summarization, correlation, chi-squared test, t-tests, ANOVA, simple and multiple regression. Students will also learn fundamental R language programming to perform user-defined calculations. No previous knowledge of R or of statistical analysis are assumed.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "EPIB463 or EPIB695.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: EPIB463."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB697",
+    "name": "Public Health Data Management",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course is designed to provide students with the expertise needed to effectively manage research data using SAS as the statistical programming language.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in a program within the Maryland School of Public Health .",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB740",
+    "name": "Advanced Methods in Epidemiology",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In-depth investigation of epidemiologic methods for making causal inferences and solving complex methodological problems. Multivariate models emphasized.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "EPIB650, EPIB610, EPIB612, EPIB651, and EPIB611.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "EPIB650",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "EPIB610",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "EPIB612",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "EPIB651",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "EPIB611",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB741",
+    "name": "Association Models for Cohort and Cross-Sectional Studies",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The first part of a two-course advanced methods series specifically designed for doctoral students in epidemiology. This course focuses on implementing analytical strategies guided by epidemiologic principles for data analysis, with an emphasis on association modeling techniques tailored for cohort and cross-sectional studies. Key topics include model specification, effect estimation, confounding control, and the assessment of interaction and mediation effects. The course covers applied multivariate regression models, such as log-binomial regression, robust Poisson regression, the Cox proportional hazards models, and propensity-score models. Detailed procedures are provided for model specification, assessment of model assumptions, selection of alternative models, estimation of effects, and interpretation of findings from association models.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "EPIB612; or permission of instructor .",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "EPIB612",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB742",
+    "name": "Association Models for Case-Control and Ecological Studies",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The second part of a two-course advanced methods series specifically designed for doctoral students in epidemiology. EPIB742 emphasizes the implementation of analytical strategies rooted in epidemiologic principles for data analysis. The course focuses on specific association modeling techniques for analyzing data from traditional, matched, and population-based case-control studies, case-crossover studies, and ecological studies. Key topics include model specification, effect estimation, control of confounding, and assessment of interaction effects. The curriculum covers applied multivariate regression models such as traditional logistic regression, conditional logistic regression, conditional Cox proportional hazards regression, and weighted Cox regression models. Additionally, the course introduces spline techniques for analyzing dose-response data. Detailed procedures for model specification, assessment of model assumptions, selection of alternative models, effect estimates, and interpretation of findings from association models are thoroughly explored.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "EPIB741.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "EPIB741",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB778",
+    "name": "Practical Experience in Public Health",
+    "dept_id": "EPIB",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB786",
+    "name": "Capstone Project in Public Health",
+    "dept_id": "EPIB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Capstone experience providing opportunity to apply knowledge and skills to a specific public health problem or issue. Completion of project relevant to public health under the direction of an advisor.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Permission of SPHL-Epidemiology & Biostatistics department.",
+      "coreqs": null,
+      "restrictions": "Must be enrolled in the Master of Public Health program in Biostatistics or Epidemiology.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of SPHL-Epidemiology & Biostatistics department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB788",
+    "name": "Critical Readings in Epidemiology and Biostatistics",
+    "dept_id": "EPIB",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB798",
+    "name": "Independent Study",
+    "dept_id": "EPIB",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB799",
+    "name": "Master's Thesis Research",
+    "dept_id": "EPIB",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "EPIB",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "EPIB899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "EPIB",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

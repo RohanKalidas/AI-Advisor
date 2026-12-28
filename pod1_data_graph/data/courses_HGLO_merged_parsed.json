@@ -1,0 +1,260 @@
+[
+  {
+    "course_id": "HGLO100",
+    "name": "Launching your HGLO Journey",
+    "dept_id": "HGLO",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Introduces students to the Honors Global Challenges & Solutions living-learning program and to university life. In a small classroom setting, students build skills and experience to thrive within the HGLO community and beyond. Topics include campus resources, professional readiness, networking, community building, and personal development as a global problem-solver.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be an entering freshman in the Honors Global Challenges & Solutions living-learning program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BSGC100 or HGLO100.",
+      "formerly": "BSGC100.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HGLO101",
+    "name": "Saving the World With Data",
+    "dept_id": "HGLO",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The world is grappling with many intractable issues, like climate change, pandemics, democratic backsliding, and inequality. How can we use data analysis to help us better understand and work to solve these problems? In this class students will engage with a wide range of issues affecting the entire globe. In addition, they will also gain valuable data science skills by learning the basics of coding in R. No previous programing experience is required.",
+    "gen_ed": [
+      [
+        "DSHS",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be an entering freshman in the Honors Global Challenges & Solutions living-learning program.",
+      "also_offered_as": null,
+      "credit_granted_for": "HGLO101 or BSGC101.",
+      "formerly": "BSGC101.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HGLO207",
+    "name": "Leadership for Global Challenges",
+    "dept_id": "HGLO",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Critically examines how leaders around the world make sense of complex, often contested information (data) as they work to solve global challenges. The course asks what effective leadership actually looks like in practice, considering how evidence is gathered, interpreted, and sometimes distorted along the way. Drawing on examples at the local, national, and global levels, the course spans private contexts such as transnational conglomerates and public contexts such as governments. Particular attention is given to perspectives from the Global South and indigenous leadership traditions, which complicate and enrich dominant narratives of what leadership can be. Students will assess these varied models and, in turn, reflect critically on their own emerging identities as future leaders.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "HGLO100, GVPT201.",
+      "coreqs": null,
+      "restrictions": "Must be in Honors Global Challenges & Solutions (HGLO) Living-Learning program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "HGLO100",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "GVPT201",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HGLO208",
+    "name": "Using Data to Answer Hard Questions",
+    "dept_id": "HGLO",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in Honors Global Communities Living-Learning program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HGLO295",
+    "name": "Cross Cultural Communication in the Global Workplace",
+    "dept_id": "HGLO",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Prepares students for an international internship experience by developing the knowledge, skills, and professional competencies needed to navigate global workplaces. Students examine cross-cultural communication, workplace norms, leadership, and professional expectations across diverse cultural contexts, with attention to the political, economic, and cultural dynamics that shape professional environments around the world. Through workshops, case studies, and reflective activities, students integrate career preparation with social science perspectives and explore ethical engagement in global settings. Students develop strategies for adapting academic knowledge to professional practice and enter international internships with greater cultural awareness, professional readiness, and confidence.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Restricted to students who have applied and committed to the study abroad course HGLO395: Global Workplace Internship+ through the Office of Education Abroad.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Prior to enrollment students must apply and commit to the study abroad course: HGLO395 Global Internship+ through the Education Abroad process.  Restricted to students who have applied to and committed to HGLO395: The  Global Workplace: Internship+ Experience through the Office of Education Abroad. Contact HGLO for permission"
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HGLO298",
+    "name": "Independent Experiential Learning",
+    "dept_id": "HGLO",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HGLO298A",
+    "name": "Independent Experiential Learning",
+    "dept_id": "HGLO",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

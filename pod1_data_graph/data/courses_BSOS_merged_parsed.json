@@ -1,0 +1,448 @@
+[
+  {
+    "course_id": "BSOS180",
+    "name": "Introduction to Data Management",
+    "dept_id": "BSOS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Learn to read data, clean data sets, and perform other vital functions (mainly in Excel). Students will develop fundamental skills that will ease the transition into future coursework (or a career) in data science or analytics. Designed for students who have minimal background in Excel or computer software.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in a major within the College of Behavioral and Social Sciences or the College of Information.",
+      "also_offered_as": null,
+      "credit_granted_for": "BSOS180 or BSOS188B.",
+      "formerly": "BSOS188B.",
+      "additional_info": "Recommended for BSOS majors who need additional support for their disciplinary stats or research methods sequence.    Course is offered 2/10-4/11/25."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BSOS188C",
+    "name": "Selected Topics in the Behavioral and Social Sciences; Social Data Science: Pathways and Applications",
+    "dept_id": "BSOS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Data Science, machine learning, and AI have exploded in popularity, and the big data revolution has affected how science is done in all fields, from the physical sciences to the behavioral and social sciences. This course explores the goals, values, skills, and practices of how data science is conducted within a variety of fields within the social sciences. It will enable students to identify questions and challenges that data science can address and help them find the data science discipline that matches their own values and goals.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BSOS201",
+    "name": "Ensuring your Financial Future Through Stock Investing",
+    "dept_id": "BSOS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces students to investing and trading, with special emphasis on the field of technical analysis.  Planning for one's financial future is a critical skill for all students. Students will learn how to evaluate companies using the investors.com website and the TC2000 stock charting program.  Students will develop an idea of the risks and benefits of investing, establishing a savings strategy, opening an IRA, and strategically planning for future financial security.  In addition to readings, lectures,  and online videos, students will participate in virtual stock market trading exercises and manage a virtual account.",
+    "gen_ed": [
+      [
+        "DSHS"
+      ],
+      [
+        "DSSP",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BSOS289I or BSOS201.",
+      "formerly": "BSOS289I.",
+      "additional_info": "No prior knowledge of the stock market or investing is expected or required."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BSOS233",
+    "name": "Data Science for the Social Sciences",
+    "dept_id": "BSOS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to modern methods of data analysis for social scientists. This course emphasizes teaching students who have no previous coding experience how to analyze data and extract meaning in a social science context. Students will gain critical programming skills and learn inferential thinking through examples and projects with real-world relevance.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601
+    ],
+    "raw": {
+      "prereqs": "Must have completed or be concurrently enrolled in STAT 100.",
+      "coreqs": null,
+      "restrictions": "Must be in a major in the College of Behavioral and Social Sciences or the College of Information Studies; or permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Please contact gdenbow@umd.edu for permission to register."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "STAT100",
+      "min_grade": null,
+      "concurrent_ok": true,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BSOS326",
+    "name": "Python Programming for the Social Sciences",
+    "dept_id": "BSOS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Python has become the most powerful programming language in advanced statistics and data analytics. It includes expansive packages for data handling and processing, including the latest developments in machine learning, and offers Integrated Development Environments (IDE) for code development, testing, debugging, and graphical representation. This course offers a thorough introduction to Python and those packages that are fundamental to data processing and analysis.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in INST126 or BSOS233.",
+      "coreqs": null,
+      "restrictions": "Restricted to students in the Social Data Science major or by permission of the instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "If you have any questions please contact gdenbow@umd.edu."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "INST126",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSOS233",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BSOS355",
+    "name": "Social Sciences Internship Practicum",
+    "dept_id": "BSOS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "BSOS 355 is an internship course open to all majors. It will enable students to articulate and apply the scholarship from the discipline related to their specific internship placement into a real-work environment.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must have earned a minimum of 60 credits; and minimum cumulative GPA of 2.",
+      "also_offered_as": null,
+      "credit_granted_for": "BSOS388I or BSOS355.",
+      "formerly": "BSOS388I.",
+      "additional_info": "5; and must have completed at least 1 semester at UMD."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BSOS361",
+    "name": "Academic and Career Planning for Transfer Students in the College of Behavioral and Social Sciences",
+    "dept_id": "BSOS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Students will utilize the resources of the Feller Center for Academic and Career Planning and TerrapinSTRONG to explore how their individual social identities and strengths contribute to building strong communities in personal, academic, and professional career spaces.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be a first-semester transfer student in a College of Behavioral and Social Sciences major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Intended for first semester transfer students in BSOS majors."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BSOS388C",
+    "name": "Behavioral and Social Sciences Special Topics; Civic Engagement for Social Good",
+    "dept_id": "BSOS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BSOS388E",
+    "name": "Behavioral and Social Sciences Special Topics; CIDCM Minor Practicum",
+    "dept_id": "BSOS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BSOS388F",
+    "name": "Behavioral and Social Sciences Special Topics; Innovation in the Public Sector",
+    "dept_id": "BSOS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with GVPT388B. Credit granted only for BSOS388F or GVPT388B.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BSOS448A",
+    "name": "Teaching Assistant Practicum; Fianancial Literacy Education",
+    "dept_id": "BSOS",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BSOS448M",
+    "name": "Teaching Assistant Practicum",
+    "dept_id": "BSOS",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

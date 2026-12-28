@@ -1,0 +1,137 @@
+[
+  {
+    "course_id": "HONR215",
+    "name": "Our Maryland, One Maryland: Building Connections Across a Pluralistic State",
+    "dept_id": "HONR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course asks students to encounter Maryland as a plural society. Focused on six core themes--agriculture, ecosystems, history, politics, culture, and industry--students will examine the challenges and opportunities facing the next generation of Maryland leaders. Combining classroom time with a seven-day study-away experience, this course offers experiential activities, such as site visits and meetings with leaders across industries, that allow students to explore pressing questions related to disappearing industries, reskilling labor forces, preserving cultural heritage communities, distressed infrastructure, and more.  Together, students will traverse the urban-rural divide as they move from the coal valleys and timber forests of Western Maryland, through the urban and suburban cityscapes of the Baltimore-Washington corridor, across the ecosystems of the Chesapeake Bay, and to the agriculture and tourism of the Eastern shore.",
+    "gen_ed": [
+      [
+        "DVUP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Course open to all UMD undergraduates. Students outside of Honors must receive permission from the instructor. Course will include a spring br eak trip with an associated fee."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HONR368A",
+    "name": "MGA Legislative Seminar",
+    "dept_id": "HONR",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Prepares students to intern for the Maryland General Assembly. Introduces standard legislative genres and assigns extended practice in researching legislative issues.",
+    "gen_ed": [
+      [
+        "FSPW"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Permission of ARHU-English department.",
+      "coreqs": null,
+      "restrictions": "Admission to the English Honors Program.",
+      "also_offered_as": null,
+      "credit_granted_for": "HONR368A or ENGL381.",
+      "formerly": null,
+      "additional_info": "Application required.   Cross-listed with: ENGL381.   Contact english@umd.edu for more information.Cross-listed with ENGL381. Credit only granted for one of the following:   ENGL381 or HONR368A. Admission to this course is by application only.\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t Click here for more details."
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of ARHU-English department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "ENGL381"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "HONR379W",
+    "name": "Maryland General Assembly Writing Internship",
+    "dept_id": "HONR",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "Experiential learning at the Maryland General Assembly (early January through early April). Interns participate in standard office tasks, research legislative issues, and draft legislative texts such as constituent letters, notes on bills, newsletters, policy memos, and testimony. Specific assignments vary according to the host legislator's needs and the intern's schedule.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENGL381 or HONR368A.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENGL388M or HONR379W.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: ENGL388M. Prerequisite: permission of department and completion of either ENGL381 or HONR368A. Cross-listed with ENGL388M. Credit granted for ENGL388M or   HONR379W.\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t Click here for more information."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENGL381",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "HONR368A",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "ENGL388M"
+    ],
+    "fetched_on": "2026-12-28"
+  }
+]

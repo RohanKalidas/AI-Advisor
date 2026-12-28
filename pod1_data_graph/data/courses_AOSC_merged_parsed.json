@@ -1,0 +1,2419 @@
+[
+  {
+    "course_id": "AOSC123",
+    "name": "Causes and Consequences of Global Change",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Study of the major components of Earth's climate system and climate change history. Discussion of 21st century climate change prediction, mitigation and adaptation efforts.",
+    "gen_ed": [
+      [
+        "DSNS",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AOSC123, GEOG123, or GEOL123.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: GEOL123."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "GEOL123"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC200",
+    "name": "Weather and Climate",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "What are weather and climate? Most people think they know but if you ask people to explain the differences and similarities you're bound to get a range of answers. Weather affects not just our daily activities but other important aspects of society such as transportation, commerce, security and agriculture. Most people understand what weather is to some extent. Climate and climate change are concepts that evoke strong emotional responses from people but are less well understood. In this class, students examine fundamental issues such as the greenhouse effect, severe weather, and global weather patterns and how they relate to a changing climate. Instruction in the lectures will provide the basic knowledge needed to understand these issues. In the discussion sections, students will be divided into groups to address the implications of these topics through group projects.",
+    "gen_ed": [
+      [
+        "DSNL|AOSC201"
+      ],
+      [
+        "DSNS",
+        "SCIS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MATH107, MATH110, or MATH115.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Concurrent enrollment in AOSC201.A Marquee Science and Technology Course designed for Non-Science Majors: http://www.marqueecourses.umd.edu/*  Click here for more Marquee course information."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH107",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH110",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH115",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC201",
+    "name": "Weather and Climate Laboratory",
+    "dept_id": "AOSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Laboratory exercises to supplement AOSC200, including weather observations, weather map analysis, forecasting practice and climate modeling.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": "AOSC200.",
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students must pay a $60.00 lab materials fee."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [
+      "AOSC200"
+    ],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC247",
+    "name": "Scientific Programming: Python",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A comprehensive introduction to scientific computation and visualization techniques with Python applied to data intensive questions in the Natural Sciences. The class emphasizes real-world applications, providing students with essential hands-on experience using Python for data analysis and visualization, developing analytical skills for observational and modeling data, and performing virtual experiments to distinguish data contributing factors. Students will gain an understanding of the scientific data issues including: signal vs noise, trend vs periodicity, mean vs extreme changes, and accuracy vs uncertainty. Students will gain extensive experience using command line linux. Skills including local and remote file transfer and synchronization, file and directory permission, utilities for diagnosing performance issues, and data compression.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AOSC458J or AOSC247.",
+      "formerly": "AOSC458J.",
+      "additional_info": "Recommended: MATH140; and familiarity with basic descriptive statistics.  Students must pay a $60.00 lab materials fee."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC325",
+    "name": "Mathematical Methods for Problem Solving in the Ocean and Atmosphere",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Have you ever pondered the real-world relevance of concepts learned in your math and physics courses? This course is designed to bridge the gap between theoretical knowledge and practical application in the atmospheric, oceanic, and climate sciences. Engage with foundational concepts from calculus and physics, and discover their direct applications through core mathematical methods used to analyze the complex systems of our planet. By consistently motivating each mathematical concept with tangible examples from atmosphere and ocean dynamics, cloud and precipitation physics, radiative transfer and remote sensing, atmospheric chemistry and air quality, and climate science, this course aims to enhance your problem-solving skills and analytical abilities, preparing you for advanced coursework, particularly in fluid dynamics. You will develop your ability not only to apply mathematical techniques to organize and manipulate equations, but also to interpret the physical meaning of the results and determine which method a problem calls for. It fosters motivation to pursue your math and physics sequences with renewed enthusiasm, equipped with a clearer understanding of their significance in your degree., , By the end of this course, you will be able to recognize and interpret mathematical symbols and physical terms prevalent in governing equations. You will confidently apply mathematical methods--including trigonometry, vectors and operators, integration, differentiation and linearization, dimensional and scale analysis, and linear algebra--to solve problems in atmospheric, oceanic, and climate science. You will also build a reference guide to support problem solving throughout the course and as you progress in the major. This course provides a robust foundation, empowering you to tackle upper-level coursework.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "AOSC200, MATH140.",
+      "coreqs": "MATH141, (PHYS161 or PHYS171).",
+      "restrictions": "restricted to AOSC majors.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "AOSC200",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH140",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC360",
+    "name": "How to Solve the Climate Change Problem?",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Climate change is the greatest challenge humanity faces in the 21st century. Global mean surface temperature has increased by 1.2C since the beginning of industrialization, driven by fossil fuel burning and land use change. The Intergovernmental Panel on Climate Change has proposed to limit global warming to within 1.5-2C, beyond which many tipping points in the Earth system would be reached and cause irreversible damages. This course will examine potential solutions to mitigate climate change.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MATH107, MATH113, or MATH115, or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH107",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH113",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH115",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC365",
+    "name": "Climate Change - Cutting through the Noise",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course is designed for the non-scientist to increase their scientific literacy on climate and climate change. We will discuss what \"weather\" is, why our planet has it, why we need it, and how we have learned to monitor, understand, and predict it. We will discuss the link between climate and weather, how weather prediction informs climate monitoring, what we know about the climate of the Earth, past and present, how we know it, and how that helps inform our perspective on future climate. We will then discuss how weather and climate information is used for decision-making by individuals, businesses, the military, local, state and national government, and what that implies for the scientists who work on these problems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202608
+    ],
+    "raw": {
+      "prereqs": "AOSC123.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "AOSC123",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC375",
+    "name": "Introduction to the Blue Ocean",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The global ocean is a major component of the Earth System that shapes life on earth, including our weather and climate.  We explore the observation-based interdisciplinary science of oceanography, identifying its strong connections to related sciences like meteorology, and geography.  We apply this developing understanding to environmental issues such as  marine pollution, fish and fisheries, as well as to climate variability and to the changes to the marine environment that are resulting from  steadily rising levels of atmospheric greenhouse gasses.  Focusses  include the biogeochemical and physical changes we can observe in the  nearby Chesapeake Bay and the coastal waters of Eastern Shore,  Maryland.",
+    "gen_ed": [
+      [
+        "DSNS"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AOSC375 or GEOL375.",
+      "formerly": null,
+      "additional_info": "Recommended: MATH120, MATH121, MATH141, PHYS161, or PHYS171. Cross-listed with: GEOL375."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "GEOL375"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC399",
+    "name": "Independent Study in Academic Peer Mentoring",
+    "dept_id": "AOSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC400",
+    "name": "Physical Meteorology",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The application of basic classical physics, chemistry and mathematics to the study of the atmosphere. Composition of the atmosphere; energy sources and sinks (radiation in the atmosphere; radiative balance and radiative forcing of atmospheric processes); atmospheric thermodynamics; clouds and precipitation physics; atmospheric electricity and optics; mesoscale processes (e.g., orographic mesoscale phenomena and instabilities); air mass boundaries; severe weather, tropical cyclones; storms; global circulation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "1 course with a minimum grade of C- from (PHYS171, PHYS161, MATH141); or permission of CMNS-Atmospheric & Oceanic Science department.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PHYS171",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS161",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH141",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of CMNS-Atmospheric & Oceanic Science department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC401",
+    "name": "Climate Dynamics and Earth System Science",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction of the earth and global climate systems and their major components: atmosphere, land, ocean, biosphere and cryosphere.  Key processes governing the function of the earth's climate: Global energy balance and water cycle, climate dynamics (general circulation of the atmosphere and ocean) and climate physics (aerosol, cloud and rain), as well as climate variability and climate changes.  Phenomena resulting from this coupled system including El Nino-Southern Oscillation, monsoons, and the hydrological cycle will be discussed, with a focus on how the Earth System responds to global warming.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "AOSC400 or AOSC200; and MATH141; and (PHYS161 or PHYS171).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Or permission of instructor."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "AOSC400",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "AOSC200",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH141",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PHYS161",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS171",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC420",
+    "name": "Physical Oceanography",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Ocean observations. Water masses, sources of deep, intermediate, and surface water. Mass, heat, and salt transport, and the meridional overturning circulation.  Geochemical tracers and cycles, including carbon. Western boundary currents, mixed layers, and processes maintaining the thermocline. Coastal and estuarine processes. Surface waves and tides. the ocean's role in climate.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MATH141 and PHYS141.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": "GEOL670, AOSC670.",
+      "credit_granted_for": "AOSC420, AOSC670, or GEOL670.",
+      "formerly": null,
+      "additional_info": "Recommended: AOSC200."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH141",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS141",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "GEOL670",
+      "AOSC670"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC421",
+    "name": "Oceanography of the Chesapeake and Mid-Atlantic",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course introduces the oceanography of the Chesapeake Bay and Mid-Atlantic bight, with a focus on physical oceanographic processes, the impact of ocean circulation on the coastal and estuarine environment, and the future of our coast in a changing climate.  This will include major topics in coastal oceanography such as the shelf circulation, waves and tides, estuarine circulation, and sea-level rise. In addition to lecture, students will read recent selections from the scientific literature, develop a report on an oceanographic issue relevant to Maryland coastal waters, and take part in a research cruise on the Chesapeake Bay.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC424",
+    "name": "Remote Sensing of the Atmosphere and Ocean",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Many of the properties of the atmosphere, ocean, and land surface are most easily observed from satellite remote sensing. This course will provide students with a hands-on introduction to a variety of passive and active sensing techniques and sensors observing our changing environment. Topics include: orbital dynamics and electromagnetic properties of the atmosphere and surface; atmospheric emission characteristics and scattering; chemical composition and spectroscopy; temperature retrievals; detection and retrieval of aerosol, cloud and rain; ocean surface properties; sea surface temperature and color; active sensing of wind stress, sea level, and internal waves; time-dependent gravity; properties of vegetation and ice.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "1 course with a minimum grade of C- from (PHYS171, PHYS161, MATH141); or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PHYS171",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS161",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH141",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC431",
+    "name": "Atmospheric Thermodynamics",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Classical thermodynamics applied to both the dry and the moist atmosphere. Composition; phase changes of water; stability concepts; Properties of aerosols and clouds, cloud nucleation and precipitation processes, atmospheric electricity, cloud and precipitation chemistry.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "1 course with a minimum grade of C- from (PHYS171, PHYS161, MATH141).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: MATH246."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PHYS171",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS161",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH141",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC432",
+    "name": "Dynamics of the Atmosphere and Ocean",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Equations of motion and their approximation, scale analysis for the atmosphere and the ocean. Conservation properties. Fluid motion in the atmosphere and oceans. Geostrophic/balanced and ageostrphic/unbalanced motion. Circulation, vorticity, and potential vorticity. Introduction to the boundary layer.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "AOSC431.",
+      "coreqs": "MATH246.",
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AOSC432 or AOSC632.",
+      "formerly": "METO432.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "AOSC431",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [
+      "MATH246"
+    ],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC433",
+    "name": "Atmospheric Chemistry and Climate",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The effects of human activity on atmospheric composition, focused on global warming, the carbon cycle, air pollution, and the ozone layer. Fundamentals of atmospheric and oceanic chemistry (spectroscopy, kinetics, isotopic analysis, and biogeochemical cycling of GHGs) are related to the modern understanding of climate change, air quality, ozone depletion, based on resources such as satellite missions, field campaigns, lab studies, and scientific assessment reports. We also examine how society's future energy needs could be met in a manner with less impact on atmospheric composition than the present heavy reliance on combustion of fossil fuels.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CHEM131, CHEM135, or CHEM146.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AOSC433, AOSC633, CHEM433, or CHEM633.",
+      "formerly": "AOSC434.",
+      "additional_info": "And MATH241; or permission of CMNS-Atmospheric & Oceanic Science department; or permission of CMNS-Chemistry & Biochemistry department. Cross-listed with: CHEM433."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHEM131",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHEM135",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHEM146",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CHEM433"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC434",
+    "name": "Air Pollution and Environmental Justice",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Basic concepts in physics and chemistry of the atmosphere as applied to air pollution and environmental justice. Production, transformation, spatial scales, transport, and removal of air pollutants. The problems of photochemical smog, the greenhouse effect & climate change, stratospheric ozone, visibility.  Numerical simulation of air pollution. Health and environmental effects of air pollution in the developed and developing world; why some communities suffer disproportionately",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CHEM131 and MATH241; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AOSC434 or CHEM434.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: CHEM434. Cross-listed with CHEM434. Credit only granted for CHEM434 or AOSC434."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHEM131",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH241",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CHEM434"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC436",
+    "name": "Principles of Biogeochemistry",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the basic principles of biogeochemistry including aspects of organic geochemistry, biochemistry, microbiology, global geochemical cycles, the origin of life and paleoenvironmental evolution.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "MATH120 or MATH140; or must have completed MATH220.",
+      "coreqs": null,
+      "restrictions": "Non-degree-seeking students require the permission of the instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "GEOL436 or AOSC436.",
+      "formerly": null,
+      "additional_info": "And (GEOL100 or GEOL120); and GEOL322. And CHEM131 and CHEM132; or (CHEM135 and CHEM136).  Cross-listed with: GEOL436."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH120",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH140",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH220",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "GEOL436"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC437",
+    "name": "Global Climate Change: Past and Present",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the processes by which climate varies, the paleoclimate record, and projections of climate change into the 21st century, including discussion of climate sensitivity to external radiative forcing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "MATH115 or MATH140; and (GEOL100 or GEOL120); and (CHEM131 or CHEM135); and (CHEM132 or CHEM136).",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "GEOL437, GEOL637, AOSC437 or AOSC685.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: GEOL437. Jointly offered with: GEOL637, AOSC685."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH115",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH140",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "GEOL100",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "GEOL120",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHEM131",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHEM135",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHEM132",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHEM136",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "GEOL437"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC440",
+    "name": "Polar Remote Sensing",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The harsh environment of the vast polar regions makes them some of the most inaccessible places on Earth. With widespread environmental change already underway, satellite remote sensing provides the only means by which to obtain year-round observations of the polar climate system. The objective of this course is to provide students with an overview of polar remote sensing techniques, including the physical principles of active and passive sensors, orbits, electromagnetic radiation, atmospheric transmission, calibration and validation. We will focus on measurements of the polar oceans, sea ice, glaciers, ice sheets, snow and permafrost, and examine the response of the cryosphere to climate change.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "PHYS171 or PHYS161; and AOSC401 or GEOG301; or with permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AOSC440, GEOG440, AOSC642, or GEOG640.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: GEOG440. Jointly offered with: AOSC642."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PHYS171",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS161",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "AOSC401",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "GEOG301",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "with permission of instructor"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "GEOG440"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC445",
+    "name": "Climate Data Science",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course encourages students to explore the fundamentals of data science through hands-on experience with real climate datasets, gaining a profound understanding of the evidence supporting climate change. Through experiential learning from a project-based course format, you'll master versatile data analysis skills applicable to various fields, empowering you to make a meaningful impact on global challenges.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: A basic understanding of Python is required (such as AOSC247 or a  similar course or experience)."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC447",
+    "name": "Machine Learning in Earth Science",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A comprehensive introductory course designed to prepare undergraduate and graduate students for applying machine learning techniques to solve real-world problems in Earth science. It emphasizes practical solution implementation, providing students with essential hands-on experience using the most popular open-source analytics tools based on Python, a general-purpose programming language. The course works through all steps in machine learning, from problem specification, data analytics to analytical solution, and applies advanced statistical and analytical algorithms to uncover hidden data relationships and transform them into predictive understanding or decision support. The topics covered include: Python programming, SciPy and Scikit-learn utility, data engineering, visualization, classifiers, regression models, canonical correlation analysis, structural equation models, decision trees, random forests, boosting machines, support vector machines, clustering, dimensionality reduction, principal component analysis, and neural networks.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed MATH140.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "MATH140",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC470",
+    "name": "Synoptic Meteorology",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Atmospheric properties and observations, meteorological analysis and charts, operational numerical forecasts. Application of quasigeostrophic theory, baroclinic instability, midlatitiude and mesoscale weather systems. Tropical meteorology. Weather forecasting using numerical and statistical models. Prediction of weather phenomena on the global, syoptic, meso, and local scales. Analysis of surface and upper air data; Norwegian cyclone model; introduction to weather forecasting.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in AOSC431 and AOSC432.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AOSC470, AOSC600, or METO600.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "AOSC431",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "AOSC432",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC472",
+    "name": "Mesoscale Meteorology",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Survey a broad range of mesoscale meteorological features with emphasis on convection and associated phenomena. Define the mesoscale and understand its underlying principles; Introduce non-convective circulations and their importance for weather forecasting; Understand the precursors and occurrence of deep moist convection.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Non-degree-seeking students require the permission of the instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "AOSC472 or AOSC602.",
+      "formerly": null,
+      "additional_info": "Recommended: AOSC432, AOSC600, AOSC610, or AOSC470.  Jointly offered with: AOSC602."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC493",
+    "name": "Senior Research Project I",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Technical writing and oral presentation skills. Planning, writing, and presenting a plan for research in the geosciences.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Permission of CMNS-Atmospheric & Oceanic Science department.",
+      "coreqs": null,
+      "restrictions": "Must be in Atmospheric and Oceanic Science program; or permission of instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Permission of CMNS-Atmospheric & Oceanic Science department"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC494",
+    "name": "Atmospheric and Oceanic Science Seminar",
+    "dept_id": "AOSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Exposure to a wide range of contemporary topics in atmospheric, oceanic, and climate sciences, to foster research interests and promote critical thinking through the weekly AOSC departmental seminar series.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of the Atmospheric and Oceanic Science Department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Minimum grade of C- in AOSC431 and AOSC432."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC499",
+    "name": "Special Problems in Atmospheric Science",
+    "dept_id": "AOSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC600",
+    "name": "Synoptic Meteorology I",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Atmospheric properties and observations, meteorological analysis and charts, operational numerical forecasts. Application of quasigeostrophic theory, baroclinic instability, midlatitude and mesoscale weather systems. Tropical meteorology.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "AOSC610.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "AOSC610",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC602",
+    "name": "Mesoscale Meteorology",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Survey a broad range of mesoscale meteorological features with emphasis on convection and associated phenomena.  Define the mesoscale and understand its underlying principles; Introduce non-convective circulations and their importance for weather forecasting; Understand the precursors and occurrence of deep moist convection.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC610",
+    "name": "Dynamics of the Atmosphere and Ocean I",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Equations of motion and their approximation, scale analysis for the atmosphere and the ocean. Conservation properties. Fluid motion in the atmosphere and oceans. Circulation and vorticity, geostrophic motion and the gradient wind balance. Turbulence and Ekman Layers.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students should have background knowledge in partial differential equations.  See MATH 462 for equivalent content."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC611",
+    "name": "Dynamics of the Atmosphere and Oceans II",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Waves and instabilities in the atmosphere and the ocean. Gravity, Rossby, coastal and equatorial waves. Flow over topography. Dynamic instabilities including barotropic, baroclinic, inertial, and instabilities of the coupled ocean-atmosphere system. Stationary waves and multiple equilibria.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC615",
+    "name": "Data Assimilation",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An overview of fundamental methods of data assimilation. Theory, techniques, potentials, and strategies of these methods, as well as their possible drawbacks. Hands-on experimentation through applications.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC617",
+    "name": "Atmospheric and Oceanic Climate",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The general circulation of the atmosphere and oceans, historical perspective, observations, and conceptual models; wind-driven and thermohaline circulation of the oceans. Seasonal cycle and monsoon circulations; interannual to interdecadal climate variability; climate change.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "AOSC610; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "AOSC610",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC620",
+    "name": "Physics and Chemistry of the Atmosphere I",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Air parcel thermodynamics and stability; constituent thermodynamics and chemical kinetics. Cloud and aerosol physics and precipitation processes.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students should have background knowledge in partial differential equations.  See MATH 462 for equivalent content."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC621",
+    "name": "Physics and Chemistry of the Atmosphere II",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Spectroscopy; basic concepts in radiative transfer and atmospheric chemistry; photolysis rates for atmospheric molecules.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students should have background knowledge in partial differential equations.  See MATH 462 for equivalent content."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC625",
+    "name": "Remote Inference of Atmospheric Properties by Satellite",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Fundamentals of radiative transfer concepts, theories and models pertinent to remote sensing. Satellite platforms, sensors and systems used for operation and research in atmospheric remote sensing. Concepts and technologies of passive and active remote sensing. Remote sensing methods and products of atmospheric constituents, aerosol, cloud, precipitation, temperature and water vapor profiles, precipitation in liquid and ice forms, radiation budget, and remote sensing application in data assimilation for numerical weather forecast (NWP); use of atmospheric remote sensing products for development of global climate model (GCM).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC633",
+    "name": "Atmospheric Chemistry and Climate",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The effects of human activity on atmospheric composition, focused on global warming, the carbon cycle, air pollution, and the ozone layer. Fundamentals of atmospheric and oceanic chemistry (spectroscopy, kinetics, isotopic analysis, and biogeochemical cycling of GHGs) are related to the modern understanding of climate change, air quality, ozone depletion, based on resources such as satellite missions, field campaigns, lab studies, and scientific assessment reports. We also examine how society's future energy needs could be met in a manner with less impact on atmospheric composition than the present heavy reliance on combustion of fossil fuels.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AOSC433, AOSC633, CHEM433, or CHEM633.",
+      "formerly": null,
+      "additional_info": "Students are required to have taken introductory courses in physics and mechanics or remote sensing and should have taken a course on climate physics. Cross-listed with: CHEM633.   See PHYS171, PHYS161, GEOG272; and AOSC401, GEOG301; for equivalent content."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CHEM633"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC642",
+    "name": "Polar Remote Sensing",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The harsh environment of the vast polar regions makes them some of the most inaccessible places on Earth. With widespread environmental change already underway, satellite remote sensing is the only way to obtain year-round observations of the polar climate system. The objective of this course is to provide students with an overview of polar remote sensing techniques, including the physical principles of active and passive sensors, orbits, electromagnetic radiation, atmospheric transmission, calibration and validation. We will focus on measurements of the polar oceans, sea ice, glaciers and ice sheets and examine the response of the cryosphere to climate change.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": "PHYS171 or PHYS161; and AOSC401 or GEOG301; or with permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AOSC440, GEOG440, AOSC642, or GEOG640.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: GEOG640. Jointly offered with: AOSC440."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PHYS171",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS161",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "AOSC401",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "GEOG301",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "with permission of instructor"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "GEOG640"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC647",
+    "name": "Machine Learning in Earth Science",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A comprehensive introductory course designed to prepare undergraduate and graduate students for applying machine learning techniques to solve real-world problems in Earth science. It emphasizes practical solution implementation, providing students with essential hands-on experience using the most popular open-source analytics tools based on Python, a general-purpose programming language. The course works through all steps in machine learning, from problem specification, data analytics to analytical solution, and applies advanced statistical and analytical algorithms to uncover hidden data relationships and transform them into predictive understanding or decision support. The topics covered include: Python programming, SciPy and Scikit-learn utility, data engineering, visualization, classifiers, regression models, canonical correlation analysis, structural equation models, decision trees, random forests, boosting machines, support vector machines, clustering, dimensionality reduction, principal component analysis, and neural networks.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AOSC447 or AOSC647.",
+      "formerly": null,
+      "additional_info": "Students should have taken a first-semester calculus course. Jointly offered with: AOSC447.   See MATH140 for equivalent content."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC650",
+    "name": "Neural Networks for the Physical Sciences",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The use of machine learning in the physical sciences has grown immensely over the last several years. While machine learning has been around for decades, recent advances in deep neural networks have contributed to the rapid growth of applications across many disciplines, including the physical sciences. However, many of the traditional benchmark datasets for the development of neural networks are not from the physical sciences, making the use of off-the-shelf machine learning methods not always feasible or practical for the physical sciences. In this course, we will learn the fundamentals of neural networks, from the basics of a neuron to more advanced architectures, and how these tools can be applied to the physical sciences. Important considerations for data preprocessing specific to the physical sciences will be discussed, along with how to evaluate the skill, uncertainty, and confidence of neural networks with specific relevance to the physical sciences.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Background in linear algebra, differential calculus, statistics, and proficiency in Python language software found in such courses as STAT400, MATH140, and AOSC247."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC652",
+    "name": "Analysis Methods in Atmospheric and Oceanic Science",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A variety of the analysis methods used by atmospheric and oceanic scientists will be applied to observational data sets such as Vostok ice core record, temperature trends, and satellite measurements of ozone,sea ice, etc. in a hands-on, computer laboratory setting. Students will be exposed to Fortran and Python as well as modern file formats such as HDF and netCDF. No prior programming experience required.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students should have taken courses in introductory physics and multivariable calculus. Recommended: AMSC460, CMSC660, AMSC660, or CMSC460.  See PHYS141 and MATH241 for equivalent content."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC658Z",
+    "name": "Special Topics in Meteorology; Tropical Cyclone Dynamics",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC670",
+    "name": "Physical Oceanography",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Ocean observations. Water masses, sources of deep water. Mass, heat, and salt transport, geochemical tracers. Western boundary currents, maintenance of the thermocline. Coastal and estuarine processes. Surface waves and tides. Ocean climate.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "GEOL670, AOSC670 or AOSC420.",
+      "formerly": null,
+      "additional_info": "Students should have background knowledge in partial differential equations. Cross-listed with: GEOL670.   See MATH462 for equivalent content."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "GEOL670"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC680",
+    "name": "Introduction to Earth System Science",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the study of the earth as a system: atmosphere, oceans, land, cryosphere, solid earth, and humans. Cycling of materials and energy in the earth system: the energy cycle, the hydrologic cycle, the carbon cycle, the nitrogen cycle. Climate processes and variability: land-atmosphere, ocean-atmosphere, biosphere-climate, and human interactions, short- and long-term variability in climate.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC685",
+    "name": " Global Climate Change: Past and Present",
+    "dept_id": "AOSC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the processes by which climate varies, the paleoclimate record, and projections of climate change into the 21st century, including discussion of climate sensitivity to external radiative forcing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601
+    ],
+    "raw": {
+      "prereqs": "MATH115 or equivalent; two 400 level GEOL courses or equivalent; or permission of the instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "GEOL437, GEOL637, AOSC437 or AOSC685.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: GEOL637. Jointly offered with: GEOL437, AOSC437."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH115",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "two 400 level GEOL courses or equivalent"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of the instructor"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "GEOL637"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC798",
+    "name": "Directed Graduate Research",
+    "dept_id": "AOSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "AOSC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "AOSC899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "AOSC",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

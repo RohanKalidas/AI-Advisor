@@ -17,7 +17,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "MATH107, MATH113, or MATH115 with a C- or better; or permission of CMNS-Mathematics department; or must have math eligibility of STAT100 or higher and math eligibility is based on the Math Placement Exam or the successful completion of Math 003 with appropriate eligibility.",
@@ -26,7 +27,7 @@
       "also_offered_as": null,
       "credit_granted_for": "DATA100 or STAT100.",
       "formerly": null,
-      "additional_info": "Cross-listed with: DATA100."
+      "additional_info": "Cross-listed with: DATA100. Cross-listed with DATA100. Credit granted only for STAT100 or DATA100."
     },
     "prereq_tree": {
       "kind": "any_of",
@@ -90,7 +91,7 @@
     "cross_listed_ids": [
       "DATA100"
     ],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT110",
@@ -105,7 +106,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": " DATA100, STAT100, MATH135, or any 400-level STAT course.",
@@ -161,7 +163,7 @@
     "cross_listed_ids": [
       "DATA110"
     ],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT386",
@@ -195,7 +197,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT400",
@@ -210,10 +212,11 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
-      "prereqs": "1 course with a minimum grade of C- from (MATH131, MATH141); or students who have taken courses with comparable content may contact the department.",
+      "prereqs": "1 course with a minimum grade of C- from MATH141; or students who have taken courses with comparable content may contact the department.",
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
@@ -228,28 +231,11 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "MATH141",
+          "min_grade": "C-",
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "MATH131",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "MATH141",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
           "text": null
         },
         {
@@ -267,7 +253,7 @@
     "cross_listed_ids": [
       "DATA400"
     ],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT401",
@@ -282,7 +268,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "1 course with a minimum grade of C- from (STAT400, STAT410).",
@@ -320,7 +307,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT410",
@@ -335,7 +322,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "1 course with a minimum grade of C- from (MATH240, MATH461, MATH341); and 1 course with a minimum grade of C- from (MATH340, MATH241).",
@@ -417,7 +405,7 @@
     "cross_listed_ids": [
       "SURV410"
     ],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT420",
@@ -432,7 +420,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "1 course with a minimum grade of C- from (SURV410, STAT410);  and a minimum grade of C- from (MATH410).",
@@ -489,7 +478,7 @@
     "cross_listed_ids": [
       "SURV420"
     ],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT422",
@@ -501,10 +490,11 @@
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": "STAT400 or STAT410.",
+      "prereqs": "Minimum grade of C- in STAT400 or STAT410.",
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
@@ -521,7 +511,7 @@
         {
           "kind": "course",
           "course_id": "STAT400",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -529,7 +519,7 @@
         {
           "kind": "course",
           "course_id": "STAT410",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -539,7 +529,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT426",
@@ -554,7 +544,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "Minimum grade of C- in MATH241 or MATH340; and minimum grade of C- in MATH240,  MATH461 or MATH341;  and minimum grade of C- in STAT400 or STAT410;  students who have taken courses with content comparable to STAT400/410 may request permission of the instructor.",
@@ -676,7 +667,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT430",
@@ -691,7 +682,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "1 course with a minimum grade of C- from (STAT400, STAT410); and must have completed or be concurrently enrolled in STAT401 or STAT420; students who do not meet the STAT401 or STAT420 requirement but who have taken a statistics course may contact the math department to confirm eligibility.",
@@ -780,7 +772,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT440",
@@ -795,7 +787,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "1 course with a minimum grade of C- from (STAT401, STAT420).",
@@ -833,7 +826,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT464",
@@ -848,7 +841,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "1 course with a minimum grade of C- from (MATH120, MATH136, or MATH140);.",
@@ -894,7 +888,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT470",
@@ -909,7 +903,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": "1 course with a minimum grade of C- from (STAT400 or STAT410); and 1 course with a minimum grade of C- from (MATH340, MATH241).",
@@ -981,7 +976,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT498A",
@@ -996,7 +991,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -1017,7 +1013,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT600",
@@ -1033,17 +1029,17 @@
       202608
     ],
     "raw": {
-      "prereqs": "STAT410.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": null
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course STAT410."
     },
     "prereq_tree": {
-      "kind": "course",
-      "course_id": "STAT410",
+      "kind": "all_of",
+      "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [],
@@ -1051,7 +1047,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT601",
@@ -1064,20 +1060,21 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": "STAT600.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": "Offered Spring only."
+      "additional_info": "To prepare for this course, students should take STAT600 or consult with the course instructor before registering. Offered Spring only."
     },
     "prereq_tree": {
-      "kind": "course",
-      "course_id": "STAT600",
+      "kind": "all_of",
+      "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [],
@@ -1085,7 +1082,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT610",
@@ -1120,7 +1117,7 @@
     "cross_listed_ids": [
       "MATH610"
     ],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT650",
@@ -1133,45 +1130,29 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": "STAT410; or students who have taken courses with comparable content may contact the department.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": null
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course STAT410."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "STAT410",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT689",
@@ -1186,7 +1167,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -1207,7 +1189,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT698",
@@ -1240,7 +1222,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT700",
@@ -1256,42 +1238,25 @@
       202608
     ],
     "raw": {
-      "prereqs": "STAT410; or students who have taken courses with comparable content may contact the department.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": "Offered fall only."
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course STAT410. Offered fall only."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "STAT410",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT701",
@@ -1304,45 +1269,29 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": "STAT700; or students who have taken courses with comparable content may contact the department.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": "Offered Spring only."
+      "additional_info": "To prepare for this course, students should take STAT700 or consult with the course instructor before registering. Offered Spring only."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "STAT700",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT702",
@@ -1417,7 +1366,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT705",
@@ -1433,42 +1382,25 @@
       202608
     ],
     "raw": {
-      "prereqs": "STAT700 or STAT420.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": "STAT705 or STAT798C.",
       "formerly": "STAT798C.",
-      "additional_info": "Recommended: Have some programming experience (any language)."
+      "additional_info": "To prepare for this course, students should take STAT700 or STAT420 or consult with the course instructor before registering. Recommended: Have some programming experience (any language)."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "STAT700",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "course",
-          "course_id": "STAT420",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT707",
@@ -1518,7 +1450,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT712",
@@ -1584,7 +1516,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT730",
@@ -1634,7 +1566,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT740",
@@ -1650,42 +1582,25 @@
       202608
     ],
     "raw": {
-      "prereqs": "STAT700 or STAT420.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": null
+      "additional_info": "To prepare for this course, students should take STAT700 or STAT420 or consult with the course instructor before registering."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "STAT700",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "course",
-          "course_id": "STAT420",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT741",
@@ -1698,20 +1613,21 @@
     "core": [],
     "semesters_offered": [
       202501,
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": "STAT740.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": "Offered Spring only."
+      "additional_info": "To prepare for this course, students should take STAT740 or consult with the course instructor before registering. Offered Spring only."
     },
     "prereq_tree": {
-      "kind": "course",
-      "course_id": "STAT740",
+      "kind": "all_of",
+      "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [],
@@ -1719,7 +1635,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT750",
@@ -1731,45 +1647,29 @@
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202601
+      202601,
+      202701
     ],
     "raw": {
-      "prereqs": "STAT700 or STAT420.",
+      "prereqs": null,
       "coreqs": null,
       "restrictions": null,
       "also_offered_as": null,
       "credit_granted_for": null,
       "formerly": null,
-      "additional_info": null
+      "additional_info": "To prepare for this course, students should take STAT700 or STAT420 or consult with the course instructor before registering."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "course",
-          "course_id": "STAT700",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "course",
-          "course_id": "STAT420",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        }
-      ],
+      "children": [],
       "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT760",
@@ -1802,7 +1702,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT799",
@@ -1817,7 +1717,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -1838,7 +1739,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT808A",
@@ -1853,7 +1754,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -1874,7 +1776,40 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "STAT808B",
+    "name": "Selected Topics in Probability; Stochastic Processes and Related PDEs",
+    "dept_id": "STAT",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT818A",
@@ -1889,7 +1824,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -1910,7 +1846,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT818B",
@@ -1943,7 +1879,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT818E",
@@ -1976,7 +1912,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT818G",
@@ -2009,7 +1945,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT818O",
@@ -2042,11 +1978,11 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT818R",
-    "name": "Selected Topics in Statistics",
+    "name": "Selected Topics in Statistics; Statistics and Geometry",
     "dept_id": "STAT",
     "credits_min": 1.0,
     "credits_max": 1.0,
@@ -2054,7 +1990,8 @@
     "gen_ed": [],
     "core": [],
     "semesters_offered": [
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -2075,7 +2012,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT818T",
@@ -2108,7 +2045,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-29"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT898",
@@ -2123,7 +2060,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -2144,7 +2082,7 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   },
   {
     "course_id": "STAT899",
@@ -2159,7 +2097,8 @@
       202501,
       202508,
       202601,
-      202608
+      202608,
+      202701
     ],
     "raw": {
       "prereqs": null,
@@ -2180,6 +2119,6 @@
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
-    "fetched_on": "2026-11-19"
+    "fetched_on": "2026-12-28"
   }
 ]

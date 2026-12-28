@@ -1,0 +1,109 @@
+[
+  {
+    "course_id": "CPPL100",
+    "name": "College Park Scholars: Public Leadership First-Year Colloquium I",
+    "dept_id": "CPPL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Introductory colloquium: Examination of issues related to public leadership.",
+    "gen_ed": [
+      [
+        "DVCC"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Public Leadership (CPPL) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPPL101",
+    "name": "College Park Scholars: Public Leadership First-Year Colloquium II",
+    "dept_id": "CPPL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Continued examination of issues related to public leadership. Development of team, community-based learning project proposals.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPPL100.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Public Leadership (CPPL) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPPL100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPPL200",
+    "name": "College Park Scholars: Public Leadership - Applied Leadership Capstone I",
+    "dept_id": "CPPL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Planning and initiation of team, community-based-learning projects.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CPPL101.",
+      "coreqs": null,
+      "restrictions": "Students must be enrolled in the College Park Scholars Public Leadership (CPPL) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Alternating face-to-face/online meeting. See instructor for details."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPPL101",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

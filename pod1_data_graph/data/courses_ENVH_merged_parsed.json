@@ -1,0 +1,326 @@
+[
+  {
+    "course_id": "ENVH121",
+    "name": "Exploring Environmental and Public Health Research",
+    "dept_id": "ENVH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces students to environmental and public health research, foundational research methods and on- and off-campus research opportunities. Course experiences include visits to select lab spaces across campus, interactive guest lectures and professional panels, analysis of research datasets, and training on introductory research software.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must have completed fewer than 60 credits.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENVH381",
+    "name": "Introduction to Public Health Aerobiology Research",
+    "dept_id": "ENVH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Learn how the Public Health AeroBiology (PHAB) Lab examines factors related to the transmission of SARS-CoV2, influenza, and other acute respiratory infections. Students support ongoing and new studies as Research Assistants in the virology or bioaerosols laboratories or in the clinic of the PHAB Lab.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of Global, Environmental and Occupational Health department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Application required; see Student Opportunities at https://sph. Recommended: Minimum grade of C- in one of the following: (CHEM131 and CHEM132) or (CHEM135 and CHEM136) or (BSCI170 or BSCI160 and BSCI180).  umd.edu/phablab. Positions assigned to accepted students based on interests, background, and scheduling availability. Student must commit to working at least 5 hours/week in the lab throughout the semester."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENVH414",
+    "name": "Public Health in the Workplace: Local and Global Occupational Health",
+    "dept_id": "ENVH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the field of occupational safety and health (OSH) and the broad need to examine the work environment in global public health practice. Learn how we  diagnose and address traditional workplace health concerns, as well as emerging hazards like extreme heat, poor indoor air quality, and the mental health challenges of today's workplace. Case studies, guest speakers, and interviews allow students to integrate socioeconomic, global, environmental, and occupational safety and health (OSH) concepts across global and local work environments and industries.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "SPHL100 and EPIB301 enrolled or completed.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MIEH480 or ENVH414.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "SPHL100",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "EPIB301 enrolled"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "completed"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENVH415",
+    "name": "Airborne Infection: The Science of COVID-19 and prevention of future pandemics",
+    "dept_id": "ENVH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "In the wake of the COVID-19 pandemic, the elusive aerobiological pathway of infection transmission remains controversial and the world remains unprepared to control pandemic respiratory viruses. Focus on the science of infectious disease aerobiology and explore the historical roots of confusion and current political-economic forces that impede understanding and control of airborne infection transmission. Emphasis on reading and interpretation of original literature, understanding and using basic mathematical models, and evaluation of intervention strategies in the context of the hierarchy of hazard controls in public health.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "45 credits completed.",
+      "also_offered_as": null,
+      "credit_granted_for": "MIEH415, ENVH415, MIEH615, or ENVH615.",
+      "formerly": "MIEH415.",
+      "additional_info": "Recommended: Coursework in biology, chemistry and/or epidemiology and public health.  Jointly offered with: ENVH615."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENVH426",
+    "name": "Climate Change and Health",
+    "dept_id": "ENVH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Critical examination of direct and indirect impacts of climate change on human health. After introducing greenhouse gases, large-scale weather phenomena, and climate models, we will discuss how climate change affects not only infectious air-, water-, food-, and vector-borne diseases but also noncommunicable diseases such as cardiovascular and respiratory health conditions, food security, malnutrition, mental health, violence, and migration. We will then explore different biological and socioeconomic vulnerabilities to climate change across populations through the lens of health disparities and climate justice. Furthermore, we will touch on both current and future climate change mitigation and adaptation strategies to promote public health.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "SPHL100 and EPIB301 completed with C- or higher; or permission of instructor.",
+      "coreqs": null,
+      "restrictions": "Restricted to students with 60 or more credits completed.",
+      "also_offered_as": null,
+      "credit_granted_for": "PHSC426 or ENVH426.",
+      "formerly": null,
+      "additional_info": "Jointly offered with: ENVH626."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "SPHL100",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "other",
+                  "course_id": null,
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": "EPIB301 completed with C-"
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "higher"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENVH615",
+    "name": "Airborne Infection: The Science of COVID-19 and prevention of future pandemics",
+    "dept_id": "ENVH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Focus on the science of infectious disease aerobiology and explore the historical roots of confusion and current political-economic forces that impede understanding and control of airborne infection transmission. Emphasis is on reading and interpretation of original literature, understanding and using basic mathematical models, and evaluation of intervention strategies in the context of the hierarchy of hazard controls in public health.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENVH415, ENVH615, or MIEH615 .",
+      "formerly": "MIEH615.",
+      "additional_info": "Recommended: Coursework in biology, chemistry, and/or public health and epidemiology. Jointly offered with: ENVH415."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENVH626",
+    "name": "Climate Change and Health",
+    "dept_id": "ENVH",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Critical examination of direct and indirect impacts of climate change on human health. Discuss how climate change affects not only infectious air-, water-, food-, and vector-borne diseases but also noncommunicable diseases such as cardiovascular and respiratory health conditions, food security, malnutrition, mental health, violence, and migration. Explore different biological and socioeconomic vulnerabilities to climate change across populations through the lens of health disparities and climate justice.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Enrolled in a graduate program at UMD; permission of GEOH department required.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Recommended: Coursework in public health and epidemiology.  Jointly offered with: ENVH426."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

@@ -1,0 +1,294 @@
+[
+  {
+    "course_id": "CPSA100",
+    "name": "College Park Scholars: Arts First-Year Colloquium I",
+    "dept_id": "CPSA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Introductory colloquium: Aesthetic, intellectual and personal examination of the arts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Students must be matriculated into the College Park Scholars Arts (CPSA) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPSA101",
+    "name": "College Park Scholars: Arts First-Year Colloquium II",
+    "dept_id": "CPSA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Introductory colloquium II: Arts workshops and Arts Festival.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPSA100.",
+      "coreqs": null,
+      "restrictions": "Students must be matriculated into the College Park Scholars Arts (CPSA) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPSA100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPSA149",
+    "name": "College Park Scholars: Arts Service-Learning Outreach",
+    "dept_id": "CPSA",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPSA200",
+    "name": "College Park Scholars: Arts Second-Year Colloquium I",
+    "dept_id": "CPSA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Advanced colloquium I: Examination of the arts in society; and preparation for \"Scholarship-in-Practice\" project.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CPSA101.",
+      "coreqs": null,
+      "restrictions": "Students must be matriculated into the College Park Scholars Arts (CPSA) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "When paired with successful completion of CPSA 240, 250 or 260, students will earn General Education Scholarship-in-Practice credit."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPSA101",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPSA201",
+    "name": "College Park Scholars: Arts Second-Year Colloquium II",
+    "dept_id": "CPSA",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Advanced colloquium II: Arts workshop and Arts Festival.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPSA200.",
+      "coreqs": null,
+      "restrictions": "Students must be matriculated into the College Park Scholars Arts (CPSA) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPSA200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPSA240",
+    "name": "College Park Scholars: Arts Service-Learning Practicum",
+    "dept_id": "CPSA",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Supervised Service-Learning project in an area related to the arts.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPSA200.",
+      "coreqs": null,
+      "restrictions": "Students must be matriculated into the College Park Scholars Arts (CPSA) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "When paired with successful completion of CPSA 200, students will earn General Education Scholarship-in-Practice credit."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPSA200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPSA250",
+    "name": "College Park Scholars: Arts Research Practicum",
+    "dept_id": "CPSA",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Supervised research project in an area related to the arts.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPSA200.",
+      "coreqs": null,
+      "restrictions": "Students must be matriculated into the College Park Scholars Arts (CPSA) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "When paired with successful completion of CPSA 200, students will earn General Education Scholarship-in-Practice credit."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPSA200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPSA260",
+    "name": "College Park Scholars: Arts Peer-Teaching Practicum",
+    "dept_id": "CPSA",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Supervised peer-teaching project in an area related to the arts.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPSA200.",
+      "coreqs": null,
+      "restrictions": "Students must be matriculated into the College Park Scholars Arts (CPSA) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "When paired with successful completion of CPSA 200, students will earn General Education Scholarship-in-Practice credit."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPSA200",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

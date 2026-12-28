@@ -1,0 +1,178 @@
+[
+  {
+    "course_id": "CPCV100",
+    "name": "College Park Scholars: Civic Engagement for Social Good First-Year Colloquium I",
+    "dept_id": "CPCV",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Introductory colloquium: Examination of issues related to civic engagement.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the College Park Scholars-Civic Engagement for Social Good (CPCV) program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BSCV181 or CPCV100.",
+      "formerly": "BSCV181.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPCV101",
+    "name": "College Park Scholars: Civic Engagement for Social Good First-Year Colloquium II",
+    "dept_id": "CPCV",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Examination of domestic societal issues and their national, regional, and local dimensions from political, economic, and policy perspectives. Students will work with local direct service non-profit organizations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "CPCV100.",
+      "coreqs": null,
+      "restrictions": "Must be in the College Park Scholars Civic Engagement for Social Good (CPCV) program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BSCV182 or CPCV101.",
+      "formerly": "BSCV182.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPCV100",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPCV200",
+    "name": "College Park Scholars: Civic Engagement for Social Good Second-Year Colloquium I",
+    "dept_id": "CPCV",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Through substantive civic engagement work in local communities, in-person classes, and reflective practice, students will develop essential skills to collaborate with organizations and stakeholders in order to create meaningful change in their communities.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "CPCV101.",
+      "coreqs": null,
+      "restrictions": "Must be in the College Park Scholars-Civic Engagement for Social Good (CPCV) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "CPCV101",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPCV225",
+    "name": "Introduction to Civic Engagement for Social Good",
+    "dept_id": "CPCV",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Foundational concepts and principles of community engagement and social change.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in the College Park Scholars-Civic Engagement for Social Good (CPCV) program.",
+      "also_offered_as": null,
+      "credit_granted_for": "BSCV191or CPCV225.",
+      "formerly": "BSCV191.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "CPCV230",
+    "name": "College Park Scholars: Civic Engagement for Social Good Internship Practicum",
+    "dept_id": "CPCV",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "As the culmination of the CESG experience, students gain hands-on experience in an area related to civic engagement through internships in non-profit organizations, political engagement, community outreach, or research labs. The internship gives students authentic experiences that help them develop hard and soft skills to support their community engagement efforts and their work toward social good.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Must be in College Park Scholars - Civic Engagement for Social Good (CPCV).",
+      "also_offered_as": null,
+      "credit_granted_for": "BSCV302 or CPCV230.",
+      "formerly": "BSCV302.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

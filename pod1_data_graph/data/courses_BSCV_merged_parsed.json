@@ -1,0 +1,72 @@
+[
+  {
+    "course_id": "BSCV182",
+    "name": "Civicus and Service-Learning",
+    "dept_id": "BSCV",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Students will examine domestic societal issues and their national, regional, and local dimensions from political, economic, and policy perspectives. Students will work with local direct service non-profit organizations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "BSCV191.",
+      "coreqs": null,
+      "restrictions": "Must be in the Civicus program.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BSCV191",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BSCV302",
+    "name": "Civicus Capstone",
+    "dept_id": "BSCV",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Capstone course required for CIVICUS citation.  Through a supervised internship, students gain hands-on experience in an area related to civic engagement, which gives students authentic experiences that help them develop hard and soft skills to support their community engagement efforts and their work toward social good.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "BSCV301.",
+      "coreqs": null,
+      "restrictions": "Sophomore standing or higher.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Must be in the CIVICUS Program.By permission of instructor."
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "BSCV301",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

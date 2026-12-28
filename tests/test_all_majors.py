@@ -227,3 +227,10 @@ def test_language_course_plans_the_earlier_course_before_assuming_placement():
     courses = [_course("SPAN103"), _course("SPAN203", "SPAN103; or must have appropriate World Language Placement (WLP) score.")]
     plan = _generate(courses, [_req("language", c.RuleNode(kind="course", course_id="SPAN203"))])
     assert _ids(plan) == ["SPAN103", "SPAN203"]
+
+
+def test_a_condition_code_cannot_read_is_planned_with_a_warning():
+    plan = _generate([_course("DANC319"), _course("DANC448", "DANC319 and audition.")],
+                     [_req("company", c.RuleNode(kind="course", course_id="DANC448"))])
+    assert _ids(plan) == ["DANC319", "DANC448"]            # never before its real prerequisite
+    assert any("condition to check yourself: audition" in i.message for i in plan.issues)

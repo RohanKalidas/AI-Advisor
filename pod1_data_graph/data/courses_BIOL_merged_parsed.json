@@ -1,0 +1,778 @@
+[
+  {
+    "course_id": "BIOL608K",
+    "name": "Biology Seminar; Biological Sciences Teaching and Learning in Higher Education",
+    "dept_id": "BIOL",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Cross-listed with CBMG699K, CHEM608K, and ENTM699K. Credit will be grant edfor only one of the following: BIOL608K, CBMG699K, CHEM608K, or   ENTM699K.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL609",
+    "name": "Special Problems in Biology",
+    "dept_id": "BIOL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL646",
+    "name": "Hearing",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Principles of hearing, covering the auditory periphery, the physiology and anatomy of the central auditory system and psychoacoustics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Students should have prior background in Cell Biology.   See BSCI331 for equivalent content."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL667",
+    "name": "Mathematical Biology",
+    "dept_id": "BIOL",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Mathematical methods of analyzing deterministic and stochastic biological processes from a variety of areas (including population and evolutionary biology, neurobiology, physiology, and morphogenesis). Qualitative aspects of dynamical systems which are usually given as difference or differential equations. The computer program Mathematica will be used to obtain the numerical solutions of these equations.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BIOL667 or ZOOL625.",
+      "formerly": "ZOOL625.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL704",
+    "name": "Cell Biology from a Biophysical Perspective",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An approach to cell biology by focusing on mechanisms and unifying paradigms. It will not assume a great deal of factual biological knowledge, but will expect a background that prepares students to think quantitatively and mechanistically.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BSCI404, BIOL704, BIOL708O, or BIPH704.",
+      "formerly": "BIOL708O.",
+      "additional_info": "Recommended: BSCI330, PHYS121, and PHYS122. Cross-listed with: BIPH704. Jointly offered with: BSCI404."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BIPH704"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL705",
+    "name": "Statistics & Modeling for Biologists",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An overview of essential probability and statistics using R with a focus on biological problems. Topics include: parameter estimation (likelihood, Bayesian), confidence intervals and hypothesis testing, multiple testing, experimental design and power analysis, and resampling-based measures of uncertainty. Practical use of computers will be emphasized.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL706",
+    "name": "Quantitative and Computational Biosciences",
+    "dept_id": "BIOL",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "Establishes quantitative principles of how living systems work across scales from cells to organisms to populations while connecting mechanisms, models, and measurements. Traditional lectures are combined with computational modules available in Python, R, and MATLAB to help interdisciplinary students from physics, engineering, mathematics, computing, and the life sciences move from learning in the classroom to doing research in practice.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BIOL706, BIPH706 or BSCI435.",
+      "formerly": null,
+      "additional_info": "Recommended: Coding knowledge. Cross-listed with: BIPH706. Jointly offered with: BSCI435."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "BIPH706"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL708B",
+    "name": "Advanced Topics in Biology; Animal Behavior",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Study of animal behavior with emphasis on its evolution and function. Topics include genetic basis of behavior, communication, aggression, foraging, cooperation, mate selection, and relevance for conservation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BSCI360 and BIOL708B.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL708C",
+    "name": "Advanced Topics in Biology; Evolutionary Genomics",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BSCI476 or BIOL708C.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL708D",
+    "name": "Advanced Topics in Biology; Ecology and Evolution of Infectious Disease",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BSCI477 or BIOL708D.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL708J",
+    "name": "Advanced Topics in Biology; Neurobiology of Extraordinary Senses",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL708L",
+    "name": "Advanced Topics in Biology; Quantitative Analysis of Biological Data",
+    "dept_id": "BIOL",
+    "credits_min": 4.0,
+    "credits_max": 4.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL708R",
+    "name": "Advanced Topics in Biology; Population Ecology",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Theory of population growth and regulation, life tables, and theory of competition and predation, evolution in ecological settings, community structure and dynamics.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BSCI462 or BIOL708R.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL708W",
+    "name": "Advanced Topics in Biology; Animal Communication",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL709C",
+    "name": "Selected Advanced Topics in Biology; Population and Evolutionary Genetics",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Genetic variation within a population provides the basis for future evolution as well as a record of past evolution. The genomics revolution provides data on this variation that, together with mathematical models, allow us to read this record to reconstruct evolutionary trajectories. Examples will focus on hominin and pathogen evolution. In the lab, students will use models to explore how genetic variation (allele frequencies) chagnes over time and space.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BSCI339J, BSCI405, or BIOL709C.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL709R",
+    "name": "Selected Advanced Topics in Biology; Membranes and Biological Interfaces",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL709V",
+    "name": "Selected Advanced Topics in Biology; Biology of Vision",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL709W",
+    "name": "Selected Advanced Topics in Biology; Molecular Neuroethology",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The brain generates a tremendous variety of behaviors, but how it achieves these feats remains largely unknown. Genetics and molecular tools yield fundamental insights into how the brain senses its environment and determines an appropriate course of action. This course will describe modern genetic manipulations (eg, CRISPR editing) and neuronal interventions (e. g., optogenetics), and discuss the quantification of behavioral outputs. Course consists of lectures plus readings and group discussionsof primary scientific literature.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "BSCI339W, BSCI381, or BIOL709W.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL721",
+    "name": "Mathematical Population Biology",
+    "dept_id": "BIOL",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Foundational principles for modeling and analysis of real-life phenomena in population biology. Topics include design and analysis of models for general classes of unstructured (single species discrete-time and continuous-time, interacting populations etc.) and structured (spatially-structured, age- structured, sex-structured) population biology models in ecology and epidemiology, dynamics analysis of population biology models (asymptotic stability and bifurcation theory), numerical discretization of continuous-time models, statistical analysis (parameter estimation, uncertainty quantification).",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "Calculus, differential equations, modeling, linear algebra, familiarity with mathematical software and programming languages (e.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC721, BIOL721 or MATH721.",
+      "formerly": null,
+      "additional_info": "Open to advanced undergraduates by permission of instructor. g., MATLAB, R, Python etc.); or permission of instructor. Cross-listed with: AMSC721, MATH721.  Cross-listed with AMSC721 and MATH721. Credit only granted for AMSC721, AMSC721 or MATH721."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Calculus, differential equations, modeling, linear algebra, familiarity with mathematical software and programming languages (e.g., MATLAB, R, Python etc.)"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "AMSC721",
+      "MATH721"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL799",
+    "name": "Master's Thesis Research",
+    "dept_id": "BIOL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL898",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "BIOL",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "BIOL899",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "BIOL",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

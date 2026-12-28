@@ -1,0 +1,1288 @@
+[
+  {
+    "course_id": "ARAB101",
+    "name": "Elementary Arabic I",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to modern standard Arabic in both its spoken and written form. Equal emphasis on all four skill areas: speaking, listening, reading, and writing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB102",
+    "name": "Elementary Arabic II",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Continuation of ARAB101. Introduction to both spoken and written Arabic. Equal emphasis on all four skill areas: speaking, listening, reading, and writing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ARAB101; or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB101",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB190",
+    "name": "Introduction to Arab Cultures & Societies",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides an introduction to key topics related to the study of the Arabic-speaking world, including features of Arab identity in the Middle East & North Africa as well as in the diaspora. Addresses religious, racial, and ethnic diversity, the history of language and culture, political economy, and migration. Students will learn about the diverse cultures and societies that have formed the changing conceptions of the Arab world through history and across different geographies. A fundamental premise is that the \"Arab world\" is not a monolithic, unchanging, bounded region \"over there,\" but has long been deeply intertwined with other societies, including our own. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB201",
+    "name": "Intermediate Arabic I",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "The study of Arabic in both its spoken and written forms at the intermediate level. Course will continue to develop all four skills of language acquisition: listening, speaking, reading, and writing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ARAB102; or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB102",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB202",
+    "name": "Intermediate Arabic II",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Continuation of ARAB201, the study of Arabic in both its spoken and written forms at the intermediate level. Course will continue to develop all four skills of language acquisition: listening, speaking, reading, and writing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ARAB201; or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB201",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB205",
+    "name": "Intermediate Modern Standard Arabic II",
+    "dept_id": "ARAB",
+    "credits_min": 6.0,
+    "credits_max": 6.0,
+    "description": "Continuation of ARAB204, with exposure to a wide range of Arabic texts from different domains. Focus on vocabulary, more complex grammatical forms, and a better understanding of the formal aspects of using MSA as well as the cultural aspects of using the language.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "ARAB204; or must have appropriate World Language Placement Test (FLPT) score.",
+      "coreqs": null,
+      "restrictions": "Must not be a fluent/native speaker of Arabic.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB204",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement Test (FLPT) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB207",
+    "name": "Egyptian Colloquial Arabic II",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Further develops communicative skills and cultural knowledge in Egyptian Arabic, extending range of contexts and types of social interaction. Focuses on various aspects of Egyptian popular culture.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "ARAB206; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": "Must not be a fluent/native speaker of Arabic.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB206",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB208E",
+    "name": "Colloquial Arabic and Popular Culture; Egypt",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB208L",
+    "name": "Colloquial Arabic and Popular Culture; The Levant",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Offers an immersive introduction to spoken Levantine/Shami Arabic through popular culture. Students will develop practical communication skills in a regional colloquial variety of Arabic while engaging with everyday language use. In addition to language acquisition, the course explores cultural traditions, daily life, holidays and celebrations, as well as broader cultural and social issues reflected in popular media. Emphasis is placed on authentic materials and culturally embedded speechpractices, including idiomatic expressions, proverbs, register shifts, gestures and nonverbal communication, and socially appropriate language and behaviors. Regional focus varies by semester.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "ARAB102; or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB102",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB222",
+    "name": "Arabic for Daily Life I",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Develops students' speaking and listening abilities in both formal Arabic and a dialect. Focus on activating vocabulary and grammar structures, speaking at the sentence level, and selecting an appropriate register based on context.",
+    "gen_ed": [
+      [
+        "DVCC"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ARAB102; or equivalent; or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": "Must not have completed ARAB202.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB102",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "equivalent"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB225",
+    "name": "Roots and Patterns: Verb Meaning in Arabic",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines the templatic morphology of the Arabic verb system, and asks what the workings of such a system tell us about the way that humans construct and encode meaning. Moves beyond the traditional labels that are used to name the different categories of Arabic verb, to explore the conceptual structures that are coded linguistically by the various verb patterns.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ARAB499K or ARAB225.",
+      "formerly": "ARAB499K.",
+      "additional_info": "Recommended: Assumes basic reading ability in Arabic, perhaps gained through exposure to the Quran or through taking ARAB101 or its equivalent."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB250",
+    "name": "Food Cultures in the Global Middle East",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Food is the stuff of everyday routine and rich symbolic meaning, from holiday meals to daily staples. Studying food offers new perspectives on modernization, colonialism, and nationalism, and illuminates popular experiences of major historical events. This course introduces students to the history and cultures of the modern Middle East and North Africa using secondary literature and primary source materials addressing the sources and methods used in humanistic food studies scholarship. Students will gain a nuanced understanding of the diversity and complexities of the region as well as a lens for analyzing its cultures and societies from an everyday human perspective.",
+    "gen_ed": [
+      [
+        "DSHU",
+        "DVUP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ARAB250 or ARAB499C.",
+      "formerly": "ARAB499C.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB301",
+    "name": "Arab Culture and Society: Skills and Topics I",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Discussion of factors that drive migration from and across Arab societies, including structures of economic and social marginalization and experiences within Arab diaspora communities. Continued study of Arabic in both its spoken and written forms and study of daily life in Arabic-speaking societies. Listening, speaking, reading and writing are emphasized through engagement with increasingly advanced authentic materials.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ARAB202; or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB202",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB302",
+    "name": "Arab Culture & Society: Skills and Topics II",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Discussion of cultural, ethnic, and religious diversity in the Arabic-speaking world, including social norms and practices related to religious occasions. Continued study of Arabic in both its spoken and written forms through texts that cover major social issues in the Arab world. Listening, speaking, reading and writing are emphasized through engagement with increasingly advanced authentic materials.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ARAB301; or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB301",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB305",
+    "name": "Advanced Modern Standard Arabic II",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Further advanced grammar, reading, writing, speaking in Arabic; study of current issues within the Arab World.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "ARAB304; or students who have taken courses with comparable content may contact the department.",
+      "coreqs": null,
+      "restrictions": "Must not be a fluent/native speaker of Arabic.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB304",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "students who have taken courses with comparable content may contact the department"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB317",
+    "name": "Key Moments in the History of the Middle East",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides students with an overview of major political and social events in the history of the Middle East and North Africa, with a focus on Arabic-speaking regions in the modern period. Makes use of a range of source materials and secondary readings (in Arabic and English) to illuminate how major events and changes impacted everyday life for different groups across the region. Assessments are intended to develop linguistic competence in Arabic and to guide students to become self-directed language learners and to conduct and present research on a topic of their choosing in modern Arab history.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ARAB202 or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ARAB499I or ARAB317.",
+      "formerly": "ARAB499I.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB202",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB321",
+    "name": "Arabic Media",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Examines the role of the Arabic media in shaping public opinion and influencing relations between the Arab world and the non-Arab world. Focus on content and acquistion of Modern Standard Arabic.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": "ARAB201 or permission of instructor.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": "Taught in Arabic."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB201",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB322",
+    "name": "Arabic for Daily Life II",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Develops students' speaking and listening abilities in both formal Arabic and a dialect, aiming to bring them to the advanced low level in speaking. Focus on activating vocabulary and grammar structures, speaking at the paragraph level, self-correction, and using both formal and informal registers of Arabic.",
+    "gen_ed": [
+      [
+        "DVCC"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "ARAB202; or equivalent, or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB202",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "equivalent, or must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB325",
+    "name": "Structure and Function of the Arabic Language",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Facilitates logic-based understanding of Arabic grammar and syntax. Explores different grammatical structures and related elements, including through writing and translation.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": "ARAB102; or must have appropriate World Language Placement (WLP) score.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ARAB398I or ARAB325.",
+      "formerly": "ARAB398I.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARAB102",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB386",
+    "name": "Experiential Learning",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Pre-professional experience in research, analysis and writing in a work setting. Project proposal approved by faculty and internship sponsor. Junior standing.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ARHU-School of Languages, Literatures, and Cultures department.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB398A",
+    "name": "Special Topics in Arabic Studies; The Language of the Quran and Hadith I",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Develops understanding of the language of Quran and Hadith through reading skills, discussion of content, and recitation practice.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ARAB398A or ARAB399E.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB398M",
+    "name": "Special Topics in Arabic Studies; Making of Middle Eastern Identities",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB398W",
+    "name": "Special Topics in Arabic Studies; Language of the Quran and Hadith II",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Continuation of ARAB398A: Language of the Quran and Hadith. It further develops understanding of the language of Quran and Hadith through reading skills, discussion of content, and recitation practice. Assumes basic reading ability in Arabic, perhaps gained through exposure to the Quran.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB399",
+    "name": "Independent Study In Arabic",
+    "dept_id": "ARAB",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB410",
+    "name": "Ideology of Stereotyping: American and Middle Eastern Film and Television",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Exploration of cultural stereotyping, using examples from American and Middle Eastern cinema and television. Students will examine ideological constructs of Otherness and its history, including Orientalism; propaganda techniques; and audiovisual aspects of stereotyping. While the focus is on American and Middle Eastern cultural production, the course will engage broader issues of stereotyping in contemporary society and media. Readings include theories of propaganda and cultural ideology.",
+    "gen_ed": [
+      [
+        "DVCC"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ARAB410 or CINE429Q.",
+      "formerly": null,
+      "additional_info": "Cross-listed with: CINE429Q. Cross-listed with CINE429Q. Credit only granted for ARAB410 or CINE429Q."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [
+      "CINE429Q"
+    ],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB499D",
+    "name": "Special Topics in Arabic Studies; Gender and Difference in the Arab World",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces students to the study of gender in the modern Arab world, exploring how gender intersects with other manifestations of power and difference, including race, social class, and disability. Major issues and theoretical frameworks are explored through both scholarly and creative texts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB499E",
+    "name": "Special Topics in Arabic Studies; Music in the Muslim World",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with MUSC438M.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "MUSC438M or ARAB499E.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB499J",
+    "name": "Special Topics in Arabic Studies; Islam in Africa and the African Diaspora",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with AASP498U and HIST429F.  Offers a history of Islam's spread in Africa and among Afro-diasporic cultures across the Middle East, South Asia, and Atlantic world from the 7th century until today, touching on questions of politics, theology, race, ethnicity, migration, and cultural memory. We will situate Islam in the context of African religions, explore the complex relations that developed among Muslim societies across the continent and beyond, and study thinkers from Ahmad Baba to Malcolm X in their own words. Taught in English.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ARAB499J, AASP498U, or HIST429F.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB499O",
+    "name": "Special Topics in Arabic Studies; Beyond the Arabian Nights: Popular Culture in Middle Eastern History",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Cross-listed with HIST429I.  Explores storytelling, theater, epics, poetry, and other aspects of popular culture in the Middle East from the rise of Islam to today. Students will examine the connections between cultural production, social class, literacy, religion, and ethnicity in the Arabic-speaking world and will study the communicative and creative modes that people have used to entertain, educate, and preserve their history.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ARAB499O or HIST429I.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ARAB499X",
+    "name": "Special Topics in Arabic Studies; Yemen: Land of War and Peace",
+    "dept_id": "ARAB",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A survey of cultural history of Yemen, including various modes of cultural production such as literature, media, film, music, popular art, and material culture. The course also offers the basics of the Yemeni dialect of Arabic. Taught in Arabic.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202701
+    ],
+    "raw": {
+      "prereqs": "ARAB202.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ARAB202",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

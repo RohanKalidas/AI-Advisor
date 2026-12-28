@@ -1,0 +1,411 @@
+[
+  {
+    "course_id": "LEAD217",
+    "name": "Introduction to Leadership",
+    "dept_id": "LEAD",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Surveys the study and practice of leadership and provides students with a variety of experiences to wrestle with large leadership questions. What is leadership? Who can be a leader? How is leadership an important aspect of understanding self and others? Students will explore and respond to these questions through a variety of leadership theories and models, self-assessments, critical reflection, active-learning, group projects, and research. The course will introduce students to critical theory and critical perspectives of leadership to help students broaden their perspectives on leadership and develop more complex thought and practice of leadership.",
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202601,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Freshman standing; or sophomore standing.",
+      "also_offered_as": null,
+      "credit_granted_for": "LEAD217 or HESI217.",
+      "formerly": "HESI217.",
+      "additional_info": "Students must pay a $32.00 materials fee. Contact leadershipstudies@umd.edu with questions."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "LEAD305",
+    "name": "Leadership and Ethics",
+    "dept_id": "LEAD",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Encourages students to explore the ethical demands of leadership. Through the examination of moral and ethical frameworks, students will develop their efficacy in analyzing multiple perspectives, decision-making, and navigating complexity. This course focuses on values-based leadership and one's responsibilities and commitments in the context of leadership for the common good and for purposeful change. The course assists students in identifying and examining ethical leadership as it relates to values, authenticity, context, controversy, and dilemmas.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "LEAD315",
+    "name": "Leadership in Groups and Organizations",
+    "dept_id": "LEAD",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Assists students in acquiring and integrating leadership knowledge within group and organizational contexts. Individual (self), relational (others), and contextual (context) influences on leadership will be examined using theories and frameworks that will help students learn to navigate complex organizational environments and practice leadership that is process-based and relationship-oriented. Through hands-on activities, personal exploration, and critical analysis of leadership within groups and organizations, students will gain greater insight into the historical, cultural, and environmental elements of leadership.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "LEAD217 or HESI217.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": "LEAD315 or HESI315.",
+      "formerly": "HESI315.",
+      "additional_info": "Students must pay a $21 materials fee. Contact leadershipstudies@umd.edu with questions."
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "LEAD217",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "HESI217",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "LEAD320",
+    "name": "Social Action Seminar",
+    "dept_id": "LEAD",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "The purpose of the Social Action Sequence (LEAD 320 & LEAD 321) is to examine the connections between leadership and social change, and learn how our own leadership knowledge and practice can be used to advance progress toward more just and equitable communities. In LEAD 320 (2-credits), students will have the opportunity to conduct a semester-long project to increase their knowledge and understanding of a social issue of their interest, and design resources and an action plan for engaging in work related to this social issue in their own communities.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "HESI217 or LEAD 217; and HESI315 or LEAD315.",
+      "coreqs": null,
+      "restrictions": "Must be in the Leadership Studies Minor or Leadership Studies Certificate program.",
+      "also_offered_as": null,
+      "credit_granted_for": "HESI320 or LEAD320.",
+      "formerly": "HESI320.",
+      "additional_info": "May fulfill a requirement for the Leadership Studies Certificate only if taken sequentially with LEAD321 course."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "HESI217",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "LEAD217",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "HESI315",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "LEAD315",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "LEAD321",
+    "name": "Advanced Social Action Seminar",
+    "dept_id": "LEAD",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "The purpose of the Social Action Sequence (LEAD 320 & LEAD 321) is to examine the connections between leadership and social change, and learn how our own leadership knowledge and practice can be used to advance progress toward more just and equitable communities. Together we will explore socially-responsible approaches to leadership as the groundwork for this sequence. In LEAD 321 (1-credit), students will implement their action plan for regular engagement in their community related to their chosen social issue, practicing leadership approaches and skills to advance social change within their spheres of influence.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "HESI217 or LEAD217; and HESI315 or LEAD315; and HESI320 or LEAD320.",
+      "coreqs": null,
+      "restrictions": "Must be in the Leadership Studies Minor or Leadership Studies Certificate program.",
+      "also_offered_as": null,
+      "credit_granted_for": "HESI321 or LEAD321.",
+      "formerly": "HESI321.",
+      "additional_info": "May fulfill a requirement for Leadership Studies Certificate only if taken sequentially with LEAD 320 course.     Contact leadershipstudies@umd.edu for permission to enroll."
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "HESI217",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "LEAD217",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "HESI315",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "LEAD315",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "HESI320",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "LEAD320",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "LEAD417",
+    "name": "Leadership Studies Capstone",
+    "dept_id": "LEAD",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "As the final academic experience in the Leadership Studies Minor/Certificate, this seminar is designed to be both retrospective and integrative, encouraging you to synthesize relevant concepts and experiences and to formulate your own informed perspective on the implications of leadership. This course will serve as a place to critically think about the field of leadership studies and the implications of leadership in multiple settings for life-long practice. You will be expected to demonstrate skill in analysis of pertinent literature, write with purpose and clarity, facilitate the learning and development of others, and engage in thoughtful group discussion.  In this seminar, you will submit scholarly products to demonstrate a mature understanding of your leadership trajectory in past, present and future contexts.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "HESI217 or LEAD217; and HESI315 or LEAD315.",
+      "coreqs": null,
+      "restrictions": "Permission of Counseling, Higher Education, and Special Education department required; Restricted to students in Leadership Studies Minor and Certificate only .",
+      "also_offered_as": null,
+      "credit_granted_for": "LEAD417 or HESI417.",
+      "formerly": "HESI417.",
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "HESI217",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "LEAD217",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "HESI315",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "LEAD315",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

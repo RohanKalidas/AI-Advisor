@@ -1,0 +1,997 @@
+[
+  {
+    "course_id": "ENBC301",
+    "name": "Introduction to Biocomputational Engineering",
+    "dept_id": "ENBC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "Provides practical tools to help Biocomputational Engineering majors to think critically about their goals and career paths and to utilize their major to set their career trajectory.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC311",
+    "name": "Python for Data Analysis",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides an introduction to structured programming, computational methods, and data analysis techniques with the goal of building a foundation allowing students to confidently address problems in research and industry. Fundamentals of programming, algorithms, and simulation are covered from a general computer science perspective, while the applied data analysis and visualization portion makes use of the Python SciPy stack.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in MATH241; and minimum grade of C- in BIOE241 or approved prior study in Matlab.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE489A, BIOE442 or ENBC311.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH241",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BIOE241",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "approved prior study in Matlab"
+            }
+          ],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC312",
+    "name": "Object Oriented Programming in C++",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides a solid foundation for object-oriented programming using the C++ programming language. It introduces fundamental conceptual tools and their implementation of object-oriented design and programming such as: object, type, class, implementation hiding, inheritance, parametric typing, function overloading, polymorphism, source code reusability, and object code reusability. Fundamental principles of object-oriented design and programming are stressed while covering the language details.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC321",
+    "name": "Machine Learning for Data Analysis",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Instructs students in the fundamentals of machine learning methods through examples in the biological phenomenon and clinical data analysis. This course is designed to share knowledge of real-world data science and aid to learn complex machine learning theory, algorithms, and coding libraries in a simple way. Students will learn the machine learning theory, but they will also get hands-on practice building their models using programming tools such as Python and R.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENBC311 and ENBC332.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENBC311",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENBC332",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC322",
+    "name": "Algorithms",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Presents an introduction to the techniques for designing efficient computer algorithms and analyzing their complexity using the Python programming language. Students will gain insight into principles and data-structures useful in algorithm design. General topics include asymptotics, sorting and searching, hashing, algorithm design techniques, graph algorithms, and dynamic programming.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": "Must have completed with a minimum grade of C- or be concurrently enrolled in ENBC311.",
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": "ENEB355 or ENBC322.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC331",
+    "name": "Applied Linear Systems and Differential Equations",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Applications of linear algebra and differential equations to bioengineering and biomolecular systems.  Designed to instruct students to relate mathematical approaches in bioengineering to their physical systems.  Examples will emphasize fluid mechanics, mass transfer, and physiological systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE241 or approved prior study in Matlab.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE371 or ENBC331.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE241",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "approved prior study in Matlab"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC332",
+    "name": "Statistics, Data Analysis, and Data Visualization",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Instructs students in the fundamentals of probability and statistics through examples in biological phenomenon and clinical data analysis. Data visualization strategies will also be covered.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BIOE241 or approved prior study in Matlab.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE372, ENBC332 or STAT464.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BIOE241",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "approved prior study in Matlab"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC341",
+    "name": "Biomolecular Engineering Thermodynamics",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "A quantitative introduction to thermodynamic analysis of biomolecular systems. The basic laws of thermodynamics will be introduced and explained through a series of examples related to biomolecular systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in PHYS260 and PHYS261.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE232, ENBC341 or CHBE301.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PHYS260",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS261",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC342",
+    "name": "Computational Fluid Dynamics and Mass Transfer",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Principles and applications of fluid mechanics with a focus on bioengineering topics. Content includes conservation of mass, momentum, and energy, as well as the application of these fundamental relations to hydrostatics, control volume analysis, internal and external flow, and boundary layers. Applications to biological and bioengineering problems such as tissue engineering, bioprocessing, imaging, and drug delivery.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENBC341; and minimum grade of C- in BIOE241 or approved prior study in Matlab; and must have earned a minimum grade of C- or be concurrently enrolled in ENBC331.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE331 or ENBC342.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENBC341",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BIOE241",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "approved prior study in Matlab"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENBC331",
+          "min_grade": "C-",
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC351",
+    "name": "Quantitative Molecular and Cellular Biology",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Provides a quantitative analysis of the behavior of cellular and molecular systems. The focus will be the construction and application of mechanistic models of biomolecular interaction rate processes, which form the foundation of most biological functions. The course will also provide in-depth, practical exploration into data analysis of key bioengineering techniques.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BSCI170 or BIOE120.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BSCI170",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC352",
+    "name": "Molecular Techniques Laboratory",
+    "dept_id": "ENBC",
+    "credits_min": 2.0,
+    "credits_max": 2.0,
+    "description": "Provides students with the opportunity to learn how biology and engineering can synergistically contribute to our understanding of biological and biomedical problems. Students will gain hands-on experience through wet lab experiments in basic techniques relevant to bioengineering.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- or concurrently enrolled in ENBC351.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENBC351",
+      "min_grade": "C-",
+      "concurrent_ok": true,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC353",
+    "name": "Synthetic Biology",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces students to the scientific foundation and concepts driving the fast-paced field of synthetic biology.  This course aims to apply engineering principles, measurement science, and modern molecular biology to increase understanding of complex biological systems and to develop novel applications that address global challenges in health, manufacturing, energy, agriculture, and the environment. Students will explore the principles and applications of the field via in-depth analysis. The course will also address the societal issues of synthetic biology, and briefly examine interests to regulate research in this area.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in BSCI170 or BIOE120.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": "BIOE461 or ENBC353.",
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BSCI170",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOE120",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC399",
+    "name": "Independent Study in Biocomputational Engineering",
+    "dept_id": "ENBC",
+    "credits_min": 1.0,
+    "credits_max": 1.0,
+    "description": "",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202508,
+      202608,
+      202701
+    ],
+    "raw": {
+      "prereqs": null,
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC402",
+    "name": "Applied Numerical Methods",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "This course offers a comprehensive introduction to computational modeling techniques in  biomedical engineering, with a focus on mesh generation, numerical methods, and simulation of  physiological systems. You will explore both structured and unstructured grid generation,  including adaptive mesh refinement and image-based meshing from MRI/CT data for biomedical  applications. Foundational topics in numerical analysis will be covered, such as numerical  differentiation and integration, interpolation, and the solution of ordinary and partial differential  equations. You will explore high-performance computing (HPC) techniques, including CPU acceleration using Zaratan, UMD's HPC cluster to run complex, large-scale simulations. You will develop and implement numerical methods using Python. By the  end of the course, you will be equipped to build and analyze computational models of complex biomedical systems for both research and clinical applications.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENBC342 or an equivalent course.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "any_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENBC342",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "an equivalent course"
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC403",
+    "name": "Research Methods in Biological Data Mining",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the fundamentals of conducting research projects utilizing a general understanding of quantitative/qualitative research, clinical data analysis, and multiple examples of different research approaches in the biological phenomenon. The course includes an overview of design strategies to implement various data mining technologies.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- or concurrently enrolled in ENBC311.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENBC311",
+      "min_grade": "C-",
+      "concurrent_ok": true,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC423",
+    "name": "Applied Computer Vision",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduction to the basics and modern deep learning models in the Artificial Intelligence field of computer vision. The course emphasizes applications of computer vision in medical imaging. Computer vision techniques will be demonstrated using software packages implementing bioimage informatics methods.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENBC311 and ENBC312.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENBC311",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENBC312",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC424",
+    "name": "AI for Biocomputational Engineering",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces students to the basics and modern deep learning models in the Artificial Intelligence field applied to computer vision problems. The course will teach ResNet for image Classification/Regression, and U-Net for semantic segmentation. The course emphasizes applications of computer vision in medical imaging and cell biology, such as detecting brain tumor using semantic deep learning segmentation network and track dynamic measurements of live 3T3 cells through time using recurrent neural network. Computer vision techniques will be demonstrated using software packages implementing bio-image informatics methods, including ImageJ (FIJI), Python with Keras Tensorflow, Pytorch, and Matlab.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENBC423.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENBC423",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC425",
+    "name": "Imaging and Image Processing",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Instructs students in the fundamentals of biomedical imaging and image processing methods through the physical principles behind major medical imaging modalities, including X-Ray, Computed Tomography (CT), and magnetic resonance imaging (MRI). This course is designed to instruct students in mathematical tools for extracting information from images. There will be real-world assignments and images, which aid in learning complex theories, applications, and coding libraries in a simple way.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENBC332, ENBC311, and ENBC321.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "all_of",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENBC332",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENBC311",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENBC321",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC431",
+    "name": "Finite Element Analysis",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "An introduction to the theory, programming and application of the finite element method that is used to solve problems in engineering analysis and design. Modeling, analysis, and design using the FEA software SolidWorks. The objective of the course is to teach the fundamentals of the finite element method with emphasis on the underlying theory, assumption, and modeling issues as well as providing hands-on experience using finite element software to model, analyze, and design systems.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202508,
+      202608
+    ],
+    "raw": {
+      "prereqs": "Minimum grade of C- in ENBC331.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENBC331",
+      "min_grade": "C-",
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC441",
+    "name": "Computational Systems Biology",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces quantitative principles for studying biological systems using computational modeling and simulations. Topics include continuous modeling of systems using ordinary differential equations, discrete modeling using Boolean networks and Markov chains, probabilistic modeling through Bayesian networks, stochastic modeling via Monte Carlo and Brownian and molecular dynamics, model optimization, and parameter estimation. Simulation algorithms that implement these approaches will be introduced through MATLAB programming.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENBC351.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENBC351",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC455",
+    "name": "Bioinformatics Engineering",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Introduces students to the core principles of bioinformatics while encouraging students to apply their programming skills to real-world biological problems. Students will learn to utilize Python to process data sets.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "ENBC311.",
+      "coreqs": null,
+      "restrictions": "Permission of ENGR-Fischell Department of Bioengineering department; and must be in the Biocomputational Engineering major.",
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "course",
+      "course_id": "ENBC311",
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": null
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  },
+  {
+    "course_id": "ENBC491",
+    "name": "Senior Capstone Design in Biocomputational Engineering",
+    "dept_id": "ENBC",
+    "credits_min": 3.0,
+    "credits_max": 3.0,
+    "description": "Senior design project in which students work collaboratively in a Capstone team on a biocomputational topic. Under the guidance of a Capstone mentor, students will set project goal(s), propose project design, identify methodology, implement solutions, evaluate project results, and iterate among these steps if needed. Students will present their completed biocomputational projects to the public in a poster session. To complement the project design and implementation, students will also learn pressing ethics and DEI concerns emerging in artificial intelligence (AI), and recognize ethical responsibilities in biocomputational tasks.",
+    "gen_ed": [],
+    "core": [],
+    "semesters_offered": [
+      202501,
+      202601,
+      202701
+    ],
+    "raw": {
+      "prereqs": "Must have completed 18 credits in ENBC courses.",
+      "coreqs": null,
+      "restrictions": null,
+      "also_offered_as": null,
+      "credit_granted_for": null,
+      "formerly": null,
+      "additional_info": null
+    },
+    "prereq_tree": {
+      "kind": "other",
+      "course_id": null,
+      "min_grade": null,
+      "concurrent_ok": false,
+      "children": [],
+      "text": "Must have completed 18 credits in ENBC courses"
+    },
+    "coreq_ids": [],
+    "cross_listed_ids": [],
+    "fetched_on": "2026-12-28"
+  }
+]

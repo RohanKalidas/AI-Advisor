@@ -151,3 +151,56 @@ def test_list_without_parentheses_means_any_one_of_them():
     assert shape(parse_prereq("Minimum grade of C- from CHEM231.")) == ("CHEM231", "C-")
     # Unclear wording is kept whole, never half-read.
     assert parse_prereq("1 course with a minimum grade of C- from CHEM231 and CHEM237.").kind == "other"
+
+
+def _text(q):
+    from pod3_retrieval.evidence import render_prereq
+    return render_prereq(parse_prereq(q))
+
+
+def test_grade_covers_courses_in_parentheses():
+    assert shape(parse_prereq("Minimum grade of C- in (BSCI222 or HLSC322).")) == ("any_of", [("BSCI222", "C-"), ("HLSC322", "C-")])
+
+
+def test_either_and_both_group_their_courses():
+    assert _text("BSCI160, BSCI170, and either BSCI180 or (BSCI161 and BSCI171).") == \
+        ("BSCI160 and BSCI170 and (BSCI180 or (BSCI161 and BSCI171))", [])
+    assert _text("(BSCI222 or HLSC322) and either CHEM237 or both CHEM231 and CHEM232.") == \
+        ("(BSCI222 or HLSC322) and (CHEM237 or (CHEM231 and CHEM232))", [])
+    assert _text("BSCI160 and CHEM237 or both CHEM231 and CHEM232.") == \
+        ("BSCI160 and (CHEM237 or (CHEM231 and CHEM232))", [])
+
+
+def test_or_without_a_comma_stays_inside_an_and_list():
+    assert _text("GEOL100 or GEOL120, MATH141, and (PHYS141 or PHYS161).") == \
+        ("(GEOL100 or GEOL120) and MATH141 and (PHYS141 or PHYS161)", [])
+
+
+def test_semicolons_inside_parentheses():
+    assert _text("ASTR121; and (PHYS271 and PHYS270; or PHYS273).") == ("ASTR121 and ((PHYS271 and PHYS270) or PHYS273)", [])
+
+
+def test_course_id_typing_slips():
+    for q, ids in (("ARCH 400.", ["ARCH400"]), ("BSCI331or BSCI330", ["BSCI331", "BSCI330"]),
+                   ("ANTH210, 222, or 240", ["ANTH210", "ANTH222", "ANTH240"])):
+        t = parse_prereq(q)
+        assert [n.course_id for n in (t.children or [t])] == ids, q
+    assert parse_prereq("two 400-level MATH courses").kind == "other"
+
+
+def test_grade_or_concurrent_enrollment():
+    for q in ("Must have completed with a minimum grade of C- or be concurrently enrolled in BIOE340.",
+              "Must have earned a minimum grade of C-, or be concurrently enrolled, in BIOE340.",
+              "Must have completed with a minimum grade of C- in, or be concurrently enrolled in, BIOE340."):
+        t = parse_prereq(q)
+        assert (t.course_id, t.min_grade, t.concurrent_ok) == ("BIOE340", "C-", True), q
+
+
+def test_course_followed_by_its_description():
+    text, others = _text("ARCH400 This seminar explores the destruction of monuments and sites, and how they are renewed.")
+    assert text == "ARCH400" and others == ["This seminar explores the destruction of monuments and sites, and how they are renewed"]
+
+
+def test_teaching_tracks_are_never_half_read():
+    t = parse_prereq("EDSP423; and track 1: Must have completed EDSP430 and EDSP433; or track 2: Must have completed EDHD415.")
+    assert t.children[1].kind == "any_of" and all(ch.kind == "other" for ch in t.children[1].children)
