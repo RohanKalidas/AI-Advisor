@@ -87,3 +87,31 @@ def test_real_merged_catalog_contains_all_departments():
     assert any(cid.startswith("MATH") for cid in ids)
     assert any(cid.startswith("STAT") for cid in ids)
     assert "MATH240" in ids
+
+
+def test_upload_waits_and_retries_on_a_rate_limit_only(monkeypatch):
+    monkeypatch.setenv("PINECONE_API_KEY", "fake-key-for-tests")   # the module needs one to import
+    from pod3_retrieval.ingest_courses import upload_batch
+
+    class ApiError(Exception):
+        def __init__(self, status):
+            self.status = status
+
+    class Index:
+        def __init__(self, errors):
+            self.errors, self.uploads = errors, 0
+
+        def upsert_records(self, namespace, records):
+            if self.errors:
+                raise self.errors.pop(0)
+            self.uploads += 1
+
+    waits = []
+    index = Index([ApiError(429), ApiError(429)])
+    upload_batch(index, [{}], sleep=waits.append)
+    assert index.uploads == 1 and waits == [10, 20]
+    try:
+        upload_batch(Index([ApiError(401)]), [{}], sleep=waits.append)
+    except ApiError:
+        return
+    raise AssertionError("a bad key must not be retried")

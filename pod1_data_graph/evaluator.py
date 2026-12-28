@@ -1,6 +1,6 @@
 """Pod 1 prerequisite evaluator. The ONE real implementation Pods 3 and 4 call.
 
-Rules: in-progress never counts; too-low or uncomparable grade blocks; an unparsed tree or
+Rules: in-progress never counts, unless the catalog says "or concurrently enrolled"; too-low or uncomparable grade blocks; an unparsed tree or
 an 'other' node gives 'unknown', never 'eligible'; a definite blocker beats an unknown one.
 When the only route left is permission ("X and Y; or permission of instructor" with X or Y
 missing), the result is 'not_eligible': the missing courses are blockers, and so is the
@@ -19,6 +19,13 @@ def grade_meets(actual, required) -> bool:
     if actual not in GRADES or required not in GRADES:
         return False
     return GRADES.index(actual) >= GRADES.index(required)
+
+
+def is_permission(text) -> bool:
+    """True for wording that means "ask someone": permission, approval, or "students who have taken
+    comparable courses may contact the department"."""
+    t = (text or "").lower()
+    return any(w in t for w in ("permission", "approval", "may contact", "may request"))
 
 
 def _is_ungraded_transfer(t: TakenCourse) -> bool:
@@ -55,6 +62,8 @@ class PrereqEvaluatorImpl:
         """Returns (state, blockers); state is 'met', 'unmet' or 'unknown'."""
         if node.kind == "course":
             t = self._find(taken, node.course_id)
+            if t is not None and t.status == "in_progress" and node.concurrent_ok:
+                return "met", []         # "completed or concurrently enrolled in"
             if t is None or t.status == "in_progress":
                 return "unmet", [Blocker(kind="missing_course", course_id=node.course_id,
                                          required_grade=node.min_grade)]
@@ -65,8 +74,7 @@ class PrereqEvaluatorImpl:
 
         if node.kind == "other":
             text = node.text or ""
-            kind = "permission_required" if any(
-                w in text.lower() for w in ("permission", "approval")) else "restriction"
+            kind = "permission_required" if is_permission(text) else "restriction"
             return "unknown", [Blocker(kind=kind, text=text)]
 
         results = [self._eval(ch, taken) for ch in node.children]

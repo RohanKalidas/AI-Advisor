@@ -9,9 +9,11 @@ Course.semesters_offered. Requirements apply when their program is in profile.pr
 
 import re
 
+from collections import Counter
+
 from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, PlannedCourse, PlannedSemester,
-                      Requirement, StudentProfile, TakenCourse)
-from pod1_data_graph.evaluator import PrereqEvaluatorImpl, GRADES, grade_meets, _rank
+                      Requirement, StudentProfile, TakenCourse, pool_matches)
+from pod1_data_graph.evaluator import PrereqEvaluatorImpl, GRADES, grade_meets, is_permission, _rank
 
 HONORS_RE = re.compile(r"[A-Z]{4}\d{3}H")   # honors version of a course, e.g. MATH141H
 NOT_TAKEN_GRADES = {"W", "I", "F"}     # withdrawn, incomplete, failed: no credit, treated as not taken
@@ -56,6 +58,9 @@ def _rule_state(rule, available: set, credits_map: dict, grades: dict = None) ->
             if not grade_meets(grade, rule.min_grade):
                 return "unsatisfied", set()
         return "satisfied", {rule.course_id}
+
+    if k == "pool":
+        return _pool_state(rule, available, credits_map, grades)
 
     curr_avail = available.copy()
     total_consumed = set()
@@ -113,6 +118,46 @@ def _rule_state(rule, available: set, credits_map: dict, grades: dict = None) ->
     return ("unverified" if maybe >= getattr(rule, "credits", 0) else "unsatisfied"), set()
 
 
+def _pool_order(rule, cid):
+    """Which of a student's courses a pool uses first: earlier departments, then lower numbers, so
+    "MATH or STAT" doesn't use up the STAT course another requirement needs."""
+    depts = rule.depts or []
+    return (depts.index(cid[:4]) if cid[:4] in depts else len(depts), cid)
+
+
+def _pool_state(rule, available, credits_map, grades):
+    """State of a pool rule, and the courses it uses. A matching course whose grade can't be compared
+    makes the result "unverified" rather than a guess."""
+    used, maybe, need = [], [], (rule.n if rule.n is not None else rule.credits)
+    for cid in sorted((x for x in available if pool_matches(rule, x)), key=lambda x: _pool_order(rule, x)):
+        if cid.endswith("H") and cid[:-1] in available:
+            continue                                  # MATH241H is also on record as MATH241: count it once
+        grade = grades.get(cid)
+        if rule.min_grade is None or grade_meets(grade, rule.min_grade):
+            used.append(cid)
+        elif grade not in GRADES:
+            maybe.append(cid)
+    size = (lambda ids: len(ids)) if rule.n is not None else (lambda ids: sum(credits_map.get(x, 0) for x in ids))
+    if size(used) >= need:
+        while len(used) > 1 and size(used[:-1]) >= need:
+            used.pop()                                # leave spare courses for other requirements
+        return "satisfied", set(used)
+    return ("unverified" if size(used + maybe) >= need else "unsatisfied"), set()
+
+
+def _pools(rule):
+    """Every pool a requirement definitely needs (not ones that are one option among several)."""
+    if rule.kind == "pool":
+        return [rule]
+    return [p for ch in rule.children for p in _pools(ch)] if rule.kind == "all_of" else []
+
+
+def _specific_first(requirements):
+    """Requirements that name their courses, then ones that accept any course of a kind, so "any
+    400-level elective" never uses up a course that something else needs by name."""
+    return sorted(requirements, key=lambda r: bool(_pools(r.rule)))
+
+
 SEASONS = {1: "Spring", 8: "Fall"}    # first version plans spring and fall only
 
 def _terms_between(start, end):
@@ -149,19 +194,54 @@ def _met(course_id, min_grade, have):
     return grade_meets(grade, min_grade)
 
 
+def _is_placement(text):
+    """True for math placement wording, like "must have math eligibility of MATH140"."""
+    return "math eligibility" in (text or "").lower()
+
+
+def _placement_course(text):
+    """The course a placement phrase names ("must have math eligibility of MATH140" -> MATH140), or None."""
+    m = re.search(r"math eligibility of ([A-Z]{4}\d{3}[A-Z]?)", text or "", re.I)
+    return m.group(1).upper() if m else None
+
+
+def _attempted(node, have):
+    """True if the student has any course this prerequisite tree names on record, whatever the grade."""
+    if node.kind == "course":
+        return node.course_id in have
+    return any(_attempted(ch, have) for ch in node.children)
+
+
+# Conditions about the student rather than a course: majors, class standing, credits earned.
+_CONDITION_RE = re.compile(
+    r"\b(?:must be in|must be admitted|admitted to|admission to|enrolled in (?:the|a|an)\b|restricted to|"
+    r"(?:freshman|sophomore|junior|senior) standing|\d+ (?:or more )?credits?(?: hours?)? (?:completed|of coursework)|"
+    r"completed (?:at least )?\d+ credits)", re.I)
+
+
+def _is_assumable(text):
+    """True for conditions a plan can assume and warn about: placement, major, standing, credits earned.
+    Without this, "must be in a major within the Smith School" would block a business major's own courses."""
+    return _is_placement(text) or bool(_CONDITION_RE.search(text or ""))
+
+
 def _has_other(node):
-    """True if a prerequisite tree has a part code can't check, other than a permission requirement
-    (those can still be planned, with a warning)."""
+    """True if the only way through a prerequisite tree needs something code can't check, other than
+    permission or a condition the plan can assume (those can still be planned, with a warning)."""
     if node is None:
         return True
     if node.kind == "other":
-        return not any(w in (node.text or "").lower() for w in ("permission", "approval"))
+        return not (_is_assumable(node.text) or is_permission(node.text))
+    if node.kind == "any_of" and node.children:         # "BMGT230 or equivalent": BMGT230 is enough
+        return all(_has_other(ch) for ch in node.children)
     return any(_has_other(ch) for ch in node.children)
 
 
 def _prereq_courses(node, have, courses, prefer=lambda cid: True):
     """Course ids that would have to be added so this prerequisite tree can be met.
-    Unparsed trees and 'other' nodes add nothing; the evaluator reports those as unknown."""
+    Unparsed trees and 'other' nodes add nothing; the evaluator reports those as unknown.
+    "MATH115, or math eligibility of MATH140" assumes the student places in, unless they have already
+    attempted MATH115; validate warns about that assumption."""
     if node is None or node.kind == "other":
         return []
     if node.kind == "course":
@@ -171,6 +251,8 @@ def _prereq_courses(node, have, courses, prefer=lambda cid: True):
     options = [_prereq_courses(ch, have, courses, prefer) for ch in node.children]   # any_of
     if any(not o and ch.kind != "other" for o, ch in zip(options, node.children)):
         return []                                                                # one branch already met
+    if any(ch.kind == "other" and _is_placement(ch.text) for ch in node.children) and not _attempted(node, have):
+        return []                                                                # assume the placement route
     for o in options:                                      # first branch we can actually schedule
         if o and all(cid in courses and prefer(cid) for cid in o):
             return o
@@ -178,6 +260,11 @@ def _prereq_courses(node, have, courses, prefer=lambda cid: True):
         if o and all(cid in courses for cid in o):         # known branch so validate reports the failure
             return o
     return []
+
+
+def _same_credit(course, other_id):
+    """True if UMD gives credit for only one of the two ("Credit only granted for: MATH240, MATH341 or MATH461")."""
+    return other_id != course.course_id and other_id in (course.raw.credit_granted_for or "")
 
 
 def _rule_met(rule, have):
@@ -194,16 +281,16 @@ def _rule_met(rule, have):
     return False
 
 
-def _pick_courses(rule, have, prefer=lambda cid: True, extra=lambda cid: 0):
+def _pick_courses(rule, have, prefer=lambda cid: True, extra=lambda cid: 0, dept="CMSC"):
     """Courses to add so this rule can be met. Handles course lists, including groups inside
     groups (for example "two of these four areas"). Text, dynamic_ulc and credits_of rules add
-    nothing here; validate reports them. extra(cid) is how many more courses cid's prerequisites
+    nothing here; validate reports them. Pools are filled afterwards by Planner._fill_pools. extra(cid) is how many more courses cid's prerequisites
     would add."""
     k = rule.kind
     if k == "course":
         return [] if _met(rule.course_id, rule.min_grade, have) else [rule.course_id]
     if k == "all_of":
-        return [cid for ch in rule.children for cid in _pick_courses(ch, have, prefer, extra)]
+        return [cid for ch in rule.children for cid in _pick_courses(ch, have, prefer, extra, dept)]
     if k not in ("any_of", "n_of"):
         return []
     need = 1 if k == "any_of" else rule.n
@@ -214,24 +301,24 @@ def _pick_courses(rule, have, prefer=lambda cid: True, extra=lambda cid: 0):
     for i, ch in enumerate(rule.children):
         if _rule_met(ch, have):
             continue
-        picks = _pick_courses(ch, have, prefer, extra)
+        picks = _pick_courses(ch, have, prefer, extra, dept)
         if picks:
             options.append((not all(prefer(c) for c in picks), len(picks) + sum(extra(c) for c in picks),
-                            not all(c.startswith("CMSC") for c in picks), i, picks))
+                            not all(c.startswith(dept) for c in picks), i, picks))
     options.sort(key=lambda o: o[:4])                # schedulable first, then fewest courses (counting missing
-                                                     # prerequisites), then CMSC options, then listed order
+                                                     # prerequisites), then the major's own courses, then listed order
     out = []
     for *_, picks in options[:need]:
         out += [c for c in picks if c not in out]
     return out
 
 
-ELECTIVE_RE = re.compile(r"\b(\w+) credits from CMSC3XX or CMSC4XX(?: excluding ([A-Z]{4}\d{3}[A-Z]?(?:(?:,| and|, and) [A-Z]{4}\d{3}[A-Z]?)*))?", re.I)
+ELECTIVE_RE = re.compile(r"\b(\w+) credits from ([A-Z]{4})3XX or \2(?:4XX)(?: excluding ([A-Z]{4}\d{3}[A-Z]?(?:(?:,| and|, and) [A-Z]{4}\d{3}[A-Z]?)*))?", re.I)
 NUMBER_WORDS = {"three": 3, "six": 6, "nine": 9, "twelve": 12}
 
 
 def _elective_rule(rule):
-    """(credits, excluded course ids) for an "N credits from CMSC3XX or CMSC4XX" text rule, else None."""
+    """(credits, department, excluded course ids) for an "N credits from CMSC3XX or CMSC4XX" text rule, else None."""
     if rule.kind != "text":
         return None
     m = ELECTIVE_RE.search(rule.text or "")
@@ -241,7 +328,7 @@ def _elective_rule(rule):
     credits = NUMBER_WORDS.get(word) or (float(word) if word.replace(".", "", 1).isdigit() else None)
     if not credits:
         return None
-    return credits, set(re.findall(r"[A-Z]{4}\d{3}[A-Z]?", m.group(2) or ""))
+    return credits, m.group(2).upper(), set(re.findall(r"[A-Z]{4}\d{3}[A-Z]?", m.group(3) or ""))
 
 
 def _named(rule):
@@ -251,13 +338,31 @@ def _named(rule):
     return {cid for ch in rule.children for cid in _named(ch)}
 
 
-def _is_upper_cmsc(cid):
-    return cid.startswith("CMSC") and cid[4:5] in ("3", "4")
+def _is_upper(cid, dept):
+    return cid.startswith(dept) and cid[4:5] in ("3", "4")
+
+
+def _pool_depts(rule):
+    """Departments a rule's pools draw from."""
+    return [d for d in rule.depts or []] if rule.kind == "pool" else [d for ch in rule.children for d in _pool_depts(ch)]
+
+
+def _major_dept(requirements):
+    """The department most of a student's major requirements name ("CMSC", "MATH"), or None."""
+    counts = Counter()
+    for r in requirements:
+        if r.category == "major":
+            counts.update([cid[:4] for cid in _named(r.rule)] + _pool_depts(r.rule))
+    return min(counts, key=lambda d: (-counts[d], d)) if counts else None
+
+
+# Special-topics, seminar and independent-study numbers: they may count, but they aren't good suggestions.
+_IRREGULAR_RE = re.compile(r"[A-Z]{4}\d(?:86|88|89|98|99)")
 
 PLACE_WITHOUT_SAME_SEASON_HISTORY = True
 
-CS_COURSES_PER_TERM = 2       # CMSC courses a term. A term gets more only if the plan can't finish
-MAX_CS_COURSES_PER_TERM = 4   # by graduation otherwise, and never more than this
+MAJOR_COURSES_PER_TERM = 2       # courses a term in the major's department. A term gets more only if the
+MAX_MAJOR_COURSES_PER_TERM = 4   # plan can't finish by graduation otherwise, and never more than this
 
 def _base_rank(course, term):
     """0 = confirmed, 1 = offered in the same season before (a guess), 2 = no better evidence
@@ -282,6 +387,10 @@ def _offer_rank(course, term, window):
                 return None
     return rank
 
+def _together(course_ids):
+    return [TakenCourse(course_id=cid, status="in_progress") for cid in course_ids]
+
+
 class Planner:
     def __init__(self, courses: list[Course], requirements: list[Requirement]):
         self.courses = {c.course_id: c for c in courses}
@@ -293,7 +402,9 @@ class Planner:
         skipped = set()    # checks that could not be fully performed
         assumed = _assumed(profile.courses)
         for sem in sorted(plan.semesters, key=lambda s: s.term):
-            snapshot = StudentProfile(courses=list(assumed), programs=profile.programs)
+            # Courses in the same term count as in progress, which meets "or concurrently enrolled in".
+            snapshot = StudentProfile(courses=assumed + _together(pc.course_id for pc in sem.courses),
+                                      programs=profile.programs)
             fixed, total = [], 0.0
             for pc in sem.courses:
                 course = self.courses.get(pc.course_id)
@@ -317,6 +428,15 @@ class Planner:
                     if res.status == "not_eligible":
                         issues.append(Issue(severity="error", code="PREREQ_UNMET", course_id=pc.course_id,
                                             message=f"{pc.course_id} prerequisites not met by {sem.label} ({kinds})"))
+                    elif res.status == "unknown" and all(_is_placement(b.text) for b in res.blockers):
+                        level = next(filter(None, (_placement_course(b.text) for b in res.blockers)), pc.course_id)
+                        issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
+                                            message=f"{pc.course_id} assumes your math placement is {level} or "
+                                                    "higher. Check your placement result before registering"))
+                    elif res.status == "unknown" and all(_is_assumable(b.text) for b in res.blockers):
+                        texts = "; ".join(b.text for b in res.blockers if not _is_placement(b.text))
+                        issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
+                                            message=f"{pc.course_id} assumes you meet this condition: {texts}"))
                     elif res.status == "unknown":
                         issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
                                             message=f"{pc.course_id} prerequisites cannot be checked by code ({kinds})"))
@@ -340,10 +460,10 @@ class Planner:
                 credit_map[t.course_id] = cat.credits_min  # never overstate earned credits
         status = {}
         
-        for req in self.requirements:
+        for req in _specific_first(self.requirements):
             if req.program is not None and req.program not in profile.programs:
                 continue
-                
+
             if not req.verified:
                 st = "unverified"
             else:
@@ -377,8 +497,16 @@ class Planner:
                     and any(_offer_rank(course, t, terms) in (0, 1) for t in terms))
 
         applies = [r for r in self.requirements if r.program is None or r.program in profile.programs]
+        known = {r.program for r in self.requirements}
+        missing = [p for p in profile.programs if p.endswith("-major") and p not in known]
+        if missing and not any(r.category == "major" for r in applies):
+            names = ", ".join(p.removesuffix("-major").replace("-", " ") for p in missing)
+            return Plan(issues=[Issue(severity="error", code="REQUIREMENT_UNMET",
+                                      message=f"TerpAdvisr doesn't have the degree requirements for {names} yet, "
+                                              "so it can't build a plan. Course and prerequisite questions still work")])
+        dept = _major_dept(applies)
         must = {cid for r in applies if r.rule.kind in ("course", "all_of")
-                for cid in _pick_courses(r.rule, have, plannable)}      # courses every plan includes
+                for cid in _pick_courses(r.rule, have, plannable, dept=dept or "")}      # courses every plan includes
 
         def extra(cid):
             """How many courses this course's prerequisites would add beyond the courses every plan
@@ -393,9 +521,10 @@ class Planner:
         for r in self.requirements:
             if r.program is not None and r.program not in profile.programs:
                 continue
-            for cid in _pick_courses(r.rule, have, plannable, extra):
+            for cid in _pick_courses(r.rule, have, plannable, extra, dept or ""):
                 if cid not in wanted:
                     wanted.append(cid)
+        short = self._fill_pools(applies, have, wanted, plannable, extra)
         queue = list(wanted)                  # also add prerequisites that no requirement lists
         while queue:
             course = self.courses.get(queue.pop(0))
@@ -411,46 +540,107 @@ class Planner:
         unlocks = {cid: sum(_mentions(self.courses[o].prereq_tree, cid) for o in remaining if o != cid)
                    for cid in remaining}
                    
-        caps = {t: CS_COURSES_PER_TERM for t in terms}     # 2 CMSC courses a term to start
-        semesters, left = self._schedule(profile, assumed, remaining, unlocks, terms, req, caps)
+        caps = {t: MAJOR_COURSES_PER_TERM for t in terms}  # 2 courses a term in the major to start
+        semesters, left = self._schedule(profile, assumed, remaining, unlocks, terms, req, caps, dept)
         while left:                                        # can't finish by graduation: allow one more
-            best = None                                    # CMSC course in the term where it helps most
+            best = None                                    # major course in the term where it helps most
             for t in terms:
-                if caps[t] >= MAX_CS_COURSES_PER_TERM:
+                if caps[t] >= MAX_MAJOR_COURSES_PER_TERM:
                     continue
                 trial = {**caps, t: caps[t] + 1}
-                sems, rest = self._schedule(profile, assumed, remaining, unlocks, terms, req, trial)
+                sems, rest = self._schedule(profile, assumed, remaining, unlocks, terms, req, trial, dept)
                 key = (len(rest), caps[t])                 # fits the most, then the lightest term
                 if len(rest) < len(left) and (best is None or key < best[0]):
                     best = (key, trial, sems, rest)
             if best is None:
                 break                                      # more courses a term wouldn't help
             _, caps, semesters, left = best
-        return self.validate(profile, Plan(semesters=semesters), max_credits=req.max_credits_per_term)
+        plan = self.validate(profile, Plan(semesters=semesters), max_credits=req.max_credits_per_term)
+        # Never drop a needed course silently: a plan missing one must not look fine.
+        dropped = [Issue(severity="error", code="REQUIREMENT_UNMET", course_id=cid,
+                         message=f"{cid} is needed but couldn't be scheduled by "
+                                 f"{_label(terms[-1]) if terms else 'graduation'}")
+                   for cid in left]
+        dropped += [Issue(severity="warning", code="RULE_UNVERIFIED", course_id=cid,
+                          message=f"{cid} is needed but isn't in the catalog data, so it isn't in this plan")
+                    for cid in wanted if cid not in self.courses]
+        dropped += short
+        return plan.model_copy(update={"issues": plan.issues + dropped})
 
-    def _schedule(self, profile, assumed, remaining, unlocks, terms, req, caps):
-        """Place courses term by term, at most caps[term] CMSC courses and max_credits_per_term credits
-        a term. Returns the semesters and the courses that didn't fit before graduation."""
+    def _fill_pools(self, applies, have, wanted, plannable, extra):
+        """Add courses to `wanted` for rules like "two more 400-level STAT courses", after every
+        requirement that names its courses has claimed them. Returns issues for pools it can't fill."""
+        issues, used = [], set()
+        grades = {**have, **{cid: "A+" for cid in wanted}}
+        credit = lambda cid: self.courses[cid].credits_min if cid in self.courses else 3
+        for r in _specific_first(applies):
+            everything = set(grades)
+            available = everything - used
+            if not _pools(r.rule):
+                if not r.allow_overlap:
+                    # The state is per course list, so a partly met rule still claims what it names.
+                    st, consumed = _rule_state(r.rule, available, {c: credit(c) for c in everything}, grades)
+                    used |= consumed
+                continue
+            for pool in _pools(r.rule):
+                target = pool.n if pool.n is not None else pool.credits
+                size = (lambda ids: len(ids)) if pool.n is not None else (lambda ids: sum(map(credit, ids)))
+                mine = [cid for cid in sorted(available, key=lambda x: _pool_order(pool, x))
+                        if pool_matches(pool, cid) and _met(cid, pool.min_grade, grades)
+                        and not (cid.endswith("H") and cid[:-1] in available)]
+                while len(mine) > 1 and size(mine[:-1]) >= target:
+                    mine.pop()
+                if size(mine) < target:
+                    options = sorted((cid for cid, c in self.courses.items()
+                                      if pool_matches(pool, cid) and cid not in grades and c.credits_min >= 3
+                                      and not _IRREGULAR_RE.match(cid) and plannable(cid)),
+                                     key=lambda cid: (_pool_order(pool, cid)[0], extra(cid),
+                                                      -len(self.courses[cid].semesters_offered), cid))
+                    for cid in options:
+                        if size(mine) >= target:
+                            break
+                        # Not two courses that only give credit once, like MATH240 and MATH461.
+                        if any(_same_credit(self.courses[cid], other) for other in grades):
+                            continue
+                        mine.append(cid)
+                        wanted.append(cid)
+                        grades[cid] = "A+"
+                if size(mine) < target:
+                    issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", requirement_id=r.requirement_id,
+                                        message=f"{r.name}: there aren't enough matching courses in the catalog data"))
+                if not r.allow_overlap:
+                    used |= set(mine)
+                available = available - set(mine)
+        return issues
+
+    def _schedule(self, profile, assumed, remaining, unlocks, terms, req, caps, dept):
+        """Place courses term by term, at most caps[term] courses in the major's department and
+        max_credits_per_term credits a term. Returns the semesters and the courses that didn't fit before graduation."""
         semesters, assumed, remaining = [], list(assumed), list(remaining)
         for term in terms:
-            snapshot = StudentProfile(courses=list(assumed), programs=profile.programs)
             done = {cid: t.grade for cid, t in _best_attempts(assumed).items()}
             chosen, total = [], 0.0
             ranked = sorted((_offer_rank(self.courses[cid], term, terms), -unlocks[cid], cid)
                             for cid in remaining
                             if _offer_rank(self.courses[cid], term, terms) is not None)
-            for rank, _, cid in ranked:
+            # Two passes: the second adds courses that may be taken alongside one just chosen.
+            for rank, _, cid in ranked + ranked:
+                if any(pc.course_id == cid for pc in chosen):
+                    continue
+                snapshot = StudentProfile(courses=assumed + _together(pc.course_id for pc in chosen),
+                                          programs=profile.programs)
                 course = self.courses[cid]
                 res = self.evaluator.check(cid, snapshot)
-                only_permission = (res.status == "unknown"
-                                   and all(b.kind == "permission_required" for b in res.blockers))
+                only_permission = (res.status == "unknown"       # or only a condition we assume
+                                   and all(b.kind == "permission_required" or _is_assumable(b.text)
+                                           for b in res.blockers))
                 if res.status != "eligible" and not only_permission:
-                    continue                    # unknown is never eligible, except when only permission is missing
+                    continue                    # unknown is never eligible, except permission or an assumed condition
                 if only_permission and _prereq_courses(course.prereq_tree, done, self.courses):
                     continue                    # "X and Y, or permission": wait until X and Y are done
                 if total + course.credits_min > req.max_credits_per_term:
                     continue
-                if cid.startswith("CMSC") and sum(pc.course_id.startswith("CMSC") for pc in chosen) >= caps[term]:
+                if dept and cid.startswith(dept) and sum(pc.course_id.startswith(dept) for pc in chosen) >= caps[term]:
                     continue
                 chosen.append(PlannedCourse(course_id=cid, credits=course.credits_min,
                                             offering_confirmed=(rank == 0)))
@@ -463,10 +653,10 @@ class Planner:
         return semesters, remaining
 
     def _add_electives(self, profile, have, wanted, plannable):
-        """Upper-level CMSC electives ("six credits from CMSC3XX or CMSC4XX excluding ..."). A course
+        """Upper-level electives ("six credits from CMSC3XX or CMSC4XX excluding ..."). A course
         counts as an elective only if no other requirement of the student's programs names it.
         Courses the student's track lists as options come first, then courses other tracks list,
-        then other 400-level CMSC courses, most often offered first.
+        then the department's other 400-level courses, most often offered first.
         Electives are only chosen if their prerequisites are already met or planned."""
         reqs = [r for r in self.requirements if r.program is None or r.program in profile.programs]
         # Courses used by a requirement that doesn't share courses can't also be electives. Courses for a
@@ -477,15 +667,15 @@ class Planner:
             parsed = _elective_rule(r.rule)
             if parsed is None:
                 continue
-            credits, excluded = parsed
+            credits, dept, excluded = parsed
             listed = _named(r.rule) | {cid for other in reqs if other.program == r.program for cid in _named(other.rule)}
             counted = 0.0
             for cid in list(have) + wanted:
-                if _is_upper_cmsc(cid) and cid not in named and cid not in excluded and cid in self.courses:
+                if _is_upper(cid, dept) and cid not in named and cid not in excluded and cid in self.courses:
                     counted += self.courses[cid].credits_min
             planned = {**have, **{w: "A+" for w in wanted}}
             pool = sorted((cid for cid, c in self.courses.items()
-                           if cid.startswith("CMSC4") and cid not in planned and cid not in excluded
+                           if cid.startswith(dept + "4") and cid not in planned and cid not in excluded
                            and plannable(cid)
                            and not _prereq_courses(c.prereq_tree, planned, self.courses, plannable)),
                           key=lambda cid: (cid not in listed, cid not in track_courses,

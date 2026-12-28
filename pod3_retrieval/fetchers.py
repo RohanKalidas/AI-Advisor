@@ -6,6 +6,7 @@ Enters through the EvidenceBuilder class, and takes in normalized course IDs.
 from __future__ import annotations
 from datetime import date
 from typing import Iterable, Optional, Protocol
+from pod1_data_graph.evaluator import is_permission
 from contract import Blocker, Course, EligibilityResult, PrereqEvaluator, Requirement, RetrievalResult, Retriever, StudentProfile
 from pod3_retrieval.evidence import Evidence, EvidenceBuilder
 
@@ -75,7 +76,7 @@ def _unmet_phrase(node, by_id: dict, in_progress: set, nested: bool = False) -> 
     if node.kind == "any_of":
         # A permission route is an alternative the student hasn't used ("…; or permission of
         # instructor"): name it so the answer says "X and Y, or permission", not just "X and Y".
-        parts = [p if p is not None or ch.kind != "other" or not _is_permission(ch.text) else ch.text
+        parts = [p if p is not None or ch.kind != "other" or not is_permission(ch.text) else ch.text
                  for p, ch in zip(parts, node.children)]
         if not parts or any(p is None for p in parts):   # an option is satisfied
             return None
@@ -85,12 +86,6 @@ def _unmet_phrase(node, by_id: dict, in_progress: set, nested: bool = False) -> 
         return None
     joined = " and ".join(parts)
     return f"({joined})" if nested and len(parts) > 1 else joined
-
-
-def _is_permission(text: Optional[str]) -> bool:
-    """Same test the evaluator uses for a permission_required blocker."""
-    t = (text or "").lower()
-    return "permission" in t or "approval" in t
 
 
 def _norm(text: str) -> str:

@@ -16,10 +16,12 @@ COURSE_RE = re.compile(rf"\b{COURSE}\b")
 COURSE_FULL = re.compile(COURSE)
 GRADE = r"[A-D][+-]?"
 MIN_RE = re.compile(rf"(?:an?\s+)?minimum grade of\s+({GRADE})\s+in\s+(.*)", re.I | re.S)
-SUFFIX_RE = re.compile(r"\s+with an?\s+(?:minimum grade of\s+)?((?-i:[A-D][+-]?))(?:\s+or\s+(?:better|higher))?\s*$", re.I)
+SUFFIX_RE = re.compile(r"\s+with an?\s+(?:minimum\s+)?(?:grade of\s+)?((?-i:[A-D][+-]?))(?:\s+or\s+(?:better|higher))?\s*$", re.I)
 G_FROM_RE = re.compile(rf"(?:an?\s+)?minimum grade of\s+({GRADE})\s+from\s+\((.*)\)", re.I | re.S)
 ONE_OF_RE = re.compile(r"(?:any\s+)?one of\s*\((.*)\)", re.I | re.S)
 COMPLETED_RE = re.compile(r"^(?:must\s+have\s+|have\s+)(?:successfully\s+)?completed\s+", re.I)
+CONCURRENT_RE = re.compile(r"^(?:must\s+)?(?:have\s+)?(?:(?:successfully\s+)?completed,?\s+or\s+)(?:must\s+)?(?:be\s+)?"
+                           r"(?:concurrently\s+enrolled|enrolled\s+concurrently)\s+in\s+(.*)$", re.I | re.S)
 N_RE = re.compile(rf"(\d+)\s+courses?\s+(?:with a minimum grade of\s+({GRADE})\s+)?from\s+\((.*)\)",
                   re.I | re.S)
 MAX_COMBINATIONS = 20     # "N courses from (...)" expands to every choice of N; keep the tree small
@@ -37,7 +39,8 @@ def _collapse(kind, kids):
 def _normalize(text):
     text = re.sub(r"\s+", " ", text).strip()
     text = re.sub(r"\b([A-D][+-])(?=in\b)", r"\1 ", text)                    # "C-in" -> "C- in"
-    text = re.sub(rf"({GRADE})\s+or\s+(?:higher|better)\s+in\b", r"\1 in", text)  # "C- or higher in"
+    text = re.sub(rf"\b(minimum grade)\s+(?={GRADE}\s)", r"\1 of ", text, flags=re.I)     # "minimum grade C- in"
+    text = re.sub(rf"({GRADE})\s+or\s+(?:higher|better)\s+(in|from)\b", r"\1 \2", text)  # "C- or higher in"
     return text
 
 
@@ -136,8 +139,25 @@ def _parse_atom(text, grade):
     return _other(text)
 
 
+def _all_courses(node):
+    """True if a tree is only courses joined by and/or, with no leftover wording."""
+    return node.kind == "course" or (node.kind != "other" and bool(node.children)
+                                     and all(_all_courses(ch) for ch in node.children))
+
+
+def _allow_concurrent(node):
+    if node.kind == "course":
+        return node.model_copy(update={"concurrent_ok": True})
+    return node.model_copy(update={"children": [_allow_concurrent(ch) for ch in node.children]})
+
+
 def _parse_clause(body, default_grade=None):
     original = body.strip().rstrip(".").strip()
+    c = CONCURRENT_RE.match(original)
+    if c and not re.search(r"concurrent|eligibility", c.group(1), re.I):
+        # "must have completed or be concurrently enrolled in X": only when all of X is readable courses.
+        node = _parse_clause(c.group(1), default_grade)
+        return _allow_concurrent(node) if _all_courses(node) else _other(original)
     if re.search(r"concurrent|eligibility|^students who", original, re.I):        
         return _other(original)
     grade, rest = default_grade, COMPLETED_RE.sub("", original)
@@ -163,10 +183,18 @@ def _parse_clause(body, default_grade=None):
     return _collapse("any_of", ands)
 
 
+# "students who have taken courses with comparable content may contact the department": another way in,
+# not one more thing everybody needs.
+CONTACT_RE = re.compile(r"^students who\b.*\bmay\s+(?:contact|request)\b", re.I | re.S)
+
+
 def _parse_top(text):
-    groups = []
+    groups, routes = [], []
     for seg in _split_top(text, ";"):
         if not seg.strip(" ."):
+            continue
+        if groups and CONTACT_RE.match(seg.strip()):
+            routes.append(_other(seg.strip().rstrip(".")))
             continue
         m = re.match(r"(and|or)\s+(.*)", seg, re.I | re.S)
         conn, body = (m.group(1).lower(), m.group(2)) if m else (None, seg)
@@ -177,7 +205,8 @@ def _parse_top(text):
             groups.append([node])
     if not groups:
         return _other(text or "(empty)")
-    return _collapse("all_of", [_collapse("any_of", g) for g in groups])
+    main = _collapse("all_of", [_collapse("any_of", g) for g in groups])
+    return PrereqNode(kind="any_of", children=[main] + routes) if routes else main
 
 
 def parse_prereq(text):

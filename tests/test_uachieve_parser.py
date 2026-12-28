@@ -103,9 +103,19 @@ def test_unrecognized_track_keeps_the_cs_major_and_adds_a_note():
     assert p.programs == ["CS-major"] and any("track not found" in u for u in p.unreadable)
 
 
-def test_non_cs_program_is_reported():
+def test_major_without_rules_is_named_and_noted():
     p = parse_uachieve(audit("Psychology\nPrepared On 01/01/2026 09:00 AM\nProgram Code 0301A\nCatalog Year Fall 2025"))
-    assert p.programs == [] and any("not a CS program" in u for u in p.unreadable)
+    assert p.programs == ["Psychology-major"] and len(p.courses) == 6
+    assert any("doesn't have the Psychology degree requirements yet" in u for u in p.unreadable)
+
+
+def test_math_major_and_track():
+    for title, want in [("Mathematics - Applied Mathematics Track", ["MATH-major", "MATH-applied"]),
+                        ("Mathematics - Statistics", ["MATH-major", "MATH-statistics"]),
+                        ("Mathematics", ["MATH-major"])]:
+        p = parse_uachieve(audit(f"{title}\nPrepared On 01/01/2026 09:00 AM\nProgram Code 1701A\nCatalog Year Fall 2025"))
+        assert p.programs == want, (title, p.programs)
+    assert any("track not found" in u for u in p.unreadable)
 
 
 def test_rows_with_no_course_are_reported():

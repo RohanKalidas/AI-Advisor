@@ -60,6 +60,23 @@ def _describe_ulc(n: RuleNode) -> str:
     return s
 
 
+def _describe_pool(n: RuleNode) -> str:
+    """'2 courses from MATH/STAT numbered 400-499 (not STAT464); minimum grade C-'"""
+    amount = f"{n.n} course" + ("" if n.n == 1 else "s") if n.n is not None else _credits(n.credits)
+    choices = []
+    if n.depts:
+        top = f"-{n.max_level}" if n.max_level else " or above"
+        choices.append(f"{'/'.join(n.depts)} numbered {n.min_level}{top}")
+    if n.include:
+        choices.append(", ".join(n.include))
+    s = f"{amount} from {' or '.join(choices)}"
+    if n.exclude:
+        s += f" (not {', '.join(n.exclude)})"
+    if n.min_grade:
+        s += f", minimum grade {n.min_grade}"
+    return s
+
+
 def describe_rule(n: RuleNode) -> str:
     """Render ANY RuleNode as text, `text` nodes included (quoted).
     Used when a node can't go in the code-checkable sentence, so the whole
@@ -70,6 +87,8 @@ def describe_rule(n: RuleNode) -> str:
         return f'"{n.text}"'
     if n.kind == "dynamic_ulc":
         return _describe_ulc(n)
+    if n.kind == "pool":
+        return _describe_pool(n)
     parts = [describe_rule(c) for c in n.children]
     if n.kind == "any_of":
         return f"one of ({_list(parts, ' or ')})"
@@ -98,7 +117,7 @@ def render_rule(node: RuleNode) -> tuple[str, list[str]]:
     texts: list[str] = []
 
     def walk(n: RuleNode, nested: bool) -> str:
-        if n.kind == "course":
+        if n.kind in ("course", "pool"):
             return describe_rule(n)
         if n.kind == "text":
             if n.text:
@@ -147,7 +166,10 @@ def render_prereq(node: PrereqNode) -> tuple[str, list[str]]:
 
     def walk(n: PrereqNode, nested: bool) -> str:
         if n.kind == "course":
-            return f"{n.course_id} (min {n.min_grade})" if n.min_grade else (n.course_id or "")
+            notes = [f"min {n.min_grade}"] if n.min_grade else []
+            if n.concurrent_ok:
+                notes.append("may be taken at the same time")
+            return f"{n.course_id} ({', '.join(notes)})" if notes else (n.course_id or "")
         if n.kind == "other":
             if n.text:
                 others.append(n.text)

@@ -1,0 +1,154 @@
+[
+  {
+    "requirement_id": "math-statistics-required",
+    "name": "Statistics track: required courses",
+    "category": "major",
+    "program": "MATH-statistics",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH410",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "STAT410",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "STAT430",
+          "min_grade": "C-"
+        }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": true
+  },
+  {
+    "requirement_id": "math-statistics-linear",
+    "name": "Statistics track: linear algebra or optimization course",
+    "category": "major",
+    "program": "MATH-statistics",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "any_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH401",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH405",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH423",
+          "min_grade": "C-"
+        }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": true
+  },
+  {
+    "requirement_id": "math-statistics-numerical",
+    "name": "Statistics track: numerical analysis course",
+    "category": "major",
+    "program": "MATH-statistics",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "any_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "AMSC460",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "AMSC466",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "CMSC460",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "CMSC466",
+          "min_grade": "C-"
+        }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": true
+  },
+  {
+    "requirement_id": "math-statistics-methods",
+    "name": "Statistics track: statistical methods course",
+    "category": "major",
+    "program": "MATH-statistics",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "any_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "STAT401",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "STAT420",
+          "min_grade": "C-"
+        }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": false
+  },
+  {
+    "requirement_id": "math-statistics-two-more",
+    "name": "Statistics track: two additional courses",
+    "category": "major",
+    "program": "MATH-statistics",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "pool",
+      "min_grade": "C-",
+      "n": 2,
+      "depts": [
+        "STAT"
+      ],
+      "min_level": 400,
+      "max_level": 499,
+      "include": [
+        "MATH411",
+        "MATH420",
+        "MATH424",
+        "MATH464"
+      ],
+      "exclude": [
+        "STAT410",
+        "STAT430",
+        "STAT464",
+        "STAT498"
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": false
+  }
+]

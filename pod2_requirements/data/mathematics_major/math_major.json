@@ -1,0 +1,164 @@
+[
+  {
+    "requirement_id": "math-intro",
+    "name": "Math introductory sequence",
+    "category": "major",
+    "program": "MATH-major",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH140",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH141",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "any_of",
+          "children": [
+            {
+              "kind": "all_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "MATH240",
+                  "min_grade": "C-"
+                },
+                {
+                  "kind": "course",
+                  "course_id": "MATH241",
+                  "min_grade": "C-"
+                }
+              ]
+            },
+            {
+              "kind": "all_of",
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "MATH340",
+                  "min_grade": "C-"
+                },
+                {
+                  "kind": "course",
+                  "course_id": "MATH341",
+                  "min_grade": "C-"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH310",
+          "min_grade": "C-"
+        }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": true
+  },
+  {
+    "requirement_id": "math-programming",
+    "name": "Math computer programming course",
+    "category": "major",
+    "program": "MATH-major",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "any_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CMSC106",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "CMSC131",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "CMSC132",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "text",
+          "text": "Or another programming course the catalog lists: Computing Fundamentals for Engineers, Intermediate Programming Concepts for Engineers, or Introduction to Scientific Programming."
+        }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": true
+  },
+  {
+    "requirement_id": "math-differential-equations",
+    "name": "Math differential equations course",
+    "category": "major",
+    "program": "MATH-major",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "any_of",
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH246",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH341",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH436",
+          "min_grade": "C-"
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH462",
+          "min_grade": "C-"
+        }
+      ]
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": false
+  },
+  {
+    "requirement_id": "math-supporting-sequence",
+    "name": "Math supporting three-course sequence",
+    "category": "major",
+    "program": "MATH-major",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "text": "Complete one approved three-course supporting sequence (9-13 credits), such as physics, computer systems, chemistry, or economics/accounting/finance. The Applied track has more choices. See the catalog page or the Mathematics Undergraduate Office for the exact courses."
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": false
+  },
+  {
+    "requirement_id": "math-major-policy",
+    "name": "Math major grade and residency rules",
+    "category": "major",
+    "program": "MATH-major",
+    "catalog_year": 2026,
+    "rule": {
+      "kind": "text",
+      "text": "Every required course needs a C- or better and the major GPA must be at least 2.0. At least four courses must be taken at College Park."
+    },
+    "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/mathematics-major/",
+    "verified": false,
+    "allow_overlap": false
+  }
+]

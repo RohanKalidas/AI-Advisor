@@ -10,9 +10,8 @@ from pod3_retrieval.evidence import Evidence
 INSUFFICIENT_MARKER = "INSUFFICIENT_EVIDENCE"
 TARGET_CHARS = 1500   # answers come back in later histories (4000-char cap), so stay well under
 
-# Defines support for CS students - can be generalized later
 SYSTEM_PROMPT = f"""You are the University of Maryland AI Advisor, answering a student's question about \
-courses, prerequisites and requirements of the Computer Science major.
+courses, prerequisites and degree requirements, for any major.
 
 Rules:
 1. Use ONLY the FACTS. No outside knowledge about UMD, even if you think you know it. You may \

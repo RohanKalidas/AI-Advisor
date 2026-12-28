@@ -1,4 +1,4 @@
-
+import time
 import json
 import os
 
@@ -114,6 +114,21 @@ def load_course_records(data_dir=DATA_DIR) -> list[dict]:
     return [course_to_record(c) for c in load_catalog_courses(data_dir)]
 
 
+def upload_batch(index, batch, tries=6, sleep=time.sleep):
+    """Upload one batch, waiting and trying again if Pinecone says we're going too fast (HTTP 429),
+    which happens when loading every department at once."""
+    for attempt in range(tries):
+        try:
+            index.upsert_records(namespace=NAMESPACE, records=batch)
+            return
+        except Exception as e:
+            if getattr(e, "status", getattr(e, "status_code", None)) != 429 or attempt == tries - 1:
+                raise
+            wait = 10 * (attempt + 1)
+            print(f"Pinecone rate limit reached, waiting {wait}s...")
+            sleep(wait)
+
+
 def main():
     courses = load_course_records()
 
@@ -150,10 +165,7 @@ def main():
     for start in range(0, len(courses), batch_size):
         batch = courses[start:start + batch_size]
 
-        index.upsert_records(
-            namespace=NAMESPACE,
-            records=batch,
-        )
+        upload_batch(index, batch)
 
         uploaded = min(start + len(batch), len(courses))
         print(f"Uploaded {uploaded}/{len(courses)}")

@@ -49,8 +49,17 @@
     "program": "CS-major",
     "catalog_year": 2026,
     "rule": {
-      "kind": "text",
-      "text": "One MATH/AMSC/STAT course (3-4 credits). This course must have prerequisite of MATH141 or higher; cannot be cross-listed with CMSC. Minimum grade C-."
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "pool", "n": 1, "min_grade": "C-",
+          "depts": ["MATH", "AMSC", "STAT"], "min_level": 240, "max_level": 499,
+          "exclude": ["MATH274", "MATH299", "MATH312", "MATH314", "MATH315", "MATH386", "MATH456", "MATH475",
+                      "MATH478", "MATH480", "MATH481", "MATH482", "MATH483", "MATH484", "MATH485", "MATH489", "MATH498",
+                      "AMSC460", "AMSC466", "STAT386", "STAT426", "STAT464", "STAT498"]
+        },
+        { "kind": "text", "text": "One MATH/AMSC/STAT course (3-4 credits). This course must have prerequisite of MATH141 or higher; cannot be cross-listed with CMSC. Minimum grade C-." }
+      ]
     },
     "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
     "verified": false
@@ -62,8 +71,15 @@
     "program": "CS-major",
     "catalog_year": 2026,
     "rule": {
-      "kind": "text",
-      "text": "Complete one 400-level STAT course of at least 3 credits whose prerequisite is MATH141 or higher and which is not cross-listed with CMSC. Minimum grade C-. STAT400 and STAT410 are examples, not a complete eligibility list. Check the actual course prerequisites and cross-listing. Data Science separately requires STAT400. This course and the additional MATH/AMSC/STAT requirement need distinct courses; neither allocation may also satisfy the ULC."
+      "kind": "all_of",
+      "children": [
+        {
+          "kind": "pool", "n": 1, "min_grade": "C-",
+          "depts": ["STAT"], "min_level": 400, "max_level": 499,
+          "exclude": ["STAT426", "STAT464", "STAT498"]
+        },
+        { "kind": "text", "text": "Complete one 400-level STAT course of at least 3 credits whose prerequisite is MATH141 or higher and which is not cross-listed with CMSC. Minimum grade C-. STAT400 and STAT410 are examples, not a complete eligibility list. Check the actual course prerequisites and cross-listing. Data Science separately requires STAT400. This course and the additional MATH/AMSC/STAT requirement need distinct courses; neither allocation may also satisfy the ULC." }
+      ]
     },
     "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-major/",
     "verified": false
