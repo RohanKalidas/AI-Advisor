@@ -213,3 +213,17 @@ def test_download_gives_up_loudly():
 def test_cross_listed_text():
     assert parse_cross_listed({"additional_info": "Cross-listed with: MATH456, ENEE456."}, "CMSC456") == ["MATH456", "ENEE456"]
     assert parse_cross_listed({"additional_info": "Credit only granted for MATH475 or CMSC475."}, "CMSC475") == []
+
+
+def test_conditions_that_are_not_courses_do_not_block_a_plan():
+    for text in ("Must have fulfilled the Academic Writing (FSAW) requirement.", "12 credits in SOCY courses.",
+                 "Must have appropriate World Language Placement (WLP) score."):
+        plan = _generate([_course("SOCY441", text)], [_req("theory", c.RuleNode(kind="course", course_id="SOCY441"))])
+        assert _ids(plan) == ["SOCY441"], text
+        assert any("assumes you meet this condition" in i.message for i in plan.issues), text
+
+
+def test_language_course_plans_the_earlier_course_before_assuming_placement():
+    courses = [_course("SPAN103"), _course("SPAN203", "SPAN103; or must have appropriate World Language Placement (WLP) score.")]
+    plan = _generate(courses, [_req("language", c.RuleNode(kind="course", course_id="SPAN203"))])
+    assert _ids(plan) == ["SPAN103", "SPAN203"]
