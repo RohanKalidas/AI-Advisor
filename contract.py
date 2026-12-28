@@ -1,5 +1,5 @@
 """
-UMD AI Advisor: v0.8.1 CONTRACT (draft until frozen at kickoff)
+UMD AI Advisor: v0.9 CONTRACT (draft until frozen at kickoff)
 
 This file is the one thing every pod agrees on. Rules:
   * Everyone builds against these shapes. Stubs return them; real code returns them.
@@ -25,6 +25,9 @@ v0.8: RuleNode gains `dynamic_ulc`; Requirement gains `allow_overlap` (defaults 
       EligibilityResult gains `notes` for raw restriction strings.
 v0.8.1: DeptId pattern enforced on Course.dept_id, exclude_depts, and equivalent_depts;
         strict bounds, disjoint equivalence groups, and single-discipline semantics defined for `dynamic_ulc`.
+
+v0.9: (all majors) RuleNode gains `pool` ("two 400-level STAT courses"); PrereqNode courses gain
+      `concurrent_ok` ("completed or concurrently enrolled in"). Both are additive: old data still loads.
 
 Known limitations (v1): repeated courses, transfer equivalencies, residency rules and
   upper-level credit rules are not modelled. Pod 2 decides how double-counting is handled;
@@ -91,6 +94,7 @@ class PrereqNode(BaseModel):
     kind: Literal["course", "all_of", "any_of", "other"]
     course_id: Optional[CourseId] = None   # when kind == "course"
     min_grade: Optional[str] = None        # e.g. "C-"
+    concurrent_ok: bool = False            # course may be taken in the same term, not only before
     children: list[PrereqNode] = Field(default_factory=list)  # all_of / any_of
     text: Optional[str] = None             # when kind == "other"
 
@@ -105,6 +109,8 @@ class PrereqNode(BaseModel):
         else:
             if self.course_id or self.min_grade:
                 raise ValueError(f"kind='{k}' cannot carry course_id or min_grade")
+            if self.concurrent_ok:
+                raise ValueError(f"kind='{k}' cannot carry concurrent_ok")
             if k == "other":
                 if not self.text:
                     raise ValueError("kind='other' needs the original text")
@@ -180,12 +186,21 @@ class RuleNode(BaseModel):
         departments into a single combined discipline bucket before checking if any
         bucket reaches `min_credits`. Groups in `equivalent_depts` must be disjoint.
       * If `min_grade` is set (e.g. "C-"), only courses meeting that minimum grade count.
+
+    pool (any course that fits a description, instead of a list of course IDs):
+      Satisfied by `n` courses, or by `credits` credits, whichever is set, of courses that are
+      in one of `depts` with a number from `min_level` to `max_level`, or are listed in `include`.
+      * `exclude` never counts. An entry without a suffix covers every section type of that
+        number: "MATH299" also excludes MATH299B.
+      * `depts` is in order of preference: when a student has more than enough, earlier ones are used first.
+      * "Any 400-level STAT course but STAT464" is
+          pool(depts=["STAT"], min_level=400, max_level=499, exclude=["STAT464"], n=1).
     """
-    kind: Literal["course", "all_of", "any_of", "n_of", "credits_of", "text", "dynamic_ulc"]
+    kind: Literal["course", "all_of", "any_of", "n_of", "credits_of", "text", "dynamic_ulc", "pool"]
     course_id: Optional[CourseId] = None
     min_grade: Optional[str] = None
-    n: Optional[int] = None           # n_of: complete n of the children
-    credits: Optional[float] = None   # credits_of: this many credits from children
+    n: Optional[int] = None           # n_of: complete n of the children; pool: this many courses
+    credits: Optional[float] = None   # credits_of: this many credits from children; pool: this many credits
     children: list[RuleNode] = Field(default_factory=list)
     text: Optional[str] = None        # kind == "text": rules we can't encode yet
 
@@ -194,6 +209,12 @@ class RuleNode(BaseModel):
     min_level: Optional[int] = None
     exclude_depts: Optional[list[DeptId]] = None
     equivalent_depts: Optional[list[list[DeptId]]] = None
+
+    # --- Fields for pool (min_level is shared with dynamic_ulc) ---
+    depts: Optional[list[DeptId]] = None
+    max_level: Optional[int] = None
+    include: Optional[list[CourseId]] = None
+    exclude: Optional[list[CourseId]] = None
 
     @model_validator(mode="after")
     def _check(self) -> "RuleNode":
@@ -206,12 +227,14 @@ class RuleNode(BaseModel):
             "credits_of": {"children", "credits"},
             "text": {"text"},
             "dynamic_ulc": {"min_credits", "min_level", "exclude_depts", "equivalent_depts", "min_grade"},
+            "pool": {"depts", "min_level", "max_level", "include", "exclude", "n", "credits", "min_grade"},
         }[k]
 
         present = {
             f for f in (
                 "course_id", "min_grade", "n", "credits", "text",
-                "min_credits", "min_level", "exclude_depts", "equivalent_depts"
+                "min_credits", "min_level", "exclude_depts", "equivalent_depts",
+                "depts", "max_level", "include", "exclude"
             ) if getattr(self, f) is not None
         }
 
@@ -231,6 +254,18 @@ class RuleNode(BaseModel):
             raise ValueError("credits_of needs a positive credits value")
         if k == "text" and not self.text:
             raise ValueError("kind='text' needs the original wording")
+
+        if k == "pool":
+            if not self.depts and not self.include:
+                raise ValueError("kind='pool' needs depts or include")
+            if (self.n is None) == (self.credits is None):
+                raise ValueError("kind='pool' needs exactly one of n and credits")
+            if (self.n is not None and self.n < 1) or (self.credits is not None and self.credits <= 0):
+                raise ValueError("kind='pool' needs a positive n or credits")
+            if self.depts and self.min_level is None:
+                raise ValueError("kind='pool' with depts needs min_level")
+            if self.max_level is not None and self.max_level < (self.min_level or 0):
+                raise ValueError("kind='pool' has max_level below min_level")
 
         if k == "dynamic_ulc":
             if self.min_credits is None or not (1 <= self.min_credits <= 60):
@@ -272,6 +307,16 @@ class Requirement(BaseModel):
         if self.verified and not self.verified_on:
             raise ValueError("a verified requirement needs verified_on")
         return self
+
+
+def pool_matches(rule: RuleNode, course_id: str) -> bool:
+    """True if a course fits a pool rule (its department and number; grades are checked elsewhere)."""
+    if any(course_id == x or (len(x) == 7 and course_id[:7] == x) for x in rule.exclude or []):
+        return False
+    if any(course_id == x or course_id == x + "H" for x in rule.include or []):
+        return True
+    return (course_id[:4] in (rule.depts or [])
+            and (rule.min_level or 0) <= int(course_id[4:7]) <= (rule.max_level or 899))
 
 
 # --------------------------------------------------------------------------

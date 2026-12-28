@@ -16,10 +16,12 @@ COURSE_RE = re.compile(rf"\b{COURSE}\b")
 COURSE_FULL = re.compile(COURSE)
 GRADE = r"[A-D][+-]?"
 MIN_RE = re.compile(rf"(?:an?\s+)?minimum grade of\s+({GRADE})\s+in\s+(.*)", re.I | re.S)
-SUFFIX_RE = re.compile(r"\s+with an?\s+(?:minimum grade of\s+)?((?-i:[A-D][+-]?))(?:\s+or\s+(?:better|higher))?\s*$", re.I)
+SUFFIX_RE = re.compile(r"\s+with an?\s+(?:minimum\s+)?(?:grade of\s+)?((?-i:[A-D][+-]?))(?:\s+or\s+(?:better|higher))?\s*$", re.I)
 G_FROM_RE = re.compile(rf"(?:an?\s+)?minimum grade of\s+({GRADE})\s+from\s+\((.*)\)", re.I | re.S)
 ONE_OF_RE = re.compile(r"(?:any\s+)?one of\s*\((.*)\)", re.I | re.S)
 COMPLETED_RE = re.compile(r"^(?:must\s+have\s+|have\s+)(?:successfully\s+)?completed\s+", re.I)
+CONCURRENT_RE = re.compile(r"^(?:must\s+)?(?:have\s+)?(?:(?:successfully\s+)?completed,?\s+or\s+)(?:must\s+)?(?:be\s+)?"
+                           r"(?:concurrently\s+enrolled|enrolled\s+concurrently)\s+in\s+(.*)$", re.I | re.S)
 N_RE = re.compile(rf"(\d+)\s+courses?\s+(?:with a minimum grade of\s+({GRADE})\s+)?from\s+\((.*)\)",
                   re.I | re.S)
 MAX_COMBINATIONS = 20     # "N courses from (...)" expands to every choice of N; keep the tree small
@@ -136,8 +138,25 @@ def _parse_atom(text, grade):
     return _other(text)
 
 
+def _all_courses(node):
+    """True if a tree is only courses joined by and/or, with no leftover wording."""
+    return node.kind == "course" or (node.kind != "other" and bool(node.children)
+                                     and all(_all_courses(ch) for ch in node.children))
+
+
+def _allow_concurrent(node):
+    if node.kind == "course":
+        return node.model_copy(update={"concurrent_ok": True})
+    return node.model_copy(update={"children": [_allow_concurrent(ch) for ch in node.children]})
+
+
 def _parse_clause(body, default_grade=None):
     original = body.strip().rstrip(".").strip()
+    c = CONCURRENT_RE.match(original)
+    if c and not re.search(r"concurrent|eligibility", c.group(1), re.I):
+        # "must have completed or be concurrently enrolled in X": only when all of X is readable courses.
+        node = _parse_clause(c.group(1), default_grade)
+        return _allow_concurrent(node) if _all_courses(node) else _other(original)
     if re.search(r"concurrent|eligibility|^students who", original, re.I):        
         return _other(original)
     grade, rest = default_grade, COMPLETED_RE.sub("", original)

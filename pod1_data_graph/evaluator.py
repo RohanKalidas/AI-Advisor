@@ -1,6 +1,6 @@
 """Pod 1 prerequisite evaluator. The ONE real implementation Pods 3 and 4 call.
 
-Rules: in-progress never counts; too-low or uncomparable grade blocks; an unparsed tree or
+Rules: in-progress never counts, unless the catalog says "or concurrently enrolled"; too-low or uncomparable grade blocks; an unparsed tree or
 an 'other' node gives 'unknown', never 'eligible'; a definite blocker beats an unknown one.
 When the only route left is permission ("X and Y; or permission of instructor" with X or Y
 missing), the result is 'not_eligible': the missing courses are blockers, and so is the
@@ -55,6 +55,8 @@ class PrereqEvaluatorImpl:
         """Returns (state, blockers); state is 'met', 'unmet' or 'unknown'."""
         if node.kind == "course":
             t = self._find(taken, node.course_id)
+            if t is not None and t.status == "in_progress" and node.concurrent_ok:
+                return "met", []         # "completed or concurrently enrolled in"
             if t is None or t.status == "in_progress":
                 return "unmet", [Blocker(kind="missing_course", course_id=node.course_id,
                                          required_grade=node.min_grade)]
