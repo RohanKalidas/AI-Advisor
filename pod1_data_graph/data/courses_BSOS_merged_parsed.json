@@ -134,12 +134,12 @@
       "additional_info": "Please contact gdenbow@umd.edu for permission to register."
     },
     "prereq_tree": {
-      "kind": "other",
-      "course_id": null,
+      "kind": "course",
+      "course_id": "STAT100",
       "min_grade": null,
-      "concurrent_ok": false,
+      "concurrent_ok": true,
       "children": [],
-      "text": "Must have completed or be concurrently enrolled in STAT 100"
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],

@@ -395,54 +395,20 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
+              "kind": "other",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "track 1: Must have completed EDSP430"
-                },
-                {
-                  "kind": "course",
-                  "course_id": "EDSP433",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                }
-              ],
-              "text": null
+              "children": [],
+              "text": "track 1: Must have completed EDSP430 and EDSP433"
             },
             {
-              "kind": "all_of",
+              "kind": "other",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "Track 2: Must have completed EDHD415"
-                },
-                {
-                  "kind": "course",
-                  "course_id": "EDHD424",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                }
-              ],
-              "text": null
+              "children": [],
+              "text": "Track 2: Must have completed EDHD415 and EDHD424"
             }
           ],
           "text": null
@@ -916,54 +882,20 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
+              "kind": "other",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "track 1: Must have completed EDSP430"
-                },
-                {
-                  "kind": "course",
-                  "course_id": "EDSP433",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                }
-              ],
-              "text": null
+              "children": [],
+              "text": "track 1: Must have completed EDSP430 and EDSP433"
             },
             {
-              "kind": "all_of",
+              "kind": "other",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "Track 2: Must have completed EDHD415"
-                },
-                {
-                  "kind": "course",
-                  "course_id": "EDHD424",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                }
-              ],
-              "text": null
+              "children": [],
+              "text": "Track 2: Must have completed EDHD415 and EDHD424"
             }
           ],
           "text": null

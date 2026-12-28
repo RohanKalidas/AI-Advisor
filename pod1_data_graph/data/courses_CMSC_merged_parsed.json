@@ -8168,20 +8168,29 @@
           "text": null
         },
         {
-          "kind": "course",
-          "course_id": "CMSC422",
-          "min_grade": "C-",
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "equivalent"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CMSC422",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
+            }
+          ],
+          "text": null
         }
       ],
       "text": null

@@ -538,12 +538,45 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "ASTR 120, ASTR 121, ASTR 130 or permission from instructor required"
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ASTR120",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ASTR121",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ASTR130",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission from instructor required"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],

@@ -816,12 +816,37 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "JAPN 202, C- or above"
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "JAPN202",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "C-"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "above"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],

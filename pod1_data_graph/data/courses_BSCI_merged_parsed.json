@@ -627,17 +627,17 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
+              "kind": "course",
+              "course_id": "BSCI160",
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
-              "text": "minimum grade of a C- in either BSCI160"
+              "text": null
             },
             {
               "kind": "course",
               "course_id": "BSCI170",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -694,17 +694,17 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
+              "kind": "course",
+              "course_id": "BSCI160",
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
-              "text": "minimum grade of a C- in either BSCI160"
+              "text": null
             },
             {
               "kind": "course",
               "course_id": "BSCI170",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -888,12 +888,63 @@
           "text": null
         },
         {
-          "kind": "other",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "must have completed or be concurrently enrolled in CHEM131 and either BSCI180 or (BSCI161 and BSCI171)"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHEM131",
+              "min_grade": null,
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "BSCI180",
+                  "min_grade": null,
+                  "concurrent_ok": true,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "all_of",
+                  "course_id": null,
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI161",
+                      "min_grade": null,
+                      "concurrent_ok": true,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI171",
+                      "min_grade": null,
+                      "concurrent_ok": true,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
+                  "text": null
+                }
+              ],
+              "text": null
+            }
+          ],
+          "text": null
         }
       ],
       "text": null
@@ -1083,12 +1134,29 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
+              "kind": "all_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
-              "text": "either (CHEM231 and CHEM232)"
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CHEM231",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CHEM232",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
             },
             {
               "kind": "any_of",
@@ -2080,7 +2148,7 @@
             {
               "kind": "course",
               "course_id": "CHEM131",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2088,7 +2156,7 @@
             {
               "kind": "course",
               "course_id": "CHEM132",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2105,7 +2173,7 @@
             {
               "kind": "course",
               "course_id": "BSCI170",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2113,7 +2181,7 @@
             {
               "kind": "course",
               "course_id": "BIOE120",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2130,7 +2198,7 @@
             {
               "kind": "course",
               "course_id": "BSCI180",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2138,7 +2206,7 @@
             {
               "kind": "course",
               "course_id": "BSCI171",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2189,7 +2257,7 @@
             {
               "kind": "course",
               "course_id": "CHEM131",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2197,7 +2265,7 @@
             {
               "kind": "course",
               "course_id": "CHEM132",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2214,7 +2282,7 @@
             {
               "kind": "course",
               "course_id": "BSCI170",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2222,7 +2290,7 @@
             {
               "kind": "course",
               "course_id": "BIOE120",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2239,7 +2307,7 @@
             {
               "kind": "course",
               "course_id": "BSCI180",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2247,7 +2315,7 @@
             {
               "kind": "course",
               "course_id": "BSCI171",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2286,12 +2354,29 @@
       "additional_info": "(Sponsoring Dept.: BIOL). Acceptable toward Biological Sciences Specialization Areas: CEBG, ECEV, GENB (Cell Biology, Development, Physiology), and GENB. Students must pay a $40.00 laboratory materials fee."
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "Must have completed with a minimum grade of C- or be concurrently enrolled in BSCI331 or BSCI230"
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "BSCI331",
+          "min_grade": "C-",
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSCI230",
+          "min_grade": "C-",
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -2461,7 +2546,7 @@
                 {
                   "kind": "course",
                   "course_id": "BSCI180",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -2469,7 +2554,7 @@
                 {
                   "kind": "course",
                   "course_id": "BSCI161",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -2489,12 +2574,12 @@
           "text": null
         },
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
+          "kind": "course",
+          "course_id": "BSCI334",
+          "min_grade": "C-",
+          "concurrent_ok": true,
           "children": [],
-          "text": "must have completed with a minimum grade of C- or be concurrently enrolled in, BSCI334"
+          "text": null
         }
       ],
       "text": null
@@ -2549,7 +2634,7 @@
             {
               "kind": "course",
               "course_id": "BSCI180",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2557,7 +2642,7 @@
             {
               "kind": "course",
               "course_id": "BSCI161",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2968,12 +3053,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "BSCI330",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "either BSCI330"
+          "text": null
         },
         {
           "kind": "course",
@@ -3657,7 +3742,7 @@
             {
               "kind": "course",
               "course_id": "BSCI160",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -3669,17 +3754,17 @@
               "concurrent_ok": false,
               "children": [
                 {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
+                  "kind": "course",
+                  "course_id": "BSCI180",
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
-                  "text": "either BSCI180"
+                  "text": null
                 },
                 {
                   "kind": "course",
                   "course_id": "BSCI161",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -3694,17 +3779,17 @@
               "concurrent_ok": false,
               "children": [
                 {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
+                  "kind": "course",
+                  "course_id": "MATH135",
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
-                  "text": "either MATH135"
+                  "text": null
                 },
                 {
                   "kind": "course",
                   "course_id": "MATH140",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -3724,7 +3809,7 @@
             {
               "kind": "course",
               "course_id": "ENSP102",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -3732,7 +3817,7 @@
             {
               "kind": "course",
               "course_id": "BSCI207",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -3740,7 +3825,7 @@
             {
               "kind": "course",
               "course_id": "MATH120",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -3752,17 +3837,17 @@
               "concurrent_ok": false,
               "children": [
                 {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
+                  "kind": "course",
+                  "course_id": "BSCI161",
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
-                  "text": "either BSCI161"
+                  "text": null
                 },
                 {
                   "kind": "course",
                   "course_id": "BSCI180",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -3896,7 +3981,7 @@
             {
               "kind": "course",
               "course_id": "BSCI222",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -3904,7 +3989,7 @@
             {
               "kind": "course",
               "course_id": "HLSC322",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -3921,7 +4006,7 @@
             {
               "kind": "course",
               "course_id": "BSCI180",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -3929,7 +4014,7 @@
             {
               "kind": "course",
               "course_id": "BSCI161",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -4693,53 +4778,36 @@
       "additional_info": "Recommended: A course in animal behavior or biopsychology.  (Sponsoring Dept.: BIOL). Acceptable toward Biological Sciences specialization Areas: ECEV, GENB (Ecology, Behavioral & Organismal category), and PHNB. Credit only granted for BSCI401, BSCI338W, or BIOL708W."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "all_of",
+          "kind": "course",
+          "course_id": "BSCI160",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
-              "course_id": "BSCI160",
+              "course_id": "BSCI180",
               "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
             },
             {
-              "kind": "any_of",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "BSCI180",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "BSCI161",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                }
-              ],
-              "text": null
-            },
-            {
               "kind": "course",
-              "course_id": "CHEM237",
+              "course_id": "BSCI161",
               "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
@@ -4749,25 +4817,42 @@
           "text": null
         },
         {
-          "kind": "all_of",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "both CHEM231"
-            },
-            {
               "kind": "course",
-              "course_id": "CHEM232",
+              "course_id": "CHEM237",
               "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
+              "text": null
+            },
+            {
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CHEM231",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CHEM232",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             }
           ],
@@ -5019,7 +5104,7 @@
             {
               "kind": "course",
               "course_id": "BSCI331",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -5027,7 +5112,7 @@
             {
               "kind": "course",
               "course_id": "BSCI332",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -5101,73 +5186,73 @@
       "additional_info": "(Sponsoring Dept.: CBMG). Acceptable toward Biological Sciences specialization areas: PHNB, CEBG, GENB and ECEV."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "all_of",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "any_of",
+              "kind": "course",
+              "course_id": "BSCI222",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "HLSC322",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHEM237",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "all_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
                 {
                   "kind": "course",
-                  "course_id": "BSCI222",
-                  "min_grade": null,
+                  "course_id": "CHEM231",
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
                 },
                 {
                   "kind": "course",
-                  "course_id": "HLSC322",
-                  "min_grade": null,
+                  "course_id": "CHEM232",
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
                 }
               ],
-              "text": null
-            },
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "either CHEM237"
-            }
-          ],
-          "text": null
-        },
-        {
-          "kind": "all_of",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "both CHEM231"
-            },
-            {
-              "kind": "course",
-              "course_id": "CHEM232",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
               "text": null
             }
           ],
@@ -5320,7 +5405,7 @@
             {
               "kind": "course",
               "course_id": "BSCI222",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -5328,7 +5413,7 @@
             {
               "kind": "course",
               "course_id": "HLSC322",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -5345,7 +5430,7 @@
             {
               "kind": "course",
               "course_id": "BSCI223",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -5353,7 +5438,7 @@
             {
               "kind": "course",
               "course_id": "BSCI283",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -5402,7 +5487,7 @@
         {
           "kind": "course",
           "course_id": "BSCI222",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -5410,7 +5495,7 @@
         {
           "kind": "course",
           "course_id": "HLSC322",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -5450,12 +5535,12 @@
       "additional_info": "Recommended: BSCI330.(Sponsoring Dept.: CBMG)."
     },
     "prereq_tree": {
-      "kind": "other",
-      "course_id": null,
-      "min_grade": null,
-      "concurrent_ok": false,
+      "kind": "course",
+      "course_id": "BSCI410",
+      "min_grade": "C-",
+      "concurrent_ok": true,
       "children": [],
-      "text": "Must have earned a minimum grade of C-, or be concurrently enrolled, in BSCI410"
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -5503,7 +5588,7 @@
             {
               "kind": "course",
               "course_id": "BSCI222",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -5511,7 +5596,7 @@
             {
               "kind": "course",
               "course_id": "HLSC322",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -5528,7 +5613,7 @@
             {
               "kind": "course",
               "course_id": "BSCI223",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -5536,7 +5621,7 @@
             {
               "kind": "course",
               "course_id": "BSCI283",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -5715,7 +5800,7 @@
         {
           "kind": "course",
           "course_id": "BSCI222",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -5723,7 +5808,7 @@
         {
           "kind": "course",
           "course_id": "HLSC322",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -5773,7 +5858,7 @@
             {
               "kind": "course",
               "course_id": "BSCI222",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -5781,7 +5866,7 @@
             {
               "kind": "course",
               "course_id": "HLSC322",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -5790,12 +5875,12 @@
           "text": null
         },
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
+          "kind": "course",
+          "course_id": "BSCI422",
+          "min_grade": "C-",
+          "concurrent_ok": true,
           "children": [],
-          "text": "must have completed with a minimum grade of C-, or be concurrently enrolled in, BSCI422"
+          "text": null
         }
       ],
       "text": null
@@ -5835,7 +5920,7 @@
         {
           "kind": "course",
           "course_id": "BSCI223",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -5843,7 +5928,7 @@
         {
           "kind": "course",
           "course_id": "BSCI283",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -5885,70 +5970,130 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "[BSCI330"
-            },
-            {
-              "kind": "all_of",
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
                 {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
+                  "kind": "course",
+                  "course_id": "BSCI330",
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
-                  "text": "(BSCI 331 and 332)]"
+                  "text": null
                 },
                 {
-                  "kind": "other",
+                  "kind": "all_of",
                   "course_id": null,
                   "min_grade": null,
                   "concurrent_ok": false,
-                  "children": [],
-                  "text": "minimum grade of C- in (BSCI222 or HLSC322)"
-                },
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "minimum grade of C- in [CHEM237"
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI331",
+                      "min_grade": "C-",
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI332",
+                      "min_grade": "C-",
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
+                  "text": null
                 }
               ],
               "text": null
             },
             {
-              "kind": "other",
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
-              "text": "(CHEM231 and CHEM232)]"
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "BSCI222",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "HLSC322",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CHEM237",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "all_of",
+                  "course_id": null,
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "CHEM231",
+                      "min_grade": "C-",
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "CHEM232",
+                      "min_grade": "C-",
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
+                  "text": null
+                }
+              ],
+              "text": null
             }
           ],
           "text": null
         },
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
+          "kind": "course",
+          "course_id": "BSCI420",
+          "min_grade": "C-",
+          "concurrent_ok": true,
           "children": [],
-          "text": "must have completed with a minimum grade of C-, or be concurrently enrolled in, BSCI420"
+          "text": null
         }
       ],
       "text": null
@@ -6030,7 +6175,7 @@
             {
               "kind": "course",
               "course_id": "BSCI222",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -6038,7 +6183,7 @@
             {
               "kind": "course",
               "course_id": "HLSC322",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -6047,12 +6192,29 @@
           "text": null
         },
         {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "minimum grade of C- (BSCI331 or BSCI330)"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BSCI331",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BSCI330",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
         }
       ],
       "text": null
@@ -6149,12 +6311,12 @@
           "text": null
         },
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "BSCI331",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "minimum grade of C- in BSCI331"
+          "text": null
         }
       ],
       "text": null
@@ -6201,7 +6363,7 @@
             {
               "kind": "course",
               "course_id": "BSCI222",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -6209,7 +6371,7 @@
             {
               "kind": "course",
               "course_id": "HLSC322",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -6218,12 +6380,29 @@
           "text": null
         },
         {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "minimum grade of C- in (BSCI331 or BSCI330)"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BSCI331",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BSCI330",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
         }
       ],
       "text": null
@@ -6270,7 +6449,7 @@
             {
               "kind": "course",
               "course_id": "MATH136",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -6278,7 +6457,7 @@
             {
               "kind": "course",
               "course_id": "MATH140",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -6295,7 +6474,7 @@
             {
               "kind": "course",
               "course_id": "BSCI160",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -6303,7 +6482,7 @@
             {
               "kind": "course",
               "course_id": "BSCI170",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -6311,7 +6490,7 @@
             {
               "kind": "course",
               "course_id": "BIOE120",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -6378,7 +6557,7 @@
                 {
                   "kind": "course",
                   "course_id": "BSCI331",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -6386,7 +6565,7 @@
                 {
                   "kind": "course",
                   "course_id": "BSCI332",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -6395,12 +6574,29 @@
               "text": null
             },
             {
-              "kind": "other",
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
-              "text": "minimum grade of C- (BSCI222 or HLSC322)"
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "BSCI222",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "HLSC322",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
             }
           ],
           "text": null
@@ -6446,7 +6642,7 @@
         {
           "kind": "course",
           "course_id": "BSCI222",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -6454,7 +6650,7 @@
         {
           "kind": "course",
           "course_id": "HLSC322",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -6497,7 +6693,7 @@
         {
           "kind": "course",
           "course_id": "BSCI222",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -6505,7 +6701,7 @@
         {
           "kind": "course",
           "course_id": "HLSC322",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -6648,7 +6844,7 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
@@ -6662,22 +6858,14 @@
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "BSCI331",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "all_of",
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
                 {
                   "kind": "course",
-                  "course_id": "BSCI330",
+                  "course_id": "BSCI331",
                   "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
@@ -6685,13 +6873,21 @@
                 },
                 {
                   "kind": "course",
-                  "course_id": "MATH140",
+                  "course_id": "BSCI330",
                   "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
                 }
               ],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH140",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
               "text": null
             }
           ],
@@ -6805,12 +7001,29 @@
               "text": null
             },
             {
-              "kind": "other",
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
-              "text": "BSCI331or BSCI330"
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "BSCI331",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "BSCI330",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
             },
             {
               "kind": "course",
@@ -7094,7 +7307,7 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
@@ -7108,22 +7321,14 @@
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "BSCI331",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "all_of",
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
                 {
                   "kind": "course",
-                  "course_id": "BSCI330",
+                  "course_id": "BSCI331",
                   "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
@@ -7131,13 +7336,21 @@
                 },
                 {
                   "kind": "course",
-                  "course_id": "MATH140",
+                  "course_id": "BSCI330",
                   "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
                 }
               ],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH140",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
               "text": null
             }
           ],
@@ -7267,12 +7480,12 @@
               "text": null
             },
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
+              "kind": "course",
+              "course_id": "NEUR200",
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
-              "text": "a minimum grade of C- in NEUR200"
+              "text": null
             }
           ],
           "text": null
@@ -7375,7 +7588,7 @@
                     {
                       "kind": "course",
                       "course_id": "BSCI180",
-                      "min_grade": null,
+                      "min_grade": "C-",
                       "concurrent_ok": false,
                       "children": [],
                       "text": null
@@ -7383,7 +7596,7 @@
                     {
                       "kind": "course",
                       "course_id": "BSCI171",
-                      "min_grade": null,
+                      "min_grade": "C-",
                       "concurrent_ok": false,
                       "children": [],
                       "text": null
@@ -7511,7 +7724,7 @@
             {
               "kind": "course",
               "course_id": "BSCI223",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -7519,7 +7732,7 @@
             {
               "kind": "course",
               "course_id": "BSCI283",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -7528,12 +7741,29 @@
           "text": null
         },
         {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "minimum grade of C- in (BCHM461 or BCHM463)"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BCHM461",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BCHM463",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
         }
       ],
       "text": null
@@ -7733,12 +7963,12 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
+              "kind": "course",
+              "course_id": "BSCI330",
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
-              "text": "either BSCI330"
+              "text": null
             },
             {
               "kind": "course",
@@ -7758,12 +7988,29 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
+              "kind": "all_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
-              "text": "either (CHEM231 and CHEM232)"
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CHEM231",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CHEM232",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
             },
             {
               "kind": "course",
@@ -7831,7 +8078,7 @@
             {
               "kind": "course",
               "course_id": "BSCI331",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -7839,7 +8086,7 @@
             {
               "kind": "course",
               "course_id": "BSCI332",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -7894,12 +8141,29 @@
           "text": null
         },
         {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "must have completed with a minimum of C- or be concurrently enrolled in either BSCI353 or NEUR306"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BSCI353",
+              "min_grade": "C-",
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "NEUR306",
+              "min_grade": "C-",
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
         }
       ],
       "text": null
@@ -8104,12 +8368,53 @@
           "text": null
         },
         {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "1 of the following courses (PHYS132, PHYS142, PHYS260, PHYS272, or PHYS332)"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PHYS132",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS142",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS260",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS272",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS332",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
         }
       ],
       "text": null
@@ -8283,7 +8588,7 @@
             {
               "kind": "course",
               "course_id": "BSCI223",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -8291,7 +8596,7 @@
             {
               "kind": "course",
               "course_id": "BSCI283",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -8300,12 +8605,29 @@
           "text": null
         },
         {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "minimum grade of C- in (CHEM271 or CHEM276)"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHEM271",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHEM276",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
         }
       ],
       "text": null
@@ -8350,12 +8672,29 @@
           "text": null
         },
         {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "minimum grade of C- in (BSCI180 or BSCI161)"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BSCI180",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BSCI161",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
         }
       ],
       "text": null
@@ -8435,7 +8774,7 @@
             {
               "kind": "course",
               "course_id": "BSCI361",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -8443,7 +8782,7 @@
             {
               "kind": "course",
               "course_id": "BSCI370",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -8452,12 +8791,29 @@
           "text": null
         },
         {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "minimum grade of C- in (MATH136 or MATH140)"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH136",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH140",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
         }
       ],
       "text": null
@@ -8594,54 +8950,71 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "[BSCI180"
-            },
-            {
-              "kind": "all_of",
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
                 {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
+                  "kind": "course",
+                  "course_id": "BSCI180",
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
-                  "text": "(BSCI161 and BSCI171)]"
+                  "text": null
                 },
                 {
-                  "kind": "other",
+                  "kind": "all_of",
                   "course_id": null,
                   "min_grade": null,
                   "concurrent_ok": false,
-                  "children": [],
-                  "text": "minimum grade of C- in BSCI207"
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI161",
+                      "min_grade": "C-",
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI171",
+                      "min_grade": "C-",
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
+                  "text": null
                 }
               ],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BSCI207",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
               "text": null
             }
           ],
           "text": null
         },
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
+          "kind": "course",
+          "course_id": "BSCI483",
+          "min_grade": "C-",
+          "concurrent_ok": true,
           "children": [],
-          "text": "must have completed with a minimum grade of C- in, or be concurrently enrolled in, BSCI483"
+          "text": null
         }
       ],
       "text": null
@@ -8687,12 +9060,29 @@
           "text": null
         },
         {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "minimum grade of C- in (BSCI180 or BSCI161)"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "BSCI180",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BSCI161",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
         }
       ],
       "text": null

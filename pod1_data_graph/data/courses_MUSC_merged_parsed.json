@@ -1804,12 +1804,29 @@
       "additional_info": "Recommended: Ability to read music on a grand staff (treble and bass clef)."
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "MUSC 140, or by permission of instructor"
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MUSC140",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "by permission of instructor"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -6030,7 +6047,7 @@
       "min_grade": null,
       "concurrent_ok": false,
       "children": [],
-      "text": "Graduate student standing in in the School of Music"
+      "text": "Graduate student standing in the School of Music"
     },
     "coreq_ids": [],
     "cross_listed_ids": [],

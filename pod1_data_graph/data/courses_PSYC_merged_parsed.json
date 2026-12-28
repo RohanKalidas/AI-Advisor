@@ -2808,12 +2808,29 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "PSYC300 Restricted to PSYC majors"
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "PSYC300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Restricted to PSYC majors"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],

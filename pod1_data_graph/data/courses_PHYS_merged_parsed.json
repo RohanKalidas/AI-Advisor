@@ -403,64 +403,64 @@
           "text": null
         },
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "BSCI160",
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "BSCI160",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "BSCI170",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "either BSCI180"
-                }
-              ],
+              "children": [],
               "text": null
             },
             {
-              "kind": "all_of",
+              "kind": "course",
+              "course_id": "BSCI170",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
                 {
                   "kind": "course",
-                  "course_id": "BSCI161",
+                  "course_id": "BSCI180",
                   "min_grade": null,
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
                 },
                 {
-                  "kind": "course",
-                  "course_id": "BSCI171",
+                  "kind": "all_of",
+                  "course_id": null,
                   "min_grade": null,
                   "concurrent_ok": false,
-                  "children": [],
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI161",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI171",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
                   "text": null
                 }
               ],
@@ -1929,20 +1929,36 @@
       "additional_info": "Prerequisite: Credit granted for PHYS313 or PHYS412 only"
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "all_of",
+          "kind": "course",
+          "course_id": "MATH241",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS273",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
-              "course_id": "MATH241",
+              "course_id": "PHYS274",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
@@ -1950,7 +1966,23 @@
             },
             {
               "kind": "course",
-              "course_id": "PHYS273",
+              "course_id": "MATH240",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH243",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH246",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
@@ -1962,42 +1994,10 @@
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": "one of the following: PHYS274"
+              "text": "equivalent courses"
             }
           ],
           "text": null
-        },
-        {
-          "kind": "course",
-          "course_id": "MATH240",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "course",
-          "course_id": "MATH243",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "course",
-          "course_id": "MATH246",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "equivalent courses"
         }
       ],
       "text": null
@@ -2068,64 +2068,64 @@
           "text": null
         },
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "BSCI160",
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "BSCI160",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "BSCI170",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "either BSCI180"
-                }
-              ],
+              "children": [],
               "text": null
             },
             {
-              "kind": "all_of",
+              "kind": "course",
+              "course_id": "BSCI170",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
                 {
                   "kind": "course",
-                  "course_id": "BSCI161",
+                  "course_id": "BSCI180",
                   "min_grade": null,
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
                 },
                 {
-                  "kind": "course",
-                  "course_id": "BSCI171",
+                  "kind": "all_of",
+                  "course_id": null,
                   "min_grade": null,
                   "concurrent_ok": false,
-                  "children": [],
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI161",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI171",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
                   "text": null
                 }
               ],
@@ -2718,44 +2718,52 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "all_of",
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Grades of A- in PHYS272"
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS273",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH241",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "Grades of A- in PHYS272"
-            },
-            {
-              "kind": "course",
-              "course_id": "PHYS273",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "MATH241",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
               "kind": "course",
               "course_id": "MATH243",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "MATH246",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
@@ -2765,29 +2773,12 @@
           "text": null
         },
         {
-          "kind": "all_of",
+          "kind": "other",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "MATH246",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "permission of CMNS-Physics Department"
-            }
-          ],
-          "text": null
+          "children": [],
+          "text": "permission of CMNS-Physics Department"
         }
       ],
       "text": null
@@ -3706,25 +3697,25 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
+              "kind": "course",
+              "course_id": "MATH141",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
-                {
-                  "kind": "course",
-                  "course_id": "MATH141",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
                 {
                   "kind": "course",
                   "course_id": "MATH240",
@@ -3732,17 +3723,17 @@
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
+                },
+                {
+                  "kind": "other",
+                  "course_id": null,
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": "equivalent"
                 }
               ],
               "text": null
-            },
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "equivalent"
             }
           ],
           "text": null
@@ -3760,12 +3751,12 @@
               "concurrent_ok": false,
               "children": [
                 {
-                  "kind": "other",
-                  "course_id": null,
+                  "kind": "course",
+                  "course_id": "PHYS360",
                   "min_grade": null,
                   "concurrent_ok": false,
                   "children": [],
-                  "text": "one of the following: PHYS360"
+                  "text": null
                 },
                 {
                   "kind": "course",
@@ -3947,12 +3938,12 @@
                   "text": null
                 },
                 {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
+                  "kind": "course",
+                  "course_id": "PHYS265",
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
-                  "text": "minimum grade of C- in PHYS265"
+                  "text": null
                 }
               ],
               "text": null
@@ -4024,7 +4015,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "one of the following with a grade of C-"
+          "text": "with a grade of C-"
         },
         {
           "kind": "other",
@@ -4199,29 +4190,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "all_of",
+          "kind": "other",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "Must have taken one of the following two-course physics sequences: PHYS131"
-            },
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "132"
-            }
-          ],
-          "text": null
+          "children": [],
+          "text": "Must have taken one of (two-course physics sequences: PHYS131 and PHYS132)"
         },
         {
           "kind": "all_of",
@@ -6190,12 +6164,29 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "Intended for students that have completed a year of quantum field theory (at the level of PHYS 624 and PHYS 851) as well as having some familiarity with the Standard Model and General Relativity"
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Intended for students that have completed a year of quantum field theory (at the level of PHYS624 and PHYS851) as well as having some familiarity with the Standard Model"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "General Relativity"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],

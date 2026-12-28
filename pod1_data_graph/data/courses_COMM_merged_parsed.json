@@ -665,12 +665,12 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "STAT100",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": "one of STAT100"
+              "text": null
             },
             {
               "kind": "course",
@@ -738,12 +738,12 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "COMM107",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": "one of COMM107"
+              "text": null
             },
             {
               "kind": "course",
@@ -842,12 +842,12 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "STAT100",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": "one of STAT100"
+              "text": null
             },
             {
               "kind": "course",
@@ -915,12 +915,12 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "COMM107",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": "one of COMM107"
+              "text": null
             },
             {
               "kind": "course",
@@ -1735,25 +1735,25 @@
       "additional_info": "Restrictions: Restricted to COMM majors"
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "COMM107",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "all_of",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
+            {
+              "kind": "course",
+              "course_id": "COMM107",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
             {
               "kind": "course",
               "course_id": "COMM200",
@@ -1761,24 +1761,24 @@
               "concurrent_ok": false,
               "children": [],
               "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "COMM130",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "COMM250",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
             }
           ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "COMM130",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "COMM250",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         }
       ],

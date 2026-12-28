@@ -826,33 +826,33 @@
       "additional_info": "Jointly offered with: ENMA637."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "all_of",
+          "kind": "course",
+          "course_id": "MATH461",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENMA300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
-            {
-              "kind": "course",
-              "course_id": "MATH461",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENMA300",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
             {
               "kind": "course",
               "course_id": "ENMA165",
@@ -860,17 +860,17 @@
               "concurrent_ok": false,
               "children": [],
               "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
             }
           ],
           "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "equivalent"
         }
       ],
       "text": null

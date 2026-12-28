@@ -1879,7 +1879,7 @@
             {
               "kind": "course",
               "course_id": "ENCE303",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -1887,7 +1887,7 @@
             {
               "kind": "course",
               "course_id": "ENCE302",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -1902,12 +1902,29 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
-              "text": "must have completed with a minimum grade of C- or be concurrently enrolled in ENCE367 or ENCE360"
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "ENCE367",
+                  "min_grade": "C-",
+                  "concurrent_ok": true,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ENCE360",
+                  "min_grade": "C-",
+                  "concurrent_ok": true,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
             },
             {
               "kind": "other",

@@ -1074,17 +1074,17 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
+              "kind": "course",
+              "course_id": "ENEE205",
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
-              "text": "Minimum of C- in ENEE205"
+              "text": null
             },
             {
               "kind": "course",
               "course_id": "MATH241",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -1092,7 +1092,7 @@
             {
               "kind": "course",
               "course_id": "PHYS270",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -1100,7 +1100,7 @@
             {
               "kind": "course",
               "course_id": "PHYS271",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -1157,17 +1157,17 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
+              "kind": "course",
+              "course_id": "ENEE205",
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
-              "text": "Minimum of C- in ENEE205"
+              "text": null
             },
             {
               "kind": "course",
               "course_id": "MATH241",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -1175,7 +1175,7 @@
             {
               "kind": "course",
               "course_id": "PHYS270",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -1183,7 +1183,7 @@
             {
               "kind": "course",
               "course_id": "PHYS271",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -1301,12 +1301,12 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
-      "course_id": null,
-      "min_grade": null,
+      "kind": "course",
+      "course_id": "ENEE350",
+      "min_grade": "C-",
       "concurrent_ok": false,
       "children": [],
-      "text": "Minimim grade of C- in ENEE350"
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -1336,12 +1336,29 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "ENEE411 Shared with ENEE719M"
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENEE411",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Shared with ENEE719M"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -1414,12 +1431,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "ENEE303",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "Completion of ENEE303"
+          "text": null
         },
         {
           "kind": "course",
@@ -1535,117 +1552,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "other",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "two of the following courses: ENEE303"
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE304",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE305",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE307",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE313",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE322",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE323",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE324",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE350",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE380",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE381",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE382",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE473",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
-          "text": null
+          "children": [],
+          "text": "minimum grade of C- in two of the following courses: ENEE303, ENEE304, ENEE305, ENEE307, ENEE313, ENEE322, ENEE323, ENEE324, ENEE350, ENEE380, ENEE381, ENEE382, or ENEE473"
         },
         {
           "kind": "other",
@@ -1693,117 +1605,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "other",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "two of the following courses: ENEE303"
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE304",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE305",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE307",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE313",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE322",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE323",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE324",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE350",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE380",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE381",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE382",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE473",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
-          "text": null
+          "children": [],
+          "text": "minimum grade of C- in two of the following courses: ENEE303, ENEE304, ENEE305, ENEE307, ENEE313, ENEE322, ENEE323, ENEE324, ENEE350, ENEE380, ENEE381, ENEE382, or ENEE473"
         },
         {
           "kind": "other",
@@ -2142,25 +1949,17 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
+              "kind": "course",
+              "course_id": "ENEE303",
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
-              "text": "(empty)"
-            },
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "minimum grade of C- in ENEE303"
+              "text": null
             },
             {
               "kind": "course",
               "course_id": "ENEE304",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -2236,12 +2035,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "ENEE304",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "Completion of ENEE304"
+          "text": null
         },
         {
           "kind": "course",
@@ -2879,12 +2678,12 @@
               "text": null
             },
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
+              "kind": "course",
+              "course_id": "PHYS274",
+              "min_grade": "B-",
               "concurrent_ok": false,
               "children": [],
-              "text": "PHYS 274"
+              "text": null
             }
           ],
           "text": null
@@ -3975,7 +3774,7 @@
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": "Completion of the following with a C-"
+              "text": "the following with a C-"
             },
             {
               "kind": "other",
@@ -4031,12 +3830,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "ENEE245",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "Minimum of C- in ENEE245 Hardware security is a major research topic due to threats such as untrusted foundries"
+          "text": null
         },
         {
           "kind": "other",
@@ -4044,15 +3843,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "untrusted designers"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "untrusted users"
+          "text": "Hardware security is a major research topic due to threats such as untrusted foundries, untrusted designers, and untrusted users"
         }
       ],
       "text": null
@@ -4280,7 +4071,7 @@
                 {
                   "kind": "course",
                   "course_id": "ENEE322",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -4288,7 +4079,7 @@
                 {
                   "kind": "course",
                   "course_id": "ENEE323",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -4468,12 +4259,12 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "ENEE290",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": "One of the following: ENEE290"
+              "text": null
             },
             {
               "kind": "course",
@@ -5372,25 +5163,25 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
+              "kind": "course",
+              "course_id": "MATH141",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
-                {
-                  "kind": "course",
-                  "course_id": "MATH141",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
                 {
                   "kind": "course",
                   "course_id": "MATH240",
@@ -5398,17 +5189,17 @@
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
+                },
+                {
+                  "kind": "other",
+                  "course_id": null,
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": "equivalent"
                 }
               ],
               "text": null
-            },
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "equivalent"
             }
           ],
           "text": null
@@ -5426,12 +5217,12 @@
               "concurrent_ok": false,
               "children": [
                 {
-                  "kind": "other",
-                  "course_id": null,
+                  "kind": "course",
+                  "course_id": "PHYS360",
                   "min_grade": null,
                   "concurrent_ok": false,
                   "children": [],
-                  "text": "one of the following: PHYS360"
+                  "text": null
                 },
                 {
                   "kind": "course",
@@ -5517,12 +5308,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "ENEE491",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "one of the following courses: ENEE491"
+          "text": null
         },
         {
           "kind": "course",

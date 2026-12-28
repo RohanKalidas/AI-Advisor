@@ -2343,7 +2343,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "non-KNES majors must have earned a minimum grade of C- in either PSYC 100 or KNES 350"
+          "text": "non-KNES majors must have earned a minimum grade of C- in (PSYC100 or KNES350)"
         }
       ],
       "text": null
@@ -2556,12 +2556,12 @@
           "text": null
         },
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "KNES387",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "minimum grade of C- in KNES387"
+          "text": null
         }
       ],
       "text": null
@@ -5631,12 +5631,37 @@
       "additional_info": "Recommended: Recommended: Basic knowledge of Matlab or MS Excel."
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "KNES 385 (Motor Control and Learning) or an equivalent undergraduate or graduate course in motor neuroscience"
+      "children": [
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "KNES385 (Motor Control and Learning)"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "an equivalent undergraduate"
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "graduate course in motor neuroscience"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],

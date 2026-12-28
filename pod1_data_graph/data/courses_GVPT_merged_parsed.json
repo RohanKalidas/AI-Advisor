@@ -2867,18 +2867,18 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "GVPT201",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": "GVPT201 Restriction: Must be in Government & Politics"
+              "text": null
             },
             {
               "kind": "other",
@@ -2886,7 +2886,7 @@
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": "International Relations program"
+              "text": "Restriction: Must be in Government & Politics or International Relations program"
             }
           ],
           "text": null
@@ -2930,18 +2930,18 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "GVPT201",
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "GVPT201 Restriction: Must be in Government & Politics"
+          "text": null
         },
         {
           "kind": "other",
@@ -2949,7 +2949,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "International Relation s program"
+          "text": "Restriction: Must be in Government & Politics or International Relation s program"
         }
       ],
       "text": null
@@ -3084,51 +3084,26 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
+        {
+          "kind": "course",
+          "course_id": "GVPT201",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
         {
           "kind": "other",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "GVPT201 Recommended prerequisite: GVPT200 Restriction: Must be in Government & Politics"
-        },
-        {
-          "kind": "all_of",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "International Relations program In this course"
-            },
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "we will examine how researchers use data science"
-            },
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "artificial intelligence to study violent conflict"
-            }
-          ],
-          "text": null
+          "text": "Recommended prerequisite: GVPT200 Restriction: Must be in Government & Politics or International Relations program In this course, we will examine how researchers use data science and artificial intelligence to study violent conflict"
         }
       ],
       "text": null
@@ -4769,18 +4744,18 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "GVPT170",
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "GVPT170 Restriction: Must be in Government & Politics program"
+          "text": null
         },
         {
           "kind": "other",
@@ -4788,7 +4763,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "International Relations program"
+          "text": "Restriction: Must be in Government & Politics program or International Relations program"
         }
       ],
       "text": null
@@ -4854,18 +4829,18 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "GVPT170",
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "GVPT170 Restriction: Must be in Government & Politics"
+          "text": null
         },
         {
           "kind": "other",
@@ -4873,7 +4848,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "International Relations program"
+          "text": "Restriction: Must be in Government & Politics or International Relations program"
         }
       ],
       "text": null
@@ -4938,12 +4913,29 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "GVPT170 Restriction: Must be in Government & Politics program"
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "GVPT170",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Restriction: Must be in Government & Politics program"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],

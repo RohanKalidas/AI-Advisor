@@ -109,7 +109,7 @@
                 {
                   "kind": "course",
                   "course_id": "PLSC110",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -134,7 +134,7 @@
                 {
                   "kind": "course",
                   "course_id": "PLSC112",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -142,7 +142,7 @@
                 {
                   "kind": "course",
                   "course_id": "PLSC113",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -165,7 +165,7 @@
                     {
                       "kind": "course",
                       "course_id": "BSCI160",
-                      "min_grade": null,
+                      "min_grade": "C-",
                       "concurrent_ok": false,
                       "children": [],
                       "text": null
@@ -173,7 +173,7 @@
                     {
                       "kind": "course",
                       "course_id": "BSCI180",
-                      "min_grade": null,
+                      "min_grade": "C-",
                       "concurrent_ok": false,
                       "children": [],
                       "text": null
@@ -184,7 +184,7 @@
                 {
                   "kind": "course",
                   "course_id": "BSCI161",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -207,7 +207,7 @@
                     {
                       "kind": "course",
                       "course_id": "BSCI170",
-                      "min_grade": null,
+                      "min_grade": "C-",
                       "concurrent_ok": false,
                       "children": [],
                       "text": null
@@ -215,7 +215,7 @@
                     {
                       "kind": "course",
                       "course_id": "BSCI180",
-                      "min_grade": null,
+                      "min_grade": "C-",
                       "concurrent_ok": false,
                       "children": [],
                       "text": null
@@ -226,7 +226,7 @@
                 {
                   "kind": "course",
                   "course_id": "BSCI171",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -273,12 +273,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "AGST130",
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "AGST 130"
+          "text": null
         },
         {
           "kind": "any_of",
@@ -388,25 +388,42 @@
               "text": null
             },
             {
-              "kind": "all_of",
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
                 {
-                  "kind": "other",
+                  "kind": "course",
+                  "course_id": "PLSC101",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "all_of",
                   "course_id": null,
                   "min_grade": null,
                   "concurrent_ok": false,
-                  "children": [],
-                  "text": "PLSC101 orPLSC112"
-                },
-                {
-                  "kind": "course",
-                  "course_id": "PLSC113",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "PLSC112",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "PLSC113",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
                   "text": null
                 }
               ],
@@ -548,42 +565,42 @@
       "additional_info": "There will be two required Saturday field trips during the semester.  Recommended: ANSC101.     Because of the changing nature of agriculture, the dates of these field trips will be decided upon at the beginning of the semester by discussion among the students and based on cooperators availability and environmental factors.  Students will have a minimum of two weeks notice as to the dates of the field trips."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "all_of",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "PLSC110",
+              "kind": "all_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "PLSC110",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PLSC111",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
-            {
-              "kind": "course",
-              "course_id": "PLSC111",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
-          "text": null
-        },
-        {
-          "kind": "all_of",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [
             {
               "kind": "all_of",
               "course_id": null,
@@ -608,43 +625,35 @@
                 }
               ],
               "text": null
-            },
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSCI160",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
             {
               "kind": "course",
-              "course_id": "BSCI160",
+              "course_id": "BSCI180",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
               "text": null
             },
             {
-              "kind": "any_of",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "BSCI180",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "BSCI161",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                }
-              ],
-              "text": null
-            },
-            {
               "kind": "course",
-              "course_id": "MATH113",
+              "course_id": "BSCI161",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
@@ -654,12 +663,29 @@
           "text": null
         },
         {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "higher"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH113",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "higher"
+            }
+          ],
+          "text": null
         }
       ],
       "text": null
@@ -817,67 +843,67 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "all_of",
+          "kind": "course",
+          "course_id": "PLSC112",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PLSC113",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSCI160",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSCI180",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
-              "course_id": "PLSC112",
+              "course_id": "MATH113",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "PLSC113",
+              "kind": "other",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "BSCI160",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "BSCI180",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
+              "text": "higher"
             }
           ],
           "text": null
-        },
-        {
-          "kind": "course",
-          "course_id": "MATH113",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "higher"
         }
       ],
       "text": null

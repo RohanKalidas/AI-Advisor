@@ -358,12 +358,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "HLTH140",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "Minimum grade of C- in HLTH 140"
+          "text": null
         },
         {
           "kind": "other",
@@ -822,12 +822,12 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
-      "course_id": null,
-      "min_grade": null,
+      "kind": "course",
+      "course_id": "HLTH230",
+      "min_grade": "C-",
       "concurrent_ok": false,
       "children": [],
-      "text": "Completion of HLTH230"
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -859,12 +859,12 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
-      "course_id": null,
-      "min_grade": null,
+      "kind": "course",
+      "course_id": "HLTH230",
+      "min_grade": "C-",
       "concurrent_ok": false,
       "children": [],
-      "text": "Completion of HLTH230"
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -1534,12 +1534,12 @@
           "text": null
         },
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
+          "kind": "course",
+          "course_id": "HLTH212",
+          "min_grade": "C-",
+          "concurrent_ok": true,
           "children": [],
-          "text": "must have completed with a minimum grade of C- or be concurrently enrolled in HLTH212"
+          "text": null
         }
       ],
       "text": null
@@ -2328,12 +2328,12 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
+              "kind": "course",
+              "course_id": "HLTH391",
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
-              "text": "HLTH 391"
+              "text": null
             },
             {
               "kind": "course",

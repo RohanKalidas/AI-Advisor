@@ -121,7 +121,7 @@
             {
               "kind": "course",
               "course_id": "BIOE121",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -352,12 +352,12 @@
           "text": null
         },
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
+          "kind": "course",
+          "course_id": "BIOE232",
+          "min_grade": "C-",
+          "concurrent_ok": true,
           "children": [],
-          "text": "must have completed with a minimum grade of C- or be concurrently enrolled in BIOE232"
+          "text": null
         }
       ],
       "text": null
@@ -420,7 +420,7 @@
                 {
                   "kind": "course",
                   "course_id": "BSCI331",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -428,7 +428,7 @@
                 {
                   "kind": "course",
                   "course_id": "BSCI332",
-                  "min_grade": null,
+                  "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
@@ -888,7 +888,7 @@
             {
               "kind": "course",
               "course_id": "MATH243",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -896,7 +896,7 @@
             {
               "kind": "course",
               "course_id": "MATH246",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -958,56 +958,56 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
+              "kind": "course",
+              "course_id": "BIOE120",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
                 {
                   "kind": "course",
-                  "course_id": "BIOE120",
+                  "course_id": "BSCI330",
                   "min_grade": "C-",
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
                 },
                 {
-                  "kind": "other",
+                  "kind": "all_of",
                   "course_id": null,
                   "min_grade": null,
                   "concurrent_ok": false,
-                  "children": [],
-                  "text": "either BSCI330"
-                }
-              ],
-              "text": null
-            },
-            {
-              "kind": "all_of",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "BSCI331",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "BSCI332",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI331",
+                      "min_grade": "C-",
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI332",
+                      "min_grade": "C-",
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
                   "text": null
                 }
               ],
@@ -1063,12 +1063,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
+          "kind": "course",
+          "course_id": "BIOE340",
+          "min_grade": "C-",
+          "concurrent_ok": true,
           "children": [],
-          "text": "Must have completed with a minimum grade of C- or be concurrently enrolled in BIOE340"
+          "text": null
         },
         {
           "kind": "other",
@@ -1147,7 +1147,7 @@
             {
               "kind": "course",
               "course_id": "MATH243",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -1155,7 +1155,7 @@
             {
               "kind": "course",
               "course_id": "MATH246",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -1649,12 +1649,12 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
-      "course_id": null,
-      "min_grade": null,
-      "concurrent_ok": false,
+      "kind": "course",
+      "course_id": "BIOE340",
+      "min_grade": "C-",
+      "concurrent_ok": true,
       "children": [],
-      "text": "Must have completed with a minimum grade of C- or be concurrently enrolled in BIOE340"
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],

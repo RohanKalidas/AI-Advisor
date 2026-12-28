@@ -807,7 +807,7 @@
         {
           "kind": "course",
           "course_id": "MATH246",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -815,7 +815,7 @@
         {
           "kind": "course",
           "course_id": "MATH243",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -2505,20 +2505,29 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "ENME202",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "equivalent"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENME202",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
+            }
+          ],
+          "text": null
         },
         {
           "kind": "other",
@@ -2723,7 +2732,7 @@
       "min_grade": null,
       "concurrent_ok": false,
       "children": [],
-      "text": "A grade of a C- in ENME 331"
+      "text": "A grade of a C- in ENME331"
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -3658,12 +3667,29 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "ENME 331 or equivalent"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENME331",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
+            }
+          ],
+          "text": null
         },
         {
           "kind": "other",
@@ -4236,25 +4262,25 @@
       "additional_info": "Jointly offered with: ENME460."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "all_of",
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "A grade of C- in ENME331"
+        },
+        {
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "A grade of C- in ENME331"
-            },
             {
               "kind": "course",
               "course_id": "ENME382",
@@ -4262,17 +4288,17 @@
               "concurrent_ok": false,
               "children": [],
               "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
             }
           ],
           "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "equivalent"
         }
       ],
       "text": null

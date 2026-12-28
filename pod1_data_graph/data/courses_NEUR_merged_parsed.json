@@ -331,12 +331,12 @@
               "text": null
             },
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
+              "kind": "course",
+              "course_id": "NEUR200",
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
-              "text": "a minimum grade of C- in NEUR200"
+              "text": null
             }
           ],
           "text": null
@@ -553,12 +553,53 @@
           "text": null
         },
         {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "1 of the following courses (PHYS132, PHYS142, PHYS260, PHYS272, or PHYS332)"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "PHYS132",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS142",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS260",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS272",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS332",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
         }
       ],
       "text": null

@@ -171,80 +171,80 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "CHEM131",
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "CHEM131",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "CHEM132",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "BSCI160",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "BSCI170",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "either BSCI180"
-                }
-              ],
+              "children": [],
               "text": null
             },
             {
-              "kind": "all_of",
+              "kind": "course",
+              "course_id": "CHEM132",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BSCI160",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "BSCI170",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
                 {
                   "kind": "course",
-                  "course_id": "BSCI161",
+                  "course_id": "BSCI180",
                   "min_grade": null,
                   "concurrent_ok": false,
                   "children": [],
                   "text": null
                 },
                 {
-                  "kind": "course",
-                  "course_id": "BSCI171",
+                  "kind": "all_of",
+                  "course_id": null,
                   "min_grade": null,
                   "concurrent_ok": false,
-                  "children": [],
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI161",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "BSCI171",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
                   "text": null
                 }
               ],

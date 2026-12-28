@@ -262,12 +262,12 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
-      "course_id": null,
-      "min_grade": null,
+      "kind": "course",
+      "course_id": "LING240",
+      "min_grade": "C-",
       "concurrent_ok": false,
       "children": [],
-      "text": "Minimum grade of C- LING240"
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -579,12 +579,29 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "LING 311 In many cases, the pronounced words in a sentence do not reveal its full syntactic structure"
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "LING311",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "In many cases, the pronounced words in a sentence do not reveal its full syntactic structure"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -718,12 +735,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "LING311",
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "LING311 Exploration of syntactic"
+          "text": null
         },
         {
           "kind": "other",
@@ -731,39 +748,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "morphological universals"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "modality-specific properties in spoken"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "signed languages"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "with the goal of using sign languages to inform syntactic theory"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "our understanding of UG"
+          "text": "Exploration of syntactic and morphological universals and modality-specific properties in spoken and signed languages, with the goal of using sign languages to inform syntactic theory and our understanding of UG"
         }
       ],
       "text": null
@@ -833,12 +818,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "LING321",
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "LING321 This course will cover the phonological"
+          "text": null
         },
         {
           "kind": "other",
@@ -846,7 +831,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "morphological behavior of reduplication"
+          "text": "This course will cover the phonological and morphological behavior of reduplication"
         }
       ],
       "text": null
@@ -1235,12 +1220,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "LING311",
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "LING311 Investigation of how morphological structure is planned"
+          "text": null
         },
         {
           "kind": "other",
@@ -1248,7 +1233,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "computed during sentence production"
+          "text": "Investigation of how morphological structure is planned and computed during sentence production"
         }
       ],
       "text": null

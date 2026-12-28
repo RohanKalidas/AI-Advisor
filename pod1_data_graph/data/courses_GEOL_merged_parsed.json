@@ -2527,25 +2527,25 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "GEOL100",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "all_of",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
+            {
+              "kind": "course",
+              "course_id": "GEOL100",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
             {
               "kind": "course",
               "course_id": "GEOL120",
@@ -2553,46 +2553,46 @@
               "concurrent_ok": false,
               "children": [],
               "text": null
-            },
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH141",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
             {
               "kind": "course",
-              "course_id": "MATH141",
+              "course_id": "PHYS141",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
               "text": null
             },
             {
-              "kind": "any_of",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "PHYS161",
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "PHYS141",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "PHYS161",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "PHYS171",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                }
-              ],
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS171",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
               "text": null
             }
           ],
@@ -2710,20 +2710,29 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "MATH115",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "other",
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
-              "text": "higher"
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "MATH115",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "other",
+                  "course_id": null,
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": "higher"
+                }
+              ],
+              "text": null
             },
             {
               "kind": "course",

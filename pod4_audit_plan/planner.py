@@ -216,7 +216,7 @@ def _attempted(node, have):
 _CONDITION_RE = re.compile(
     r"\b(?:must be in|must be admitted|admitted to|admission to|enrolled in (?:the|a|an)\b|restricted to|"
     r"(?:freshman|sophomore|junior|senior) standing|\d+ (?:or more )?credits?(?: hours?)? (?:completed|of coursework)|"
-    r"completed (?:at least )?\d+ credits|\d+ credits (?:in|of) [A-Z]{4}\b|"
+    r"completed (?:at least )?\d+ credits|(?:earned )?an? minimum of \d+ credits|\d+ credits (?:in|of) [A-Z]{4}\b|"
     r"academic writing|world language placement)", re.I)
 
 
@@ -439,8 +439,10 @@ class Planner:
                         issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
                                             message=f"{pc.course_id} assumes you meet this condition: {texts}"))
                     elif res.status == "unknown":
+                        unread = "; ".join(b.text for b in res.blockers if b.kind == "restriction" and b.text)
                         issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", course_id=pc.course_id,
-                                            message=f"{pc.course_id} prerequisites cannot be checked by code ({kinds})"))
+                                            message=f"{pc.course_id} has a catalog condition to check yourself: {unread[:200]}"
+                                            if unread else f"{pc.course_id} prerequisites cannot be checked by code ({kinds})"))
                 total += credits
                 fixed.append(pc.model_copy(update={"credits": credits, "offering_confirmed": confirmed}))
             if total > max_credits:
@@ -632,11 +634,12 @@ class Planner:
                                           programs=profile.programs)
                 course = self.courses[cid]
                 res = self.evaluator.check(cid, snapshot)
-                only_permission = (res.status == "unknown"       # or only a condition we assume
-                                   and all(b.kind == "permission_required" or _is_assumable(b.text)
-                                           for b in res.blockers))
+                # Permission, a condition about the student, or a catalog note code can't read. The course
+                # is still planned once its prerequisite courses are done, and validate warns about it.
+                only_permission = (res.status == "unknown"
+                                   and all(b.kind in ("permission_required", "restriction") for b in res.blockers))
                 if res.status != "eligible" and not only_permission:
-                    continue                    # unknown is never eligible, except permission or an assumed condition
+                    continue                    # an unparsed prerequisite is never planned
                 if only_permission and _prereq_courses(course.prereq_tree, done, self.courses):
                     continue                    # "X and Y, or permission": wait until X and Y are done
                 if total + course.credits_min > req.max_credits_per_term:

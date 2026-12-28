@@ -412,12 +412,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "NFSC315",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "Minimum of C- in NFSC315"
+          "text": null
         },
         {
           "kind": "any_of",
@@ -1372,17 +1372,17 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "NFSC100",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "Minimum of C- in NFSC100"
+          "text": null
         },
         {
           "kind": "course",
           "course_id": "BCHM462",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -1390,7 +1390,7 @@
         {
           "kind": "course",
           "course_id": "BSCI450",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -1526,17 +1526,17 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
+              "kind": "course",
+              "course_id": "NFSC380",
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
-              "text": "Minimum of C- in NFSC380"
+              "text": null
             },
             {
               "kind": "course",
               "course_id": "NFSC440",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -1656,12 +1656,12 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
-      "course_id": null,
-      "min_grade": null,
+      "kind": "course",
+      "course_id": "NFSC315",
+      "min_grade": "C-",
       "concurrent_ok": false,
       "children": [],
-      "text": "Minimum of C- in NFSC315"
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -1755,12 +1755,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "NFSC350",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "Minimum of C- in NFSC350"
+          "text": null
         },
         {
           "kind": "other",
@@ -2261,7 +2261,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "BCHM 465 (Biochemistry III)"
+          "text": "BCHM465 (Biochemistry III)"
         },
         {
           "kind": "other",

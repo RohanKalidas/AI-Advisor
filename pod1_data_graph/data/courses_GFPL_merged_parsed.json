@@ -480,29 +480,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "all_of",
+          "kind": "other",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "Must have taken one of the following two-course physics sequences: PHYS131"
-            },
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "132"
-            }
-          ],
-          "text": null
+          "children": [],
+          "text": "Must have taken one of (two-course physics sequences: PHYS131 and PHYS132)"
         },
         {
           "kind": "all_of",

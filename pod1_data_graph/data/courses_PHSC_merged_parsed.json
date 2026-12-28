@@ -417,12 +417,12 @@
           "text": null
         },
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "BSCI171",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "171"
+          "text": null
         }
       ],
       "text": null
@@ -518,12 +518,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "BSCI170",
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
-          "text": "A minimum of C- in BSCI170"
+          "text": null
         },
         {
           "kind": "any_of",
@@ -534,7 +534,7 @@
             {
               "kind": "course",
               "course_id": "BSCI180",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -542,7 +542,7 @@
             {
               "kind": "course",
               "course_id": "BSCI171",
-              "min_grade": null,
+              "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
@@ -553,7 +553,7 @@
         {
           "kind": "course",
           "course_id": "CHEM131",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -561,7 +561,7 @@
         {
           "kind": "course",
           "course_id": "CHEM132",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -569,7 +569,7 @@
         {
           "kind": "course",
           "course_id": "EPIB301",
-          "min_grade": null,
+          "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
           "text": null
@@ -712,7 +712,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "Minimum grade of C-"
+          "text": "minimum grade of C-"
         },
         {
           "kind": "all_of",

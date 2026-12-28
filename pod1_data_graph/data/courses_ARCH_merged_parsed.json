@@ -885,12 +885,29 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "ARCH400 This architectural design studio course will explore natural light as a generator of architectural form"
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARCH400",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "This architectural design studio course will explore natural light as a generator of architectural form"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -924,12 +941,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "ARCH400",
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "ARCH400 Participants in this Creative Placemaking design studio will work with local partners on place-based projects that aim to advance community goals to support public dialogue"
+          "text": null
         },
         {
           "kind": "other",
@@ -937,23 +954,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "elevate local stories"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "engage in relationship building"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "support thriving communities"
+          "text": "Participants in this Creative Placemaking design studio will work with local partners on place-based projects that aim to advance community goals to support public dialogue, elevate local stories, engage in relationship building, and support thriving communities"
         }
       ],
       "text": null
@@ -1053,12 +1054,12 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
-      "course_id": null,
+      "kind": "course",
+      "course_id": "ARCH400",
       "min_grade": null,
       "concurrent_ok": false,
       "children": [],
-      "text": "ARCH 400"
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -1088,12 +1089,29 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "ARCH400 This course introduces a holistic approach to building systems design that aims to achieve the goal of building optimization"
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARCH400",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "This course introduces a holistic approach to building systems design that aims to achieve the goal of building optimization"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -1123,12 +1141,29 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "ARCH400 Morphology is the science of form"
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARCH400",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Morphology is the science of form"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -1157,12 +1192,12 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
-      "course_id": null,
+      "kind": "course",
+      "course_id": "ARCH400",
       "min_grade": null,
       "concurrent_ok": false,
       "children": [],
-      "text": "ARCH 400"
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -1519,12 +1554,29 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "ARCH400 Advanced investigation of historical problems in modern architecture"
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARCH400",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "Advanced investigation of historical problems in modern architecture"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -1654,12 +1706,12 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
-      "course_id": null,
+      "kind": "course",
+      "course_id": "ARCH400",
       "min_grade": null,
       "concurrent_ok": false,
       "children": [],
-      "text": "ARCH 400"
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -2101,20 +2153,29 @@
                   "text": null
                 },
                 {
-                  "kind": "course",
-                  "course_id": "MATH140",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "other",
+                  "kind": "any_of",
                   "course_id": null,
                   "min_grade": null,
                   "concurrent_ok": false,
-                  "children": [],
-                  "text": "equivalent"
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "MATH140",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "other",
+                      "course_id": null,
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": "equivalent"
+                    }
+                  ],
+                  "text": null
                 }
               ],
               "text": null
@@ -2526,12 +2587,29 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "other",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
-      "text": "ARCH400 This course invites you on a creative journey to redefine sustainable design in architecture through an immersive learning experience"
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ARCH400",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "This course invites you on a creative journey to redefine sustainable design in architecture through an immersive learning experience"
+        }
+      ],
+      "text": null
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -2596,18 +2674,18 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "ARCH400",
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "ARCH400 Restriction: Students must have 90 credits"
+          "text": null
         },
         {
           "kind": "other",
@@ -2615,7 +2693,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "more"
+          "text": "Restriction: Students must have 90 credits or more"
         }
       ],
       "text": null
@@ -2858,12 +2936,12 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "ARCH400",
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "ARCH400 This seminar explores the destruction of monuments"
+          "text": null
         },
         {
           "kind": "other",
@@ -2871,47 +2949,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "sites"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "how these objects"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "places are remembered"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "renewed"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "as communities struggle to recover"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "rebuild"
+          "text": "This seminar explores the destruction of monuments and sites, and how these objects and places are remembered and renewed, as communities struggle to recover and rebuild"
         }
       ],
       "text": null

@@ -545,29 +545,12 @@
       "additional_info": "BS/MPH students who have completed EPIB301 may enroll. Students from other departments must request departmental permission to register."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "other",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "Students must have completed either SPHL602"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "EPIB610 Foundations of Epidemiology (or equivalent)"
-        }
-      ],
-      "text": null
+      "children": [],
+      "text": "Students must have completed (SPHL602 or EPIB610) Foundations of Epidemiology (or equivalent)"
     },
     "coreq_ids": [],
     "cross_listed_ids": [],
@@ -678,20 +661,20 @@
           "text": "Students must have completed EPIB610"
         },
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "EPIB611",
+          "min_grade": "B",
           "concurrent_ok": false,
           "children": [],
-          "text": "611"
+          "text": null
         },
         {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "EPIB650",
+          "min_grade": "B",
           "concurrent_ok": false,
           "children": [],
-          "text": "EPIB 650"
+          "text": null
         }
       ],
       "text": null
@@ -1085,25 +1068,25 @@
       "additional_info": "Familiarity with R and some experience with Python is expected.  This requirement can be met through other relevant courses or experience, with the consent of the instructor."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "all_of",
+          "kind": "course",
+          "course_id": "EPIB650",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
-            {
-              "kind": "course",
-              "course_id": "EPIB650",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
             {
               "kind": "course",
               "course_id": "EPIB651",
@@ -1111,17 +1094,17 @@
               "concurrent_ok": false,
               "children": [],
               "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "equivalent"
             }
           ],
           "text": null
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "equivalent"
         }
       ],
       "text": null
