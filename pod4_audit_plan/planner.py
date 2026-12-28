@@ -586,6 +586,14 @@ class Planner:
         required = {cid for r in major if r.rule.kind in ("course", "all_of") for cid in _named(r.rule)}
         return remaining(list(profile.courses) + as_taken(semesters), self.courses, _major_dept(major), required)
 
+    def gen_ed_slots(self, profile):
+        """The Gen Eds a student still needs, as slots with examples, without planning semesters."""
+        if self.gen_ed is None:
+            return []
+        major = [r for r in self.requirements if r.category == "major" and r.program in profile.programs]
+        return self.gen_ed.slots(self._gen_ed_needs(profile, []), _major_dept(major),
+                                 {t.course_id for t in profile.courses}, profile.interests)
+
     def _add_gen_eds(self, req, semesters, terms, dept=None, applies=()):
         """Slots for the Gen Eds this student still needs. Returns (semesters, issues)."""
         if self.gen_ed is None or not terms:
