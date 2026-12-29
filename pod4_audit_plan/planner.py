@@ -818,7 +818,7 @@ class Planner:
                                       if pool_matches(pool, cid) and cid not in grades and plannable(cid)
                                       and (cid in (pool.include or [])
                                            or (c.credits_min >= 3 and not _IRREGULAR_RE.match(cid)))),
-                                     key=lambda cid: (_pool_order(pool, cid)[0], bool(_IRREGULAR_RE.match(cid)), extra(cid),
+                                     key=lambda cid: (cid[4] > "4", _pool_order(pool, cid)[0], bool(_IRREGULAR_RE.match(cid)), extra(cid),
                                                       -len(self.courses[cid].semesters_offered), cid))
                     for cid in options:
                         if size(mine) >= target:
