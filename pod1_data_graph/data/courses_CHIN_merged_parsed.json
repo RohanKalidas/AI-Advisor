@@ -65,6 +65,14 @@
       "children": [
         {
           "kind": "course",
+          "course_id": "CHIN121",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
           "course_id": "CHIN101",
           "min_grade": null,
           "concurrent_ok": false,
@@ -123,6 +131,14 @@
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
+        {
+          "kind": "course",
+          "course_id": "CHIN121",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
         {
           "kind": "course",
           "course_id": "CHIN101",
@@ -271,6 +287,14 @@
       "children": [
         {
           "kind": "course",
+          "course_id": "CHIN122",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
           "course_id": "CHIN102",
           "min_grade": null,
           "concurrent_ok": false,
@@ -380,6 +404,14 @@
       "children": [
         {
           "kind": "course",
+          "course_id": "CHIN206",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
           "course_id": "CHIN201",
           "min_grade": null,
           "concurrent_ok": false,
@@ -443,6 +475,14 @@
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
+        {
+          "kind": "course",
+          "course_id": "CHIN206",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
         {
           "kind": "course",
           "course_id": "CHIN202",
@@ -672,11 +712,28 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "CHIN203",
+              "kind": "any_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CHIN207",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CHIN203",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
@@ -1134,28 +1191,19 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "CHIN302",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "CHIN302",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "CHIN306",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHIN306",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {

@@ -407,3 +407,40 @@ def test_requirements_that_name_the_same_course_share_it():
         mine = [r for r in REQS if r.program == program and not r.allow_overlap]
         clash += [(a.requirement_id, b.requirement_id) for i, a in enumerate(mine) for b in mine[i + 1:] if always(a.rule) & always(b.rule)]
     assert not clash
+
+
+# ---- renumbered and repeated courses ----------------------------------------
+
+def test_current_course_numbers_are_planned_where_the_audit_has_old_ones():
+    materials = _ids(_plan(["Materials-Science-and-Engineering-major"]))
+    assert "ENMA362" in materials and "ENMA457" not in materials          # the audit still says ENMA457
+    turf = _plan(["Turf-and-Golf-Course-Management-major"])
+    assert {"PLSC205", "PLSC401", "PLSC402"} <= set(_ids(turf))            # PLSC401 still asks for PLSC305
+
+
+def test_plans_never_repeat_a_course_under_another_number():
+    for programs in MAJORS:
+        ids = _ids(_plan(programs))
+        for i, a in enumerate(ids):
+            for b in ids[i + 1:]:
+                if a in PLANNER.courses and b in PLANNER.courses and PLANNER._repeats(a, b):
+                    # A lecture and its lab name each other in the same note.
+                    assert 1 in (PLANNER.courses[a].credits_min, PLANNER.courses[b].credits_min), (programs, a, b)
+
+
+def test_every_program_can_place_all_its_courses():
+    for programs in EVERYTHING:
+        late = [i.message for i in _plan(programs).issues if "couldn't be scheduled" in i.message]
+        assert not late, (programs, late)
+
+
+def test_a_language_major_meets_the_arhu_language_requirement():
+    for major, dept in (("French-major", "FREN"), ("Persian-Studies-major", "PERS"), ("Chinese-major", "CHIN")):
+        ids = _ids(_plan([major]))
+        assert dept in {i[:4] for i in ids} and not any(i.startswith("ARAB") for i in ids), ids
+
+
+def test_physical_science_astronomy_needs_both_nine_credit_groups():
+    rule = next(r.rule for r in REQS if r.program == "Astronomy-Physical-Science-major" and "Physical Science Spec" in r.name)
+    assert rule.kind == "all_of" and [ch.credits for ch in rule.children[:2]] == [9, 9]
+    assert (rule.children[2].kind, rule.children[2].n, len(rule.children[2].children)) == ("n_of", 2, 3)

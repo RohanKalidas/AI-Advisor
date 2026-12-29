@@ -1044,28 +1044,19 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "ECON326",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "ECON326",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "AREC326",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "AREC326",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {
@@ -1226,28 +1217,19 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "ECON326",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "ECON326",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "AREC326",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "AREC326",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {
@@ -1348,28 +1330,19 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "ECON326",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "ECON326",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "AREC326",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "AREC326",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {
@@ -1479,28 +1452,19 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "ECON326",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "ECON326",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "AREC326",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "AREC326",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {
@@ -2057,52 +2021,51 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "BMGT230",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "BMGT230",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ECON230",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ECON321",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENCE302",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "PLCY304",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ECON230",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ECON321",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENCE303",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENCE302",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PLCY304",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {

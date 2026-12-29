@@ -199,34 +199,17 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "SPHL100",
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "SPHL100",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "EPIB301 completed with C-"
-                }
-              ],
+              "children": [],
               "text": null
             },
             {
@@ -235,10 +218,18 @@
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": "higher"
+              "text": "EPIB301 completed with C-"
             }
           ],
           "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "higher"
         },
         {
           "kind": "other",

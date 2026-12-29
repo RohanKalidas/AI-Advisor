@@ -116,9 +116,19 @@
        ]
       },
       {
-       "kind": "course",
-       "course_id": "BSCI106",
-       "min_grade": "C-"
+       "kind": "any_of",
+       "children": [
+        {
+         "min_grade": "C-",
+         "kind": "course",
+         "course_id": "BSCI160"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI106",
+         "min_grade": "C-"
+        }
+       ]
       },
       {
        "kind": "all_of",
@@ -295,7 +305,8 @@
         "GEOG470",
         "GEOG472",
         "GEOG473",
-        "GEOG475"
+        "GEOG475",
+        "GEOG301"
        ],
        "n": 1,
        "min_grade": "C-",

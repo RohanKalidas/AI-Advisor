@@ -41,8 +41,17 @@
          "course_id": "PHYS171"
         },
         {
-         "kind": "course",
-         "course_id": "PHYS265"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PHYS265"
+          },
+          {
+           "kind": "course",
+           "course_id": "PHYS474"
+          }
+         ]
         },
         {
          "kind": "course",
@@ -79,8 +88,26 @@
          "course_id": "MATH241"
         },
         {
-         "kind": "course",
-         "course_id": "MATH243"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH243"
+          },
+          {
+           "kind": "all_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "MATH240"
+            },
+            {
+             "kind": "course",
+             "course_id": "MATH246"
+            }
+           ]
+          }
+         ]
         }
        ],
        "label": "Supporting Mathematics Courses"
@@ -104,8 +131,7 @@
   "program": "Astronomy-Physical-Science-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "n_of",
-   "n": 4,
+   "kind": "all_of",
    "children": [
     {
      "kind": "pool",
@@ -161,61 +187,68 @@
      "label": "Complementary Science Courses"
     },
     {
-     "kind": "pool",
-     "include": [
-      "AREC345",
-      "AREC365",
-      "ENSP360",
-      "GVPT273",
-      "GVPT373",
-      "GVPT392",
-      "GVPT393",
-      "LARC461",
-      "PLCY301",
-      "PLCY380"
+     "kind": "n_of",
+     "n": 2,
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "AREC345",
+        "AREC365",
+        "ENSP360",
+        "GVPT273",
+        "GVPT373",
+        "GVPT392",
+        "GVPT393",
+        "LARC461",
+        "PLCY301",
+        "PLCY380"
+       ],
+       "n": 1,
+       "label": "Societal Implications (Group 1)"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "COMM341",
+        "COMM345",
+        "COMM365",
+        "COMM385",
+        "COMM459C",
+        "COMM475",
+        "COMM498R",
+        "ENGL387",
+        "ENGL388C",
+        "ENGL398N",
+        "ENGL398R",
+        "ENGL398V",
+        "ENGL491",
+        "ENGL493"
+       ],
+       "n": 1,
+       "label": "Communication (Group 2)"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "AOSC424",
+        "AOSC447",
+        "BSCI374",
+        "GEOG377",
+        "GEOG440",
+        "GEOG472",
+        "GEOG473",
+        "GEOG475",
+        "GEOL447",
+        "MATH401",
+        "MATH462",
+        "STAT426"
+       ],
+       "n": 1,
+       "label": "Science Applications (Group 3)"
+      }
      ],
-     "n": 1,
-     "label": "Societal Implications (Group 1)"
-    },
-    {
-     "kind": "pool",
-     "include": [
-      "COMM341",
-      "COMM345",
-      "COMM365",
-      "COMM385",
-      "COMM459C",
-      "COMM475",
-      "COMM498R",
-      "ENGL387",
-      "ENGL388C",
-      "ENGL398N",
-      "ENGL398R",
-      "ENGL398V",
-      "ENGL491",
-      "ENGL493"
-     ],
-     "n": 1,
-     "label": "Communication (Group 2)"
-    },
-    {
-     "kind": "pool",
-     "include": [
-      "AOSC424",
-      "AOSC447",
-      "BSCI374",
-      "GEOG377",
-      "GEOG440",
-      "GEOG472",
-      "GEOG473",
-      "GEOG475",
-      "GEOL447",
-      "MATH401",
-      "MATH462",
-      "STAT426"
-     ],
-     "n": 1,
-     "label": "Science Applications (Group 3)"
+     "label": "One course from each of two groups"
     }
    ]
   },

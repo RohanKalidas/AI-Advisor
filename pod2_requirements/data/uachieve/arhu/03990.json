@@ -1,19 +1,5 @@
 [
  {
-  "requirement_id": "jewish-studies-39-upper-level-credit-requirement",
-  "name": "Jewish Studies: ARHU 39 Upper-level Credit Requirement",
-  "category": "major",
-  "program": "Jewish-Studies-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "text",
-   "text": "At least 39 credits of 300-level or higher courses in the whole degree."
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": true
- },
- {
   "requirement_id": "jewish-studies-global-engagement-requirement",
   "name": "Jewish Studies: ARHU Global Engagement Requirement",
   "category": "major",
@@ -1607,7 +1593,21 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "jewish-studies-39-upper-level-credit-requirement",
+  "name": "Jewish Studies: ARHU 39 Upper-level Credit Requirement",
+  "category": "major",
+  "program": "Jewish-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "At least 39 credits of 300-level or higher courses in the whole degree."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
  },
  {
   "requirement_id": "jewish-studies-freshman-orientation-requirement",
@@ -1673,7 +1673,9 @@
         "JWST331",
         "JWST344",
         "JWST432",
-        "ISRL289I"
+        "ISRL289I",
+        "HIST246",
+        "ISRL283"
        ],
        "n": 1,
        "label": "History"

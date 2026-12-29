@@ -131,9 +131,19 @@
        ]
       },
       {
-       "kind": "course",
-       "course_id": "BSCI106",
-       "min_grade": "C-"
+       "kind": "any_of",
+       "children": [
+        {
+         "min_grade": "C-",
+         "kind": "course",
+         "course_id": "BSCI160"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI106",
+         "min_grade": "C-"
+        }
+       ]
       }
      ],
      "label": "Complete 1 Biology course with a grade of C- or higher"

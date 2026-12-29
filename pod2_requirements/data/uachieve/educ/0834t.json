@@ -124,8 +124,17 @@
            ]
           },
           {
-           "kind": "course",
-           "course_id": "BSCI105"
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "BSCI170"
+            },
+            {
+             "kind": "course",
+             "course_id": "BSCI105"
+            }
+           ]
           },
           {
            "kind": "course",
@@ -309,8 +318,17 @@
              "course_id": "ANSC220"
             },
             {
-             "kind": "course",
-             "course_id": "ANSC240"
+             "kind": "any_of",
+             "children": [
+              {
+               "kind": "course",
+               "course_id": "ANSC242"
+              },
+              {
+               "kind": "course",
+               "course_id": "ANSC240"
+              }
+             ]
             }
            ]
           },
@@ -335,8 +353,17 @@
              ]
             },
             {
-             "kind": "course",
-             "course_id": "BSCI105"
+             "kind": "any_of",
+             "children": [
+              {
+               "kind": "course",
+               "course_id": "BSCI170"
+              },
+              {
+               "kind": "course",
+               "course_id": "BSCI105"
+              }
+             ]
             }
            ]
           },
@@ -357,8 +384,17 @@
              ]
             },
             {
-             "kind": "course",
-             "course_id": "BSCI106"
+             "kind": "any_of",
+             "children": [
+              {
+               "kind": "course",
+               "course_id": "BSCI160"
+              },
+              {
+               "kind": "course",
+               "course_id": "BSCI106"
+              }
+             ]
             }
            ]
           },
@@ -375,8 +411,17 @@
            "course_id": "ENST200"
           },
           {
-           "kind": "course",
-           "course_id": "PLSC101"
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "PLSC112"
+            },
+            {
+             "kind": "course",
+             "course_id": "PLSC101"
+            }
+           ]
           },
           {
            "kind": "course",
@@ -536,8 +581,17 @@
              ]
             },
             {
-             "kind": "course",
-             "course_id": "BSCI105"
+             "kind": "any_of",
+             "children": [
+              {
+               "kind": "course",
+               "course_id": "BSCI170"
+              },
+              {
+               "kind": "course",
+               "course_id": "BSCI105"
+              }
+             ]
             }
            ]
           },
@@ -558,8 +612,17 @@
              ]
             },
             {
-             "kind": "course",
-             "course_id": "BSCI106"
+             "kind": "any_of",
+             "children": [
+              {
+               "kind": "course",
+               "course_id": "BSCI160"
+              },
+              {
+               "kind": "course",
+               "course_id": "BSCI106"
+              }
+             ]
             }
            ]
           },

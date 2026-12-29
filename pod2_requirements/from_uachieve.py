@@ -23,6 +23,8 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+from pod1_data_graph.apply_trees import new_numbers
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "pod2_requirements" / "data" / "uachieve"
 PROGRAMS = ROOT / "pod2_requirements" / "programs.json"
@@ -711,11 +713,14 @@ def _insists_on(rule):
     return {c for ch in rule.get("children", []) for c in _insists_on(ch)} if rule["kind"] == "all_of" else set()
 
 
-def share_repeats(recs):
-    """Two requirements that both insist on the same course can only be met by sharing it, so the smaller one does."""
+def share_repeats(recs, new=None):
+    """Two requirements that both insist on the same course can only be met by sharing it, so the smaller one does.
+    TLPL488P and TLPL401 are the same course: `new` has the renamed ones."""
+    def needs(r):
+        return {i for c in _insists_on(r["rule"]) for i in (new or {}).get(c, [c])}
     for i, a in enumerate(recs):
         for b in recs[i + 1:]:
-            if not a["overlap"] and not b["overlap"] and _insists_on(a["rule"]) & _insists_on(b["rule"]):
+            if not a["overlap"] and not b["overlap"] and needs(a) & needs(b):
                 min(a, b, key=lambda r: len(_insists_on(r["rule"])))["overlap"] = True
 
 
@@ -749,19 +754,49 @@ def _hidden_count(audit):
     return sum("hidden" in g or "aren't shown" in g or "no course list" in g for _, g in audit.gaps)
 
 
+
+
+def up_to_date(rule, new, sets=None, beside=None):
+    """Let a course's current number count wherever the audit lists the old one, and add the catalog's stand-ins.
+    `beside` is what the same list already names, so nothing is offered twice."""
+    sets = sets or {}
+    beside = _insists_on(rule) if beside is None else beside
+    if rule["kind"] == "course":
+        cid = rule["course_id"]
+        same = {k: v for k, v in rule.items() if k == "min_grade"}
+        extra = [{**same, "kind": "course", "course_id": c} for c in new.get(cid, []) if c not in beside]
+        others = [_group("all_of", [{**same, "kind": "course", "course_id": c} for c in ids]) for ids in sets.get(cid, [])]
+        plain = {k: v for k, v in rule.items() if k != "label"}
+        out = _group("any_of", extra + [plain] + others)     # the current number first: the planner tries it first
+        return {**out, **({"label": rule["label"]} if "label" in rule else {})}
+    out = dict(rule)
+    for key in ("include", "exclude"):
+        if rule.get(key):
+            extra = [i for c in rule[key] for i in new.get(c, [])]
+            if key == "include":
+                extra += [i[0] for c in rule[key] for i in sets.get(c, []) if len(i) == 1]
+            out[key] = list(dict.fromkeys(rule[key] + extra))
+    if "children" in rule:
+        beside = {c["course_id"] for c in rule["children"] if c["kind"] == "course"} | set(beside)
+        out["children"] = [up_to_date(c, new, sets, beside) for c in rule["children"]]
+    return out
+
+
 def main(folders):
-    catalog = {}
+    catalog, courses = {}, []
     for f in (ROOT / "pod1_data_graph" / "data").glob("courses_*_parsed.json"):
         for c in json.loads(f.read_text(encoding="utf-8")):
             catalog[c["course_id"]] = c["credits_min"]
-    lettered = only_lettered(catalog)
+            courses.append(c)
+    lettered, new = only_lettered(catalog), new_numbers(courses)
     audits = defaultdict(list)
     for folder in folders:
         for path in sorted(Path(folder).glob("*.html")):
             a = Audit(path.read_text(encoding="utf-8"), catalog)
             a.college = path.name.split("_")[0]
             a.recs = [{**r, "rule": any_letter(r["rule"], lettered)} for r in a.requirements()]
-            share_repeats(a.recs)
+            share_repeats(a.recs, new)
+            a.recs = [{**r, "rule": up_to_date(r["rule"], new, FIXES["stand_ins"].get(a.code))} for r in a.recs]
             audits[a.code].append(a)
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.rglob("*.json"):

@@ -433,9 +433,19 @@
        ]
       },
       {
-       "kind": "course",
-       "course_id": "PHYS165",
-       "min_grade": "C-"
+       "kind": "any_of",
+       "children": [
+        {
+         "min_grade": "C-",
+         "kind": "course",
+         "course_id": "PHYS265"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS165",
+         "min_grade": "C-"
+        }
+       ]
       }
      ]
     }

@@ -1772,28 +1772,19 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "LING660",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "LING660",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "PHIL660",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHIL660",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {

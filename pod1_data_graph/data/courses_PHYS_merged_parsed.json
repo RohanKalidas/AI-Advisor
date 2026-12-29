@@ -1074,36 +1074,27 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "PHYS171",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "PHYS171",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "PHYS141",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "PHYS161",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS141",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS161",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {
@@ -2230,52 +2221,43 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "MATH240",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "MATH240",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "MATH243",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "MATH461",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "ENEE290",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "PHYS274",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH243",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH461",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENEE290",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "PHYS274",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {
@@ -3796,52 +3778,43 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "any_of",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "PHYS360",
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "PHYS360",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "PHYS401",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "PHYS457",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "CMSC457",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "ENEE491",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                }
-              ],
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS401",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "PHYS457",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CMSC457",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENEE491",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
               "text": null
             },
             {
@@ -3969,39 +3942,14 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "PHYS313",
-                  "min_grade": "C-",
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "PHYS265",
-                  "min_grade": "C-",
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                }
-              ],
-              "text": null
-            },
-            {
               "kind": "course",
-              "course_id": "CMSC106",
+              "course_id": "PHYS313",
               "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
@@ -4009,13 +3957,29 @@
             },
             {
               "kind": "course",
-              "course_id": "CMSC131",
+              "course_id": "PHYS265",
               "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
             }
           ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CMSC106",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CMSC131",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {
@@ -4962,28 +4926,19 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "PHYS603",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "PHYS603",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "CHEM687",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "CHEM687",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {

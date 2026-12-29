@@ -371,8 +371,17 @@
          ]
         },
         {
-         "kind": "course",
-         "course_id": "BMGT485"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BMGT485"
+          },
+          {
+           "kind": "course",
+           "course_id": "INST453"
+          }
+         ]
         },
         {
          "kind": "any_of",

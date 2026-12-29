@@ -70,8 +70,19 @@
      ]
     },
     {
-     "kind": "text",
-     "text": "Additional Chemistry (1 course)",
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM136",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM132",
+       "min_grade": "C-"
+      }
+     ],
      "label": "Additional Chemistry"
     },
     {
@@ -222,9 +233,19 @@
        "min_grade": "C-"
       },
       {
-       "kind": "course",
-       "course_id": "ENMA457",
-       "min_grade": "C-"
+       "kind": "any_of",
+       "children": [
+        {
+         "min_grade": "C-",
+         "kind": "course",
+         "course_id": "ENMA362"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENMA457",
+         "min_grade": "C-"
+        }
+       ]
       },
       {
        "kind": "course",

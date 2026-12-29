@@ -21,11 +21,28 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "course",
-      "course_id": "BSCV191",
+      "kind": "any_of",
+      "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CPCV225",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BSCV191",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],

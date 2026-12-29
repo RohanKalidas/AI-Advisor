@@ -55,7 +55,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Environment and Agriculture Restricted Electives / Choose 5 courses in one area, which together with ENSP386 provides int: check this condition: "Choose 5 courses in one area, which together with ENSP386 provides integration and skill development. Area 1. Crop production and plant protection"
   - Environment and Agriculture Restricted Electives / Area 2. Human dimensions: part of the list isn't a course number
 - [ ] **ENSP - Environmental Economics** (`2299D`, Spring 2027 catalog, 4 requirements)
-  - Environmental Economics Core Requirements / 4 courses from the 5 categories below: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Environmental Economics - Economics Foundation Track 1 / Track 1: courses that can replace MATH141, STAT400 aren't shown
   - Environmental Economics - Economics Foundation Track 2 / Track 2: courses that can replace MATH141 aren't shown
   - Environmental Economics Restricted Electives Outside Economics 12 credits in 1 Supporting Area below / Area 2- Earth Science: has course sets inside a credit total
@@ -156,7 +155,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
   - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
-  - American Studies Major Courses / Complete any 200 level AMST course.: no course list: "Complete any 200 level AMST course."
   - American Studies Major Courses / Focus Area: 4 courses at the 300-400 level outside of AMST. Determined: no course list: "Focus Area: 4 courses at the 300-400 level outside of AMST. Determined in consultation with your advisor. Specific minors or double majors r"
 - [ ] **Arabic Studies** (`11120`, Spring 2027 catalog, 6 requirements)
   - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
@@ -220,10 +218,8 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
   - FILM History and Theory Foundation: check this total: At least 3 courses in total for this requirement.
-  - CINE Critical Studies Track / Complete 12 credits with four courses in CINE: no course list: "Complete 12 credits with four courses in CINE"
   - CINE Critical Studies Track: check this total: At least 18 credits in total for this requirement.
   - CINE Film Production Track: check this total: At least 18 credits in total for this requirement.
-  - 400-Level Course Check / At lease 2 courses at the 400 level: no course list: "At lease 2 courses at the 400 level"
 - [ ] **Classics** (`15040`, Spring 2027 catalog, 4 requirements)
   - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
   - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
@@ -233,7 +229,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
   - Option B: Latin and Greek (Latin primary) / Select 18 credits in LATN courses: no course list: "Select 18 credits in LATN courses"
   - Option B: Latin and Greek (Greek primary) / Select 18 credits in GREK courses: no course list: "Select 18 credits in GREK courses"
-  - Option B: Latin and Greek (Greek primary) / Select 12 credits in LATN courses: no course list: "Select 12 credits in LATN courses"
 - [ ] **Communication** (`1506A`, Spring 2027 catalog, 7 requirements)
   - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
   - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
@@ -355,7 +350,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
   - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
-  - Elective Courses / 6 credits from any Japanese Language, Literature, or Linguistics, or o: no course list: "6 credits from any Japanese Language, Literature, or Linguistics, or other approved courses at the 300 or above with a C- or higher. (Chosen"
+  - Elective Courses / 6 credits from any Japanese Language, Literature, or Linguistics, or o: other approved courses at the 300 level or above count too
 - [ ] **Jazz Performance** (`1005J`, Spring 2027 catalog, 4 requirements)
   - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
   - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
@@ -648,7 +643,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ANTH Supporting Courses (Must earn C- or higher) / Complete 18 credits of Supporting Sequence courses (approved by Facult: no course list: "Complete 18 credits of Supporting Sequence courses (approved by Faculty Advisor)"
 - [ ] **Anthropology - B.S.** (`2202S`, Spring 2027 catalog, 6 requirements)
   - ANTH Methods & Theory Courses (Must earn C- or higher) Choose 2 of the following options, 1 of which must be in your area of focus: needs 2 of 4 parts: check that they really are alternatives
-  - ANTH Specialization Science Courses of Choice (Must earn C- or higher) / Complete 9 credits of Science Courses of Choice: no course list: "Complete 9 credits of Science Courses of Choice"
+  - ANTH Specialization Science Courses of Choice (Must earn C- or higher) / Complete 9 credits of Science Courses of Choice: the list is from the catalog; BSCI160 and BSCI170 go with BSCI180, and GEOL100 with GEOL110
 - [ ] **African American Studies Certificate** (`9Z001`, Spring 2027 catalog, 1 requirements)
   - African American Studies Certificate Requirements: check this total: At least 21 credits in total for this requirement.
 - [ ] **Criminology and Criminal Justice** (`22091`, Spring 2027 catalog, 2 requirements)
@@ -776,7 +771,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Courses Required for All Specializations: check this total: At least 6 courses in total for this requirement.
 - [ ] **Astronomy - Physical Science** (`1911P`, Spring 2027 catalog, 2 requirements)
   - Courses Required for All Specializations: check this total: At least 6 courses in total for this requirement.
-  - Physical Science Specialization: needs 4 of 5 parts: check that they really are alternatives
 - [ ] **Atmospheric and Oceanic Science** (`1913A`, Spring 2027 catalog, 4 requirements)
   - Major Courses / Complete 6 credits from the following: *May not be satisified by cours: has course sets inside a credit total
 - [ ] **Biochemistry** (`04140`, Spring 2027 catalog, 4 requirements)
@@ -803,9 +797,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Certificate: Scientific Foundations of Health and Disease: check this total: At least 22 credits in total for this requirement.
 - [ ] **Chemistry - B.A.** (`1905A`, Spring 2027 catalog, 4 requirements)
   - Chemistry BA - Lower Level Requirements / General Chemistry I and Intro to Lab Practices: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146)
-  - Chemistry BA - Lower Level Requirements / Level IV: no course list: "Level IV"
-  - Chemistry BA - Supporting Courses / Take at least 3 credits from the following Lower Level STEM courses: MATH240 counts, but the usual choices are hidden
-  - Chemistry BA - Supporting Courses / Choose a Mathematics sequence: only MATH140 + MATH141 is known to count; the other choices are hidden
+  - Chemistry BA - Supporting Courses / Take at least 3 credits from the following Lower Level STEM courses: BSCI170 is from the catalog; the other choices are hidden
 - [ ] **Chemistry - B.S.** (`19050`, Spring 2027 catalog, 4 requirements)
   - CHEM/BCHM: Lower Level Requirements / General Chemistry I and Intro to Lab Practices NOTE: Internal and exte: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146)
   - CHEM: Supporting Courses / Calculus: only MATH140 + MATH141 + MATH241 is known to count
@@ -823,9 +815,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Environmental Geosciences and Restoration: Area of Depth Complete 5 courses and 15 credits w/ a minimum of 6 cr from each of two areas -OR- w/ a minimum of 9 cr from one area: check this total: At least 15 credits in total for this requirement. Environmental Geosciences and Restoration: Area of Depth Complete 5 courses and 15 credits w/ a minimum of 6 cr from each of two areas -OR- w/ a mini
 - [ ] **Geology - Geophysics Track** (`1914G`, Spring 2027 catalog, 5 requirements)
 - [ ] **Geology - Professional Track** (`19140`, Spring 2027 catalog, 4 requirements)
-  - GEOL: Supporting Courses / Complete the following: only CHEM131 + CHEM132 + MATH140 + MATH141 is known to count; the other choices are hidden
 - [ ] **Geology - Secondary Education** (`1914E`, Spring 2027 catalog, 4 requirements)
-  - Earth Sciences Supporting Courses / Complete the following: courses that can replace CHEM131, CHEM132, MATH140, MATH141 aren't shown
 - [ ] **Immersive Media Design BS** (`0704S`, Spring 2027 catalog, 3 requirements)
 - [ ] **Mathematics - Secondary Education Track** (`1701E`, Spring 2027 catalog, 6 requirements)
   - MATH: Secondary Education - Upper Level Requirements / Complete Upper Level STAT course: whether STAT410 counts
@@ -874,7 +864,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Physical Sciences: Distributive Areas 24 credits must be completed from at least 3 different departments, with a minimum of 6 credits in each area. The plan and specific coursework must be approved by the Physical Science Committee. Possible depts: CHEM, PHYS, MATH, STAT, ASTR, GEOL,CMSC / Complete 6 credits in Area III: no course list: "Complete 6 credits in Area III"
   - Physical Sciences: Distributive Areas 24 credits must be completed from at least 3 different departments, with a minimum of 6 credits in each area. The plan and specific coursework must be approved by the Physical Science Committee. Possible depts: CHEM, PHYS, MATH, STAT, ASTR, GEOL,CMSC: check this total: At least 24 credits in total for this requirement. Physical Sciences: Distributive Areas 24 credits must be completed from at least 3 different departments, with a minimum of 6 credits in each area. T
 - [ ] **Physics** (`19020`, Spring 2027 catalog, 2 requirements)
-  - Physics: Upper Level Major Courses / Advanced Physics Electives: Chosen in consultation with your major adv: no course list: "Advanced Physics Electives: Chosen in consultation with your major advisor."
+  - Physics: Upper Level Major Courses / Advanced Physics Electives: Chosen in consultation with your major adv: the advisor has to approve the two advanced electives
 - [ ] **Physics - Applied Physics** (`1902A`, Spring 2027 catalog, 2 requirements)
 - [ ] **Physics - Biophysics** (`1902B`, Spring 2027 catalog, 2 requirements)
   - Physics: Biophysics Major Courses / Complete the following courses: has course sets inside a credit total
@@ -957,8 +947,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 - [ ] **Aerospace Engineering** (`09020`, Spring 2027 catalog, 5 requirements)
   - Technical Requirements (Minimum grade of C-): STAT400 counts, but the usual choices are hidden
 - [ ] **Biocomputational Engineering** (`09050`, Spring 2027 catalog, 5 requirements)
-  - Basic Sciences Prerequisites (Minimum grade of C-) / Additional Chemistry: no course list: "Additional Chemistry"
-  - Basic Sciences Prerequisites (Minimum grade of C-) / Math: no course list: "Math"
+  - Basic Sciences Prerequisites (Minimum grade of C-) / Math: MATH140, MATH141 and MATH241 were counted; check whether anything can replace them
 - [ ] **Bioengineering** (`0903Z`, Spring 2027 catalog, 5 requirements)
   - Basic Sciences (Minimum grade of C-) / Additional Chemistry: CHEM136 as the usual lab
   - Major Technical Electives (Minimum grade of C-) / Choose 2 BIOE Foundational Courses To direct courses towards a specifi: no course list: "Choose 2 BIOE Foundational Courses To direct courses towards a specific content area, see BIOE Tracks and course lists here"
@@ -985,11 +974,9 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - General Technical Electives (Minimum grade of C-) For a complete list of approved electives, please see: LINK: Approved Electives / 3 credits of General Technical Electives: no course list: "3 credits of General Technical Electives"
 - [ ] **Fire Protection Engineering** (`0999A`, Spring 2027 catalog, 5 requirements)
   - Basic Sciences (Minimum grade of C-) / Chemistry (Completed with CHEM271 & CHEM131): assumes UMD's same-credit courses count too: CHEM132 (CHEM136, CHEM177)
-  - Technical Requirements (Minimum grade of C-) / 3 credits from 400 level ENFP electives. Chosen in consultation with t: no course list: "3 credits from 400 level ENFP electives. Chosen in consultation with the academic advisor."
-  - Technical Requirements (Minimum grade of C-) / 3 credits from approved Math and Statistics courses: no course list: "3 credits from approved Math and Statistics courses"
+  - Technical Requirements (Minimum grade of C-) / 3 credits from approved Math and Statistics courses: only STAT400 is known to count; the other choices are hidden
   - Technical Requirements (Minimum grade of C-) / 6 credits of engineering coursework 300+, CHEM400+, CMSC400+, MATH400+: no course list: "6 credits of engineering coursework 300+, CHEM400+, CMSC400+, MATH400+ or PHYS400+. To be chosen in consultation with the academic advisor."
 - [ ] **Materials Science and Engineering** (`09150`, Spring 2027 catalog, 6 requirements)
-  - Basic Sciences (Minimum grade of C-) / Additional Chemistry: no course list: "Additional Chemistry"
   - Area of Specialization (Minimum grade of C-): needs 1 of 4 parts: check that they really are alternatives
   - Technical Requirements (Minimum grade of C-) / 1 Upper Level Science course Chosen in consultation with the major adv: no course list: "1 Upper Level Science course Chosen in consultation with the major advisor."
   - Technical Requirements (Minimum grade of C-) / 2 Technical Electives Chosen in consultation with the major advisor.: no course list: "2 Technical Electives Chosen in consultation with the major advisor."
@@ -1069,8 +1056,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Global Health Option Courses / - Complete 12 credits (usually 4 courses). At least 6 credits must be : no course list: "- Complete 12 credits (usually 4 courses). At least 6 credits must be at the 300-Level or 400-Level. - To see the list of courses by term th"
   - Global Health Option Courses / Upper Level Check: no course list: "Upper Level Check"
 - [ ] **Kinesiology** (`08351`, Spring 2027 catalog, 5 requirements)
-  - Kinesiology - Supporting Major Courses / Complete an approved statistics course with a grade of C- or higher.: no course list: "Complete an approved statistics course with a grade of C- or higher."
-  - Kinesiology - Physical Activity / Complete 4 KNES Physical Activity courses with grades of C- or higher.: no course list: "Complete 4 KNES Physical Activity courses with grades of C- or higher. A wide variety of activity courses are offered every semester. Visit "
+  - Kinesiology - Supporting Major Courses / Complete an approved statistics course with a grade of C- or higher.: only STAT100 is known to count; the other choices are hidden
 - [ ] **Kinesiology - Biomechanics and Motor Control** (`HL03`, Spring 2027 catalog, 1 requirements)
 - [ ] **Kinesiology - Exercise Physiology** (`HL04`, Spring 2027 catalog, 1 requirements)
 - [ ] **Kinesiology - Sport, Commerce, and Culture** (`HL05`, Spring 2027 catalog, 1 requirements)

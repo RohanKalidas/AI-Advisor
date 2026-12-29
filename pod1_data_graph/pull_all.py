@@ -23,7 +23,7 @@ from pydantic import ValidationError
 
 from contract import Course
 from pod1_data_graph import pull_courses
-from pod1_data_graph.apply_trees import add_parsed_fields, other_texts
+from pod1_data_graph.apply_trees import accept_new_numbers, add_parsed_fields, new_numbers, other_texts
 from pod1_data_graph.merge_terms import merge_terms
 
 DATA = Path(__file__).parent / "data"
@@ -77,6 +77,29 @@ def write_dept(dept, records, data_dir=DATA):
     return parsed
 
 
+def update_old_numbers(data_dir=DATA):
+    """Let current course numbers satisfy prerequisites that still name dropped ones (PLSC401 asks for PLSC305,
+    which is PLSC205 now). Needs every department, so it runs after they're all written."""
+    files = {p: json.loads(p.read_text(encoding="utf-8")) for p in sorted(Path(data_dir).glob("courses_*_parsed.json"))}
+    everything = {c["course_id"]: c for cs in files.values() for c in cs}
+    new, changed = new_numbers(everything.values(), dropped_only=False), []
+
+    def with_it(node, cid):
+        return bool(node) and (node["kind"] == "course" and node["course_id"] == cid and node["concurrent_ok"]
+                               or any(with_it(ch, cid) for ch in node["children"]))
+    for path, cs in files.items():
+        before = len(changed)
+        for c in cs:
+            tree = accept_new_numbers(c["prereq_tree"], new, c["course_id"],
+                                      lambda cid: with_it(everything[cid]["prereq_tree"], c["course_id"])) if c.get("prereq_tree") else None
+            if tree and tree != c["prereq_tree"]:
+                c["prereq_tree"] = Course.model_validate({**c, "prereq_tree": tree}).model_dump(mode="json")["prereq_tree"]
+                changed.append(c["course_id"])
+        if len(changed) > before:
+            path.write_text(json.dumps(cs, indent=2), encoding="utf-8")
+    return changed
+
+
 def update_departments(depts, data_dir=DATA):
     path = Path(data_dir) / "departments.json"
     old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"source": pull_courses.API, "departments": []}
@@ -125,6 +148,7 @@ def main():
         print(f"wrote {len(by_dept)} departments; skipped {len(skipped)} invalid records")
         for s in skipped[:20]:
             print("  ", s["term"], s["course_id"], s["error"].splitlines()[0])
+    print(f"{len(update_old_numbers())} courses ask for an old course number; the current one counts now")
     report(everything)
 
 

@@ -126,9 +126,19 @@
        ]
       },
       {
-       "kind": "course",
-       "course_id": "BSCI106",
-       "min_grade": "C-"
+       "kind": "any_of",
+       "children": [
+        {
+         "min_grade": "C-",
+         "kind": "course",
+         "course_id": "BSCI160"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI106",
+         "min_grade": "C-"
+        }
+       ]
       },
       {
        "kind": "all_of",
@@ -303,9 +313,19 @@
        ]
       },
       {
-       "kind": "course",
-       "course_id": "SOCY441",
-       "min_grade": "C-"
+       "kind": "any_of",
+       "children": [
+        {
+         "min_grade": "C-",
+         "kind": "course",
+         "course_id": "SOCY241"
+        },
+        {
+         "kind": "course",
+         "course_id": "SOCY441",
+         "min_grade": "C-"
+        }
+       ]
       }
      ],
      "label": "Complete the following courses with a grade of C- or higher."
@@ -430,7 +450,9 @@
       "GVPT200",
       "GVPT273",
       "PUAF201",
-      "URSP250"
+      "URSP250",
+      "ANTH451",
+      "ANTH416"
      ],
      "credits": 12.0,
      "min_grade": "C-"

@@ -438,11 +438,28 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "course",
-      "course_id": "LARC141",
+      "kind": "any_of",
+      "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "LARC230",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "LARC141",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
       "text": null
     },
     "coreq_ids": [
@@ -480,19 +497,53 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "LARC320",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "LARC411",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "LARC320",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         },
         {
-          "kind": "course",
-          "course_id": "LARC340",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "LARC231",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "LARC340",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         }
       ],
@@ -578,11 +629,28 @@
           "text": null
         },
         {
-          "kind": "course",
-          "course_id": "LARC412",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "LARC415",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "LARC412",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         }
       ],
@@ -684,11 +752,28 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "course",
-      "course_id": "LARC412",
+      "kind": "any_of",
+      "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "LARC415",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "LARC412",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],
@@ -951,19 +1036,53 @@
           "text": null
         },
         {
-          "kind": "course",
-          "course_id": "LARC340",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "LARC231",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "LARC340",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         },
         {
-          "kind": "course",
-          "course_id": "LARC341",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "LARC331",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "LARC341",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         }
       ],
@@ -1095,45 +1214,36 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "PLSC253",
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "PLSC253",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "LARC220",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                }
-              ],
+              "children": [],
               "text": null
             },
             {
               "kind": "course",
-              "course_id": "LARC620",
+              "course_id": "LARC220",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
               "text": null
             }
           ],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "LARC620",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {
@@ -1221,11 +1331,28 @@
           "text": null
         },
         {
-          "kind": "course",
-          "course_id": "LARC341",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "LARC331",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "LARC341",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         }
       ],

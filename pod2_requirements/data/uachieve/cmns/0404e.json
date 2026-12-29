@@ -117,8 +117,17 @@
          "course_id": "BSCI440"
         },
         {
-         "kind": "course",
-         "course_id": "BSCI441"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI451"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI441"
+          }
+         ]
         }
        ]
       },
@@ -144,8 +153,17 @@
        "course_id": "BSCI455"
       },
       {
-       "kind": "course",
-       "course_id": "BSCI474"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HLSC374"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI474"
+        }
+       ]
       },
       {
        "kind": "all_of",
@@ -553,7 +571,8 @@
         "BCHM464",
         "BCHM465",
         "BSCI378H",
-        "BSCI398H"
+        "BSCI398H",
+        "HLSC374"
        ],
        "credits": 10.0,
        "label": "Area Courses"
@@ -722,7 +741,8 @@
         "CHEM481",
         "CHEM482",
         "CHEM483",
-        "CHEM484"
+        "CHEM484",
+        "HLSC374"
        ],
        "credits": 3.0,
        "label": "Enrichment"

@@ -320,8 +320,17 @@
        "kind": "all_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "BSCI283"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI283"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI223"
+          }
+         ]
         },
         {
          "kind": "course",
@@ -553,7 +562,9 @@
         "CHEM481",
         "CHEM482",
         "CHEM483",
-        "CHEM484"
+        "CHEM484",
+        "BSCI381",
+        "HLSC374"
        ],
        "credits": 3.0,
        "label": "Enrichment"

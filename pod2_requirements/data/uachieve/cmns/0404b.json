@@ -136,8 +136,17 @@
        "course_id": "BSCI467"
       },
       {
-       "kind": "course",
-       "course_id": "BSCI474"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HLSC374"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI474"
+        }
+       ]
       },
       {
        "kind": "course",
@@ -293,8 +302,17 @@
        "course_id": "BSCI467"
       },
       {
-       "kind": "course",
-       "course_id": "BSCI474"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HLSC374"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI474"
+        }
+       ]
       },
       {
        "kind": "course",
@@ -653,7 +671,9 @@
       "BSCI487",
       "BSCI493",
       "BSCI494",
-      "BSCI497"
+      "BSCI497",
+      "BSCI374",
+      "HLSC374"
      ],
      "n": 2,
      "label": "400-level area courses (2 courses minimum)"
@@ -823,7 +843,9 @@
       "CHEM481",
       "CHEM482",
       "CHEM483",
-      "CHEM484"
+      "CHEM484",
+      "BSCI381",
+      "HLSC374"
      ],
      "credits": 3.0,
      "label": "Enrichment"
@@ -1001,7 +1023,9 @@
       "CHEM481",
       "CHEM482",
       "CHEM483",
-      "CHEM484"
+      "CHEM484",
+      "HLSC374",
+      "BSCI381"
      ],
      "credits": 8.0,
      "label": "The rest of the requirement"

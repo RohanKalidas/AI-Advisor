@@ -1,19 +1,5 @@
 [
  {
-  "requirement_id": "women-gender-and-sexuality-studies-39-upper-level-credit-requirement",
-  "name": "Women, Gender and Sexuality Studies: ARHU 39 Upper-level Credit Requirement",
-  "category": "major",
-  "program": "Women-Gender-and-Sexuality-Studies-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "text",
-   "text": "At least 39 credits of 300-level or higher courses in the whole degree."
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": true
- },
- {
   "requirement_id": "women-gender-and-sexuality-studies-global-engagement-requirement",
   "name": "Women, Gender and Sexuality Studies: ARHU Global Engagement Requirement",
   "category": "major",
@@ -1607,7 +1593,21 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "women-gender-and-sexuality-studies-39-upper-level-credit-requirement",
+  "name": "Women, Gender and Sexuality Studies: ARHU 39 Upper-level Credit Requirement",
+  "category": "major",
+  "program": "Women-Gender-and-Sexuality-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "At least 39 credits of 300-level or higher courses in the whole degree."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
  },
  {
   "requirement_id": "women-gender-and-sexuality-studies-freshman-orientation-requirement",
@@ -1858,7 +1858,8 @@
           "SOCY470",
           "SPAN412",
           "SPAN433",
-          "SPAN471"
+          "SPAN471",
+          "AAST420"
          ],
          "credits": 6.0,
          "patterns": [

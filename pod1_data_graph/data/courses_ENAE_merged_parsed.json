@@ -2635,43 +2635,18 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
+              "kind": "other",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "A programming course such as (ENAE202 or similar)"
-                },
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "a linear algebra course such as MATH240"
-                }
-              ],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "MATH461",
-              "min_grade": null,
-              "concurrent_ok": false,
               "children": [],
-              "text": null
+              "text": "A programming course such as (ENAE202 or similar)"
             },
             {
               "kind": "other",
@@ -2679,10 +2654,26 @@
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": "similare"
+              "text": "a linear algebra course such as MATH240"
             }
           ],
           "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH461",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "similare"
         },
         {
           "kind": "other",
@@ -4741,43 +4732,18 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
+              "kind": "other",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "A programming course such as (ENAE202 or similar)"
-                },
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "a linear algebra course such as MATH240"
-                }
-              ],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "MATH461",
-              "min_grade": null,
-              "concurrent_ok": false,
               "children": [],
-              "text": null
+              "text": "A programming course such as (ENAE202 or similar)"
             },
             {
               "kind": "other",
@@ -4785,10 +4751,26 @@
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": "similare"
+              "text": "a linear algebra course such as MATH240"
             }
           ],
           "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MATH461",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "similare"
         },
         {
           "kind": "other",

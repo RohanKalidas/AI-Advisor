@@ -142,8 +142,17 @@
        "course_id": "CPPL200"
       },
       {
-       "kind": "course",
-       "course_id": "BSCV191"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CPCV225"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCV191"
+        }
+       ]
       },
       {
        "kind": "any_of",

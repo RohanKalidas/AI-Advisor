@@ -148,12 +148,30 @@
        "course_id": "PLSC201"
       },
       {
-       "kind": "course",
-       "course_id": "PLSC204"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "INAG250"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC204"
+        }
+       ]
       },
       {
-       "kind": "course",
-       "course_id": "PLSC275"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AGST275"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC275"
+        }
+       ]
       },
       {
        "kind": "course",

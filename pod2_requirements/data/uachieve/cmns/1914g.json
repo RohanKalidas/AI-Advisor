@@ -70,25 +70,30 @@
        "kind": "any_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "PHYS272"
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PHYS272"
+          },
+          {
+           "kind": "course",
+           "course_id": "PHYS273"
+          }
+         ]
         },
         {
-         "kind": "course",
-         "course_id": "PHYS260"
-        }
-       ]
-      },
-      {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "PHYS273"
-        },
-        {
-         "kind": "course",
-         "course_id": "PHYS270"
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PHYS260"
+          },
+          {
+           "kind": "course",
+           "course_id": "PHYS270"
+          }
+         ]
         }
        ]
       },

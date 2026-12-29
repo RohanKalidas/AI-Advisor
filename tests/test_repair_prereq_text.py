@@ -6,7 +6,7 @@ umd.io cuts some prerequisite sentences at the first period of "e.g." / "i.e.": 
 import pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from pod1_data_graph.apply_trees import repair_prereq_text
+from pod1_data_graph.apply_trees import accept_new_numbers, new_numbers, repair_prereq_text
 
 
 def test_fragment_in_the_middle_of_additional_info_is_joined():
@@ -77,3 +77,26 @@ def test_the_course_data_has_the_joined_prerequisites():
     done = StudentProfile(courses=[TakenCourse(course_id=c, grade="A", credits=3) for c in ("CHEM131", "CHEM132", "CHEM135")])
     assert check("BSCI330", done).status == "not_eligible"        # still needs BSCI170 and BSCI171, or BSCI105
     assert check("CHEM481", done).status == "not_eligible"        # still needs MATH141 and physics
+
+
+def _record(cid, prereq=None, formerly=None, credit=None, name="A course"):
+    return {"course_id": cid, "name": name, "raw": {"prereqs": prereq, "formerly": formerly, "credit_granted_for": credit}}
+
+
+def test_old_course_numbers_lead_to_the_current_ones():
+    courses = [_record("PLSC205", formerly="PLSC305."), _record("ENCE201"),
+               _record("ENCE203", formerly="ENCE201.", credit="ENCE201 or ENCE203."),
+               _record("HIST200", name="Other"), _record("HIST400", formerly="HIST200.")]
+    assert new_numbers(courses) == {"PLSC305": ["PLSC205"]}
+    # ENCE201 is still in the data from an earlier term. HIST200 is now used for a different course.
+    assert new_numbers(courses, dropped_only=False) == {"PLSC305": ["PLSC205"], "ENCE201": ["ENCE203"]}
+
+
+def test_a_prerequisite_accepts_the_current_number():
+    course = lambda cid: {"kind": "course", "course_id": cid, "min_grade": "C-", "concurrent_ok": False, "children": []}
+    tree = accept_new_numbers(course("PLSC305"), {"PLSC305": ["PLSC205"]})
+    assert [(c["course_id"], c["min_grade"]) for c in tree["children"]] == [("PLSC205", "C-"), ("PLSC305", "C-")]
+    assert accept_new_numbers(tree, {"PLSC305": ["PLSC205"]}) == tree          # safe to run twice
+    # A course never becomes its own prerequisite, and two courses that go together may be taken together.
+    assert accept_new_numbers(course("LARC141"), {"LARC141": ["LARC230"]}, "LARC230") == course("LARC141")
+    assert accept_new_numbers(course("LARC141"), {"LARC141": ["LARC230"]}, "LARC265", lambda c: True)["children"][0]["concurrent_ok"]

@@ -1,170 +1,5 @@
 [
  {
-  "requirement_id": "english-language-and-literature-39-upper-level-credit-requirement",
-  "name": "English Language and Literature: ARHU 39 Upper-level Credit Requirement",
-  "category": "major",
-  "program": "English-Language-and-Literature-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "text",
-   "text": "At least 39 credits of 300-level or higher courses in the whole degree."
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": true
- },
- {
-  "requirement_id": "english-language-and-literature-element-5-perspectives-methods-and-writing",
-  "name": "English Language and Literature: Element 5 > Perspectives, Methods, and Writing",
-  "category": "major",
-  "program": "English-Language-and-Literature-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "all_of",
-   "children": [
-    {
-     "kind": "pool",
-     "include": [
-      "ENGL370",
-      "ENGL373",
-      "ENGL388C",
-      "ENGL388D",
-      "ENGL388M",
-      "ENGL388P",
-      "ENGL388T",
-      "ENGL388V",
-      "ENGL388W",
-      "ENGL390",
-      "ENGL391",
-      "ENGL392",
-      "ENGL393",
-      "ENGL394",
-      "ENGL395",
-      "ENGL398A",
-      "ENGL398B",
-      "ENGL398C",
-      "ENGL398E",
-      "ENGL398L",
-      "ENGL398N",
-      "ENGL398R",
-      "ENGL398V",
-      "ENGL439D",
-      "ENGL439K",
-      "ENGL478A",
-      "ENGL479W",
-      "ENGL488G",
-      "ENGL493",
-      "ENGL494",
-      "ENGL497"
-     ],
-     "n": 1,
-     "label": "1 course in Advanced Writing"
-    },
-    {
-     "kind": "pool",
-     "include": [
-      "ENGL282",
-      "ENGL290",
-      "ENGL291",
-      "ENGL297",
-      "ENGL361",
-      "ENGL384",
-      "ENGL378O",
-      "ENGL439D",
-      "ENGL469Q",
-      "ENGL491",
-      "ENGL493"
-     ],
-     "n": 1,
-     "label": "1 course in Methods"
-    },
-    {
-     "kind": "pool",
-     "include": [
-      "ENGL234",
-      "ENGL235",
-      "ENGL250",
-      "ENGL265",
-      "ENGL289I",
-      "ENGL316",
-      "ENGL318B",
-      "ENGL329G",
-      "ENGL349J",
-      "ENGL358F",
-      "ENGL361",
-      "ENGL368B",
-      "ENGL368G",
-      "ENGL378J",
-      "ENGL378Z",
-      "ENGL428K",
-      "ENGL439D",
-      "ENGL462"
-     ],
-     "n": 1,
-     "label": "1 course in Differences and Diasporas"
-    }
-   ]
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": true
- },
- {
-  "requirement_id": "english-language-and-literature-at-least-12-credits-of-400",
-  "name": "English Language and Literature: At least 12 credits of 400 level ENGL",
-  "category": "major",
-  "program": "English-Language-and-Literature-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "pool",
-   "patterns": [
-    "ENGL4**"
-   ],
-   "credits": 12,
-   "label": "At least 12 credits of 400 level ENGL"
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": true
- },
- {
-  "requirement_id": "english-language-and-literature-30-credits-of-300-400-level-engl",
-  "name": "English Language and Literature: 30 credits of 300/400 level ENGL",
-  "category": "major",
-  "program": "English-Language-and-Literature-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "pool",
-   "patterns": [
-    "ENGL3**",
-    "ENGL4**"
-   ],
-   "credits": 30,
-   "label": "30 credits of 300/400 level ENGL"
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": true
- },
- {
-  "requirement_id": "english-language-and-literature-a-total-of-36-credits-from",
-  "name": "English Language and Literature: A total of 36 credits from any English Language and Literature (ENGL) course.",
-  "category": "major",
-  "program": "English-Language-and-Literature-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "pool",
-   "patterns": [
-    "ENGL***"
-   ],
-   "credits": 36,
-   "label": "A total of 36 credits from any English Language and Literature (ENGL) course."
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": true
- },
- {
   "requirement_id": "english-language-and-literature-global-engagement-requirement",
   "name": "English Language and Literature: ARHU Global Engagement Requirement",
   "category": "major",
@@ -1758,7 +1593,172 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "english-language-and-literature-39-upper-level-credit-requirement",
+  "name": "English Language and Literature: ARHU 39 Upper-level Credit Requirement",
+  "category": "major",
+  "program": "English-Language-and-Literature-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "At least 39 credits of 300-level or higher courses in the whole degree."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "english-language-and-literature-element-5-perspectives-methods-and-writing",
+  "name": "English Language and Literature: Element 5 > Perspectives, Methods, and Writing",
+  "category": "major",
+  "program": "English-Language-and-Literature-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ENGL370",
+      "ENGL373",
+      "ENGL388C",
+      "ENGL388D",
+      "ENGL388M",
+      "ENGL388P",
+      "ENGL388T",
+      "ENGL388V",
+      "ENGL388W",
+      "ENGL390",
+      "ENGL391",
+      "ENGL392",
+      "ENGL393",
+      "ENGL394",
+      "ENGL395",
+      "ENGL398A",
+      "ENGL398B",
+      "ENGL398C",
+      "ENGL398E",
+      "ENGL398L",
+      "ENGL398N",
+      "ENGL398R",
+      "ENGL398V",
+      "ENGL439D",
+      "ENGL439K",
+      "ENGL478A",
+      "ENGL479W",
+      "ENGL488G",
+      "ENGL493",
+      "ENGL494",
+      "ENGL497"
+     ],
+     "n": 1,
+     "label": "1 course in Advanced Writing"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENGL282",
+      "ENGL290",
+      "ENGL291",
+      "ENGL297",
+      "ENGL361",
+      "ENGL384",
+      "ENGL378O",
+      "ENGL439D",
+      "ENGL469Q",
+      "ENGL491",
+      "ENGL493"
+     ],
+     "n": 1,
+     "label": "1 course in Methods"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENGL234",
+      "ENGL235",
+      "ENGL250",
+      "ENGL265",
+      "ENGL289I",
+      "ENGL316",
+      "ENGL318B",
+      "ENGL329G",
+      "ENGL349J",
+      "ENGL358F",
+      "ENGL361",
+      "ENGL368B",
+      "ENGL368G",
+      "ENGL378J",
+      "ENGL378Z",
+      "ENGL428K",
+      "ENGL439D",
+      "ENGL462"
+     ],
+     "n": 1,
+     "label": "1 course in Differences and Diasporas"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "english-language-and-literature-at-least-12-credits-of-400",
+  "name": "English Language and Literature: At least 12 credits of 400 level ENGL",
+  "category": "major",
+  "program": "English-Language-and-Literature-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ENGL4**"
+   ],
+   "credits": 12,
+   "label": "At least 12 credits of 400 level ENGL"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "english-language-and-literature-30-credits-of-300-400-level-engl",
+  "name": "English Language and Literature: 30 credits of 300/400 level ENGL",
+  "category": "major",
+  "program": "English-Language-and-Literature-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ENGL3**",
+    "ENGL4**"
+   ],
+   "credits": 30,
+   "label": "30 credits of 300/400 level ENGL"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "english-language-and-literature-a-total-of-36-credits-from",
+  "name": "English Language and Literature: A total of 36 credits from any English Language and Literature (ENGL) course.",
+  "category": "major",
+  "program": "English-Language-and-Literature-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ENGL***"
+   ],
+   "credits": 36,
+   "label": "A total of 36 credits from any English Language and Literature (ENGL) course."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
  },
  {
   "requirement_id": "english-language-and-literature-freshman-orientation-requirement",

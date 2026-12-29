@@ -154,8 +154,17 @@
        ]
       },
       {
-       "kind": "course",
-       "course_id": "BSCI106"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI106"
+        }
+       ]
       },
       {
        "kind": "all_of",
@@ -214,12 +223,17 @@
        ]
       },
       {
-       "kind": "course",
-       "course_id": "AREC240"
-      },
-      {
-       "kind": "course",
-       "course_id": "AREC241"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AREC240"
+        },
+        {
+         "kind": "course",
+         "course_id": "AREC241"
+        }
+       ]
       },
       {
        "kind": "course",
@@ -464,7 +478,8 @@
       "HIST405",
       "SOCY305",
       "SOCY333",
-      "SOCY410"
+      "SOCY410",
+      "GEOG272"
      ],
      "credits": 12.0,
      "label": "Area 1 - Social Science"
