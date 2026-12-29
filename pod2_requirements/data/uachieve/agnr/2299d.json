@@ -45,18 +45,47 @@
      "children": [
       {
        "kind": "course",
-       "course_id": "MATH140"
+       "course_id": "MATH120"
       },
       {
-       "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+       "kind": "course",
+       "course_id": "MATH136"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
       }
      ],
      "label": "Calculus"
     },
     {
-     "kind": "text",
-     "text": "Statistics (1 course). STAT400 would count, but the audit didn't list the other choices.",
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BIOM301"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY201"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC200"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG306"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON321"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT400"
+      }
+     ],
      "label": "Statistics"
     },
     {

@@ -209,7 +209,9 @@ def _settle(rule, have, picked):
         best = sorted((c, i) for c, i in costs if c is not None)[:n]
         chosen = [rule.children[i] for _, i in sorted(best, key=lambda b: b[1])]
         # Worth telling the student about when there was a real choice between named parts.
-        if len(best) < len(rule.children) and all(ch.label for ch in rule.children):
+        # "3 of these 4 periods" isn't a choice of path, so it isn't worth a message.
+        if (len(best) < len(rule.children) and all(ch.label for ch in rule.children)
+                and all(ch.kind in ("all_of", "text") for ch in rule.children)):
             picked += [ch.label for ch in chosen]
         chosen = [_settle(ch, have, picked) for ch in chosen]
         if not chosen:
@@ -236,6 +238,33 @@ def _specific_first(requirements):
     """Requirements that name their courses, then ones that accept any course of a kind, so "any
     400-level elective" never uses up a course that something else needs by name."""
     return sorted(requirements, key=lambda r: bool(_pools(r.rule)))
+
+
+def _fair_order(requirements, programs, have, credits_map, grades):
+    """The order to check requirements in. A course counts once, so which requirement claims it first matters:
+    if ENSP306 or ENSP330 could meet one requirement and only ENSP306 another, the second should go first.
+    Tries the usual order, then the pickiest requirements first, and keeps whichever leaves fewer unmet."""
+    usual = _specific_first(requirements)
+    mine = [r for r in usual if r.verified and not r.allow_overlap and (r.program is None or r.program in programs)]
+
+    def unmet(order):
+        left, count = set(have), 0
+        for r in order:
+            state, used = _rule_state(r.rule, left, credits_map, grades)
+            left -= used
+            count += state == "unsatisfied"
+        return count
+
+    def choices(r):
+        return min((sum(pool_matches(p, cid) for cid in have) for p in _pools(r.rule)), default=0)
+
+    if not any(_pools(r.rule) for r in mine) or not unmet(mine):
+        return usual
+    picky = sorted(mine, key=lambda r: (bool(_pools(r.rule)), choices(r)))
+    if unmet(picky) >= unmet(mine):
+        return usual
+    rest = iter(picky)
+    return [next(rest) if r in mine else r for r in usual]
 
 
 SEASONS = {1: "Spring", 8: "Fall"}    # first version plans spring and fall only
@@ -586,7 +615,7 @@ class Planner:
         status = {}
         gen_ed_missing = self._gen_ed_needs(profile, out).missing_codes() if self.gen_ed else set()
 
-        for req in _specific_first(self.requirements):
+        for req in _fair_order(self.requirements, profile.programs, have, credit_map, grades):
             if req.program is not None and req.program not in profile.programs:
                 continue
 
@@ -798,7 +827,7 @@ class Planner:
                         if any(_same_credit(self.courses[cid], other) for other in grades):
                             continue
                         # A wildcard shouldn't pick another version of a course the plan has, or ENGL101 as an elective.
-                        if cid not in (pool.include or []) and (cid[4] == "1" and any(p.endswith("***") for p in pool.patterns or [])
+                        if cid not in (pool.include or []) and (cid[4] > "4" or cid[4] == "1" and any(p.endswith("***") for p in pool.patterns or [])
                                                                 or any(cid[:7] == other[:7] for other in grades)):
                             continue
                         mine.append(cid)

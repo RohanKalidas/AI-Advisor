@@ -8,7 +8,19 @@
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/psychology/neuroscience-major/",
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/information/information-science-major/",
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/information/social-data-science-major/",
-  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/economics/economics-major/"
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/economics/economics-major/",
+  "https://english.umd.edu/sites/default/files/2025-11/Spring%202026%20English%20Major%20Boilerplate%2011.07.25.pdf",
+  "https://ece.umd.edu/undergraduate/degrees/bs-computer-engineering/technical-electives-0",
+  "https://ece.umd.edu/undergraduate/degrees/bs-electrical-engineering/technical-electives",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/environmental-science-policy/environmental-science-policy-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/environmental-science-technology/environmental-science-technology-major/index.html",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/public-policy/global-and-foreign-policy-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/social-studies-education-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/world-language-education-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/communication/communication-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/anthropology/anthropology-major/",
+  "https://merrill.umd.edu/degrees-programs/bachelors-degree",
+  "https://merrill.umd.edu/degrees-programs/bachelors-degree/undergraduate-advising"
  ],
  "lists": {
   "A-BMGT-LLCR-1": {
@@ -603,6 +615,1401 @@
     ]
    },
    "label": "Principles of Biology lectures"
+  },
+  "A-ENGL-ELM2-B": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL302",
+     "ENGL308E",
+     "ENGL377",
+     "ENGL430",
+     "ENGL478A"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-ELM2-18": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL311",
+     "ENGL430",
+     "ENGL439K"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-ELM2-19": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL222",
+     "ENGL234",
+     "ENGL251",
+     "ENGL255",
+     "ENGL316",
+     "ENGL349J",
+     "ENGL439D",
+     "ENGL439K"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-ELM2-MC": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL222",
+     "ENGL234",
+     "ENGL235",
+     "ENGL251",
+     "ENGL255",
+     "ENGL265",
+     "ENGL289I",
+     "ENGL289Q",
+     "ENGL316",
+     "ENGL349J",
+     "ENGL358F",
+     "ENGL361",
+     "ENGL368B",
+     "ENGL368G",
+     "ENGL377",
+     "ENGL378A",
+     "ENGL378J",
+     "ENGL378Z",
+     "ENGL428D",
+     "ENGL428K",
+     "ENGL437",
+     "ENGL469Q",
+     "ENGL479F",
+     "ENGL479W"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-TRACK1A": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL241",
+     "ENGL243",
+     "ENGL246",
+     "ENGL251",
+     "ENGL256",
+     "ENGL257",
+     "ENGL289I",
+     "ENGL289Q",
+     "ENGL308E",
+     "ENGL368B",
+     "ENGL368G",
+     "ENGL377",
+     "ENGL378A",
+     "ENGL378J",
+     "ENGL428D",
+     "ENGL439D",
+     "ENGL462",
+     "ENGL469Q",
+     "ENGL478A",
+     "ENGL479F",
+     "ENGL479W"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-TRACK1B": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL222",
+     "ENGL234",
+     "ENGL235",
+     "ENGL302",
+     "ENGL311",
+     "ENGL316",
+     "ENGL349J",
+     "ENGL358F",
+     "ENGL378J",
+     "ENGL428K",
+     "ENGL430",
+     "ENGL437"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-TRACK1C": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL241",
+     "ENGL243",
+     "ENGL246",
+     "ENGL251",
+     "ENGL256",
+     "ENGL257",
+     "ENGL289I",
+     "ENGL289Q",
+     "ENGL308E",
+     "ENGL368B",
+     "ENGL368G",
+     "ENGL377",
+     "ENGL378A",
+     "ENGL378J",
+     "ENGL428D",
+     "ENGL439D",
+     "ENGL462",
+     "ENGL469Q",
+     "ENGL478A",
+     "ENGL479F",
+     "ENGL479W",
+     "ENGL222",
+     "ENGL234",
+     "ENGL235",
+     "ENGL302",
+     "ENGL311",
+     "ENGL316",
+     "ENGL349J",
+     "ENGL358F",
+     "ENGL428K",
+     "ENGL430",
+     "ENGL437",
+     "ENGL250",
+     "ENGL255",
+     "ENGL265",
+     "ENGL439K"
+    ],
+    "n": 2
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-TRACK2A": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL264",
+     "ENGL282",
+     "ENGL290",
+     "ENGL294",
+     "ENGL378Z",
+     "ENGL384",
+     "ENGL488G",
+     "ENGL491"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-TRACK2B": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL291",
+     "ENGL292",
+     "ENGL293",
+     "ENGL297",
+     "ENGL361",
+     "ENGL378O",
+     "ENGL388C",
+     "ENGL388D",
+     "ENGL388M",
+     "ENGL388P",
+     "ENGL388T",
+     "ENGL388V",
+     "ENGL388W",
+     "ENGL390",
+     "ENGL391",
+     "ENGL392",
+     "ENGL393",
+     "ENGL394",
+     "ENGL395",
+     "ENGL398A",
+     "ENGL398B",
+     "ENGL398C",
+     "ENGL398E",
+     "ENGL398L",
+     "ENGL398N",
+     "ENGL398R",
+     "ENGL398V",
+     "ENGL488G",
+     "ENGL491",
+     "ENGL493",
+     "ENGL494",
+     "ENGL497"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-TRACK2C": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL264",
+     "ENGL282",
+     "ENGL290",
+     "ENGL294",
+     "ENGL378Z",
+     "ENGL384",
+     "ENGL488G",
+     "ENGL491",
+     "ENGL291",
+     "ENGL292",
+     "ENGL293",
+     "ENGL297",
+     "ENGL361",
+     "ENGL378O",
+     "ENGL388C",
+     "ENGL388D",
+     "ENGL388M",
+     "ENGL388P",
+     "ENGL388T",
+     "ENGL388V",
+     "ENGL388W",
+     "ENGL390",
+     "ENGL391",
+     "ENGL392",
+     "ENGL393",
+     "ENGL394",
+     "ENGL395",
+     "ENGL398A",
+     "ENGL398B",
+     "ENGL398C",
+     "ENGL398E",
+     "ENGL398L",
+     "ENGL398N",
+     "ENGL398R",
+     "ENGL398V",
+     "ENGL493",
+     "ENGL494",
+     "ENGL497"
+    ],
+    "n": 2
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-TRACK3A": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL378J",
+     "ENGL388D"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-TRACK3B": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL329R",
+     "ENGL361",
+     "ENGL368B",
+     "ENGL378Z",
+     "ENGL462"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-TRACK3C": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL245",
+     "ENGL275",
+     "ENGL289I",
+     "ENGL308E",
+     "ENGL329G",
+     "ENGL329R",
+     "ENGL354",
+     "ENGL378J",
+     "ENGL378Z",
+     "ENGL479F"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-TRACK3D": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL290",
+     "ENGL293",
+     "ENGL294",
+     "ENGL295",
+     "ENGL318B",
+     "ENGL329G",
+     "ENGL378Z",
+     "ENGL388D",
+     "ENGL388T",
+     "ENGL491"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-TRACK4A": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "ENGL271"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENGL272"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENGL273"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENGL274"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENGL275"
+     }
+    ]
+   }
+  },
+  "A-ENGL-TRACK4B": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "ENGL352"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENGL353"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENGL354"
+     }
+    ]
+   }
+  },
+  "A-ENGL-TRACK4C": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "ENGL469+"
+    ],
+    "n": 1
+   }
+  },
+  "A-ENGL-PMW-AW": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL370",
+     "ENGL373",
+     "ENGL388C",
+     "ENGL388D",
+     "ENGL388M",
+     "ENGL388P",
+     "ENGL388T",
+     "ENGL388V",
+     "ENGL388W",
+     "ENGL390",
+     "ENGL391",
+     "ENGL392",
+     "ENGL393",
+     "ENGL394",
+     "ENGL395",
+     "ENGL398A",
+     "ENGL398B",
+     "ENGL398C",
+     "ENGL398E",
+     "ENGL398L",
+     "ENGL398N",
+     "ENGL398R",
+     "ENGL398V",
+     "ENGL439D",
+     "ENGL439K",
+     "ENGL478A",
+     "ENGL479W",
+     "ENGL488G",
+     "ENGL493",
+     "ENGL494",
+     "ENGL497"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-PMW-M": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL282",
+     "ENGL290",
+     "ENGL291",
+     "ENGL297",
+     "ENGL361",
+     "ENGL384",
+     "ENGL378O",
+     "ENGL439D",
+     "ENGL469Q",
+     "ENGL491",
+     "ENGL493"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-ENGL-PMW-DD": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENGL234",
+     "ENGL235",
+     "ENGL250",
+     "ENGL265",
+     "ENGL289I",
+     "ENGL316",
+     "ENGL318B",
+     "ENGL329G",
+     "ENGL349J",
+     "ENGL358F",
+     "ENGL361",
+     "ENGL368B",
+     "ENGL368G",
+     "ENGL378J",
+     "ENGL378Z",
+     "ENGL428K",
+     "ENGL439D",
+     "ENGL462"
+    ],
+    "n": 1
+   },
+   "gap": "from the English department's Spring 2026 list, which changes every term"
+  },
+  "A-CMPE-CAT-A": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "include": [
+       "MATH241",
+       "MATH401",
+       "MATH402",
+       "MATH403",
+       "MATH405",
+       "MATH406",
+       "MATH410",
+       "MATH411",
+       "MATH423",
+       "MATH461",
+       "MATH462",
+       "MATH463",
+       "MATH464",
+       "CMSC456",
+       "CMSC460",
+       "CMSC466",
+       "CMSC475",
+       "PHYS270",
+       "PHYS271",
+       "PHYS420"
+      ],
+      "credits": 6
+     },
+     {
+      "kind": "text",
+      "text": "At least 3 of the Category A credits must be at the 400 level."
+     }
+    ]
+   }
+  },
+  "A-CMPE-CAT-B": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "CMSC414",
+     "CMSC416",
+     "CMSC417",
+     "CMSC420",
+     "CMSC421",
+     "CMSC422",
+     "CMSC423",
+     "CMSC424",
+     "CMSC425",
+     "CMSC426",
+     "CMSC427",
+     "CMSC430",
+     "CMSC433",
+     "CMSC434",
+     "CMSC436",
+     "CMSC451",
+     "CMSC452",
+     "CMSC457",
+     "CMSC460",
+     "CMSC466",
+     "CMSC474",
+     "CMSC475"
+    ],
+    "credits": 3
+   }
+  },
+  "A-CMPE-CAT-C": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENEE322",
+     "ENEE323",
+     "ENEE382",
+     "ENEE411",
+     "ENEE413",
+     "ENEE420",
+     "ENEE425",
+     "ENEE426",
+     "ENEE429Z",
+     "ENEE435",
+     "ENEE436",
+     "ENEE439G",
+     "ENEE440",
+     "ENEE452",
+     "ENEE457",
+     "ENEE459C",
+     "ENEE459P",
+     "ENEE460",
+     "ENEE464",
+     "ENEE474",
+     "ENEE475",
+     "ENEE476",
+     "ENEE484",
+     "ENEE491",
+     "ENEE492"
+    ],
+    "credits": 6
+   }
+  },
+  "A-CMPE-CAT-D": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENEE415",
+     "ENEE416",
+     "ENEE427",
+     "ENEE445",
+     "ENEE459B",
+     "ENEE459L",
+     "ENEE461",
+     "ENEE473",
+     "ENEE493"
+    ],
+    "credits": 2
+   }
+  },
+  "A-CMPE-CAT-E": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENEE408A",
+     "ENEE408C",
+     "ENEE408D",
+     "ENEE408I",
+     "ENEE408J",
+     "ENEE408M",
+     "ENEE408N",
+     "ENEE408V",
+     "ENEE408W",
+     "CMSC435"
+    ],
+    "credits": 3
+   }
+  },
+  "A-ENEE-MAJ3-1": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENEE411",
+     "ENEE413",
+     "ENEE420",
+     "ENEE425",
+     "ENEE426",
+     "ENEE429Z",
+     "ENEE435",
+     "ENEE436",
+     "ENEE439G",
+     "ENEE440",
+     "ENEE446",
+     "ENEE452",
+     "ENEE457",
+     "ENEE459C",
+     "ENEE459P",
+     "ENEE460",
+     "ENEE464",
+     "ENEE474",
+     "ENEE475",
+     "ENEE476",
+     "ENEE484",
+     "ENEE489R",
+     "ENEE489W",
+     "ENEE491",
+     "ENEE492"
+    ],
+    "credits": 3
+   }
+  },
+  "A-ENEE-MAJ3-2": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENEE415",
+     "ENEE416",
+     "ENEE427",
+     "ENEE445",
+     "ENEE459B",
+     "ENEE459L",
+     "ENEE461",
+     "ENEE473",
+     "ENEE486",
+     "ENEE493"
+    ],
+    "credits": 2
+   }
+  },
+  "A-ENEE-MAJ3-3": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENEE408A",
+     "ENEE408C",
+     "ENEE408D",
+     "ENEE408I",
+     "ENEE408J",
+     "ENEE408M",
+     "ENEE408N",
+     "ENEE408V",
+     "ENEE408W"
+    ],
+    "credits": 3
+   }
+  },
+  "A-ENEE-TECH4": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "ENEE411",
+     "ENEE413",
+     "ENEE420",
+     "ENEE425",
+     "ENEE426",
+     "ENEE429Z",
+     "ENEE435",
+     "ENEE436",
+     "ENEE439G",
+     "ENEE440",
+     "ENEE446",
+     "ENEE452",
+     "ENEE457",
+     "ENEE459C",
+     "ENEE459P",
+     "ENEE460",
+     "ENEE464",
+     "ENEE474",
+     "ENEE475",
+     "ENEE476",
+     "ENEE484",
+     "ENEE489R",
+     "ENEE489W",
+     "ENEE491",
+     "ENEE492",
+     "ENEE415",
+     "ENEE416",
+     "ENEE427",
+     "ENEE445",
+     "ENEE459B",
+     "ENEE459L",
+     "ENEE461",
+     "ENEE473",
+     "ENEE486",
+     "ENEE493",
+     "ENEE408A",
+     "ENEE408C",
+     "ENEE408D",
+     "ENEE408I",
+     "ENEE408J",
+     "ENEE408M",
+     "ENEE408N",
+     "ENEE408V",
+     "ENEE408W"
+    ],
+    "credits": 6
+   }
+  },
+  "A-ENEE-TECH5": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "include": [
+       "ENEE411",
+       "ENEE413",
+       "ENEE420",
+       "ENEE425",
+       "ENEE426",
+       "ENEE429Z",
+       "ENEE435",
+       "ENEE436",
+       "ENEE439G",
+       "ENEE440",
+       "ENEE446",
+       "ENEE452",
+       "ENEE457",
+       "ENEE459C",
+       "ENEE459P",
+       "ENEE460",
+       "ENEE464",
+       "ENEE474",
+       "ENEE475",
+       "ENEE476",
+       "ENEE484",
+       "ENEE489R",
+       "ENEE489W",
+       "ENEE491",
+       "ENEE492",
+       "ENEE415",
+       "ENEE416",
+       "ENEE427",
+       "ENEE445",
+       "ENEE459B",
+       "ENEE459L",
+       "ENEE461",
+       "ENEE473",
+       "ENEE486",
+       "ENEE493",
+       "ENEE408A",
+       "ENEE408C",
+       "ENEE408D",
+       "ENEE408I",
+       "ENEE408J",
+       "ENEE408M",
+       "ENEE408N",
+       "ENEE408V",
+       "ENEE408W"
+      ],
+      "credits": 7
+     },
+     {
+      "kind": "text",
+      "text": "Up to 9 of these credits can come from approved non-ENEE courses."
+     }
+    ]
+   }
+  },
+  "A-ENSP-CALC": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH136"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-ENSP-CALCJ": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH136"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-ENSP-STAT@2299D": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "BIOM301"
+     },
+     {
+      "kind": "course",
+      "course_id": "SOCY201"
+     },
+     {
+      "kind": "course",
+      "course_id": "PSYC200"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG306"
+     },
+     {
+      "kind": "course",
+      "course_id": "ECON321"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     }
+    ]
+   }
+  },
+  "A-ENSP-STAT@2299Y": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "BIOM301"
+     },
+     {
+      "kind": "course",
+      "course_id": "SOCY201"
+     },
+     {
+      "kind": "course",
+      "course_id": "PSYC200"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG306"
+     },
+     {
+      "kind": "course",
+      "course_id": "ECON321"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     }
+    ]
+   }
+  },
+  "A-ENST-MATH": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH120"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH140"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "ENST321"
+       },
+       {
+        "kind": "course",
+        "course_id": "GEOG306"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT400"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-ECEV-STAT": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "BIOM301"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT464"
+     }
+    ]
+   }
+  },
+  "A-GENB-QUANT": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "BIOM301"
+     },
+     {
+      "kind": "course",
+      "course_id": "BSCI374"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT464"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH240"
+     }
+    ]
+   }
+  },
+  "A-COMM-MAJ3": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "STAT100"
+     },
+     {
+      "kind": "course",
+      "course_id": "BMGT230"
+     },
+     {
+      "kind": "course",
+      "course_id": "CCJS200"
+     },
+     {
+      "kind": "course",
+      "course_id": "EDMS451"
+     },
+     {
+      "kind": "course",
+      "course_id": "PSYC200"
+     },
+     {
+      "kind": "course",
+      "course_id": "QMMS251"
+     },
+     {
+      "kind": "course",
+      "course_id": "SOCY201"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     }
+    ]
+   }
+  },
+  "A-GFPL-SA": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "STAT100"
+     },
+     {
+      "kind": "course",
+      "course_id": "BMGT230"
+     },
+     {
+      "kind": "course",
+      "course_id": "CCJS200"
+     },
+     {
+      "kind": "course",
+      "course_id": "PSYC200"
+     },
+     {
+      "kind": "course",
+      "course_id": "QMMS251"
+     },
+     {
+      "kind": "course",
+      "course_id": "SOCY201"
+     }
+    ]
+   }
+  },
+  "A-ANTH-QS": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH107"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT100"
+     },
+     {
+      "kind": "course",
+      "course_id": "BIOM301"
+     },
+     {
+      "kind": "course",
+      "course_id": "ECON201"
+     },
+     {
+      "kind": "course",
+      "course_id": "ECON321"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG306"
+     },
+     {
+      "kind": "course",
+      "course_id": "PSYC200"
+     },
+     {
+      "kind": "course",
+      "course_id": "QMMS251"
+     },
+     {
+      "kind": "text",
+      "text": "a math course above MATH107"
+     }
+    ]
+   }
+  },
+  "A-ANTH-BSQR": {
+   "rule": {
+    "kind": "n_of",
+    "n": 2,
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "STAT100"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH107"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH120"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH140"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH121"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH141"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "JOUR-ATR1A": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "BIOM301"
+     },
+     {
+      "kind": "course",
+      "course_id": "BMGT230"
+     },
+     {
+      "kind": "course",
+      "course_id": "CCJS200"
+     },
+     {
+      "kind": "course",
+      "course_id": "ECON230"
+     },
+     {
+      "kind": "course",
+      "course_id": "ECON321"
+     },
+     {
+      "kind": "course",
+      "course_id": "EDMS451"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG306"
+     },
+     {
+      "kind": "course",
+      "course_id": "INST314"
+     },
+     {
+      "kind": "course",
+      "course_id": "JOUR405"
+     },
+     {
+      "kind": "course",
+      "course_id": "PLCY304"
+     },
+     {
+      "kind": "course",
+      "course_id": "PSYC200"
+     },
+     {
+      "kind": "course",
+      "course_id": "QMMS251"
+     },
+     {
+      "kind": "course",
+      "course_id": "SOCY201"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     },
+     {
+      "kind": "text",
+      "text": "a more advanced statistics course"
+     }
+    ]
+   }
+  },
+  "A-PSCI-SUPP-2": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH240"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH241"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH246"
+       },
+       {
+        "kind": "text",
+        "text": "another math course that needs MATH141"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-CHEM-SUPP-2": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH140"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH141"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH241"
+       }
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Other calculus courses may count for the third one. The audit didn't list them."
+     }
+    ]
+   },
+   "gap": "only MATH140 + MATH141 + MATH241 is known to count"
+  },
+  "A-AGST-BM2": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH113"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     },
+     {
+      "kind": "text",
+      "text": "a higher math course"
+     }
+    ]
+   }
+  },
+  "A-LARC-MAJ1-8": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH113"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH115"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     },
+     {
+      "kind": "text",
+      "text": "a higher math course"
+     }
+    ]
+   }
+  },
+  "A-IMDM-MATH115": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH115"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     },
+     {
+      "kind": "text",
+      "text": "a higher math course"
+     }
+    ]
+   }
+  },
+  "A-GIS-CALC": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH130"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-GEOG-MAJ4-1": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH130"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-JOUR-ULEL3": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "JOUR321-389",
+     "JOUR410-469",
+     "JOUR470-479"
+    ],
+    "credits": 6
+   }
   }
  },
  "text_only": {
@@ -1064,17 +2471,20 @@
   },
   {
    "id": "JOUR-ATR",
-   "title": "Abstract thinking: choose one option",
+   "title": "Abstract thinking: choose one option for 6 credits",
    "options": [
-    [
-     "JOUR-ATR1"
-    ],
     [
      "JOUR-ATR2"
     ],
     [
      "JOUR-ATR3"
     ]
+   ],
+   "extra": [
+    {
+     "label": "Foreign language option",
+     "text": "Two foreign language courses, at least one of them intermediate or higher."
+    }
    ]
   },
   {
@@ -1220,5 +2630,741 @@
   "names": [
    "ENGL-REQ"
   ]
+ },
+ "certain": [
+  "A-SDSC-BEN1"
+ ],
+ "requirements": {
+  "_about": "Whole requirements to use in place of what the audit shows, read from the pages in 'sources'.",
+  "EDSS-HIPT": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "HIST200"
+       },
+       {
+        "kind": "course",
+        "course_id": "HIST201"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "HIST208"
+     },
+     {
+      "kind": "text",
+      "text": "A HIST elective on Latin America, the Middle East, East Asia or Africa."
+     },
+     {
+      "kind": "text",
+      "text": "A HIST elective on Britain and Western Europe, or Eastern Europe and Russia."
+     },
+     {
+      "kind": "course",
+      "course_id": "HIST408"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "HIST3**",
+       "HIST4**"
+      ],
+      "credits": 18,
+      "label": "Upper level history electives"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "HIST***"
+      ],
+      "credits": 6,
+      "label": "More history electives"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG202"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "ECON200"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON201"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON111"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON175"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON181"
+       },
+       {
+        "kind": "text",
+        "text": "a lower-level ECON I-Series course"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "GVPT170"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "SOCY100"
+       },
+       {
+        "kind": "course",
+        "course_id": "SOCY105"
+       }
+      ]
+     }
+    ]
+   },
+   "gap": "written from the catalog, because the audit only says to ask an advisor"
+  },
+  "EDSS-GEPT": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "GEOG201"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG211"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG202"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG212"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG306"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "GEOG3**"
+      ],
+      "credits": 9,
+      "label": "One physical, one human and one technique course at the 300 level"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "GEOG3**",
+       "GEOG4**"
+      ],
+      "credits": 15,
+      "label": "Upper level geography electives"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "ECON200"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON201"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON111"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON175"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON181"
+       },
+       {
+        "kind": "text",
+        "text": "a lower-level ECON I-Series course"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "GVPT170"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "HIST200"
+       },
+       {
+        "kind": "course",
+        "course_id": "HIST201"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "HIST208"
+     },
+     {
+      "kind": "text",
+      "text": "A HIST elective on Latin America, the Middle East, East Asia or Africa."
+     },
+     {
+      "kind": "text",
+      "text": "A HIST elective on Britain and Western Europe, or Eastern Europe and Russia."
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "SOCY100"
+       },
+       {
+        "kind": "course",
+        "course_id": "SOCY105"
+       }
+      ]
+     }
+    ]
+   },
+   "gap": "written from the catalog, because the audit only says to ask an advisor"
+  },
+  "EDSS-GVTP": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "GVPT170"
+     },
+     {
+      "kind": "course",
+      "course_id": "GVPT201"
+     },
+     {
+      "kind": "course",
+      "course_id": "GVPT241"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "GVPT3**",
+       "GVPT4**"
+      ],
+      "credits": 18,
+      "label": "Upper level GVPT courses"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "GVPT***"
+      ],
+      "credits": 9,
+      "label": "GVPT electives"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "HIST200"
+       },
+       {
+        "kind": "course",
+        "course_id": "HIST201"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "HIST208"
+     },
+     {
+      "kind": "text",
+      "text": "A HIST elective on Latin America, the Middle East, East Asia or Africa."
+     },
+     {
+      "kind": "text",
+      "text": "A HIST elective on Britain and Western Europe, or Eastern Europe and Russia."
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "ECON200"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON201"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON111"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON175"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON181"
+       },
+       {
+        "kind": "text",
+        "text": "a lower-level ECON I-Series course"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG202"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "SOCY100"
+       },
+       {
+        "kind": "course",
+        "course_id": "SOCY105"
+       }
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Social science quantitative courses or a foreign language, chosen with a GVPT advisor."
+     }
+    ]
+   },
+   "gap": "written from the catalog, because the audit only says to ask an advisor; the catalog says this option is under review"
+  },
+  "JOUR-ATR2": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH107"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH113"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH115"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH120"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH140"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT100"
+       },
+       {
+        "kind": "text",
+        "text": "a course that needs one of these"
+       }
+      ]
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "CMSC1**",
+       "CMSC2**"
+      ],
+      "n": 1,
+      "label": "A CMSC course numbered 102 or higher"
+     }
+    ]
+   }
+  },
+  "JOUR-ATR3": {
+   "rule": {
+    "kind": "text",
+    "text": "Combination option: an intermediate or higher foreign language course, and one course from the math option."
+   }
+  },
+  "EDWL-CHPT": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "patterns": [
+       "CHIN2**"
+      ],
+      "credits": 6,
+      "label": "Intermediate courses"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "CHIN3**",
+       "CHIN4**"
+      ],
+      "credits": 15,
+      "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "CHIN4**"
+      ],
+      "credits": 6,
+      "label": "Literature at the 400 level"
+     },
+     {
+      "kind": "text",
+      "text": "Reading strategies (3 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Culture and civilization (6 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+     },
+     {
+      "kind": "text",
+      "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+     }
+    ]
+   },
+   "gap": "written from the catalog, because the audit only says to ask an advisor"
+  },
+  "EDWL-FRPT": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "patterns": [
+       "FREN2**"
+      ],
+      "credits": 6,
+      "label": "Intermediate courses"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "FREN3**",
+       "FREN4**"
+      ],
+      "credits": 15,
+      "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "FREN4**"
+      ],
+      "credits": 6,
+      "label": "Literature at the 400 level"
+     },
+     {
+      "kind": "text",
+      "text": "Reading strategies (3 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Culture and civilization (6 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+     },
+     {
+      "kind": "text",
+      "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+     }
+    ]
+   },
+   "gap": "written from the catalog, because the audit only says to ask an advisor"
+  },
+  "EDWL-GRPT": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "patterns": [
+       "GERS2**"
+      ],
+      "credits": 6,
+      "label": "Intermediate courses"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "GERS3**",
+       "GERS4**"
+      ],
+      "credits": 15,
+      "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "GERS4**"
+      ],
+      "credits": 6,
+      "label": "Literature at the 400 level"
+     },
+     {
+      "kind": "text",
+      "text": "Reading strategies (3 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Culture and civilization (6 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+     },
+     {
+      "kind": "text",
+      "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+     }
+    ]
+   },
+   "gap": "written from the catalog, because the audit only says to ask an advisor"
+  },
+  "EDWL-ITPT": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "patterns": [
+       "ITAL2**"
+      ],
+      "credits": 6,
+      "label": "Intermediate courses"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "ITAL3**",
+       "ITAL4**"
+      ],
+      "credits": 15,
+      "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "ITAL4**"
+      ],
+      "credits": 6,
+      "label": "Literature at the 400 level"
+     },
+     {
+      "kind": "text",
+      "text": "Reading strategies (3 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Culture and civilization (6 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+     },
+     {
+      "kind": "text",
+      "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+     }
+    ]
+   },
+   "gap": "written from the catalog, because the audit only says to ask an advisor"
+  },
+  "EDWL-LTPT": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "patterns": [
+       "LATN2**"
+      ],
+      "credits": 6,
+      "label": "Intermediate courses"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "LATN3**",
+       "LATN4**"
+      ],
+      "credits": 15,
+      "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "LATN4**"
+      ],
+      "credits": 6,
+      "label": "Literature at the 400 level"
+     },
+     {
+      "kind": "text",
+      "text": "Reading strategies (3 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Culture and civilization (6 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+     },
+     {
+      "kind": "text",
+      "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+     }
+    ]
+   },
+   "gap": "written from the catalog, because the audit only says to ask an advisor"
+  },
+  "EDWL-RUPT": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "patterns": [
+       "RUSS2**"
+      ],
+      "credits": 6,
+      "label": "Intermediate courses"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "RUSS3**",
+       "RUSS4**"
+      ],
+      "credits": 15,
+      "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "RUSS4**"
+      ],
+      "credits": 6,
+      "label": "Literature at the 400 level"
+     },
+     {
+      "kind": "text",
+      "text": "Reading strategies (3 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Culture and civilization (6 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+     },
+     {
+      "kind": "text",
+      "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+     }
+    ]
+   },
+   "gap": "written from the catalog, because the audit only says to ask an advisor"
+  },
+  "EDWL-SPPT": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "patterns": [
+       "SPAN2**"
+      ],
+      "credits": 6,
+      "label": "Intermediate courses"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "SPAN3**",
+       "SPAN4**"
+      ],
+      "credits": 15,
+      "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "SPAN4**"
+      ],
+      "credits": 6,
+      "label": "Literature at the 400 level"
+     },
+     {
+      "kind": "text",
+      "text": "Reading strategies (3 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Culture and civilization (6 credits)."
+     },
+     {
+      "kind": "text",
+      "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+     },
+     {
+      "kind": "text",
+      "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+     }
+    ]
+   },
+   "gap": "written from the catalog, because the audit only says to ask an advisor"
+  }
  }
 }

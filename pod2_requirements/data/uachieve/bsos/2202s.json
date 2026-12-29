@@ -142,34 +142,45 @@
   "program": "Anthropology-B-S-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "any_of",
+   "kind": "n_of",
+   "n": 2,
    "children": [
     {
-     "kind": "course",
-     "course_id": "MATH107",
-     "min_grade": "C-"
-    },
-    {
-     "kind": "course",
-     "course_id": "STAT100",
-     "min_grade": "C-"
-    },
-    {
-     "kind": "course",
-     "course_id": "MATH120",
-     "min_grade": "C-"
-    },
-    {
-     "kind": "course",
-     "course_id": "MATH121",
-     "min_grade": "C-"
-    },
-    {
-     "kind": "all_of",
+     "kind": "any_of",
      "children": [
       {
        "kind": "course",
+       "course_id": "STAT100",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH107",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH120",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
        "course_id": "MATH140",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH121",
        "min_grade": "C-"
       },
       {
@@ -178,10 +189,6 @@
        "min_grade": "C-"
       }
      ]
-    },
-    {
-     "kind": "text",
-     "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
     }
    ]
   },

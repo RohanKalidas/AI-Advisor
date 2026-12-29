@@ -1,7 +1,82 @@
 [
  {
-  "requirement_id": "journalism-broadcast-news-abstract-thinking-choose-one-option",
-  "name": "Journalism - Broadcast News: Abstract thinking: choose one option",
+  "requirement_id": "journalism-broadcast-news-abstract-thinking-statistics",
+  "name": "Journalism - Broadcast News: [JOUR] Abstract Thinking - Statistics",
+  "category": "major",
+  "program": "Journalism-Broadcast-News-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "BIOM301"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT230"
+    },
+    {
+     "kind": "course",
+     "course_id": "CCJS200"
+    },
+    {
+     "kind": "course",
+     "course_id": "ECON230"
+    },
+    {
+     "kind": "course",
+     "course_id": "ECON321"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDMS451"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOG306"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST314"
+    },
+    {
+     "kind": "course",
+     "course_id": "JOUR405"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY304"
+    },
+    {
+     "kind": "course",
+     "course_id": "PSYC200"
+    },
+    {
+     "kind": "course",
+     "course_id": "QMMS251"
+    },
+    {
+     "kind": "course",
+     "course_id": "SOCY201"
+    },
+    {
+     "kind": "course",
+     "course_id": "STAT400"
+    },
+    {
+     "kind": "text",
+     "text": "a more advanced statistics course"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "journalism-broadcast-news-abstract-thinking-choose-one-option-for",
+  "name": "Journalism - Broadcast News: Abstract thinking: choose one option for 6 credits",
   "category": "major",
   "program": "Journalism-Broadcast-News-major",
   "catalog_year": 2026,
@@ -10,37 +85,52 @@
    "children": [
     {
      "kind": "all_of",
-     "label": "[JOUR] Abstract Thinking - Statistics",
-     "children": [
-      {
-       "kind": "text",
-       "text": "1 course, chosen with an advisor. STAT400 would count, but the audit didn't list the other choices."
-      }
-     ]
-    },
-    {
-     "kind": "all_of",
      "label": "[JOUR] Abstract Thinking Math Option",
      "children": [
       {
-       "kind": "any_of",
+       "kind": "all_of",
        "children": [
         {
-         "kind": "all_of",
+         "kind": "any_of",
          "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH107"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH113"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH115"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH120"
+          },
           {
            "kind": "course",
            "course_id": "MATH140"
           },
           {
            "kind": "course",
-           "course_id": "CMSC131"
+           "course_id": "STAT100"
+          },
+          {
+           "kind": "text",
+           "text": "a course that needs one of these"
           }
          ]
         },
         {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+         "kind": "pool",
+         "patterns": [
+          "CMSC1**",
+          "CMSC2**"
+         ],
+         "n": 1,
+         "label": "A CMSC course numbered 102 or higher"
         }
        ]
       }
@@ -51,20 +141,15 @@
      "label": "[JOUR] Abstract Thinking Math and Foreign Language Combination Option",
      "children": [
       {
-       "kind": "all_of",
-       "children": [
-        {
-         "kind": "text",
-         "text": "Combination Option (2 courses). CMSC131 and CMSC250 would count, but the audit didn't list the other choices.",
-         "label": "Combination Option"
-        },
-        {
-         "kind": "text",
-         "text": "At least 6 credits in total for this requirement."
-        }
-       ]
+       "kind": "text",
+       "text": "Combination option: an intermediate or higher foreign language course, and one course from the math option."
       }
      ]
+    },
+    {
+     "kind": "text",
+     "label": "Foreign language option",
+     "text": "Two foreign language courses, at least one of them intermediate or higher."
     }
    ]
   },
@@ -212,21 +297,13 @@
        "text": "6 credits of UL electives must be 300/400-level courses from departments outside of COMM or JOUR, but can be taken for either a regular A-F grade or pass/fail. Experiential learning courses, including those in other departments, must be approved by JOUR for the student to receive credit. (6 credits)"
       },
       {
-       "kind": "all_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "JOUR321"
-        },
-        {
-         "kind": "course",
-         "course_id": "JOUR410"
-        },
-        {
-         "kind": "course",
-         "course_id": "JOUR470"
-        }
+       "kind": "pool",
+       "patterns": [
+        "JOUR321-389",
+        "JOUR410-469",
+        "JOUR470-479"
        ],
+       "credits": 6,
        "label": "6 credits from JOUR321-389, JOUR410-469, 470-479"
       }
      ]

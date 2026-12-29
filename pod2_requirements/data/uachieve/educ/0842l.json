@@ -13,8 +13,117 @@
      "label": "Secondary Education: Social Studies Requirements Geography",
      "children": [
       {
-       "kind": "text",
-       "text": "Secondary Education: Social Studies Requirements Geography"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOG201"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG211"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG202"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG212"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG306"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "GEOG3**"
+         ],
+         "credits": 9,
+         "label": "One physical, one human and one technique course at the 300 level"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "GEOG3**",
+          "GEOG4**"
+         ],
+         "credits": 15,
+         "label": "Upper level geography electives"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ECON200"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON201"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON111"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON175"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON181"
+          },
+          {
+           "kind": "text",
+           "text": "a lower-level ECON I-Series course"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "GVPT170"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "HIST200"
+          },
+          {
+           "kind": "course",
+           "course_id": "HIST201"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "HIST208"
+        },
+        {
+         "kind": "text",
+         "text": "A HIST elective on Latin America, the Middle East, East Asia or Africa."
+        },
+        {
+         "kind": "text",
+         "text": "A HIST elective on Britain and Western Europe, or Eastern Europe and Russia."
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "SOCY100"
+          },
+          {
+           "kind": "course",
+           "course_id": "SOCY105"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -23,8 +132,113 @@
      "label": "Secondary Education: Social Studies Requirements Government and Politics",
      "children": [
       {
-       "kind": "text",
-       "text": "Secondary Education: Social Studies Requirements Government and Politics"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GVPT170"
+        },
+        {
+         "kind": "course",
+         "course_id": "GVPT201"
+        },
+        {
+         "kind": "course",
+         "course_id": "GVPT241"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "GVPT3**",
+          "GVPT4**"
+         ],
+         "credits": 18,
+         "label": "Upper level GVPT courses"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "GVPT***"
+         ],
+         "credits": 9,
+         "label": "GVPT electives"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "HIST200"
+          },
+          {
+           "kind": "course",
+           "course_id": "HIST201"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "HIST208"
+        },
+        {
+         "kind": "text",
+         "text": "A HIST elective on Latin America, the Middle East, East Asia or Africa."
+        },
+        {
+         "kind": "text",
+         "text": "A HIST elective on Britain and Western Europe, or Eastern Europe and Russia."
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ECON200"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON201"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON111"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON175"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON181"
+          },
+          {
+           "kind": "text",
+           "text": "a lower-level ECON I-Series course"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG202"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "SOCY100"
+          },
+          {
+           "kind": "course",
+           "course_id": "SOCY105"
+          }
+         ]
+        },
+        {
+         "kind": "text",
+         "text": "Social science quantitative courses or a foreign language, chosen with a GVPT advisor."
+        }
+       ]
       }
      ]
     },
@@ -33,8 +247,105 @@
      "label": "Secondary Education: Social Studies Requirements History",
      "children": [
       {
-       "kind": "text",
-       "text": "Secondary Education: Social Studies Requirements History"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "HIST200"
+          },
+          {
+           "kind": "course",
+           "course_id": "HIST201"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "HIST208"
+        },
+        {
+         "kind": "text",
+         "text": "A HIST elective on Latin America, the Middle East, East Asia or Africa."
+        },
+        {
+         "kind": "text",
+         "text": "A HIST elective on Britain and Western Europe, or Eastern Europe and Russia."
+        },
+        {
+         "kind": "course",
+         "course_id": "HIST408"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "HIST3**",
+          "HIST4**"
+         ],
+         "credits": 18,
+         "label": "Upper level history electives"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "HIST***"
+         ],
+         "credits": 6,
+         "label": "More history electives"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG202"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ECON200"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON201"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON111"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON175"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON181"
+          },
+          {
+           "kind": "text",
+           "text": "a lower-level ECON I-Series course"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "GVPT170"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "SOCY100"
+          },
+          {
+           "kind": "course",
+           "course_id": "SOCY105"
+          }
+         ]
+        }
+       ]
       }
      ]
     }
