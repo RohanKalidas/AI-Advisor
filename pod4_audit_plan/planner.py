@@ -441,7 +441,7 @@ def _pick_courses(rule, have, prefer=lambda cid: True, extra=lambda cid: 0, dept
             continue
         picks = _pick_courses(ch, have, prefer, extra, dept)
         if picks:
-            options.append((not all(prefer(c) for c in picks), len(picks) + sum(extra(c) for c in picks),
+            options.append((not all(prefer(c) and c[4] < "5" for c in picks), len(picks) + sum(extra(c) for c in picks),
                             not all(c.startswith(dept) for c in picks), i, picks))
     options.sort(key=lambda o: o[:4])                # schedulable first, then fewest courses (counting missing
                                                      # prerequisites), then the major's own courses, then listed order
