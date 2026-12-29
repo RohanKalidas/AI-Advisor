@@ -426,3 +426,21 @@ def test_plans_never_repeat_a_course_under_another_number():
                 if a in PLANNER.courses and b in PLANNER.courses and PLANNER._repeats(a, b):
                     # A lecture and its lab name each other in the same note.
                     assert 1 in (PLANNER.courses[a].credits_min, PLANNER.courses[b].credits_min), (programs, a, b)
+
+
+def test_every_program_can_place_all_its_courses():
+    for programs in EVERYTHING:
+        late = [i.message for i in _plan(programs).issues if "couldn't be scheduled" in i.message]
+        assert not late, (programs, late)
+
+
+def test_a_language_major_meets_the_arhu_language_requirement():
+    for major, dept in (("French-major", "FREN"), ("Persian-Studies-major", "PERS"), ("Chinese-major", "CHIN")):
+        ids = _ids(_plan([major]))
+        assert dept in {i[:4] for i in ids} and not any(i.startswith("ARAB") for i in ids), ids
+
+
+def test_physical_science_astronomy_needs_both_nine_credit_groups():
+    rule = next(r.rule for r in REQS if r.program == "Astronomy-Physical-Science-major" and "Physical Science Spec" in r.name)
+    assert rule.kind == "all_of" and [ch.credits for ch in rule.children[:2]] == [9, 9]
+    assert (rule.children[2].kind, rule.children[2].n, len(rule.children[2].children)) == ("n_of", 2, 3)

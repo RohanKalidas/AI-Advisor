@@ -1,19 +1,5 @@
 [
  {
-  "requirement_id": "russian-language-and-literature-39-upper-level-credit-requirement",
-  "name": "Russian Language & Literature: ARHU 39 Upper-level Credit Requirement",
-  "category": "major",
-  "program": "Russian-Language-and-Literature-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "text",
-   "text": "At least 39 credits of 300-level or higher courses in the whole degree."
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": true
- },
- {
   "requirement_id": "russian-language-and-literature-global-engagement-requirement",
   "name": "Russian Language & Literature: ARHU Global Engagement Requirement",
   "category": "major",
@@ -1607,7 +1593,21 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "russian-language-and-literature-39-upper-level-credit-requirement",
+  "name": "Russian Language & Literature: ARHU 39 Upper-level Credit Requirement",
+  "category": "major",
+  "program": "Russian-Language-and-Literature-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "At least 39 credits of 300-level or higher courses in the whole degree."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
  },
  {
   "requirement_id": "russian-language-and-literature-freshman-orientation-requirement",

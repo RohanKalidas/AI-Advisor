@@ -320,8 +320,17 @@
        "kind": "all_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "BSCI283"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI283"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI223"
+          }
+         ]
         },
         {
          "kind": "course",

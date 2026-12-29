@@ -643,7 +643,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ANTH Supporting Courses (Must earn C- or higher) / Complete 18 credits of Supporting Sequence courses (approved by Facult: no course list: "Complete 18 credits of Supporting Sequence courses (approved by Faculty Advisor)"
 - [ ] **Anthropology - B.S.** (`2202S`, Spring 2027 catalog, 6 requirements)
   - ANTH Methods & Theory Courses (Must earn C- or higher) Choose 2 of the following options, 1 of which must be in your area of focus: needs 2 of 4 parts: check that they really are alternatives
-  - ANTH Specialization Science Courses of Choice (Must earn C- or higher) / Complete 9 credits of Science Courses of Choice: no course list: "Complete 9 credits of Science Courses of Choice"
+  - ANTH Specialization Science Courses of Choice (Must earn C- or higher) / Complete 9 credits of Science Courses of Choice: the list is from the catalog; BSCI160 and BSCI170 go with BSCI180, and GEOL100 with GEOL110
 - [ ] **African American Studies Certificate** (`9Z001`, Spring 2027 catalog, 1 requirements)
   - African American Studies Certificate Requirements: check this total: At least 21 credits in total for this requirement.
 - [ ] **Criminology and Criminal Justice** (`22091`, Spring 2027 catalog, 2 requirements)
@@ -771,7 +771,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Courses Required for All Specializations: check this total: At least 6 courses in total for this requirement.
 - [ ] **Astronomy - Physical Science** (`1911P`, Spring 2027 catalog, 2 requirements)
   - Courses Required for All Specializations: check this total: At least 6 courses in total for this requirement.
-  - Physical Science Specialization: needs 4 of 5 parts: check that they really are alternatives
 - [ ] **Atmospheric and Oceanic Science** (`1913A`, Spring 2027 catalog, 4 requirements)
   - Major Courses / Complete 6 credits from the following: *May not be satisified by cours: has course sets inside a credit total
 - [ ] **Biochemistry** (`04140`, Spring 2027 catalog, 4 requirements)
@@ -816,9 +815,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Environmental Geosciences and Restoration: Area of Depth Complete 5 courses and 15 credits w/ a minimum of 6 cr from each of two areas -OR- w/ a minimum of 9 cr from one area: check this total: At least 15 credits in total for this requirement. Environmental Geosciences and Restoration: Area of Depth Complete 5 courses and 15 credits w/ a minimum of 6 cr from each of two areas -OR- w/ a mini
 - [ ] **Geology - Geophysics Track** (`1914G`, Spring 2027 catalog, 5 requirements)
 - [ ] **Geology - Professional Track** (`19140`, Spring 2027 catalog, 4 requirements)
-  - GEOL: Supporting Courses / Complete the following: only CHEM131 + CHEM132 + MATH140 + MATH141 is known to count; the other choices are hidden
 - [ ] **Geology - Secondary Education** (`1914E`, Spring 2027 catalog, 4 requirements)
-  - Earth Sciences Supporting Courses / Complete the following: courses that can replace CHEM131, CHEM132, MATH140, MATH141 aren't shown
 - [ ] **Immersive Media Design BS** (`0704S`, Spring 2027 catalog, 3 requirements)
 - [ ] **Mathematics - Secondary Education Track** (`1701E`, Spring 2027 catalog, 6 requirements)
   - MATH: Secondary Education - Upper Level Requirements / Complete Upper Level STAT course: whether STAT410 counts

@@ -1,19 +1,5 @@
 [
  {
-  "requirement_id": "immersive-media-design-ba-39-upper-level-credit-requirement",
-  "name": "Immersive Media Design BA: ARHU 39 Upper-level Credit Requirement",
-  "category": "major",
-  "program": "Immersive-Media-Design-BA-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "text",
-   "text": "At least 39 credits of 300-level or higher courses in the whole degree."
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": true
- },
- {
   "requirement_id": "immersive-media-design-ba-global-engagement-requirement",
   "name": "Immersive Media Design BA: ARHU Global Engagement Requirement",
   "category": "major",
@@ -1607,7 +1593,21 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "immersive-media-design-ba-39-upper-level-credit-requirement",
+  "name": "Immersive Media Design BA: ARHU 39 Upper-level Credit Requirement",
+  "category": "major",
+  "program": "Immersive-Media-Design-BA-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "At least 39 credits of 300-level or higher courses in the whole degree."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
  },
  {
   "requirement_id": "immersive-media-design-ba-freshman-orientation-requirement",

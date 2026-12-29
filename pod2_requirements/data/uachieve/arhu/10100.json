@@ -1,37 +1,5 @@
 [
  {
-  "requirement_id": "cinema-and-media-studies-39-upper-level-credit-requirement",
-  "name": "Cinema and Media Studies: ARHU 39 Upper-level Credit Requirement",
-  "category": "major",
-  "program": "Cinema-and-Media-Studies-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "text",
-   "text": "At least 39 credits of 300-level or higher courses in the whole degree."
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": true
- },
- {
-  "requirement_id": "cinema-and-media-studies-400-level-course-check",
-  "name": "Cinema and Media Studies: 400-Level Course Check",
-  "category": "major",
-  "program": "Cinema-and-Media-Studies-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "pool",
-   "patterns": [
-    "CINE4**"
-   ],
-   "n": 2,
-   "label": "At lease 2 courses at the 400 level"
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": true
- },
- {
   "requirement_id": "cinema-and-media-studies-global-engagement-requirement",
   "name": "Cinema and Media Studies: ARHU Global Engagement Requirement",
   "category": "major",
@@ -1625,7 +1593,39 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "cinema-and-media-studies-39-upper-level-credit-requirement",
+  "name": "Cinema and Media Studies: ARHU 39 Upper-level Credit Requirement",
+  "category": "major",
+  "program": "Cinema-and-Media-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "At least 39 credits of 300-level or higher courses in the whole degree."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "cinema-and-media-studies-400-level-course-check",
+  "name": "Cinema and Media Studies: 400-Level Course Check",
+  "category": "major",
+  "program": "Cinema-and-Media-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "CINE4**"
+   ],
+   "n": 2,
+   "label": "At lease 2 courses at the 400 level"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
  },
  {
   "requirement_id": "cinema-and-media-studies-freshman-orientation-requirement",

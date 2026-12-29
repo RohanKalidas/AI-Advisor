@@ -734,8 +734,16 @@ class Planner:
                         "Course and prerequisite questions still work")] + extra_issues)
         dept = _major_dept(applies)
         choices, settled = [], []             # tracks and options this plan picked, and the rules with them filled in
+        # A shared requirement with options waits until the rest is chosen: a French major's own courses meet the
+        # ARHU language requirement, so the plan shouldn't add Arabic for it.
+        def waits(r):
+            return r.allow_overlap and r.rule.kind == "any_of"
+
         for r in applies:
             picked = []
+            if waits(r):
+                settled.append(r)
+                continue
             settled.append(r.model_copy(update={"rule": _settle(r.rule, have, picked)}))
             choices += [(r, p) for p in picked]
         applies = settled
@@ -759,17 +767,31 @@ class Planner:
         def fresh(cid):
             return plannable(cid) and (cid in wanted or not any(self._repeats(cid, w) for w in [*wanted, *needed]))
 
-        for r in applies:
-            for cid in _pick_courses(r.rule, have, fresh, extra, dept or ""):
+        for r in sorted(applies, key=lambda r: r.allow_overlap):
+            if waits(r):
+                continue
+            so_far = {**have, **dict.fromkeys(wanted, "A+")} if r.allow_overlap else have
+            for cid in _pick_courses(r.rule, so_far, fresh, extra, dept or ""):
                 if cid not in wanted:
                     wanted.append(cid)
+        for i, r in enumerate(applies):
+            if waits(r):
+                picked = []
+                so_far = {**have, **dict.fromkeys(wanted, "A+")}
+                so_far.update(dict.fromkeys(self._added(wanted, so_far, plannable), "A+"))
+                applies[i] = r = r.model_copy(update={"rule": _settle(r.rule, so_far, picked)})
+                choices += [(r, p) for p in picked]
+                picks = _pick_courses(r.rule, so_far, fresh, extra, dept or "")
+                # If a prerequisite is what meets it, keep that one: another could be chosen for it later.
+                _, used = _rule_state(r.rule, set(so_far), {c: self.courses[c].credits_min for c in so_far if c in self.courses}, so_far)
+                wanted += [cid for cid in [*sorted(used), *picks] if cid not in wanted and cid not in have]
         short = self._fill_pools(applies, have, wanted, plannable, extra)
         queue = list(wanted)                  # also add prerequisites that no requirement lists
         while queue:
             course = self.courses.get(queue.pop(0))
             if course is None:
                 continue
-            planned = {**have, **{w: "A+" for w in wanted if w != course.course_id}}
+            planned = {**have, **{w: "A+" for w in wanted if w != course.course_id and w in self.courses}}
             for pre in _prereq_courses(course.prereq_tree, planned, self.courses, plannable):
                 if pre in self.courses and pre not in wanted:
                     wanted.append(pre)

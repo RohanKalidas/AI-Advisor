@@ -42,7 +42,16 @@
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/physics/physics-major/",
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/fire-protection-engineering/fire-protection-engineering-major/",
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/history/history-major/",
-  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/public-health/kinesiology/kinesiology-major/"
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/public-health/kinesiology/kinesiology-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/geology/geology-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/astronomy/astronomy-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/french-language-literature/french-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/jewish-studies/jewish-studies-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/journalism/journalism-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/hearing-speech-sciences/hearing-speech-sciences-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/philosophy/philosophy-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/linguistics/linguistics-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/english-language-literature/english-major/"
  ],
  "lists": {
   "A-BMGT-LLCR-1": {
@@ -4139,6 +4148,201 @@
      }
     ]
    }
+  },
+  "A-GEOL-SUPP1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM131"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM135"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM132"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM136"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     }
+    ]
+   }
+  },
+  "A-GEOL-EDSU1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM131"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM135"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM132"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM136"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "TLPL101"
+         },
+         {
+          "kind": "course",
+          "course_id": "TLPL102"
+         }
+        ]
+       },
+       {
+        "kind": "course",
+        "course_id": "AOSC123"
+       },
+       {
+        "kind": "course",
+        "course_id": "AOSC200"
+       },
+       {
+        "kind": "course",
+        "course_id": "ASTR120"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "PHYS161"
+       },
+       {
+        "kind": "course",
+        "course_id": "PHYS171"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "PHYS261"
+       },
+       {
+        "kind": "course",
+        "course_id": "PHYS174"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-ANTH-BSSS": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "AGNR301",
+     "AREC241",
+     "AREC326",
+     "AREC345",
+     "AREC365",
+     "AREC433",
+     "AREC453",
+     "AOSC123",
+     "BSCI103",
+     "BSCI160",
+     "BSCI170",
+     "BSCI180",
+     "BSCI135",
+     "BSCI189",
+     "BSCI201",
+     "BSCI202",
+     "BSCI222",
+     "BSCI223",
+     "BSCI360",
+     "BSCI361",
+     "BSCI363",
+     "BSCI370",
+     "BSCI462",
+     "BSCI471",
+     "CMSC131",
+     "CMSC132",
+     "ENST233",
+     "ENST440",
+     "GEOL100",
+     "GEOL110",
+     "GEOL340",
+     "GEOL342",
+     "GEOL446",
+     "GEOG330",
+     "GEOG332",
+     "GEOG272",
+     "GEOG372",
+     "GEOG373",
+     "GEOG416",
+     "GEOG431",
+     "GEOG472",
+     "GEOG473",
+     "MIEH300",
+     "MIEH321",
+     "HLTH130",
+     "HLTH200",
+     "HLTH300",
+     "HIST204"
+    ],
+    "credits": 9
+   },
+   "gap": "the list is from the catalog; BSCI160 and BSCI170 go with BSCI180, and GEOL100 with GEOL110"
   }
  },
  "text_only": {
@@ -4262,7 +4466,8 @@
   "ENSP-CORK",
   "ENSP-CORB",
   "ENSP-CORY",
-  "ENSP-CORJ"
+  "ENSP-CORJ",
+  "ARHU-GBL2"
  ],
  "tracks": [
   {
@@ -6213,6 +6418,130 @@
      }
     ]
    }
+  },
+  "ASTR-PS": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "include": [
+       "ASTR320",
+       "ASTR406",
+       "ASTR410",
+       "ASTR415",
+       "ASTR421",
+       "ASTR422",
+       "ASTR430",
+       "ASTR435",
+       "ASTR450",
+       "ASTR480",
+       "ASTR498"
+      ],
+      "credits": 9.0,
+      "label": "Advanced Astronomy Courses"
+     },
+     {
+      "kind": "pool",
+      "include": [
+       "AOSC360",
+       "AOSC375",
+       "AOSC401",
+       "AOSC431",
+       "AOSC432",
+       "AOSC433",
+       "AOSC434",
+       "AOSC475",
+       "BSCI331",
+       "BSCI361",
+       "BSCI464",
+       "ENST333",
+       "ENST360",
+       "ENST405",
+       "ENST415",
+       "ENST416",
+       "ENST485",
+       "GEOG301",
+       "GEOG373",
+       "GEOG415",
+       "GEOG417",
+       "GEOL322",
+       "GEOL340",
+       "GEOL341",
+       "GEOL412",
+       "GEOL446",
+       "GEOL457",
+       "GEOL472"
+      ],
+      "credits": 9.0,
+      "label": "Complementary Science Courses"
+     },
+     {
+      "kind": "n_of",
+      "n": 2,
+      "children": [
+       {
+        "kind": "pool",
+        "include": [
+         "AREC345",
+         "AREC365",
+         "ENSP360",
+         "GVPT273",
+         "GVPT373",
+         "GVPT392",
+         "GVPT393",
+         "LARC461",
+         "PLCY301",
+         "PLCY380"
+        ],
+        "n": 1,
+        "label": "Societal Implications (Group 1)"
+       },
+       {
+        "kind": "pool",
+        "include": [
+         "COMM341",
+         "COMM345",
+         "COMM365",
+         "COMM385",
+         "COMM459C",
+         "COMM475",
+         "COMM498R",
+         "ENGL387",
+         "ENGL388C",
+         "ENGL398N",
+         "ENGL398R",
+         "ENGL398V",
+         "ENGL491",
+         "ENGL493"
+        ],
+        "n": 1,
+        "label": "Communication (Group 2)"
+       },
+       {
+        "kind": "pool",
+        "include": [
+         "AOSC424",
+         "AOSC447",
+         "BSCI374",
+         "GEOG377",
+         "GEOG440",
+         "GEOG472",
+         "GEOG473",
+         "GEOG475",
+         "GEOL447",
+         "MATH401",
+         "MATH462",
+         "STAT426"
+        ],
+        "n": 1,
+        "label": "Science Applications (Group 3)"
+       }
+      ],
+      "label": "One course from each of two groups"
+     }
+    ]
+   }
   }
  },
  "typos": {
@@ -6330,6 +6659,52 @@
    "BMGT485": [
     [
      "INST453"
+    ]
+   ]
+  },
+  "19110": {
+   "MATH243": [
+    [
+     "MATH240",
+     "MATH246"
+    ]
+   ],
+   "PHYS265": [
+    [
+     "PHYS474"
+    ]
+   ]
+  },
+  "1911D": {
+   "MATH243": [
+    [
+     "MATH240",
+     "MATH246"
+    ]
+   ],
+   "PHYS265": [
+    [
+     "PHYS474"
+    ]
+   ]
+  },
+  "1911P": {
+   "MATH243": [
+    [
+     "MATH240",
+     "MATH246"
+    ]
+   ],
+   "PHYS265": [
+    [
+     "PHYS474"
+    ]
+   ]
+  },
+  "0404D": {
+   "BSCI283": [
+    [
+     "BSCI223"
     ]
    ]
   }

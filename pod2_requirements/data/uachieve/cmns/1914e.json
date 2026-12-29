@@ -298,8 +298,8 @@
        "course_id": "CHEM131"
       },
       {
-       "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+       "kind": "course",
+       "course_id": "CHEM135"
       }
      ]
     },
@@ -311,36 +311,18 @@
        "course_id": "CHEM132"
       },
       {
-       "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+       "kind": "course",
+       "course_id": "CHEM136"
       }
      ]
     },
     {
-     "kind": "any_of",
-     "children": [
-      {
-       "kind": "course",
-       "course_id": "MATH140"
-      },
-      {
-       "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-      }
-     ]
+     "kind": "course",
+     "course_id": "MATH140"
     },
     {
-     "kind": "any_of",
-     "children": [
-      {
-       "kind": "course",
-       "course_id": "MATH141"
-      },
-      {
-       "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-      }
-     ]
+     "kind": "course",
+     "course_id": "MATH141"
     },
     {
      "kind": "any_of",

@@ -41,8 +41,17 @@
          "course_id": "PHYS171"
         },
         {
-         "kind": "course",
-         "course_id": "PHYS265"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PHYS265"
+          },
+          {
+           "kind": "course",
+           "course_id": "PHYS474"
+          }
+         ]
         },
         {
          "kind": "course",
@@ -79,8 +88,26 @@
          "course_id": "MATH241"
         },
         {
-         "kind": "course",
-         "course_id": "MATH243"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH243"
+          },
+          {
+           "kind": "all_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "MATH240"
+            },
+            {
+             "kind": "course",
+             "course_id": "MATH246"
+            }
+           ]
+          }
+         ]
         }
        ],
        "label": "Supporting Mathematics Courses"
