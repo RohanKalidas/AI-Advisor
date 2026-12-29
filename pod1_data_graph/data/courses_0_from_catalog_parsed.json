@@ -1,0 +1,1321 @@
+[
+ {
+  "course_id": "ASTR232",
+  "name": "Introductory Astrophysics 3 - The Milky Way and Beyond",
+  "dept_id": "ASTR",
+  "credits_min": 4.0,
+  "credits_max": 4.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": "ASTR131 and MATH140.",
+   "coreqs": null,
+   "restrictions": "Must be in CMNS-Astronomy program.",
+   "also_offered_as": null,
+   "credit_granted_for": "ASTR232 or ASTR121.",
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "all_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ASTR131",
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH140",
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    }
+   ],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENAE310",
+  "name": "Incompressible Aerodynamics",
+  "dept_id": "ENAE",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": "Minimum grade of C- in PHYS270, PHYS271, MATH241, MATH243, ENES232, ENAE202, and ENAE284.",
+   "coreqs": null,
+   "restrictions": "Must be in the Aerospace Engineering program and have junior standing or higher, or have department permission.",
+   "also_offered_as": null,
+   "credit_granted_for": "ENAE310 or ENAE414.",
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "all_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "PHYS270",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "PHYS271",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH241",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH243",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES232",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "ENAE202",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "ENAE284",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    }
+   ],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENAE325",
+  "name": "Aerospace Structures",
+  "dept_id": "ENAE",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": "ENAE222 and ENAE284.",
+   "coreqs": null,
+   "restrictions": "Must be in the Aerospace Engineering program.",
+   "also_offered_as": null,
+   "credit_granted_for": "ENAE324 or ENAE325.",
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "all_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENAE222",
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "ENAE284",
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    }
+   ],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENAE364",
+  "name": "Aerospace Engineering Laboratory",
+  "dept_id": "ENAE",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": "Minimum grade of C- in ENAE310 and ENAE362; and must have completed or be concurrently enrolled in ENAE325, ENAE410, and ENAE432.",
+   "coreqs": null,
+   "restrictions": "Must be in the Aerospace Engineering program.",
+   "also_offered_as": null,
+   "credit_granted_for": "ENAE364 or ENAE464.",
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "all_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [
+    {
+     "kind": "all_of",
+     "course_id": null,
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENAE310",
+       "min_grade": "C-",
+       "concurrent_ok": false,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE362",
+       "min_grade": "C-",
+       "concurrent_ok": false,
+       "children": [],
+       "text": null
+      }
+     ],
+     "text": null
+    },
+    {
+     "kind": "all_of",
+     "course_id": null,
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENAE325",
+       "min_grade": null,
+       "concurrent_ok": true,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE410",
+       "min_grade": null,
+       "concurrent_ok": true,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE432",
+       "min_grade": null,
+       "concurrent_ok": true,
+       "children": [],
+       "text": null
+      }
+     ],
+     "text": null
+    }
+   ],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENAE410",
+  "name": "Compressible Aerodynamics",
+  "dept_id": "ENAE",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": "Minimum grade of C- in ENES232, MATH241, and ENAE310.",
+   "coreqs": null,
+   "restrictions": "Must be in the Aerospace Engineering program and have junior standing or higher, or have department permission.",
+   "also_offered_as": null,
+   "credit_granted_for": "ENAE410 or ENAE311.",
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "all_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENES232",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH241",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "ENAE310",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    }
+   ],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENAE480",
+  "name": "Fundamentals of Aerospace Design",
+  "dept_id": "ENAE",
+  "credits_min": 2.0,
+  "credits_max": 2.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": "Minimum grade of C- in ENAE301, ENAE310, ENAE325, and ENAE362; and must have completed or be concurrently enrolled in ENAE491 or ENAE493.",
+   "coreqs": null,
+   "restrictions": "Must be in the Aerospace Engineering program.",
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "all_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [
+    {
+     "kind": "all_of",
+     "course_id": null,
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENAE301",
+       "min_grade": "C-",
+       "concurrent_ok": false,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE310",
+       "min_grade": "C-",
+       "concurrent_ok": false,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE325",
+       "min_grade": "C-",
+       "concurrent_ok": false,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE362",
+       "min_grade": "C-",
+       "concurrent_ok": false,
+       "children": [],
+       "text": null
+      }
+     ],
+     "text": null
+    },
+    {
+     "kind": "any_of",
+     "course_id": null,
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENAE491",
+       "min_grade": null,
+       "concurrent_ok": true,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE493",
+       "min_grade": null,
+       "concurrent_ok": true,
+       "children": [],
+       "text": null
+      }
+     ],
+     "text": null
+    }
+   ],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENAE491",
+  "name": "Principles of Aircraft Design",
+  "dept_id": "ENAE",
+  "credits_min": 2.0,
+  "credits_max": 2.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": "Minimum grade of C- in ENAE325; and must have completed or be concurrently enrolled in ENAE403, ENAE455, and ENAE480.",
+   "coreqs": null,
+   "restrictions": "Must be in the Aerospace Engineering program.",
+   "also_offered_as": null,
+   "credit_granted_for": "ENAE481 or ENAE491.",
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "all_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENAE325",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "all_of",
+     "course_id": null,
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENAE403",
+       "min_grade": null,
+       "concurrent_ok": true,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE455",
+       "min_grade": null,
+       "concurrent_ok": true,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE480",
+       "min_grade": null,
+       "concurrent_ok": true,
+       "children": [],
+       "text": null
+      }
+     ],
+     "text": null
+    }
+   ],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENAE492",
+  "name": "Aeronautical Systems Design",
+  "dept_id": "ENAE",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": "ENAE403, ENAE423, ENAE455, and ENAE491.",
+   "coreqs": null,
+   "restrictions": "Must be in Engineering: Aerospace program; and senior standing or higher.",
+   "also_offered_as": null,
+   "credit_granted_for": "ENAE482 or ENAE492.",
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "all_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENAE403",
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "ENAE423",
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "ENAE455",
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "ENAE491",
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    }
+   ],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENAE493",
+  "name": "Principles of Space Systems Design",
+  "dept_id": "ENAE",
+  "credits_min": 2.0,
+  "credits_max": 2.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": "Minimum grade of C- in ENAE325; and must have completed or be concurrently enrolled in ENAE404, ENAE457, and ENAE480.",
+   "coreqs": null,
+   "restrictions": "Must be in the Aerospace Engineering program.",
+   "also_offered_as": null,
+   "credit_granted_for": "ENAE483 or ENAE493.",
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "all_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENAE325",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "all_of",
+     "course_id": null,
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENAE404",
+       "min_grade": null,
+       "concurrent_ok": true,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE457",
+       "min_grade": null,
+       "concurrent_ok": true,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE480",
+       "min_grade": null,
+       "concurrent_ok": true,
+       "children": [],
+       "text": null
+      }
+     ],
+     "text": null
+    }
+   ],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENAE494",
+  "name": "Space Systems Design",
+  "dept_id": "ENAE",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": "ENAE404, ENAE423, ENAE457, and ENAE493.",
+   "coreqs": null,
+   "restrictions": "Must be in Engineering: Aerospace program; and senior standing or higher.",
+   "also_offered_as": null,
+   "credit_granted_for": "ENAE484 or ENAE494.",
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "all_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENAE404",
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "ENAE423",
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "ENAE457",
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "ENAE493",
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    }
+   ],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENCE336",
+  "name": "Title not published yet",
+  "dept_id": "ENCE",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its title and prerequisites aren't published yet."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENCE342",
+  "name": "Title not published yet",
+  "dept_id": "ENCE",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its title and prerequisites aren't published yet."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENCE383",
+  "name": "Title not published yet",
+  "dept_id": "ENCE",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its title and prerequisites aren't published yet."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENCE436",
+  "name": "Title not published yet",
+  "dept_id": "ENCE",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its title and prerequisites aren't published yet."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENCE442",
+  "name": "Title not published yet",
+  "dept_id": "ENCE",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its title and prerequisites aren't published yet."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENCE464",
+  "name": "Title not published yet",
+  "dept_id": "ENCE",
+  "credits_min": 2.0,
+  "credits_max": 2.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its title and prerequisites aren't published yet."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "ENCE483",
+  "name": "Title not published yet",
+  "dept_id": "ENCE",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its title and prerequisites aren't published yet."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "MUSP302",
+  "name": "Music Performance",
+  "dept_id": "MUSP",
+  "credits_min": 2.0,
+  "credits_max": 2.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its prerequisites depend on the performance series."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "MUSP303",
+  "name": "Music Performance",
+  "dept_id": "MUSP",
+  "credits_min": 2.0,
+  "credits_max": 2.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its prerequisites depend on the performance series."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "MUSP402",
+  "name": "Music Performance",
+  "dept_id": "MUSP",
+  "credits_min": 2.0,
+  "credits_max": 2.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its prerequisites depend on the performance series."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "MUSP403",
+  "name": "Music Performance",
+  "dept_id": "MUSP",
+  "credits_min": 2.0,
+  "credits_max": 2.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its prerequisites depend on the performance series."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "MUSP409",
+  "name": "Music Performance",
+  "dept_id": "MUSP",
+  "credits_min": 2.0,
+  "credits_max": 4.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its prerequisites depend on the performance series."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "MUSP410",
+  "name": "Music Performance",
+  "dept_id": "MUSP",
+  "credits_min": 2.0,
+  "credits_max": 4.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its prerequisites depend on the performance series."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "MUSP419",
+  "name": "Music Performance",
+  "dept_id": "MUSP",
+  "credits_min": 2.0,
+  "credits_max": 4.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its prerequisites depend on the performance series."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "MUSP420",
+  "name": "Senior Recital",
+  "dept_id": "MUSP",
+  "credits_min": 4.0,
+  "credits_max": 4.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025. Its prerequisites depend on the performance series."
+  },
+  "prereq_tree": null,
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "PLSC226",
+  "name": "Plant Diversity",
+  "dept_id": "PLSC",
+  "credits_min": 4.0,
+  "credits_max": 4.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": "Minimum grade of C- in PLSC201 and PLSC206; or permission of instructor.",
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "any_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [
+    {
+     "kind": "all_of",
+     "course_id": null,
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PLSC201",
+       "min_grade": "C-",
+       "concurrent_ok": false,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC206",
+       "min_grade": "C-",
+       "concurrent_ok": false,
+       "children": [],
+       "text": null
+      }
+     ],
+     "text": null
+    },
+    {
+     "kind": "other",
+     "course_id": null,
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [],
+     "text": "permission of instructor"
+    }
+   ],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "PLSC244",
+  "name": "Herbaceous Plants",
+  "dept_id": "PLSC",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": "PLSC110 and PLSC111; or PLSC112 and PLSC113.",
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": "PLSC244 or PLSC489A.",
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "any_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [
+    {
+     "kind": "all_of",
+     "course_id": null,
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PLSC110",
+       "min_grade": null,
+       "concurrent_ok": false,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC111",
+       "min_grade": null,
+       "concurrent_ok": false,
+       "children": [],
+       "text": null
+      }
+     ],
+     "text": null
+    },
+    {
+     "kind": "all_of",
+     "course_id": null,
+     "min_grade": null,
+     "concurrent_ok": false,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PLSC112",
+       "min_grade": null,
+       "concurrent_ok": false,
+       "children": [],
+       "text": null
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC113",
+       "min_grade": null,
+       "concurrent_ok": false,
+       "children": [],
+       "text": null
+      }
+     ],
+     "text": null
+    }
+   ],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "PLSC251",
+  "name": "Financial Applications for the Green Industry",
+  "dept_id": "PLSC",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": "PLSC361 or PLSC251.",
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "all_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "PLSC425",
+  "name": "Green Roofs and Urban Sustainability",
+  "dept_id": "PLSC",
+  "credits_min": 1.0,
+  "credits_max": 1.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": null,
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": "PLSC425 or PLSC489V.",
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "all_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ },
+ {
+  "course_id": "PLSC432",
+  "name": "Greenhouse Crop Production",
+  "dept_id": "PLSC",
+  "credits_min": 3.0,
+  "credits_max": 3.0,
+  "description": "",
+  "gen_ed": [],
+  "core": [],
+  "semesters_offered": [],
+  "raw": {
+   "prereqs": "Minimum grade of C- in PLSC201 and PLSC206.",
+   "coreqs": null,
+   "restrictions": null,
+   "also_offered_as": null,
+   "credit_granted_for": null,
+   "formerly": null,
+   "additional_info": "From the UMD catalog. It hasn't been on a schedule since at least Spring 2025."
+  },
+  "prereq_tree": {
+   "kind": "all_of",
+   "course_id": null,
+   "min_grade": null,
+   "concurrent_ok": false,
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "PLSC201",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    },
+    {
+     "kind": "course",
+     "course_id": "PLSC206",
+     "min_grade": "C-",
+     "concurrent_ok": false,
+     "children": [],
+     "text": null
+    }
+   ],
+   "text": null
+  },
+  "coreq_ids": [],
+  "cross_listed_ids": [],
+  "fetched_on": "2026-12-29"
+ }
+]

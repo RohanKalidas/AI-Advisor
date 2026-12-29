@@ -339,29 +339,8 @@
      "label": "3 credits from approved Math and Statistics courses"
     },
     {
-     "kind": "all_of",
-     "children": [
-      {
-       "kind": "course",
-       "course_id": "CHEM400",
-       "min_grade": "C-"
-      },
-      {
-       "kind": "course",
-       "course_id": "CMSC400",
-       "min_grade": "C-"
-      },
-      {
-       "kind": "course",
-       "course_id": "MATH400",
-       "min_grade": "C-"
-      },
-      {
-       "kind": "course",
-       "course_id": "PHYS400",
-       "min_grade": "C-"
-      }
-     ]
+     "kind": "text",
+     "text": "6 credits of engineering coursework 300+, CHEM400+, CMSC400+, MATH400+ or PHYS400+. To be chosen in consultation with the academic advisor. (6 credits)"
     }
    ]
   },

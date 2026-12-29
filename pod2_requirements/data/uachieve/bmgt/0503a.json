@@ -298,8 +298,11 @@
        "course_id": "BMGT424"
       },
       {
-       "kind": "course",
-       "course_id": "BMGT428"
+       "kind": "pool",
+       "patterns": [
+        "BMGT428+"
+       ],
+       "n": 1
       }
      ],
      "label": "Select One"

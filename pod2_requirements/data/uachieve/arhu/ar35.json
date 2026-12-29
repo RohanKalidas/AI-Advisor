@@ -15,13 +15,15 @@
        "kind": "pool",
        "include": [
         "HEBR207",
-        "HEBR249",
         "HEBR313",
         "HEBR314",
         "JWST430"
        ],
        "n": 4,
-       "label": "Required Courses"
+       "label": "Required Courses",
+       "patterns": [
+        "HEBR249+"
+       ]
       },
       {
        "kind": "pool",

@@ -9,17 +9,19 @@
    "kind": "pool",
    "include": [
     "AAAS310",
-    "AAAS398",
     "AAAS468",
     "CMLT235",
     "ENGL360",
     "HIST254",
     "HIST310",
-    "HIST319",
     "HIST428B"
    ],
    "credits": 6.0,
-   "label": "History, Culture & Language"
+   "label": "History, Culture & Language",
+   "patterns": [
+    "AAAS398+",
+    "HIST319+"
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
@@ -36,7 +38,6 @@
    "include": [
     "AAAS190",
     "AAAS410",
-    "AAAS398",
     "AAAS468",
     "AREC365",
     "ECON315",
@@ -45,7 +46,10 @@
     "GVPT282"
    ],
    "credits": 6.0,
-   "label": "Politics, Society & Development"
+   "label": "Politics, Society & Development",
+   "patterns": [
+    "AAAS398+"
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
@@ -61,7 +65,6 @@
    "kind": "pool",
    "include": [
     "AAAS310",
-    "AAAS398",
     "AAAS410",
     "AAAS468",
     "AREC365",
@@ -69,10 +72,13 @@
     "ENGL360",
     "GVPT422",
     "HIST310",
-    "HIST319",
     "HIST428B"
    ],
-   "credits": 9.0
+   "credits": 9.0,
+   "patterns": [
+    "AAAS398+",
+    "HIST319+"
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,

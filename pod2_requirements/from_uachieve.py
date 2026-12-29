@@ -297,6 +297,7 @@ def _ids(node):
 def named_in(title):
     """Courses a title names: "MATH120, 136 or 140 with a C-" -> MATH120, MATH136, MATH140."""
     out, dept = [], None
+    title = re.sub(r"\b[A-Z]{4}\s?\d{3}\+", "", title)          # "CHEM400+" is any upper level course, not CHEM400
     title = re.sub(r"\b([A-Z]{4})?\s?\d{3}\s?-\s?\d{3}\b", lambda m: m[1] or "", title)     # "JOUR321-389" is a range
     for m in re.finditer(r"\b([A-Z]{4})\s?(\d{3}[A-Z]?)\b|(?<![\d.-])(\d{3}[A-Z]?)\b(?![\s-]*(?:level|credit))", re.sub(r"\d{3}(?=[\s-]*[Ll]evel)", "level", title)):
         if m[1]:
@@ -614,7 +615,7 @@ class Audit:
             pick = t.get("n", 1)
             rule = {"kind": "any_of", "children": nodes} if pick == 1 else {"kind": "n_of", "n": pick, "children": nodes}
             at = next(i for i, r in enumerate(recs) if r["rname"] in used)
-            joined = {"rname": t["id"], "title": t["title"], "rule": rule, "overlap": False}
+            joined = {"rname": t["id"], "title": t["title"], "rule": rule, "overlap": t.get("overlap", False)}
             recs = [r for r in recs[:at]] + [joined] + [r for r in recs[at:] if r["rname"] not in used]
         return recs
 
@@ -651,6 +652,27 @@ def _name(title, code):
     return re.sub(r"\s+", " ", t.replace(":", " -")).strip()
 
 
+def only_lettered(catalog):
+    """Topics numbers that are only ever scheduled with a letter: HIST208 runs as HIST208A, HIST208B..."""
+    lettered = {c[:7] for c in catalog if len(c) > 7 and c[7:] != "H"}
+    return lettered - set(catalog)
+
+
+def any_letter(rule, lettered):
+    """HIST208 on an audit's list means any of its versions, so match them all."""
+    if rule["kind"] == "course" and rule["course_id"] in lettered:
+        return {"kind": "pool", "patterns": [rule["course_id"] + "+"], "n": 1, **{k: v for k, v in rule.items() if k in ("min_grade", "label")}}
+    out = dict(rule)
+    if any(c in lettered for c in rule.get("include", [])):
+        out["patterns"] = list(dict.fromkeys(rule.get("patterns", []) + [c + "+" for c in rule["include"] if c in lettered]))
+        out["include"] = [c for c in rule["include"] if c not in lettered]
+        if not out["include"]:
+            del out["include"]
+    if "children" in rule:
+        out["children"] = [any_letter(c, lettered) for c in rule["children"]]
+    return out
+
+
 def _slug(name):
     return re.sub(r"[^A-Za-z0-9]+", "-", name.replace("&", "and").replace("'", "")).strip("-")
 
@@ -668,15 +690,16 @@ def _hidden_count(audit):
 
 def main(folders):
     catalog = {}
-    for f in (ROOT / "pod1_data_graph" / "data").glob("courses_*_merged_parsed.json"):
+    for f in (ROOT / "pod1_data_graph" / "data").glob("courses_*_parsed.json"):
         for c in json.loads(f.read_text(encoding="utf-8")):
             catalog[c["course_id"]] = c["credits_min"]
+    lettered = only_lettered(catalog)
     audits = defaultdict(list)
     for folder in folders:
         for path in sorted(Path(folder).glob("*.html")):
             a = Audit(path.read_text(encoding="utf-8"), catalog)
             a.college = path.name.split("_")[0]
-            a.recs = a.requirements()
+            a.recs = [{**r, "rule": any_letter(r["rule"], lettered)} for r in a.requirements()]
             audits[a.code].append(a)
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.rglob("*.json"):

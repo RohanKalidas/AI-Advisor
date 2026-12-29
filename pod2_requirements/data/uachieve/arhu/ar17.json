@@ -39,7 +39,6 @@
         {
          "kind": "pool",
          "include": [
-          "GREK399",
           "GREK411",
           "CLAS309A",
           "CLAS309C",
@@ -52,7 +51,10 @@
           "CLAS419"
          ],
          "credits": 3.0,
-         "label": "Literature, History, Culture: 3-6 credits"
+         "label": "Literature, History, Culture: 3-6 credits",
+         "patterns": [
+          "GREK399+"
+         ]
         },
         {
          "kind": "text",
@@ -97,7 +99,6 @@
           {
            "kind": "pool",
            "include": [
-            "GREK399",
             "GREK411",
             "CLAS309A",
             "CLAS309C",
@@ -110,7 +111,10 @@
             "CLAS419"
            ],
            "credits": 3.0,
-           "label": "Literature, History, Culture: 3-6 credits"
+           "label": "Literature, History, Culture: 3-6 credits",
+           "patterns": [
+            "GREK399+"
+           ]
           },
           {
            "kind": "text",

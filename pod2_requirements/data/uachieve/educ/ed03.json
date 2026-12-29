@@ -86,8 +86,11 @@
        "course_id": "HESI221"
       },
       {
-       "kind": "course",
-       "course_id": "HESI418"
+       "kind": "pool",
+       "patterns": [
+        "HESI418+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -129,7 +132,6 @@
         "COMM420",
         "COMM424",
         "COMM461",
-        "COMM469",
         "EDCP220",
         "EDCP310",
         "EDCP312",
@@ -140,13 +142,11 @@
         "EDHD402",
         "EDHD421",
         "EDHI338",
-        "GEMS208",
         "HESI220",
         "HESI221",
         "HESI318L",
         "HESI320",
         "HESI321",
-        "HESI418",
         "HESI418G",
         "HESI420",
         "HESI422",
@@ -166,7 +166,12 @@
         "PSYC361",
         "WGSS250"
        ],
-       "credits": 3.0
+       "credits": 3.0,
+       "patterns": [
+        "COMM469+",
+        "GEMS208+",
+        "HESI418+"
+       ]
       },
       {
        "kind": "text",

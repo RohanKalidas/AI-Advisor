@@ -274,17 +274,19 @@
      "include": [
       "BCHM462",
       "BCHM465",
-      "CHEM399",
       "CHEM403",
       "CHEM433",
       "CHEM434",
       "CHEM441",
       "CHEM460",
-      "CHEM461",
-      "CHEM498"
+      "CHEM461"
      ],
      "credits": 3.0,
-     "label": "3 credits may be any approved upper level CHEM/BCHM courses"
+     "label": "3 credits may be any approved upper level CHEM/BCHM courses",
+     "patterns": [
+      "CHEM399+",
+      "CHEM498+"
+     ]
     }
    ]
   },

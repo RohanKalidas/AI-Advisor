@@ -295,8 +295,11 @@
        "n": 4,
        "children": [
         {
-         "kind": "course",
-         "course_id": "BMGT342"
+         "kind": "pool",
+         "patterns": [
+          "BMGT342+"
+         ],
+         "n": 1
         },
         {
          "kind": "course",
@@ -338,12 +341,18 @@
            "course_id": "BMGT349"
           },
           {
-           "kind": "course",
-           "course_id": "BMGT448"
+           "kind": "pool",
+           "patterns": [
+            "BMGT448+"
+           ],
+           "n": 1
           },
           {
-           "kind": "course",
-           "course_id": "BMGT449"
+           "kind": "pool",
+           "patterns": [
+            "BMGT449+"
+           ],
+           "n": 1
           }
          ]
         },

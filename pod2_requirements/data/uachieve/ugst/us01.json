@@ -51,11 +51,13 @@
         "AAST424",
         "AAST440",
         "AAST443",
-        "AAST498",
         "AAST499"
        ],
        "n": 1,
-       "label": "Upper Division Courses"
+       "label": "Upper Division Courses",
+       "patterns": [
+        "AAST498+"
+       ]
       }
      ]
     },
@@ -101,11 +103,13 @@
         "AAST424",
         "AAST440",
         "AAST443",
-        "AAST422",
-        "AAST498"
+        "AAST422"
        ],
        "n": 2,
-       "label": "Two (2) must be AAST electives"
+       "label": "Two (2) must be AAST electives",
+       "patterns": [
+        "AAST498+"
+       ]
       },
       {
        "kind": "pool",
@@ -119,7 +123,6 @@
         "AASP210",
         "AAAS210",
         "AASP230",
-        "AASP298",
         "AASP298B",
         "AASP298C",
         "AASP298L",
@@ -265,7 +268,10 @@
         "WGSS488F",
         "WGSS498Z"
        ],
-       "n": 1
+       "n": 1,
+       "patterns": [
+        "AASP298+"
+       ]
       }
      ]
     },

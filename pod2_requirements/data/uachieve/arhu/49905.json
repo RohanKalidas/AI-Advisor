@@ -272,8 +272,11 @@
        "course_id": "CHIN415"
       },
       {
-       "kind": "course",
-       "course_id": "CHIN418"
+       "kind": "pool",
+       "patterns": [
+        "CHIN418+"
+       ],
+       "n": 1
       },
       {
        "kind": "pool",
@@ -384,24 +387,36 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN429"
+       "kind": "pool",
+       "patterns": [
+        "FREN429+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN439"
+       "kind": "pool",
+       "patterns": [
+        "FREN439+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
        "course_id": "FREN449"
       },
       {
-       "kind": "course",
-       "course_id": "FREN459"
+       "kind": "pool",
+       "patterns": [
+        "FREN459+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN469"
+       "kind": "pool",
+       "patterns": [
+        "FREN469+"
+       ],
+       "n": 1
       },
       {
        "kind": "pool",
@@ -427,8 +442,11 @@
        "course_id": "FREN498"
       },
       {
-       "kind": "course",
-       "course_id": "FREN499"
+       "kind": "pool",
+       "patterns": [
+        "FREN499+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -525,12 +543,18 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "GERS439"
+       "kind": "pool",
+       "patterns": [
+        "GERS439+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "GERS449"
+       "kind": "pool",
+       "patterns": [
+        "GERS449+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -956,8 +980,11 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "RUSS439"
+       "kind": "pool",
+       "patterns": [
+        "RUSS439+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -1663,12 +1690,14 @@
       "WGSS230",
       "WGSS255",
       "WGSS275",
-      "WGSS298",
       "FMSC190",
       "HIST215",
       "KNES225"
      ],
-     "credits": 3.0
+     "credits": 3.0,
+     "patterns": [
+      "WGSS298+"
+     ]
     }
    ]
   },
@@ -1724,36 +1753,38 @@
           "LGBT327",
           "LGBT350",
           "LGBT386",
-          "LGBT398",
           "LGBT411",
-          "LGBT448",
           "LGBT475",
-          "LGBT488",
           "LGBT499",
           "WGSS302",
           "WGSS305",
           "WGSS315",
           "WGSS317",
-          "WGSS319",
           "WGSS330",
           "WGSS358",
           "WGSS360",
           "WGSS368",
           "WGSS370",
           "WGSS378",
-          "WGSS379",
           "WGSS410",
-          "WGSS428",
           "WGSS441",
           "WGSS468",
           "WGSS486",
-          "WGSS488",
           "WGSS489",
           "WGSS497",
           "WGSS498Z",
           "WGSS499"
          ],
-         "credits": 9.0
+         "credits": 9.0,
+         "patterns": [
+          "LGBT398+",
+          "LGBT448+",
+          "LGBT488+",
+          "WGSS319+",
+          "WGSS379+",
+          "WGSS428+",
+          "WGSS488+"
+         ]
         },
         {
          "kind": "text",
@@ -1768,8 +1799,6 @@
         {
          "kind": "pool",
          "include": [
-          "LGBT359",
-          "ENGL359",
           "LGBT448C",
           "LGBT448W",
           "LGBT448Y",
@@ -1779,7 +1808,6 @@
           "WGSS325",
           "WGSS326",
           "WGSS336",
-          "WGSS348",
           "ENGL348",
           "WGSS408",
           "ENGL408",
@@ -1799,7 +1827,6 @@
           "WGSS471",
           "WGSS491",
           "WGSS492",
-          "WGSS498",
           "AASP493",
           "AMST320",
           "ANTH403",
@@ -1833,7 +1860,13 @@
           "SPAN433",
           "SPAN471"
          ],
-         "credits": 6.0
+         "credits": 6.0,
+         "patterns": [
+          "LGBT359+",
+          "ENGL359+",
+          "WGSS348+",
+          "WGSS498+"
+         ]
         },
         {
          "kind": "text",

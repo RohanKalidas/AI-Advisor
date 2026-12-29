@@ -34,8 +34,6 @@
         "AASP314",
         "AMST202",
         "AMST212",
-        "HESI318",
-        "HESI418",
         "HIST222",
         "LASC234",
         "LASC235",
@@ -49,7 +47,11 @@
         "WGSS425"
        ],
        "credits": 6.0,
-       "label": "The remaining credit hours can be completed with the following courses"
+       "label": "The remaining credit hours can be completed with the following courses",
+       "patterns": [
+        "HESI318+",
+        "HESI418+"
+       ]
       },
       {
        "kind": "any_of",

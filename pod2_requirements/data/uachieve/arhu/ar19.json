@@ -44,7 +44,6 @@
     "RUSS404",
     "RUSS405",
     "RUSS406",
-    "RUSS409",
     "RUSS411",
     "RUSS412",
     "RUSS433",
@@ -53,13 +52,16 @@
     "RUSS281",
     "RUSS282",
     "RUSS298",
-    "RUSS328",
-    "RUSS398",
-    "RUSS439"
+    "RUSS328"
    ],
    "credits": 15.0,
    "min_grade": "C-",
-   "label": "Complete 15 credits with a grade of C- or higher."
+   "label": "Complete 15 credits with a grade of C- or higher.",
+   "patterns": [
+    "RUSS409+",
+    "RUSS398+",
+    "RUSS439+"
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,

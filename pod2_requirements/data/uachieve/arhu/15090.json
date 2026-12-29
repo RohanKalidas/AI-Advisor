@@ -301,8 +301,11 @@
        "course_id": "CHIN415"
       },
       {
-       "kind": "course",
-       "course_id": "CHIN418"
+       "kind": "pool",
+       "patterns": [
+        "CHIN418+"
+       ],
+       "n": 1
       },
       {
        "kind": "pool",
@@ -413,24 +416,36 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN429"
+       "kind": "pool",
+       "patterns": [
+        "FREN429+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN439"
+       "kind": "pool",
+       "patterns": [
+        "FREN439+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
        "course_id": "FREN449"
       },
       {
-       "kind": "course",
-       "course_id": "FREN459"
+       "kind": "pool",
+       "patterns": [
+        "FREN459+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN469"
+       "kind": "pool",
+       "patterns": [
+        "FREN469+"
+       ],
+       "n": 1
       },
       {
        "kind": "pool",
@@ -456,8 +471,11 @@
        "course_id": "FREN498"
       },
       {
-       "kind": "course",
-       "course_id": "FREN499"
+       "kind": "pool",
+       "patterns": [
+        "FREN499+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -554,12 +572,18 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "GERS439"
+       "kind": "pool",
+       "patterns": [
+        "GERS439+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "GERS449"
+       "kind": "pool",
+       "patterns": [
+        "GERS449+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -985,8 +1009,11 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "RUSS439"
+       "kind": "pool",
+       "patterns": [
+        "RUSS439+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -1695,17 +1722,19 @@
       "PHIL310",
       "PHIL320",
       "PHIL324",
-      "PHIL328",
       "PHIL328E",
       "PHIL412",
       "PHIL414",
       "PHIL417",
-      "PHIL428",
       "PHIL428C",
       "PHIL429N"
      ],
      "credits": 6.0,
-     "label": "Pre-Twentieth Century History of Philosophy"
+     "label": "Pre-Twentieth Century History of Philosophy",
+     "patterns": [
+      "PHIL328+",
+      "PHIL428+"
+     ]
     },
     {
      "kind": "pool",
@@ -1722,7 +1751,6 @@
       "PHIL324",
       "PHIL332",
       "PHIL334",
-      "PHIL338",
       "PHIL341",
       "PHIL342",
       "PHIL347",
@@ -1736,7 +1764,10 @@
       "PHIL484"
      ],
      "credits": 6.0,
-     "label": "Value Theory"
+     "label": "Value Theory",
+     "patterns": [
+      "PHIL338+"
+     ]
     },
     {
      "kind": "pool",

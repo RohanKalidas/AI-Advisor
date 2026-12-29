@@ -287,8 +287,11 @@
        "course_id": "CHIN415"
       },
       {
-       "kind": "course",
-       "course_id": "CHIN418"
+       "kind": "pool",
+       "patterns": [
+        "CHIN418+"
+       ],
+       "n": 1
       },
       {
        "kind": "pool",
@@ -399,24 +402,36 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN429"
+       "kind": "pool",
+       "patterns": [
+        "FREN429+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN439"
+       "kind": "pool",
+       "patterns": [
+        "FREN439+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
        "course_id": "FREN449"
       },
       {
-       "kind": "course",
-       "course_id": "FREN459"
+       "kind": "pool",
+       "patterns": [
+        "FREN459+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN469"
+       "kind": "pool",
+       "patterns": [
+        "FREN469+"
+       ],
+       "n": 1
       },
       {
        "kind": "pool",
@@ -442,8 +457,11 @@
        "course_id": "FREN498"
       },
       {
-       "kind": "course",
-       "course_id": "FREN499"
+       "kind": "pool",
+       "patterns": [
+        "FREN499+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -540,12 +558,18 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "GERS439"
+       "kind": "pool",
+       "patterns": [
+        "GERS439+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "GERS449"
+       "kind": "pool",
+       "patterns": [
+        "GERS449+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -971,8 +995,11 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "RUSS439"
+       "kind": "pool",
+       "patterns": [
+        "RUSS439+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -1674,14 +1701,16 @@
      "include": [
       "CINE361",
       "CINE362",
-      "CINE369",
       "CINE461",
       "CINE463",
-      "CINE464",
-      "CINE469"
+      "CINE464"
      ],
      "n": 1,
-     "label": "Complete 3 credits with one course from the Film Theories course list"
+     "label": "Complete 3 credits with one course from the Film Theories course list",
+     "patterns": [
+      "CINE369+",
+      "CINE469+"
+     ]
     },
     {
      "kind": "pool",
@@ -1690,20 +1719,21 @@
       "CINE344",
       "CINE345",
       "CINE352",
-      "CINE359",
       "CINE441",
       "CINE451",
-      "CINE452",
-      "CINE459"
+      "CINE452"
      ],
      "n": 1,
-     "label": "Complete 3 credits with one course from the Genres/Auteurs course list"
+     "label": "Complete 3 credits with one course from the Genres/Auteurs course list",
+     "patterns": [
+      "CINE359+",
+      "CINE459+"
+     ]
     },
     {
      "kind": "pool",
      "include": [
       "CINE316",
-      "CINE329",
       "CINE331",
       "CINE332",
       "CINE334",
@@ -1716,13 +1746,16 @@
       "CINE421",
       "CINE423",
       "CINE426",
-      "CINE429",
       "CINE430",
       "CINE431",
       "CINE433"
      ],
      "n": 1,
-     "label": "Complete 3 credits with one course from the National/International course list"
+     "label": "Complete 3 credits with one course from the National/International course list",
+     "patterns": [
+      "CINE329+",
+      "CINE429+"
+     ]
     },
     {
      "kind": "any_of",
@@ -1732,8 +1765,11 @@
        "course_id": "CINE311"
       },
       {
-       "kind": "course",
-       "course_id": "CINE319"
+       "kind": "pool",
+       "patterns": [
+        "CINE319+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -1748,8 +1784,11 @@
        "course_id": "CINE412"
       },
       {
-       "kind": "course",
-       "course_id": "CINE419"
+       "kind": "pool",
+       "patterns": [
+        "CINE419+"
+       ],
+       "n": 1
       }
      ]
     }
@@ -1785,19 +1824,20 @@
             "CINE344",
             "CINE345",
             "CINE352",
-            "CINE359",
             "CINE451",
-            "CINE452",
-            "CINE459"
+            "CINE452"
            ],
            "credits": 3.0,
-           "label": "Complete 3 credits with one course from the Genres/Auteurs/ Movements course list"
+           "label": "Complete 3 credits with one course from the Genres/Auteurs/ Movements course list",
+           "patterns": [
+            "CINE359+",
+            "CINE459+"
+           ]
           },
           {
            "kind": "pool",
            "include": [
             "CINE316",
-            "CINE329",
             "CINE331",
             "CINE332",
             "CINE334",
@@ -1810,13 +1850,16 @@
             "CINE421",
             "CINE423",
             "CINE426",
-            "CINE429",
             "CINE430",
             "CINE431",
             "CINE433"
            ],
            "credits": 3.0,
-           "label": "Complete 3 credits with one course from the National/International course list"
+           "label": "Complete 3 credits with one course from the National/International course list",
+           "patterns": [
+            "CINE329+",
+            "CINE429+"
+           ]
           },
           {
            "kind": "text",

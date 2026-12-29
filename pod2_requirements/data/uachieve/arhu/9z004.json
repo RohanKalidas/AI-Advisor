@@ -58,8 +58,6 @@
   "rule": {
    "kind": "pool",
    "include": [
-    "WGSS488",
-    "LGBT488",
     "HIST408W",
     "SPAN408K",
     "AASP499C",
@@ -72,7 +70,11 @@
     "THET408I"
    ],
    "credits": 3.0,
-   "min_grade": "C-"
+   "min_grade": "C-",
+   "patterns": [
+    "WGSS488+",
+    "LGBT488+"
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
@@ -229,7 +231,6 @@
         "WMST281",
         "LGBT291",
         "LGBT327",
-        "LGBT359",
         "GERS360",
         "ENGL408",
         "FILM423",
@@ -255,7 +256,10 @@
         "WGSS494"
        ],
        "credits": 12.0,
-       "label": "Arts, Technologies, Cultural Production"
+       "label": "Arts, Technologies, Cultural Production",
+       "patterns": [
+        "LGBT359+"
+       ]
       },
       {
        "kind": "pool",
@@ -267,7 +271,6 @@
         "WGSS290",
         "LGBT327",
         "LGBT350",
-        "LGBT359",
         "WMST410",
         "LGBT448B",
         "LGBT465",
@@ -281,7 +284,10 @@
         "WGSS494"
        ],
        "credits": 12.0,
-       "label": "Lesbian, Gay, Bisexual, Transgender and Queer Studies"
+       "label": "Lesbian, Gay, Bisexual, Transgender and Queer Studies",
+       "patterns": [
+        "LGBT359+"
+       ]
       },
       {
        "kind": "text",

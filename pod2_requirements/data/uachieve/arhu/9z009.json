@@ -20,8 +20,11 @@
        "kind": "any_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "LGBT488"
+         "kind": "pool",
+         "patterns": [
+          "LGBT488+"
+         ],
+         "n": 1
         },
         {
          "kind": "course",

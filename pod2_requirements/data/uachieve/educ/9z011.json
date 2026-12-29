@@ -100,8 +100,11 @@
        "course_id": "COMM461"
       },
       {
-       "kind": "course",
-       "course_id": "COMM469"
+       "kind": "pool",
+       "patterns": [
+        "COMM469+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -136,8 +139,11 @@
        "course_id": "EDHI338"
       },
       {
-       "kind": "course",
-       "course_id": "GEMS208"
+       "kind": "pool",
+       "patterns": [
+        "GEMS208+"
+       ],
+       "n": 1
       },
       {
        "kind": "any_of",

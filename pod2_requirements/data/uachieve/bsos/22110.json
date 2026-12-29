@@ -299,13 +299,15 @@
       "AASP498O",
       "AASP498R",
       "AASP498W",
-      "AASP499",
-      "AAAS499",
       "AASP498I"
      ],
      "n": 1,
      "min_grade": "C-",
-     "label": "Civic Engagement & Social Justice"
+     "label": "Civic Engagement & Social Justice",
+     "patterns": [
+      "AASP499+",
+      "AAAS499+"
+     ]
     }
    ]
   },
@@ -415,13 +417,19 @@
        "kind": "any_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "AASP499",
+         "kind": "pool",
+         "patterns": [
+          "AASP499+"
+         ],
+         "n": 1,
          "min_grade": "C-"
         },
         {
-         "kind": "course",
-         "course_id": "AAAS499",
+         "kind": "pool",
+         "patterns": [
+          "AAAS499+"
+         ],
+         "n": 1,
          "min_grade": "C-"
         }
        ]

@@ -118,6 +118,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Sustainability Studies Requirements / Complete 1 course from Social and Human Dimensions: no course list: "Complete 1 course from Social and Human Dimensions"
   - Sustainability Studies Requirements / Complete 1 additional course from Science & Technology, Policy & Insti: no course list: "Complete 1 additional course from Science & Technology, Policy & Institutions, OR Social & Human Dimensions"
 - [ ] **Wildlife Health** (`AG10`, Spring 2027 catalog, 1 requirements)
+  - Wildlife Health Requirments / Core Courses: the audit says ENST252, which isn't in the catalog; ANSC252 (Diseases of Wildlife) is, so it's probably a typo
   - Wildlife Health Requirments: check this total: At least 16 credits in total for this requirement. At least 9 credits of the minor must be at the 300 level or above.
 - [ ] **Nutritional Science** (`1306H`, Spring 2027 catalog, 3 requirements)
   - Base Curriculum / Base curriculum for all Nutritional Science majors: has course sets inside a credit total
@@ -999,6 +1000,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 - [ ] **Fire Protection Engineering** (`0999A`, Spring 2027 catalog, 5 requirements)
   - Technical Requirements (Minimum grade of C-) / 3 credits from 400 level ENFP electives. Chosen in consultation with t: no course list: "3 credits from 400 level ENFP electives. Chosen in consultation with the academic advisor."
   - Technical Requirements (Minimum grade of C-) / 3 credits from approved Math and Statistics courses: no course list: "3 credits from approved Math and Statistics courses"
+  - Technical Requirements (Minimum grade of C-) / 6 credits of engineering coursework 300+, CHEM400+, CMSC400+, MATH400+: no course list: "6 credits of engineering coursework 300+, CHEM400+, CMSC400+, MATH400+ or PHYS400+. To be chosen in consultation with the academic advisor."
 - [ ] **Materials Science and Engineering** (`09150`, Spring 2027 catalog, 6 requirements)
   - Basic Sciences (Minimum grade of C-) / Additional Chemistry: no course list: "Additional Chemistry"
   - Area of Specialization (Minimum grade of C-): needs 1 of 4 parts: check that they really are alternatives

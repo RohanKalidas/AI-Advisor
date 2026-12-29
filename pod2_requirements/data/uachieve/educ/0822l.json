@@ -1,5 +1,58 @@
 [
  {
+  "requirement_id": "early-childhood-education-choose-one-track",
+  "name": "Early Childhood Education: Choose one track",
+  "category": "major",
+  "program": "Early-Childhood-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "label": "Early Childhood - Track I Birth through 5 Years",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "EDSP430"
+        },
+        {
+         "kind": "course",
+         "course_id": "EDSP433"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Early Childhood - Track II Preschool through 3rd grade",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "EDHD415"
+        },
+        {
+         "kind": "course",
+         "course_id": "EDHD424"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
   "requirement_id": "early-childhood-education-gateway-courses",
   "name": "Early Childhood Education: Gateway Courses",
   "category": "major",
@@ -302,59 +355,6 @@
       }
      ],
      "label": "Semester IV (Spring only)"
-    }
-   ]
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": false
- },
- {
-  "requirement_id": "early-childhood-education-choose-one-track",
-  "name": "Early Childhood Education: Choose one track",
-  "category": "major",
-  "program": "Early-Childhood-Education-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "any_of",
-   "children": [
-    {
-     "kind": "all_of",
-     "label": "Early Childhood - Track I Birth through 5 Years",
-     "children": [
-      {
-       "kind": "all_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "EDSP430"
-        },
-        {
-         "kind": "course",
-         "course_id": "EDSP433"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "kind": "all_of",
-     "label": "Early Childhood - Track II Preschool through 3rd grade",
-     "children": [
-      {
-       "kind": "all_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "EDHD415"
-        },
-        {
-         "kind": "course",
-         "course_id": "EDHD424"
-        }
-       ]
-      }
-     ]
     }
    ]
   },

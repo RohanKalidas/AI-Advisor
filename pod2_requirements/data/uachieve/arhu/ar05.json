@@ -41,15 +41,17 @@
    "include": [
     "JAPN421",
     "JAPN422",
-    "JAPN428",
     "JAPN428B",
-    "JAPN438",
     "JAPN438A",
     "JAPN438P"
    ],
    "credits": 3.0,
    "min_grade": "C-",
-   "label": "Complete 3 credits from Linguistics courses with a grade of C- or higher."
+   "label": "Complete 3 credits from Linguistics courses with a grade of C- or higher.",
+   "patterns": [
+    "JAPN428+",
+    "JAPN438+"
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
@@ -81,7 +83,6 @@
     "JAPN425",
     "JAPN445",
     "JAPN447",
-    "JAPN498",
     "JAPN498A",
     "JAPN498B",
     "JAPN498J",
@@ -93,7 +94,10 @@
    ],
    "credits": 3.0,
    "min_grade": "C-",
-   "label": "Complete 3 credits from Literature courses with a grade of C- or higher."
+   "label": "Complete 3 credits from Literature courses with a grade of C- or higher.",
+   "patterns": [
+    "JAPN498+"
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
@@ -139,9 +143,7 @@
     "JAPN422",
     "JAPN424",
     "JAPN425",
-    "JAPN428",
     "JAPN428B",
-    "JAPN438",
     "JAPN438A",
     "JAPN438P",
     "JAPN445",
@@ -154,11 +156,15 @@
     "JAPN498P",
     "JAPN498T",
     "JAPN498Z",
-    "JAPN499",
-    "SLLC399"
+    "JAPN499"
    ],
    "credits": 3.0,
-   "min_grade": "C-"
+   "min_grade": "C-",
+   "patterns": [
+    "JAPN428+",
+    "JAPN438+",
+    "SLLC399+"
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,

@@ -358,7 +358,6 @@
           "BSCI334",
           "BSCI335",
           "BSCI337",
-          "BSCI338",
           "BSCI360",
           "BSCI373",
           "BSCI392",
@@ -392,7 +391,10 @@
           "PLSC481",
           "PLSC489O"
          ],
-         "credits": 12.0
+         "credits": 12.0,
+         "patterns": [
+          "BSCI338+"
+         ]
         },
         {
          "kind": "text",
@@ -425,8 +427,11 @@
            "course_id": "BSCI337"
           },
           {
-           "kind": "course",
-           "course_id": "BSCI338"
+           "kind": "pool",
+           "patterns": [
+            "BSCI338+"
+           ],
+           "n": 1
           },
           {
            "kind": "course",

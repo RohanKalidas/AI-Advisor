@@ -55,8 +55,11 @@
      "kind": "any_of",
      "children": [
       {
-       "kind": "course",
-       "course_id": "USLT498"
+       "kind": "pool",
+       "patterns": [
+        "USLT498+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -105,9 +108,6 @@
       "USLT480",
       "USLT498C",
       "AMST498P",
-      "USLT498",
-      "ENGL379",
-      "ENGL428",
       "HIST319F",
       "HIST319I",
       "HIST319Q",
@@ -117,14 +117,22 @@
       "WMST498A"
      ],
      "n": 1,
-     "label": "Humanities courses"
+     "label": "Humanities courses",
+     "patterns": [
+      "USLT498+",
+      "ENGL379+",
+      "ENGL428+"
+     ]
     },
     {
      "kind": "any_of",
      "children": [
       {
-       "kind": "course",
-       "course_id": "USLT498"
+       "kind": "pool",
+       "patterns": [
+        "USLT498+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -144,18 +152,20 @@
     {
      "kind": "pool",
      "include": [
-      "USLT498",
-      "SPAN408",
       "SPAN422",
       "SPAN450",
       "SPAN480",
       "SPAN471",
       "SPAN472",
-      "SPAN473",
-      "SPAN478"
+      "SPAN473"
      ],
      "n": 1,
-     "label": "Language Courses"
+     "label": "Language Courses",
+     "patterns": [
+      "USLT498+",
+      "SPAN408+",
+      "SPAN478+"
+     ]
     }
    ]
   },

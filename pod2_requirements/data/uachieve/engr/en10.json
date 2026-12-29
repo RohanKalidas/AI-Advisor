@@ -72,7 +72,6 @@
       "ENEE461",
       "ENEE425",
       "ENEE426",
-      "ENEE408",
       "ENAE380",
       "ENAE441",
       "ENAE403",
@@ -82,11 +81,14 @@
       "CMSC422",
       "CMSC426",
       "CMSC427",
-      "CMSC451",
-      "CMSC498"
+      "CMSC451"
      ],
      "credits": 6.0,
-     "label": "Electives"
+     "label": "Electives",
+     "patterns": [
+      "ENEE408+",
+      "CMSC498+"
+     ]
     }
    ]
   },

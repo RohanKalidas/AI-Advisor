@@ -77,11 +77,13 @@
       "EDHD420",
       "EDHD421",
       "EDHD425",
-      "EDHD430",
-      "EDHD488"
+      "EDHD430"
      ],
      "n": 4,
-     "label": "Human Development Electives"
+     "label": "Human Development Electives",
+     "patterns": [
+      "EDHD488+"
+     ]
     },
     {
      "kind": "all_of",
