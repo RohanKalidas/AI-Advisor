@@ -2565,6 +2565,62 @@
      }
     ]
    }
+  },
+  "A-URSP-ELEC": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "include": [
+       "AAAS320",
+       "AAAS415",
+       "ARCH350",
+       "ECON485",
+       "GEOG373",
+       "HISP319E",
+       "HISP319K",
+       "HISP319S",
+       "HIST355",
+       "HIST363",
+       "HIST403",
+       "SOCY433"
+      ],
+      "credits": 6,
+      "label": "Electives at the 300 level or above"
+     },
+     {
+      "kind": "pool",
+      "include": [
+       "AAAS187",
+       "AAAS320",
+       "AAAS415",
+       "ARCH350",
+       "ECON485",
+       "GEOG130",
+       "GEOG170",
+       "GEOG202",
+       "GEOG373",
+       "HISP200",
+       "HISP319E",
+       "HISP319K",
+       "HISP319S",
+       "HIST222",
+       "HIST355",
+       "HIST363",
+       "HIST403",
+       "LARC162",
+       "PLCY100",
+       "PLCY213",
+       "SOCY241",
+       "SOCY433",
+       "URSP250"
+      ],
+      "credits": 3,
+      "label": "One more elective"
+     }
+    ]
+   }
   }
  },
  "text_only": {
@@ -4629,7 +4685,9 @@
  "notes": {
   "_about": "Conditions to add to a requirement as text.",
   "LGBT-CRT3": "Five electives in all, at least two of them 300-level or higher.",
-  "EDUC-MNR5": "One research-related independent study course (EDHD228, EDHD319, EDHD386, EDHD489 or EDHD498) can also count, for up to 3 credits."
+  "EDUC-MNR5": "One research-related independent study course (EDHD228, EDHD319, EDHD386, EDHD489 or EDHD498) can also count, for up to 3 credits.",
+  "WIHE-REQ": "At least 9 credits of the minor must be at the 300 level or above.",
+  "URBS-REQ": "At least 9 credits of the minor must be at the 300 level or above."
  },
  "same_as": {
   "_about": "Audit codes for the same minor in two colleges, when one audit is older or differs only in wording.",

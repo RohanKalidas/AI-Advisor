@@ -1,0 +1,99 @@
+[
+ {
+  "requirement_id": "urban-studies-minor-urban-studies-requirments",
+  "name": "Urban Studies minor: Urban Studies Requirments",
+  "category": "minor",
+  "program": "Urban-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "URSP170"
+        },
+        {
+         "kind": "course",
+         "course_id": "URSP372"
+        }
+       ],
+       "label": "Program Required Courses"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "include": [
+          "AAAS320",
+          "AAAS415",
+          "ARCH350",
+          "ECON485",
+          "GEOG373",
+          "HISP319E",
+          "HISP319K",
+          "HISP319S",
+          "HIST355",
+          "HIST363",
+          "HIST403",
+          "SOCY433"
+         ],
+         "credits": 6,
+         "label": "Electives at the 300 level or above"
+        },
+        {
+         "kind": "pool",
+         "include": [
+          "AAAS187",
+          "AAAS320",
+          "AAAS415",
+          "ARCH350",
+          "ECON485",
+          "GEOG130",
+          "GEOG170",
+          "GEOG202",
+          "GEOG373",
+          "HISP200",
+          "HISP319E",
+          "HISP319K",
+          "HISP319S",
+          "HIST222",
+          "HIST355",
+          "HIST363",
+          "HIST403",
+          "LARC162",
+          "PLCY100",
+          "PLCY213",
+          "SOCY241",
+          "SOCY433",
+          "URSP250"
+         ],
+         "credits": 3,
+         "label": "One more elective"
+        }
+       ],
+       "label": "Electives"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    },
+    {
+     "kind": "text",
+     "text": "At least 9 credits of the minor must be at the 300 level or above."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

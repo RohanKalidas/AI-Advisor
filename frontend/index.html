@@ -853,7 +853,7 @@ function renderPlan(plan, names) {
   const notes = el("div", "plan-notes");
   for (const i of plan.issues.filter(i => i.severity === "error")) notes.appendChild(el("div", "e", i.message));
   // Warnings the student has to act on: an assumed math placement, or a needed course we have no data for.
-  for (const i of plan.issues.filter(i => i.severity === "warning" && /math placement|catalog data|Shared courses|you meet this condition|condition to check yourself|Gen Eds don't fit/.test(i.message)))
+  for (const i of plan.issues.filter(i => i.severity === "warning" && /math placement|catalog data|Shared courses|Upper level:|you meet this condition|condition to check yourself|Gen Eds don't fit/.test(i.message)))
     notes.appendChild(el("div", "", i.message + "."));
   const est = plan.issues.filter(i => i.code === "OFFERING_UNCONFIRMED").length;
   if (est) notes.appendChild(el("div", "", "Estimated means the schedule isn't published yet, so it's based on past semesters."));
