@@ -48,12 +48,30 @@
        ]
       },
       {
-       "kind": "course",
-       "course_id": "PLSC100"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC110"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC100"
+        }
+       ]
       },
       {
-       "kind": "course",
-       "course_id": "PLSC101"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC112"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC101"
+        }
+       ]
       }
      ]
     },
@@ -408,8 +426,17 @@
          ]
         },
         {
-         "kind": "course",
-         "course_id": "PLSC100"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PLSC110"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC100"
+          }
+         ]
         }
        ]
       },

@@ -121,29 +121,20 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "course",
+          "course_id": "ITAL203",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "ITAL203",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "equivalent"
-            }
-          ],
-          "text": null
+          "children": [],
+          "text": "equivalent"
         },
         {
           "kind": "other",

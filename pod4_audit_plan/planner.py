@@ -42,8 +42,13 @@ _COVERED = {**dict.fromkeys(("MATH107", "MATH113", "MATH115"), _CALCULUS), "MATH
 # Newer courses that took over from older ones still named in prerequisites. UMD gives credit for only one of each
 # pair ("Credit only granted for: ENAE324 or ENAE325"). A plan that relies on this says so.
 _REPLACED = {"MATH246": ("MATH243", "ENEE290"), "MATH240": ("MATH243", "ENEE290"), "MATH461": ("MATH243", "ENEE290"),
-             "ENAE324": ("ENAE325",), "ENAE311": ("ENAE410",), "ENAE414": ("ENAE310",), "ASTR121": ("ASTR232",)}
+             "ENAE324": ("ENAE325",), "ENAE311": ("ENAE410",), "ENAE414": ("ENAE310",), "ASTR121": ("ASTR232",),
+             "BSOS233": ("SDSB233",), "SLLC200": ("GLBC200",), "BMGT461": ("BMGT461M", "BMGT461N", "BMGT461S"),
+             "PERS101": ("PERS103",), "PERS102": ("PERS104",), "BCHM461": ("BCHM463",), "HLTH212": ("BSCI201",),
+             "CHEM131": ("CHEM135", "CHEM146"), "CHEM132": ("CHEM136", "CHEM177")}
 _COVERED.update(_REPLACED)
+# MATH340: "permission will be granted only to incoming freshmen". Not something to plan for everyone.
+_INVITED_RE = re.compile(r"only to (?:current|incoming) freshmen", re.I)
 
 
 def _covered(course_id, have):
@@ -400,6 +405,15 @@ def _prereq_courses(node, have, courses, prefer=lambda cid: True):
     return []
 
 
+def _no_way_around(tree):
+    """The courses every route through a prerequisite tree includes."""
+    if tree is None:
+        return set()
+    if tree.kind == "course":
+        return {tree.course_id}
+    return set().union(*map(_no_way_around, tree.children)) if tree.kind == "all_of" else set()
+
+
 def _evaluates(evaluator, cid, planned):
     """Would the catalog's exact wording let someone with these courses in?"""
     courses = [TakenCourse(course_id=x, grade=g) for x, g in planned.items()]
@@ -704,6 +718,7 @@ class Planner:
             """Worth choosing: in the catalog, offered in the window, and its prerequisites can be read and reached."""
             course = self.courses.get(cid)
             return (course is not None and not _has_other(course.prereq_tree)
+                    and not _INVITED_RE.search(course.raw.prereqs or "")
                     and any(_offer_rank(course, t, terms) in (0, 1) for t in terms)
                     and not _dead_end(cid, self.courses, have))
 
@@ -737,8 +752,15 @@ class Planner:
             return len(_prereq_courses(course.prereq_tree, planned, self.courses, plannable))
 
         wanted = []
+        # What those courses can't be taken without: PHYS276 needs PHYS272, so don't choose PHYS260 instead.
+        needed = {pre for cid in must if cid in self.courses for pre in _no_way_around(self.courses[cid].prereq_tree)
+                  if pre not in _REPLACED}
+
+        def fresh(cid):
+            return plannable(cid) and (cid in wanted or not any(self._repeats(cid, w) for w in [*wanted, *needed]))
+
         for r in applies:
-            for cid in _pick_courses(r.rule, have, plannable, extra, dept or ""):
+            for cid in _pick_courses(r.rule, have, fresh, extra, dept or ""):
                 if cid not in wanted:
                     wanted.append(cid)
         short = self._fill_pools(applies, have, wanted, plannable, extra)
@@ -752,6 +774,7 @@ class Planner:
                 if pre in self.courses and pre not in wanted:
                     wanted.append(pre)
                     queue.append(pre)
+        self._drop_repeats(applies, have, wanted, plannable)
         self._add_electives(profile, have, wanted, plannable)
         remaining = [cid for cid in wanted if cid in self.courses]   # can't plan unknown courses
         unlocks = {cid: sum(_mentions(self.courses[o].prereq_tree, cid) for o in remaining if o != cid)
@@ -939,7 +962,7 @@ class Planner:
                         if size(mine) >= target:
                             break
                         # Not two courses that only give credit once, like MATH240 and MATH461.
-                        if any(_same_credit(self.courses[cid], other) for other in grades):
+                        if any(self._repeats(cid, other) for other in grades):
                             continue
                         # A wildcard shouldn't pick another version of a course the plan has, or ENGL101 as an elective.
                         if cid not in (pool.include or []) and (cid[4] > "4" or cid[4] == "1" and any(p.endswith("***") for p in pool.patterns or [])
@@ -968,6 +991,47 @@ class Planner:
                                     message=f"Shared courses: this plan counts {', '.join(both)} for both your major and the {name}, "
                                             "but UMD allows two. Ask the minor's advisor what can take the place of the others"))
         return issues
+
+    def _repeats(self, a, b):
+        """True if UMD gives credit for only one of these. Often just one of the two courses says so."""
+        return any(x in self.courses and _same_credit(self.courses[x], y) for x, y in ((a, b), (b, a)))
+
+    def _drop_repeats(self, applies, have, wanted, plannable):
+        """Take out a course that repeats another one in the plan, or that a calculus course covers, when every rule and prerequisite is still met
+        without it. Each requirement picks on its own, so one can choose PERS102 where another needs PERS104."""
+        def state(rule, ids):
+            grades = {**have, **dict.fromkeys(ids, "A+")}
+            return _rule_state(rule, set(grades), {c: self.courses[c].credits_min for c in grades if c in self.courses}, grades)[0]
+
+        def parts(rule):
+            return [p for ch in rule.children for p in parts(ch)] if rule.kind == "all_of" else [rule]
+
+        def unmet(ids):
+            """The requirements these courses can't meet when each course counts once."""
+            left, out = {}, set()
+            for r in _specific_first(applies):
+                open_ = left.setdefault(_side(r), {*have, *ids})
+                grades = {**have, **dict.fromkeys(ids, "A+")}
+                got, used = _rule_state(r.rule, {*have, *ids} if r.allow_overlap else open_,
+                                        {c: self.courses[c].credits_min for c in grades if c in self.courses}, grades)
+                if got == "unsatisfied":
+                    out.add(r.requirement_id)
+                elif not r.allow_overlap:
+                    open_ -= used
+            return out
+
+        def fine_without(cid):
+            left = [x for x in wanted if x != cid]
+            grades = {**have, **dict.fromkeys(left, "A+")}
+            return (unmet(left) <= unmet(wanted) and all(state(p, left) == "satisfied" for r in applies for p in [r.rule, *parts(r.rule)]
+                        if state(p, wanted) == "satisfied")
+                    and not any(_prereq_courses(self.courses[x].prereq_tree, {k: g for k, g in grades.items() if k != x},
+                                                self.courses, plannable) for x in left if x in self.courses))
+
+        for a in list(wanted):
+            if (a in wanted and any(self._repeats(a, b) or b in _COVERED.get(a, ()) for b in wanted if b != a)
+                    and fine_without(a)):
+                wanted.remove(a)
 
     def _added(self, courses, have, plannable):
         """Every prerequisite these courses would add to a plan that has `have`, and the prerequisites of those."""

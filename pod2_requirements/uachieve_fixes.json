@@ -37,7 +37,12 @@
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/criminology-criminal-justice/criminology-criminal-justice-major/",
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/government-politics/government-politics-major/",
   "https://arch.umd.edu/programs/undergraduate-programs/ba-bs-architecture",
-  "https://sph.umd.edu/sites/default/files/2026-09/PHSC%20Sample%20Plan%20&%20Checklist.pdf"
+  "https://sph.umd.edu/sites/default/files/2026-09/PHSC%20Sample%20Plan%20&%20Checklist.pdf",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/chemistry-biochemistry/chemistry-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/physics/physics-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/fire-protection-engineering/fire-protection-engineering-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/history/history-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/public-health/kinesiology/kinesiology-major/"
  ],
  "lists": {
   "A-BMGT-LLCR-1": {
@@ -3480,6 +3485,660 @@
     "course_id": "ARCH409"
    },
    "gap": "asks for 6 credits of ARCH409, so it is repeated or taken for more credit"
+  },
+  "A-ENMA-CHEMLAB": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "CHEM136"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM132"
+     }
+    ]
+   }
+  },
+  "A-ENBC-CHEM": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "CHEM136"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM132"
+     }
+    ]
+   }
+  },
+  "A-ENBC-MATH": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH241"
+     }
+    ]
+   },
+   "gap": "MATH140, MATH141 and MATH241 were counted; check whether anything can replace them"
+  },
+  "A-ENFP-MATH": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH240"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH241"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH246"
+     }
+    ]
+   }
+  },
+  "A-ENFP-TECH1": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "ENFP4**"
+    ],
+    "credits": 3
+   }
+  },
+  "A-ENFP-TECH2": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     },
+     {
+      "kind": "text",
+      "text": "Another approved math or statistics course (3 credits)."
+     }
+    ]
+   },
+   "gap": "only STAT400 is known to count; the other choices are hidden"
+  },
+  "A-CHEM-BALL-3": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "CHEM237"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM231"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM232"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-CHEM-BALL-4": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "CHEM247"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM241"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM242"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-CHEM-BALL-99": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "CHEM271"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM276"
+     }
+    ]
+   }
+  },
+  "A-CHEM-BALL-5": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM132"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM177"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM272"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM277"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-CHEM-BASC1X": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "BSCI170"
+     },
+     {
+      "kind": "text",
+      "text": "Another approved lower-level STEM course (3 credits)."
+     }
+    ]
+   },
+   "gap": "BSCI170 is from the catalog; the other choices are hidden"
+  },
+  "A-CHEM-BASC2X": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH140"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH141"
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH135"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH136"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-PHYS-PPUP-2": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "PHYS4**"
+    ],
+    "n": 2
+   },
+   "gap": "the advisor has to approve the two advanced electives"
+  },
+  "A-KNES-ACT1": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "KNES1**"
+    ],
+    "include": [
+     "KNES110",
+     "KNES120",
+     "KNES122",
+     "KNES126",
+     "KNES136",
+     "KNES137",
+     "KNES141",
+     "KNES142",
+     "KNES145",
+     "KNES151",
+     "KNES153",
+     "KNES154",
+     "KNES156",
+     "KNES160",
+     "KNES164",
+     "KNES165",
+     "KNES166",
+     "KNES170",
+     "KNES172",
+     "KNES173",
+     "KNES180",
+     "KNES182",
+     "KNES186",
+     "KNES190",
+     "KNES192"
+    ],
+    "n": 4
+   }
+  },
+  "A-KNES-OTH2": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "STAT100"
+     },
+     {
+      "kind": "text",
+      "text": "Another approved statistics course."
+     }
+    ]
+   },
+   "gap": "only STAT100 is known to count; the other choices are hidden"
+  },
+  "A-AMST-MAJ6": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "AMST2**"
+    ],
+    "n": 1
+   }
+  },
+  "A-CINE-400L": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "CINE4**"
+    ],
+    "n": 2
+   }
+  },
+  "A-FILM-TRK1400": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "CINE***"
+    ],
+    "credits": 12
+   }
+  },
+  "A-LNGK-MAJ1-2": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "LATN***"
+    ],
+    "credits": 12
+   }
+  },
+  "A-JAPN-ELEC-3": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "JAPN3**",
+     "JAPN4**"
+    ],
+    "credits": 6
+   },
+   "gap": "other approved courses at the 300 level or above count too"
+  },
+  "A-BMGT-MAJT-3": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "BMGT478+"
+    ],
+    "include": [
+     "BMGT302",
+     "BMGT332",
+     "BMGT385",
+     "BMGT392",
+     "BMGT454",
+     "BMGT461",
+     "BMGT484",
+     "BMGT490H",
+     "BMGT373",
+     "BMGT374",
+     "BMGT472",
+     "BMGT475",
+     "BMGT476",
+     "BMGT477"
+    ],
+    "n": 1
+   }
+  },
+  "A-GEO-PHY-REQ": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH241"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH340"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "GEOL100"
+       },
+       {
+        "kind": "course",
+        "course_id": "GEOL120"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOL110"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "PHYS161"
+       },
+       {
+        "kind": "course",
+        "course_id": "PHYS171"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "PHYS265"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "PHYS272"
+         },
+         {
+          "kind": "course",
+          "course_id": "PHYS273"
+         }
+        ]
+       },
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "PHYS260"
+         },
+         {
+          "kind": "course",
+          "course_id": "PHYS270"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "PHYS275"
+     },
+     {
+      "kind": "course",
+      "course_id": "PHYS276"
+     }
+    ]
+   }
+  },
+  "A-ENSP-CORD-5": {
+   "rule": {
+    "kind": "n_of",
+    "n": 4,
+    "children": [
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "CHEM131"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM135"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM146"
+         }
+        ]
+       },
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "CHEM132"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM136"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM177"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "BSCI180"
+         },
+         {
+          "kind": "course",
+          "course_id": "BSCI161"
+         }
+        ]
+       },
+       {
+        "kind": "course",
+        "course_id": "BSCI160"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "BSCI160"
+       },
+       {
+        "kind": "course",
+        "course_id": "BSCI106"
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "AOSC200"
+       },
+       {
+        "kind": "course",
+        "course_id": "AOSC201"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "ENST200"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "GEOG201"
+       },
+       {
+        "kind": "course",
+        "course_id": "GEOG211"
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "GEOL100"
+       },
+       {
+        "kind": "course",
+        "course_id": "GEOL110"
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "GEOL120"
+       },
+       {
+        "kind": "course",
+        "course_id": "GEOL110"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "AREC240"
+       },
+       {
+        "kind": "course",
+        "course_id": "AREC241"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "ECON200"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG130"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG140"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG202"
+     }
+    ]
+   }
   }
  },
  "text_only": {
@@ -5636,5 +6295,43 @@
    "CHEM131",
    "CHEM132"
   ]
+ },
+ "stand_ins": {
+  "_about": "Sets of courses the catalog lets replace one on the audit's list, by program code.",
+  "09020": {
+   "ENAE222": [
+    [
+     "ENES102",
+     "ENES220"
+    ]
+   ]
+  },
+  "0503I": {
+   "BMGT485": [
+    [
+     "INST453"
+    ]
+   ]
+  },
+  "0702B": {
+   "BMGT404": [
+    [
+     "CMSC320"
+    ],
+    [
+     "DATA320"
+    ]
+   ],
+   "BMGT406": [
+    [
+     "INST377"
+    ]
+   ],
+   "BMGT485": [
+    [
+     "INST453"
+    ]
+   ]
+  }
  }
 }

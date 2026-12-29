@@ -1205,29 +1205,20 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "any_of",
+              "kind": "course",
+              "course_id": "ENST360",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "ENST360",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "other ecology equivalent"
-                }
-              ],
-              "text": null
+              "children": [],
+              "text": "other ecology equivalent"
             },
             {
               "kind": "other",
@@ -2203,28 +2194,19 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "MEES607",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "MEES607",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "BIOM601",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "BIOM601",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {
@@ -2770,28 +2752,19 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "MEES640",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "MEES640",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "MEES660",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "MEES660",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {

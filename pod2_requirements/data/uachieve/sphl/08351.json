@@ -45,8 +45,18 @@
      "label": "Complete BSCI170 & 171 or 180, 201 and 202 with grades of C- or higher."
     },
     {
-     "kind": "text",
-     "text": "Complete an approved statistics course with a grade of C- or higher. (1 course)",
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT100",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Another approved statistics course."
+      }
+     ],
      "label": "Complete an approved statistics course with a grade of C- or higher."
     },
     {
@@ -170,8 +180,39 @@
   "program": "Kinesiology-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "text",
-   "text": "Complete 4 KNES Physical Activity courses with grades of C- or higher. A wide variety of activity courses are offered every semester. Visit the schedule of classes to see what is offered currently. (4 courses)"
+   "kind": "pool",
+   "patterns": [
+    "KNES1**"
+   ],
+   "include": [
+    "KNES110",
+    "KNES120",
+    "KNES122",
+    "KNES126",
+    "KNES136",
+    "KNES137",
+    "KNES141",
+    "KNES142",
+    "KNES145",
+    "KNES151",
+    "KNES153",
+    "KNES154",
+    "KNES156",
+    "KNES160",
+    "KNES164",
+    "KNES165",
+    "KNES166",
+    "KNES170",
+    "KNES172",
+    "KNES173",
+    "KNES180",
+    "KNES182",
+    "KNES186",
+    "KNES190",
+    "KNES192"
+   ],
+   "n": 4,
+   "min_grade": "C-"
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,

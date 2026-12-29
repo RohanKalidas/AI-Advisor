@@ -1377,11 +1377,28 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "course",
-      "course_id": "EDSP376",
+      "kind": "any_of",
+      "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "CHSE376",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "EDSP376",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],

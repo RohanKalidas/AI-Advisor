@@ -53,12 +53,30 @@
          "kind": "all_of",
          "children": [
           {
-           "kind": "course",
-           "course_id": "HESI320"
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "LEAD320"
+            },
+            {
+             "kind": "course",
+             "course_id": "HESI320"
+            }
+           ]
           },
           {
-           "kind": "course",
-           "course_id": "HESI321"
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "LEAD321"
+            },
+            {
+             "kind": "course",
+             "course_id": "HESI321"
+            }
+           ]
           }
          ]
         },

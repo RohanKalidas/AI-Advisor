@@ -244,11 +244,28 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "course",
-      "course_id": "ENES113",
+      "kind": "any_of",
+      "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENED115",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENES113",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],
@@ -313,11 +330,28 @@
       "additional_info": null
     },
     "prereq_tree": {
-      "kind": "course",
-      "course_id": "ENES115",
+      "kind": "any_of",
+      "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENED115",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "ENES115",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],
@@ -705,19 +739,53 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "ENES113",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENED115",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENES113",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         },
         {
-          "kind": "course",
-          "course_id": "ENES114",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENED116",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENES114",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         }
       ],
@@ -795,11 +863,28 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "ENES115",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENED115",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENES115",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         },
         {
@@ -847,11 +932,28 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "ENES115",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENED115",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENES115",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         },
         {
@@ -863,11 +965,28 @@
           "text": null
         },
         {
-          "kind": "course",
-          "course_id": "ENES215",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENED215",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENES215",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         }
       ],

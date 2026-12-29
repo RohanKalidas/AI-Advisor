@@ -1735,7 +1735,8 @@
       "JAPN498T",
       "JAPN498Z",
       "ARHU308A",
-      "HIST319A"
+      "HIST319A",
+      "THET447"
      ],
      "credits": 3.0,
      "min_grade": "C-",
@@ -1761,8 +1762,13 @@
      ]
     },
     {
-     "kind": "text",
-     "text": "6 credits from any Japanese Language, Literature, or Linguistics, or other approved courses at the 300 or above with a C- or higher. (Chosen in consultation with the major advisor) (6 credits)"
+     "kind": "pool",
+     "patterns": [
+      "JAPN3**",
+      "JAPN4**"
+     ],
+     "credits": 6,
+     "min_grade": "C-"
     }
    ]
   },

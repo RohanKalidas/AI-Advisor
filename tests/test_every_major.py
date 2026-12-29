@@ -407,3 +407,22 @@ def test_requirements_that_name_the_same_course_share_it():
         mine = [r for r in REQS if r.program == program and not r.allow_overlap]
         clash += [(a.requirement_id, b.requirement_id) for i, a in enumerate(mine) for b in mine[i + 1:] if always(a.rule) & always(b.rule)]
     assert not clash
+
+
+# ---- renumbered and repeated courses ----------------------------------------
+
+def test_current_course_numbers_are_planned_where_the_audit_has_old_ones():
+    materials = _ids(_plan(["Materials-Science-and-Engineering-major"]))
+    assert "ENMA362" in materials and "ENMA457" not in materials          # the audit still says ENMA457
+    turf = _plan(["Turf-and-Golf-Course-Management-major"])
+    assert {"PLSC205", "PLSC401", "PLSC402"} <= set(_ids(turf))            # PLSC401 still asks for PLSC305
+
+
+def test_plans_never_repeat_a_course_under_another_number():
+    for programs in MAJORS:
+        ids = _ids(_plan(programs))
+        for i, a in enumerate(ids):
+            for b in ids[i + 1:]:
+                if a in PLANNER.courses and b in PLANNER.courses and PLANNER._repeats(a, b):
+                    # A lecture and its lab name each other in the same note.
+                    assert 1 in (PLANNER.courses[a].credits_min, PLANNER.courses[b].credits_min), (programs, a, b)

@@ -193,8 +193,17 @@
          "course_id": "PLSC226"
         },
         {
-         "kind": "course",
-         "course_id": "PLSC235"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "INAG235"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC235"
+          }
+         ]
         },
         {
          "kind": "course",
@@ -213,12 +222,30 @@
          "course_id": "PLSC254"
         },
         {
-         "kind": "course",
-         "course_id": "PLSC275"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "AGST275"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC275"
+          }
+         ]
         },
         {
-         "kind": "course",
-         "course_id": "PLSC305"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PLSC205"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC305"
+          }
+         ]
         },
         {
          "kind": "course",
@@ -252,8 +279,17 @@
        "kind": "any_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "LARC120"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "LARC131"
+          },
+          {
+           "kind": "course",
+           "course_id": "LARC120"
+          }
+         ]
         },
         {
          "kind": "course",
@@ -269,8 +305,17 @@
        "kind": "any_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "LARC489E"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "LARC454"
+          },
+          {
+           "kind": "course",
+           "course_id": "LARC489E"
+          }
+         ]
         },
         {
          "kind": "course",

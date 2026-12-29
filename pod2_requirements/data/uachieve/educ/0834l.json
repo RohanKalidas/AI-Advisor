@@ -1,5 +1,45 @@
 [
  {
+  "requirement_id": "science-education-pre-professional-education-requirements",
+  "name": "Science Education: Pre-Professional Education Requirements",
+  "category": "major",
+  "program": "Science-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "TLPL101"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL102"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL401"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL414"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL415"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDHD426"
+    }
+   ],
+   "label": "Pre-Professional Education Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
   "requirement_id": "science-education-choose-one-subject",
   "name": "Science Education: Choose one subject",
   "category": "major",
@@ -75,46 +115,6 @@
   "allow_overlap": false
  },
  {
-  "requirement_id": "science-education-pre-professional-education-requirements",
-  "name": "Science Education: Pre-Professional Education Requirements",
-  "category": "major",
-  "program": "Science-Education-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "all_of",
-   "children": [
-    {
-     "kind": "course",
-     "course_id": "TLPL101"
-    },
-    {
-     "kind": "course",
-     "course_id": "TLPL102"
-    },
-    {
-     "kind": "course",
-     "course_id": "TLPL401"
-    },
-    {
-     "kind": "course",
-     "course_id": "TLPL414"
-    },
-    {
-     "kind": "course",
-     "course_id": "TLPL415"
-    },
-    {
-     "kind": "course",
-     "course_id": "EDHD426"
-    }
-   ],
-   "label": "Pre-Professional Education Courses"
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": false
- },
- {
   "requirement_id": "science-education-professional-program",
   "name": "Science Education: Professional Program",
   "category": "major",
@@ -127,8 +127,17 @@
      "kind": "all_of",
      "children": [
       {
-       "kind": "course",
-       "course_id": "TLPL488P"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "TLPL401"
+        },
+        {
+         "kind": "course",
+         "course_id": "TLPL488P"
+        }
+       ]
       },
       {
        "kind": "course",

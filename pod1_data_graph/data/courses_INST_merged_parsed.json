@@ -1992,6 +1992,14 @@
           "children": [
             {
               "kind": "course",
+              "course_id": "AAAS101",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
               "course_id": "AASP101",
               "min_grade": "C-",
               "concurrent_ok": false,
@@ -4288,6 +4296,14 @@
           "children": [
             {
               "kind": "course",
+              "course_id": "AAAS101",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
               "course_id": "AASP101",
               "min_grade": "C-",
               "concurrent_ok": false,
@@ -4422,28 +4438,19 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "EPIB315",
+          "min_grade": "C-",
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "EPIB315",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "INST314",
-              "min_grade": "C-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "INST314",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {
@@ -5007,6 +5014,14 @@
           "children": [
             {
               "kind": "course",
+              "course_id": "AAAS101",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
               "course_id": "AASP101",
               "min_grade": "C-",
               "concurrent_ok": false,
@@ -5096,6 +5111,14 @@
           "children": [
             {
               "kind": "course",
+              "course_id": "AAAS210",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
               "course_id": "AASP210",
               "min_grade": "C-",
               "concurrent_ok": false,
@@ -5159,6 +5182,14 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
+            {
+              "kind": "course",
+              "course_id": "SDSB326",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
             {
               "kind": "course",
               "course_id": "BSOS326",
@@ -5422,29 +5453,20 @@
               "text": null
             },
             {
-              "kind": "any_of",
+              "kind": "course",
+              "course_id": "MATH115",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "MATH115",
-                  "min_grade": "C-",
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "higher"
-                }
-              ],
-              "text": null
+              "children": [],
+              "text": "higher"
             }
           ],
           "text": null
@@ -5818,6 +5840,14 @@
           "children": [
             {
               "kind": "course",
+              "course_id": "AAAS101",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
               "course_id": "AASP101",
               "min_grade": "C-",
               "concurrent_ok": false,
@@ -6031,6 +6061,14 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
+            {
+              "kind": "course",
+              "course_id": "AAAS101",
+              "min_grade": "C-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
             {
               "kind": "course",
               "course_id": "AASP101",
@@ -8322,28 +8360,19 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "INFM600",
           "min_grade": null,
-          "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "INFM600",
-              "min_grade": null,
-              "concurrent_ok": true,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "LBSC602",
-              "min_grade": null,
-              "concurrent_ok": true,
-              "children": [],
-              "text": null
-            }
-          ],
+          "concurrent_ok": true,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "LBSC602",
+          "min_grade": null,
+          "concurrent_ok": true,
+          "children": [],
           "text": null
         },
         {
@@ -8468,28 +8497,19 @@
           "text": "Permission of instructor"
         },
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "INFM605",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "INFM605",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "INST631",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "INST631",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         }
       ],
@@ -9319,36 +9339,27 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "LBSC690",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "LBSC690",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "LBSC671",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "INFM603",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "LBSC671",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "INFM603",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {
@@ -9950,28 +9961,19 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "any_of",
-              "course_id": null,
+              "kind": "course",
+              "course_id": "INFM603",
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "INFM603",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "course",
-                  "course_id": "JOUR652",
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                }
-              ],
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "JOUR652",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
               "text": null
             },
             {
@@ -10166,36 +10168,27 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "INFM603",
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "INFM603",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "INST630",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "JOUR652",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "INST630",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "JOUR652",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {

@@ -1641,8 +1641,17 @@
      "course_id": "HCAI120"
     },
     {
-     "kind": "course",
-     "course_id": "HCAI121"
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHIL121"
+      },
+      {
+       "kind": "course",
+       "course_id": "HCAI121"
+      }
+     ]
     },
     {
      "kind": "course",

@@ -63,29 +63,20 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "course",
+          "course_id": "RUSS101",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "other",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "RUSS101",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "other",
-              "course_id": null,
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": "must have appropriate World Language Placement (WLP) score"
-            }
-          ],
-          "text": null
+          "children": [],
+          "text": "must have appropriate World Language Placement (WLP) score"
         },
         {
           "kind": "other",

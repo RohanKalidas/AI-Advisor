@@ -221,9 +221,19 @@
        ]
       },
       {
-       "kind": "course",
-       "course_id": "AASP498E",
-       "min_grade": "C-"
+       "kind": "any_of",
+       "children": [
+        {
+         "min_grade": "C-",
+         "kind": "course",
+         "course_id": "AAAS417"
+        },
+        {
+         "kind": "course",
+         "course_id": "AASP498E",
+         "min_grade": "C-"
+        }
+       ]
       },
       {
        "kind": "course",
@@ -241,9 +251,19 @@
        "min_grade": "C-"
       },
       {
-       "kind": "course",
-       "course_id": "AASP498R",
-       "min_grade": "C-"
+       "kind": "any_of",
+       "children": [
+        {
+         "min_grade": "C-",
+         "kind": "course",
+         "course_id": "AAAS422"
+        },
+        {
+         "kind": "course",
+         "course_id": "AASP498R",
+         "min_grade": "C-"
+        }
+       ]
       },
       {
        "kind": "course",
@@ -315,7 +335,8 @@
       "AASP498O",
       "AASP498R",
       "AASP498W",
-      "AASP498I"
+      "AASP498I",
+      "AAAS422"
      ],
      "n": 1,
      "min_grade": "C-",
@@ -420,9 +441,19 @@
        "min_grade": "C-"
       },
       {
-       "kind": "course",
-       "course_id": "AASP498R",
-       "min_grade": "C-"
+       "kind": "any_of",
+       "children": [
+        {
+         "min_grade": "C-",
+         "kind": "course",
+         "course_id": "AAAS422"
+        },
+        {
+         "kind": "course",
+         "course_id": "AASP498R",
+         "min_grade": "C-"
+        }
+       ]
       },
       {
        "kind": "course",
@@ -492,7 +523,9 @@
         "AASP478K",
         "AASP478N",
         "AASP498I",
-        "AASP498T"
+        "AASP498T",
+        "AAAS417",
+        "AAAS422"
        ],
        "n": 1,
        "min_grade": "C-"

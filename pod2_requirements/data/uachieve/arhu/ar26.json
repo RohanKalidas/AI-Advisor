@@ -78,8 +78,17 @@
        "course_id": "SOCY424"
       },
       {
-       "kind": "course",
-       "course_id": "SOCY441"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "SOCY241"
+        },
+        {
+         "kind": "course",
+         "course_id": "SOCY441"
+        }
+       ]
       }
      ],
      "label": "Social Sciences courses"

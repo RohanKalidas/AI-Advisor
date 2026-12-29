@@ -167,8 +167,11 @@
      "label": "Complete the following courses"
     },
     {
-     "kind": "text",
-     "text": "Advanced Physics Electives: Chosen in consultation with your major advisor. (2 courses)",
+     "kind": "pool",
+     "patterns": [
+      "PHYS4**"
+     ],
+     "n": 2,
      "label": "Advanced Physics Electives: Chosen in consultation with your major advisor."
     }
    ]

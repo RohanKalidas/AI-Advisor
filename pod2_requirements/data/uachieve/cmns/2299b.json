@@ -52,8 +52,17 @@
      ]
     },
     {
-     "kind": "course",
-     "course_id": "BSCI106"
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI160"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI106"
+      }
+     ]
     }
    ],
    "label": "Required prior to applying to the Biodiversity Concentration."

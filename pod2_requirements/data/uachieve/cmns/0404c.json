@@ -262,8 +262,17 @@
        "course_id": "BSCI467"
       },
       {
-       "kind": "course",
-       "course_id": "BSCI474"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HLSC374"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI474"
+        }
+       ]
       },
       {
        "kind": "course",
@@ -506,8 +515,17 @@
          "course_id": "BSCI440"
         },
         {
-         "kind": "course",
-         "course_id": "BSCI441"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI451"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI441"
+          }
+         ]
         }
        ]
       },
@@ -563,8 +581,17 @@
        "course_id": "BSCI467"
       },
       {
-       "kind": "course",
-       "course_id": "BSCI474"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HLSC374"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI474"
+        }
+       ]
       },
       {
        "kind": "course",
@@ -925,7 +952,8 @@
       "BSCI339J",
       "BSCI338K",
       "BSCI338R",
-      "BSCI339B"
+      "BSCI339B",
+      "BSCI404"
      ],
      "n": 1,
      "label": "Genetics & Evolution"
@@ -1318,7 +1346,9 @@
       "BSCI339K",
       "BSCI339L",
       "BSCI339M",
-      "BSCI339N"
+      "BSCI339N",
+      "BSCI456",
+      "BSCI404"
      ],
      "credits": 12.0,
      "label": "The rest of the requirement"

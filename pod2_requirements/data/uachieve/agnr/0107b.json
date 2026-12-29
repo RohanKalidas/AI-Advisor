@@ -201,8 +201,17 @@
        "course_id": "PLSC389"
       },
       {
-       "kind": "course",
-       "course_id": "PLSC275"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AGST275"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC275"
+        }
+       ]
       },
       {
        "kind": "course",
@@ -231,7 +240,8 @@
       "PLSC433",
       "PLSC452",
       "PLSC456",
-      "PLSC474"
+      "PLSC474",
+      "PLSC205"
      ],
      "n": 4,
      "label": "Advanced Production Electives"

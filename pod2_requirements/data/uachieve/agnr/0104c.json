@@ -149,7 +149,8 @@
       "BSCI161",
       "BSCI180",
       "CHEM231",
-      "PLSC275"
+      "PLSC275",
+      "AGST275"
      ],
      "credits": 27.0,
      "label": "Fundamental Courses Students must complete ALL courses listed"
@@ -177,8 +178,17 @@
      "kind": "any_of",
      "children": [
       {
-       "kind": "course",
-       "course_id": "ANSC110"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ANSC282"
+        },
+        {
+         "kind": "course",
+         "course_id": "ANSC110"
+        }
+       ]
       },
       {
        "kind": "course",

@@ -54,6 +54,54 @@ def add_parsed_fields(rec):
             "cross_listed_ids": parse_cross_listed(raw, rec["course_id"])}
 
 
+# Renumbered courses with no "Formerly" note. Checked by hand: UMD gives credit for only one of each pair and has
+# dropped the old number.
+RENUMBERED = {
+    "BMGT490": "BMGT490H", "ENMA457": "ENMA362", "GVPT409A": "GVPT413", "HCAI121": "PHIL121", "JOUR300":
+    "JOUR402", "LARC412": "LARC415", "PLSC130": "AGST130", "PLSC204": "INAG250", "PLSC235": "INAG235", "PLSC272":
+    "INAG272", "PLSC361": "PLSC251", "PLSC407": "AGST400", "SOCY441": "SOCY241", "WGSS420": "AAST420", "WMST420":
+    "AAST420",
+}
+
+
+def new_numbers(courses, dropped_only=True):
+    """Old course number -> its current ones, from the catalog's "Formerly" notes: PLSC305 is PLSC205 now.
+    Takes course dicts from every department. With dropped_only=False, also old numbers the data still has from an
+    earlier term (ENCE201, now ENCE203). UMD reuses numbers, so those need a matching name or credit note too."""
+    known, new = {c["course_id"]: c for c in courses}, {}
+    for c in courses:
+        raw = c.get("raw") or {}
+        if int(c["course_id"][4]) < 5 and not c["course_id"].endswith("H"):
+            for old in re.findall(rf"{ID}\b", raw.get("formerly") or ""):
+                if old not in known or not dropped_only and old != c["course_id"] and (
+                        old in (raw.get("credit_granted_for") or "") or known[old]["name"] == c["name"]):
+                    new.setdefault(old, []).append(c["course_id"])
+    new.update({old: [cid] for old, cid in RENUMBERED.items() if old not in known and cid in known})
+    return {old: sorted(ids) for old, ids in new.items()}
+
+
+def accept_new_numbers(node, new, course_id=None, together=lambda cid: False):
+    """A prerequisite tree where an old course's current number counts too. The catalog's own text isn't changed.
+    together(cid) is True if that course says to take this one at the same time, so this one can't come later."""
+    if node["kind"] == "course":
+        ids = [c for c in new.get(node["course_id"], []) if c != course_id]
+        if ids:
+            return {"kind": "any_of", "children": [{**node, "course_id": c, "concurrent_ok": node.get("concurrent_ok") or together(c)}
+                                                   for c in ids] + [node]}
+        return node
+    if not node.get("children"):
+        return node
+    named = {c["course_id"] for c in node["children"] if c["kind"] == "course"}
+    children = []
+    for c in node["children"]:
+        if c["kind"] == "course" and named & set(new.get(c["course_id"], [])):
+            children.append(c)                       # the list already names the current number
+            continue
+        c = accept_new_numbers(c, new, course_id, together)
+        children += c["children"] if c["kind"] == node["kind"] == "any_of" else [c]
+    return {**node, "children": children}
+
+
 def cut_off_sentences(raw):
     """The rest of the prerequisites, when umd.io put it in additional_info: [("and" or "or", sentence)].
 

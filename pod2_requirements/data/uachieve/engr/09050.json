@@ -106,8 +106,19 @@
      ]
     },
     {
-     "kind": "text",
-     "text": "Additional Chemistry (1 course)",
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM136",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM132",
+       "min_grade": "C-"
+      }
+     ],
      "label": "Additional Chemistry"
     },
     {
@@ -137,8 +148,24 @@
      "label": "Physics"
     },
     {
-     "kind": "text",
-     "text": "Math (3 courses)",
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH241",
+       "min_grade": "C-"
+      }
+     ],
      "label": "Math"
     }
    ]

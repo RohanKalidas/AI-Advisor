@@ -253,14 +253,34 @@
        ]
       },
       {
-       "kind": "course",
-       "course_id": "PLSC100",
-       "min_grade": "C-"
+       "kind": "any_of",
+       "children": [
+        {
+         "min_grade": "C-",
+         "kind": "course",
+         "course_id": "PLSC110"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC100",
+         "min_grade": "C-"
+        }
+       ]
       },
       {
-       "kind": "course",
-       "course_id": "PLSC101",
-       "min_grade": "C-"
+       "kind": "any_of",
+       "children": [
+        {
+         "min_grade": "C-",
+         "kind": "course",
+         "course_id": "PLSC112"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC101",
+         "min_grade": "C-"
+        }
+       ]
       }
      ],
      "label": "Science Elective: 3-4 credits Courses need to be completed with a grade of C- or higher."

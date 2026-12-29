@@ -20,8 +20,11 @@
   "program": "Cinema-and-Media-Studies-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "text",
-   "text": "At lease 2 courses at the 400 level (2 courses)",
+   "kind": "pool",
+   "patterns": [
+    "CINE4**"
+   ],
+   "n": 2,
    "label": "At lease 2 courses at the 400 level"
   },
   "source_url": "https://uachieve.umd.edu/",
@@ -1862,8 +1865,11 @@
            ]
           },
           {
-           "kind": "text",
-           "text": "Complete 12 credits with four courses in CINE (12 credits)",
+           "kind": "pool",
+           "patterns": [
+            "CINE***"
+           ],
+           "credits": 12,
            "label": "Complete 12 credits with four courses in CINE"
           }
          ]

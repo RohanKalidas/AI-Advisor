@@ -484,28 +484,19 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "SPHL602",
+          "min_grade": "B-",
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "SPHL602",
-              "min_grade": "B-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "EPIB610",
-              "min_grade": "B-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "EPIB610",
+          "min_grade": "B-",
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {
@@ -585,28 +576,19 @@
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
-          "course_id": null,
-          "min_grade": null,
+          "kind": "course",
+          "course_id": "SPHL602",
+          "min_grade": "B-",
           "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "SPHL602",
-              "min_grade": "B-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "EPIB610",
-              "min_grade": "B-",
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            }
-          ],
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "course",
+          "course_id": "EPIB610",
+          "min_grade": "B-",
+          "concurrent_ok": false,
+          "children": [],
           "text": null
         },
         {
@@ -1258,29 +1240,20 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "any_of",
+              "kind": "course",
+              "course_id": "EPIB651",
+              "min_grade": "B-",
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [
-                {
-                  "kind": "course",
-                  "course_id": "EPIB651",
-                  "min_grade": "B-",
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": null
-                },
-                {
-                  "kind": "other",
-                  "course_id": null,
-                  "min_grade": null,
-                  "concurrent_ok": false,
-                  "children": [],
-                  "text": "equivalent"
-                }
-              ],
-              "text": null
+              "children": [],
+              "text": "equivalent"
             },
             {
               "kind": "other",

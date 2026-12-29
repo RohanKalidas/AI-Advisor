@@ -295,7 +295,8 @@
       "GEOG472",
       "GEOG373",
       "GEOG473",
-      "ENST415"
+      "ENST415",
+      "GEOG272"
      ],
      "n": 2,
      "label": "Cartography, Remote Sensing, and GIS Choose 2 courses from the following"
@@ -387,8 +388,17 @@
          "course_id": "PLSC406"
         },
         {
-         "kind": "course",
-         "course_id": "PLSC407"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "AGST400"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC407"
+          }
+         ]
         },
         {
          "kind": "course",

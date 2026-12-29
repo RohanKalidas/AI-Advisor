@@ -1656,8 +1656,11 @@
      "label": "Fundamental Courses AMST101 and either AMST340 or AMST388 required."
     },
     {
-     "kind": "text",
-     "text": "Complete any 200 level AMST course. (1 course)",
+     "kind": "pool",
+     "patterns": [
+      "AMST2**"
+     ],
+     "n": 1,
      "label": "Complete any 200 level AMST course."
     },
     {
@@ -1690,8 +1693,21 @@
        "course_id": "AAST201"
       },
       {
-       "kind": "course",
-       "course_id": "AAST222"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AAST322"
+        },
+        {
+         "kind": "course",
+         "course_id": "SOCY322"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAST222"
+        }
+       ]
       },
       {
        "kind": "course",

@@ -283,12 +283,34 @@
        "course_id": "BMGT401"
       },
       {
-       "kind": "course",
-       "course_id": "BMGT404"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BMGT404"
+        },
+        {
+         "kind": "course",
+         "course_id": "CMSC320"
+        },
+        {
+         "kind": "course",
+         "course_id": "DATA320"
+        }
+       ]
       },
       {
-       "kind": "course",
-       "course_id": "BMGT406"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BMGT406"
+        },
+        {
+         "kind": "course",
+         "course_id": "INST377"
+        }
+       ]
       },
       {
        "kind": "pool",
@@ -298,8 +320,17 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "BMGT485"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BMGT485"
+        },
+        {
+         "kind": "course",
+         "course_id": "INST453"
+        }
+       ]
       }
      ],
      "label": "Select 1 course from the following"
@@ -316,7 +347,11 @@
       "BMGT461",
       "BMGT476",
       "BMGT484",
-      "BMGT485"
+      "BMGT485",
+      "CMSC320",
+      "DATA320",
+      "INST377",
+      "INST453"
      ],
      "n": 1,
      "label": "Select 1 additional course from the following",

@@ -109,9 +109,19 @@
        "min_grade": "C-"
       },
       {
-       "kind": "course",
-       "course_id": "MATH240",
-       "min_grade": "C-"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH240",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH241",
+         "min_grade": "C-"
+        }
+       ]
       },
       {
        "kind": "course",
@@ -329,13 +339,27 @@
    "kind": "all_of",
    "children": [
     {
-     "kind": "text",
-     "text": "3 credits from 400 level ENFP electives. Chosen in consultation with the academic advisor. (3 credits)",
+     "kind": "pool",
+     "patterns": [
+      "ENFP4**"
+     ],
+     "credits": 3,
+     "min_grade": "C-",
      "label": "3 credits from 400 level ENFP electives. Chosen in consultation with the academic advisor."
     },
     {
-     "kind": "text",
-     "text": "3 credits from approved Math and Statistics courses (3 credits)",
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT400",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Another approved math or statistics course (3 credits)."
+      }
+     ],
      "label": "3 credits from approved Math and Statistics courses"
     },
     {

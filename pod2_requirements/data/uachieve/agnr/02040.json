@@ -184,9 +184,19 @@
        "min_grade": "C-"
       },
       {
-       "kind": "course",
-       "course_id": "LARC412",
-       "min_grade": "C-"
+       "kind": "any_of",
+       "children": [
+        {
+         "min_grade": "C-",
+         "kind": "course",
+         "course_id": "LARC415"
+        },
+        {
+         "kind": "course",
+         "course_id": "LARC412",
+         "min_grade": "C-"
+        }
+       ]
       },
       {
        "kind": "course",
