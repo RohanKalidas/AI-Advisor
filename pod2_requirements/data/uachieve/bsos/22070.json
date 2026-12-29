@@ -82,7 +82,7 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
  },
  {
   "requirement_id": "government-and-politics-b-a-major-courses",
@@ -319,8 +319,28 @@
      "label": "Complete the elementary level of a foreign language"
     },
     {
-     "kind": "text",
-     "text": "Complete 1 Quantitative Skills course (1 course). MATH141 would count, but the audit didn't list the other choices.",
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT100",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT400",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses on the department's Quantitative Skills list count too."
+      }
+     ],
      "label": "Complete 1 Quantitative Skills course"
     },
     {

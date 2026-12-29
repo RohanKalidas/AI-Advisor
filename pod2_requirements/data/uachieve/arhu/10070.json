@@ -1655,8 +1655,17 @@
      "label": "TDPS 201, THET116, 222, 223"
     },
     {
-     "kind": "course",
-     "course_id": "TDPS479",
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TDPS479"
+      },
+      {
+       "kind": "text",
+       "text": "4 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
+      }
+     ],
      "label": "TDPS479"
     }
    ]

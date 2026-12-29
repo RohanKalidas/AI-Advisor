@@ -91,10 +91,10 @@
      "label": "English"
     },
     {
-     "kind": "any_of",
+     "kind": "all_of",
      "children": [
       {
-       "kind": "all_of",
+       "kind": "any_of",
        "children": [
         {
          "kind": "course",
@@ -102,13 +102,30 @@
         },
         {
          "kind": "course",
-         "course_id": "CHEM132"
+         "course_id": "CHEM135"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM146"
         }
        ]
       },
       {
-       "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM136"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM177"
+        }
+       ]
       }
      ],
      "label": "Chemistry"
@@ -165,56 +182,65 @@
      "kind": "all_of",
      "children": [
       {
-       "kind": "course",
-       "course_id": "PLSC201"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC201"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC226"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC235"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC244"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC251"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC253"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC254"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC275"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC305"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC420"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC425"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC452"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC460"
+        }
+       ]
       },
       {
-       "kind": "course",
-       "course_id": "PLSC226"
-      },
-      {
-       "kind": "course",
-       "course_id": "PLSC235"
-      },
-      {
-       "kind": "course",
-       "course_id": "PLSC244"
-      },
-      {
-       "kind": "course",
-       "course_id": "PLSC251"
-      },
-      {
-       "kind": "course",
-       "course_id": "PLSC253"
-      },
-      {
-       "kind": "course",
-       "course_id": "PLSC254"
-      },
-      {
-       "kind": "course",
-       "course_id": "PLSC275"
-      },
-      {
-       "kind": "course",
-       "course_id": "PLSC305"
-      },
-      {
-       "kind": "course",
-       "course_id": "PLSC420"
-      },
-      {
-       "kind": "course",
-       "course_id": "PLSC425"
-      },
-      {
-       "kind": "course",
-       "course_id": "PLSC452"
-      },
-      {
-       "kind": "course",
-       "course_id": "PLSC460"
+       "kind": "text",
+       "text": "15 courses in all. Some of these are taken more than once, or others are chosen with an advisor."
       }
      ],
      "label": "Plant Sciences"

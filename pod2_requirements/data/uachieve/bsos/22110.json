@@ -54,19 +54,35 @@
      "children": [
       {
        "kind": "course",
-       "course_id": "STAT100",
+       "course_id": "AAAS210",
        "min_grade": "C-"
       },
       {
-       "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+       "kind": "course",
+       "course_id": "AASP210",
+       "min_grade": "C-"
       }
      ]
     },
     {
-     "kind": "course",
-     "course_id": "AAAS210",
-     "min_grade": "C-"
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AAAS297",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AAAS395",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT100",
+       "min_grade": "C-"
+      }
+     ]
     }
    ],
    "label": "Complete AASA210 and AAAS297 or AAAS395"

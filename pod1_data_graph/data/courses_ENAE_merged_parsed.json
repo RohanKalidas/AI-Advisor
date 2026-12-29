@@ -1760,6 +1760,14 @@
           "concurrent_ok": false,
           "children": [],
           "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "senior standing"
         }
       ],
       "text": null
@@ -1827,6 +1835,14 @@
           "concurrent_ok": false,
           "children": [],
           "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "senior standing"
         }
       ],
       "text": null
@@ -3066,25 +3082,59 @@
       "additional_info": "Or permission of ENGR-Aerospace Engineering department; and permission of instructor.Those sections that begin with a letter are designated for Master of Engineering students and are not intended for Master of Science or Ph.D.Students."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "ENAE414",
+          "kind": "all_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENAE414",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENAE311",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         },
         {
-          "kind": "course",
-          "course_id": "ENAE311",
+          "kind": "all_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of ENGR-Aerospace Engineering department"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of instructor"
+            }
+          ],
           "text": null
         }
       ],
@@ -3118,11 +3168,45 @@
       "additional_info": "Or permission of ENGR-Aerospace Engineering department; and permission of instructor."
     },
     "prereq_tree": {
-      "kind": "course",
-      "course_id": "ENAE631",
+      "kind": "any_of",
+      "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENAE631",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of ENGR-Aerospace Engineering department"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of instructor"
+            }
+          ],
+          "text": null
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],
@@ -3153,11 +3237,45 @@
       "additional_info": "Or permission of ENGR-Aerospace Engineering department; and permission of instructor."
     },
     "prereq_tree": {
-      "kind": "course",
-      "course_id": "ENAE631",
+      "kind": "any_of",
+      "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENAE631",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of ENGR-Aerospace Engineering department"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of instructor"
+            }
+          ],
+          "text": null
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],

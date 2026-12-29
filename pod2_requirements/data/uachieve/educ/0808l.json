@@ -280,12 +280,21 @@
          "kind": "all_of",
          "children": [
           {
-           "kind": "course",
-           "course_id": "EDSP487"
+           "kind": "all_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "EDSP487"
+            },
+            {
+             "kind": "course",
+             "course_id": "EDSP495"
+            }
+           ]
           },
           {
-           "kind": "course",
-           "course_id": "EDSP495"
+           "kind": "text",
+           "text": "15 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
           }
          ],
          "label": "Track 1 Semester IV (Spring only)"
@@ -357,12 +366,21 @@
          "kind": "all_of",
          "children": [
           {
-           "kind": "course",
-           "course_id": "EDSP495"
+           "kind": "all_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "EDSP495"
+            },
+            {
+             "kind": "course",
+             "course_id": "EDSP487"
+            }
+           ]
           },
           {
-           "kind": "course",
-           "course_id": "EDSP487"
+           "kind": "text",
+           "text": "15 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
           }
          ],
          "label": "Track 2 Semester IV (Spring only)"

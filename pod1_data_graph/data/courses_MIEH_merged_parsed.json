@@ -956,17 +956,34 @@
       "additional_info": "Or permission of instructor."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "MIEH600",
+          "kind": "all_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MIEH600",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "must have completed a graduate level statistics course with a B- or higher"
+            }
+          ],
           "text": null
         },
         {
@@ -975,7 +992,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "must have completed a graduate level statistics course with a B- or higher"
+          "text": "permission of instructor"
         }
       ],
       "text": null
@@ -1078,7 +1095,7 @@
       "additional_info": "Or permission of instructor."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
@@ -1090,16 +1107,33 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "MIEH720",
+              "kind": "all_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "MIEH720",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "MIEH771",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
               "kind": "course",
-              "course_id": "MIEH771",
+              "course_id": "SPHL602",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
@@ -1109,12 +1143,12 @@
           "text": null
         },
         {
-          "kind": "course",
-          "course_id": "SPHL602",
+          "kind": "other",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": null
+          "text": "permission of instructor"
         }
       ],
       "text": null

@@ -87,12 +87,38 @@
          "kind": "all_of",
          "children": [
           {
-           "kind": "course",
-           "course_id": "CHEM131"
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "CHEM131"
+            },
+            {
+             "kind": "course",
+             "course_id": "CHEM135"
+            },
+            {
+             "kind": "course",
+             "course_id": "CHEM146"
+            }
+           ]
           },
           {
-           "kind": "course",
-           "course_id": "CHEM132"
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "CHEM132"
+            },
+            {
+             "kind": "course",
+             "course_id": "CHEM136"
+            },
+            {
+             "kind": "course",
+             "course_id": "CHEM177"
+            }
+           ]
           }
          ]
         },
@@ -188,7 +214,7 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
  },
  {
   "requirement_id": "ensp-soil-water-and-land-resources-soil-water-and-land-resources-requirements",

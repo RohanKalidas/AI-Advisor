@@ -56,30 +56,12 @@
        "kind": "all_of",
        "children": [
         {
-         "kind": "any_of",
-         "children": [
-          {
-           "kind": "course",
-           "course_id": "MATH140"
-          },
-          {
-           "kind": "text",
-           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-          }
-         ]
+         "kind": "course",
+         "course_id": "MATH140"
         },
         {
-         "kind": "any_of",
-         "children": [
-          {
-           "kind": "course",
-           "course_id": "MATH141"
-          },
-          {
-           "kind": "text",
-           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-          }
-         ]
+         "kind": "course",
+         "course_id": "MATH141"
         },
         {
          "kind": "any_of",
@@ -89,8 +71,12 @@
            "course_id": "MATH240"
           },
           {
-           "kind": "text",
-           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+           "kind": "course",
+           "course_id": "MATH461"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH341"
           }
          ]
         },
@@ -102,8 +88,8 @@
            "course_id": "MATH241"
           },
           {
-           "kind": "text",
-           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+           "kind": "course",
+           "course_id": "MATH340"
           }
          ]
         },
@@ -293,8 +279,17 @@
      "label": "Select 1 MATH course from the list below"
     },
     {
-     "kind": "text",
-     "text": "Complete Upper Level STAT course (1 course). STAT400 would count, but the audit didn't list the other choices.",
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT400"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT410"
+      }
+     ],
      "label": "Complete Upper Level STAT course"
     },
     {
@@ -433,10 +428,10 @@
      "kind": "all_of",
      "children": [
       {
-       "kind": "any_of",
+       "kind": "all_of",
        "children": [
         {
-         "kind": "all_of",
+         "kind": "any_of",
          "children": [
           {
            "kind": "course",
@@ -444,13 +439,30 @@
           },
           {
            "kind": "course",
-           "course_id": "CHEM132"
+           "course_id": "CHEM135"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM146"
           }
          ]
         },
         {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM132"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM136"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM177"
+          }
+         ]
         }
        ]
       },

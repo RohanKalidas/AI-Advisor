@@ -365,3 +365,45 @@ def test_the_schedule_wins_over_the_catalog_copy():
     loaded = {x.course_id: x for x in COURSES}
     for copy in copies:
         assert loaded[copy["course_id"]].semesters_offered or not copy["semesters_offered"]
+
+
+# ---------------------------------------------------------------- mistakes found by comparing with the catalog
+
+def _wild(*patterns):
+    return [{"kind": "pool", "patterns": [p], "n": 1} for p in patterns]
+
+
+def test_two_from_two_wildcards_is_any_two():
+    """"2 ECON 300 or 400 level courses" once came out as one of each."""
+    rule, _ = choose(_wild("ECON3**", "ECON4**"), [], 2, None, None, [], lambda a: 3)
+    assert rule == {"kind": "pool", "patterns": ["ECON3**", "ECON4**"], "n": 2}
+    rule, _ = choose([{"kind": "course", "course_id": "MUSC360"}, *_wild("MUSC4**")], [], 2, None, None, [], lambda a: 3)
+    assert rule["kind"] == "all_of"
+
+
+def test_popular_majors_use_the_usual_courses():
+    """Read from UMD's own pages. The audits hid these, because the student who ran them had met them another way."""
+    for major, usual, not_needed in (
+            ("Computer-Engineering-major", {"CHEM135"}, {"CHEM132"}),
+            ("Information-Systems-major", {"BMGT302"}, {"CMSC131", "CMSC132"}),
+            ("Sociology-major", {"SOCY201"}, {"STAT400", "MATH141"}),
+            ("Public-Health-Science-major", {"MATH120", "EPIB315"}, {"STAT400", "MATH141"}),
+            ("Neuroscience-major", {"PSYC200"}, {"STAT400"})):
+        planned = set(_ids(_plan([major])))
+        assert usual <= planned and not not_needed & planned, (major, sorted(planned))
+
+
+def test_general_chemistry_can_be_the_engineering_or_chemistry_major_version():
+    animal = next(r for r in REQS if r.program == "Animal-Care-and-Management-major" and "CHEM131" in r.model_dump_json())
+    assert "CHEM146" in animal.model_dump_json() and "CHEM136" in animal.model_dump_json()
+
+
+def test_requirements_that_name_the_same_course_share_it():
+    def always(rule):
+        return {rule.course_id} if rule.kind == "course" else \
+            {x for ch in rule.children for x in always(ch)} if rule.kind == "all_of" else set()
+    clash = []
+    for program in {r.program for r in REQS if "uachieve" in r.source_url}:
+        mine = [r for r in REQS if r.program == program and not r.allow_overlap]
+        clash += [(a.requirement_id, b.requirement_id) for i, a in enumerate(mine) for b in mine[i + 1:] if always(a.rule) & always(b.rule)]
+    assert not clash

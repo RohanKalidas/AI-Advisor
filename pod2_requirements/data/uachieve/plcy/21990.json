@@ -1,20 +1,5 @@
 [
  {
-  "requirement_id": "global-and-foreign-policy-global-and-foreign-policy-upper-level",
-  "name": "Global and Foreign Policy: Global and Foreign Policy Upper Level Credit Check",
-  "category": "major",
-  "program": "Global-and-Foreign-Policy-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "text",
-   "text": "At least 15 credits must be taken at the 300-level or higher (15 credits)",
-   "label": "At least 15 credits must be taken at the 300-level or higher"
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": true
- },
- {
   "requirement_id": "global-and-foreign-policy-global-and-foreign-policy-benchmark",
   "name": "Global and Foreign Policy: Global and Foreign Policy Benchmark",
   "category": "major",
@@ -41,7 +26,22 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "global-and-foreign-policy-global-and-foreign-policy-upper-level",
+  "name": "Global and Foreign Policy: Global and Foreign Policy Upper Level Credit Check",
+  "category": "major",
+  "program": "Global-and-Foreign-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "At least 15 credits must be taken at the 300-level or higher (15 credits)",
+   "label": "At least 15 credits must be taken at the 300-level or higher"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
  },
  {
   "requirement_id": "global-and-foreign-policy-global-and-foreign-policy-core-requirements",

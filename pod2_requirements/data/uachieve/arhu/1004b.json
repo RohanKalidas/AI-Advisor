@@ -263,8 +263,17 @@
   "program": "Music-Composition-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "course",
-   "course_id": "MUSC099",
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MUSC099"
+    },
+    {
+     "kind": "text",
+     "text": "Take MUSC099 6 times."
+    }
+   ],
    "label": "Must take MUSC099 6 times to satisfy the satisfy the Performance Attendance Requirement."
   },
   "source_url": "https://uachieve.umd.edu/",

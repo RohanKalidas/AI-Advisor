@@ -91,10 +91,10 @@
      "label": "English"
     },
     {
-     "kind": "any_of",
+     "kind": "all_of",
      "children": [
       {
-       "kind": "all_of",
+       "kind": "any_of",
        "children": [
         {
          "kind": "course",
@@ -102,13 +102,30 @@
         },
         {
          "kind": "course",
-         "course_id": "CHEM132"
+         "course_id": "CHEM135"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM146"
         }
        ]
       },
       {
-       "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM136"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM177"
+        }
+       ]
       }
      ],
      "label": "Chemistry"

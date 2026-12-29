@@ -196,8 +196,17 @@
   "program": "Music-Professional-Strings-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "course",
-   "course_id": "MUSC099",
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MUSC099"
+    },
+    {
+     "kind": "text",
+     "text": "Take MUSC099 6 times."
+    }
+   ],
    "label": "Music Performance Attendance"
   },
   "source_url": "https://uachieve.umd.edu/",

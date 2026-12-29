@@ -611,32 +611,49 @@
       "additional_info": "Or permission of CMNS-Astronomy department."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "ASTR100",
+              "kind": "any_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "ASTR100",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ASTR101",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "ASTR101",
+              "kind": "other",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": null
+              "text": "completion of the CORE Distributive Studies requirement in Mathematics and Sciences or General Education Fundamental Studies requirement in Mathematics"
             }
           ],
           "text": null
@@ -647,7 +664,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "completion of the CORE Distributive Studies requirement in Mathematics and Sciences or General Education Fundamental Studies requirement in Mathematics"
+          "text": "permission of CMNS-Astronomy department"
         }
       ],
       "text": null
@@ -842,32 +859,49 @@
       "additional_info": "Or permission of CMNS-Astronomy department."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "ASTR100",
+              "kind": "any_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "ASTR100",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ASTR101",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "ASTR101",
+              "kind": "other",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": null
+              "text": "completion of the CORE Distributive Studies requirement in Mathematics and Sciences or the General Education Fundamental Studies requirement in Mathematics"
             }
           ],
           "text": null
@@ -878,7 +912,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "completion of the CORE Distributive Studies requirement in Mathematics and Sciences or the General Education Fundamental Studies requirement in Mathematics"
+          "text": "permission of CMNS-Astronomy department"
         }
       ],
       "text": null
@@ -916,32 +950,49 @@
       "additional_info": "Or permission of CMNS-Astronomy department."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "ASTR100",
+              "kind": "any_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "ASTR100",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ASTR101",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "ASTR101",
+              "kind": "other",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": null
+              "text": "completion of the CORE Distributive Studies requirement in Mathematics and Sciences or General Education Fundamental Studies requirement in Mathematics"
             }
           ],
           "text": null
@@ -952,7 +1003,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "completion of the CORE Distributive Studies requirement in Mathematics and Sciences or General Education Fundamental Studies requirement in Mathematics"
+          "text": "permission of CMNS-Astronomy department"
         }
       ],
       "text": null
@@ -990,32 +1041,49 @@
       "additional_info": "Or permission of CMNS-Astronomy department."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "ASTR100",
+              "kind": "any_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "ASTR100",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "ASTR101",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "ASTR101",
+              "kind": "other",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": null
+              "text": "completion of the CORE Distributive Studies requirement in Mathematics and Sciences or General Education Fundamental Studies requirement in Mathematics"
             }
           ],
           "text": null
@@ -1026,7 +1094,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "completion of the CORE Distributive Studies requirement in Mathematics and Sciences or General Education Fundamental Studies requirement in Mathematics"
+          "text": "permission of CMNS-Astronomy department"
         }
       ],
       "text": null
@@ -1219,42 +1287,59 @@
       "additional_info": "Or permission of CMNS-Astronomy department."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "ASTR121",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
+              "kind": "course",
+              "course_id": "ASTR121",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
                 {
-                  "kind": "course",
-                  "course_id": "PHYS271",
+                  "kind": "all_of",
+                  "course_id": null,
                   "min_grade": null,
                   "concurrent_ok": false,
-                  "children": [],
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "PHYS271",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "PHYS270",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
                   "text": null
                 },
                 {
                   "kind": "course",
-                  "course_id": "PHYS270",
+                  "course_id": "PHYS273",
                   "min_grade": null,
                   "concurrent_ok": false,
                   "children": [],
@@ -1262,17 +1347,17 @@
                 }
               ],
               "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "PHYS273",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
             }
           ],
           "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of CMNS-Astronomy department"
         }
       ],
       "text": null
@@ -1353,42 +1438,59 @@
       "additional_info": "Or permission of CMNS-Astronomy department."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "ASTR121",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
+              "kind": "course",
+              "course_id": "ASTR121",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
                 {
-                  "kind": "course",
-                  "course_id": "PHYS271",
+                  "kind": "all_of",
+                  "course_id": null,
                   "min_grade": null,
                   "concurrent_ok": false,
-                  "children": [],
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "PHYS271",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "PHYS270",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
                   "text": null
                 },
                 {
                   "kind": "course",
-                  "course_id": "PHYS270",
+                  "course_id": "PHYS273",
                   "min_grade": null,
                   "concurrent_ok": false,
                   "children": [],
@@ -1396,17 +1498,17 @@
                 }
               ],
               "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "PHYS273",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
             }
           ],
           "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of CMNS-Astronomy department"
         }
       ],
       "text": null
@@ -1488,42 +1590,59 @@
       "additional_info": "Or permission of CMNS-Astronomy department."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "ASTR121",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "all_of",
+              "kind": "course",
+              "course_id": "ASTR121",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "any_of",
               "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [
                 {
-                  "kind": "course",
-                  "course_id": "PHYS271",
+                  "kind": "all_of",
+                  "course_id": null,
                   "min_grade": null,
                   "concurrent_ok": false,
-                  "children": [],
+                  "children": [
+                    {
+                      "kind": "course",
+                      "course_id": "PHYS271",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    },
+                    {
+                      "kind": "course",
+                      "course_id": "PHYS270",
+                      "min_grade": null,
+                      "concurrent_ok": false,
+                      "children": [],
+                      "text": null
+                    }
+                  ],
                   "text": null
                 },
                 {
                   "kind": "course",
-                  "course_id": "PHYS270",
+                  "course_id": "PHYS273",
                   "min_grade": null,
                   "concurrent_ok": false,
                   "children": [],
@@ -1531,17 +1650,17 @@
                 }
               ],
               "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "PHYS273",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
             }
           ],
           "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of CMNS-Astronomy department"
         }
       ],
       "text": null

@@ -8,64 +8,62 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 ## AGNR
 
 - [ ] **AGST - Agronomy** (`0101A`, Spring 2027 catalog, 3 requirements)
-  - Benchmark Requirements / Benchmark 2 Requirements: courses that can replace CHEM131, CHEM132 aren't shown
-  - AGST Major Core Courses / Foundational Science Courses: courses that can replace CHEM131, CHEM132 aren't shown
+  - Benchmark Requirements / Benchmark 2 Requirements: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
+  - AGST Major Core Courses / Foundational Science Courses: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Agronomy Requirements / AGST, PLSC or ANSC Upper Level (greater or equal to 300) restricted el: no course list: "AGST, PLSC or ANSC Upper Level (greater or equal to 300) restricted elective course. This course will be chosen in consultation with the aca"
   - Agronomy Requirements / AREC or BMGT Upper Level (greater or equal to 300) restricted elective: no course list: "AREC or BMGT Upper Level (greater or equal to 300) restricted elective course. This course will be chosen in consultation with the academic "
   - Agronomy Requirements / AGST or PLSC Upper Level (greater or equal to 300) restricted elective: no course list: "AGST or PLSC Upper Level (greater or equal to 300) restricted elective course. These courses will be chosen in consultation with the academi"
   - Agronomy Requirements / ENST Upper Level (greater or equal to 300) restricted elective course.: no course list: "ENST Upper Level (greater or equal to 300) restricted elective course. This course will be chosen in consultation with the academic advisor."
   - Agronomy Requirements / Multidiscipline Upper Level (greater or equal to 300) restricted elect: no course list: "Multidiscipline Upper Level (greater or equal to 300) restricted elective course. Course is restricted to Edcation, Computer Application or "
 - [ ] **AGST - Environmental Horticulture** (`0101B`, Spring 2027 catalog, 3 requirements)
-  - Benchmark Requirements / Benchmark 2 Requirements: courses that can replace CHEM131, CHEM132 aren't shown
-  - AGST Major Core Courses / Foundational Science Courses: courses that can replace CHEM131, CHEM132 aren't shown
+  - Benchmark Requirements / Benchmark 2 Requirements: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
+  - AGST Major Core Courses / Foundational Science Courses: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Major Courses / Lower level (greater or equal to 100) restricted elective. Select 2 of: has course sets inside a credit total
   - Major Courses / Upper level (greater or equal to 300) restricted electives (6-8 credit: check this condition: "Upper level (greater or equal to 300) restricted electives (6-8 credits total) Select 2 of the following"
 - [ ] **AGST - Secondary Ed** (`0101E`, Spring 2027 catalog, 3 requirements)
-  - Benchmark Requirements / Benchmark 2 Requirements: courses that can replace CHEM131, CHEM132 aren't shown
-  - AGST Major Core Courses / Foundational Science Courses: courses that can replace CHEM131, CHEM132 aren't shown
+  - Benchmark Requirements / Benchmark 2 Requirements: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
+  - AGST Major Core Courses / Foundational Science Courses: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Industry/Extension (2) / AREC/PLSC/LARC Restricted Elective Added by Advisor: no course list: "AREC/PLSC/LARC Restricted Elective Added by Advisor"
+  - Industry/Extension (2) / AGST Elective or Elective: check this: "6 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
 - [ ] **Environmental Resource Economics** (`0111D`, Spring 2027 catalog, 3 requirements)
-  - AREC Foundational Courses / Statistics Requirement: courses that can replace STAT100 aren't shown
   - Environmental Resource Economics - Upper Level / 5 (15 credits) courses from the list below Other upper-level AREC cour: check this condition: "5 (15 credits) courses from the list below Other upper-level AREC courses with permission of advisor"
   - FIELDS: FIELDS: three courses from one field of study outside AREC. The audit didn't list the fields.
 - [ ] **Agricultural Science and Technology** (`01010`, Spring 2027 catalog, 2 requirements)
-  - Major Courses / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Major Courses / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Major Courses / Math: only MATH140 is known to count; the other choices are hidden
   - Major Electives / One accounting, education, computer or policy course. Chosen in consul: no course list: "One accounting, education, computer or policy course. Chosen in consultation with the advisor."
 - [ ] **Agribusiness** (`0111C`, Spring 2027 catalog, 3 requirements)
-  - AREC Foundational Courses / Statistics Requirement: courses that can replace STAT100 aren't shown
   - FIELDS / Student Designed Field This field requires a written proposal listing : no course list: "Student Designed Field This field requires a written proposal listing at least 3 courses totaling at least 9 credits. The proposal must be s"
   - FIELDS: needs 1 of 3 parts: check that they really are alternatives
 - [ ] **Agriculture and Resource Economics** (`01110`, Spring 2027 catalog, 3 requirements)
-  - AREC Foundational Courses / Statistics Requirement: courses that can replace STAT100 aren't shown
   - FIELDS: FIELDS: three courses from one field of study outside AREC. The audit didn't list the fields.
 - [ ] **Animal Biotechnology** (`0104F`, Spring 2027 catalog, 3 requirements)
-  - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+  - Animal Sciences Common Requirements: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Animal Biotechnology Electives / Electives: PHYS121, PHYS122 if PreVet/Grad School BIOM301 and ANSC447 : no course list: "Electives: PHYS121, PHYS122 if PreVet/Grad School BIOM301 and ANSC447 are Recommended"
 - [ ] **Animal Care and Management** (`0104A`, Spring 2027 catalog, 2 requirements)
-  - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+  - Animal Sciences Common Requirements: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
 - [ ] **International Agriculture and Natural Resources Certificate** (`9Z006`, Spring 2027 catalog, 1 requirements)
   - Requirements for Certificate / Foreign Language: 6 - 8 credits: no course list: "Foreign Language: 6 - 8 credits"
   - Requirements for Certificate / International Courses: at least 9 credits from the list below.: check this condition: "International Courses: at least 9 credits from the list below."
   - Requirements for Certificate / Study Abroad: 3 - 4 credits: no course list: "Study Abroad: 3 - 4 credits"
   - Requirements for Certificate / Travel Study Seminar: no course list: "Travel Study Seminar"
 - [ ] **Combined Agriculture & Veterinary Science** (`1299D`, Spring 2027 catalog, 2 requirements)
-  - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+  - Animal Sciences Common Requirements: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
 - [ ] **Dietetics** (`1307D`, Spring 2027 catalog, 3 requirements)
 - [ ] **ENSP - Environment and Agriculture** (`2299T`, Spring 2027 catalog, 3 requirements)
-  - ENSP: Environment and Agriculture Core / Complete all 3 courses: courses that can replace CHEM131, CHEM132 aren't shown
+  - ENSP: Environment and Agriculture Core / Complete all 3 courses: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Environment and Agriculture Restricted Electives / Choose 5 courses in one area, which together with ENSP386 provides int: check this condition: "Choose 5 courses in one area, which together with ENSP386 provides integration and skill development. Area 1. Crop production and plant protection"
   - Environment and Agriculture Restricted Electives / Area 2. Human dimensions: part of the list isn't a course number
 - [ ] **ENSP - Environmental Economics** (`2299D`, Spring 2027 catalog, 4 requirements)
-  - Environmental Economics Core Requirements / 4 courses from the 5 categories below: courses that can replace CHEM131, CHEM132 aren't shown
+  - Environmental Economics Core Requirements / 4 courses from the 5 categories below: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Environmental Economics - Economics Foundation Track 1 / Track 1: courses that can replace MATH141, STAT400 aren't shown
   - Environmental Economics - Economics Foundation Track 2 / Track 2: courses that can replace MATH141 aren't shown
   - Environmental Economics Restricted Electives Outside Economics 12 credits in 1 Supporting Area below / Area 2- Earth Science: has course sets inside a credit total
   - Environmental Economics Restricted Electives Outside Economics 12 credits in 1 Supporting Area below: needs 1 of 4 parts: check that they really are alternatives
 - [ ] **ENSP - Soil, Water, and Land Resources** (`2299L`, Spring 2027 catalog, 3 requirements)
-  - Soil, Water and Land Resources Core Requirements / All 4 courses below: courses that can replace CHEM131, CHEM132 aren't shown
+  - Soil, Water and Land Resources Core Requirements / All 4 courses below: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
 - [ ] **ENSP - Wildlife Ecology and Management** (`2299W`, Spring 2027 catalog, 3 requirements)
-  - Wildlife Ecology and Management Core Requirements / All 3 courses below: courses that can replace CHEM131, CHEM132 aren't shown
+  - Wildlife Ecology and Management Core Requirements / All 3 courses below: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Wildlife Ecology and Management Restricted Electives 18 credits, including at least 3 courses & 9 credits each from Area 1 and Area 2.: check this total: At least 18 credits in total for this requirement. Wildlife Ecology and Management Restricted Electives 18 credits, including at least 3 courses & 9 credits each from Area 1 and Area 2.
 - [ ] **ENST - Ecological Technology Design** (`0199A`, Spring 2027 catalog, 3 requirements)
   - ENST - Core: needs 5 of 7 parts: check that they really are alternatives
@@ -88,22 +86,23 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Soil and Watershed Science - Concentration: check this total: At least 23 credits in total for this requirement.
   - Soil and Watershed Science - Technical Electives: check for limits on each list: Agriculture and Sustainable Land Use; Soil Ecology; Geosciences
 - [ ] **Equine Studies** (`0104C`, Spring 2027 catalog, 2 requirements)
-  - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+  - Animal Sciences Common Requirements: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Equine Studies / Fundamental Courses Students must complete ALL courses listed: has course sets inside a credit total
   - Equine Studies: needs 2 of 3 parts: check that they really are alternatives
 - [ ] **Fermentation Science** (`01131`, Spring 2027 catalog, 3 requirements)
+  - Fermentation Science Major Courses / Required courses for Fermentation Science majors: check this: "54 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
 - [ ] **Food Science** (`01130`, Spring 2027 catalog, 3 requirements)
 - [ ] **Horticulture & Crop Production** (`0107B`, Spring 2027 catalog, 2 requirements)
-  - Common Requirements / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Common Requirements / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
 - [ ] **Laboratory Animal Management** (`0104D`, Spring 2027 catalog, 2 requirements)
-  - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+  - Animal Sciences Common Requirements: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Laboratory Animal Management / Fundamental Courses Student must complete ALL courses listed: has course sets inside a credit total
 - [ ] **Landscape Architecture** (`02040`, Spring 2027 catalog, 2 requirements)
   - Benchmark Requirements (Minimum grade of C-): courses that can replace MATH140 aren't shown
   - Major Courses (Minimum grade of C-) / Career Preparation: asks for 2 but lists 1
   - Major Courses (Minimum grade of C-) / LARC Upper Level Restricted Electives: check this condition: "LARC Upper Level Restricted Electives"
 - [ ] **Landscape Management** (`0107C`, Spring 2027 catalog, 2 requirements)
-  - Common Requirements / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Common Requirements / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Landscape Management Requirements / Plant Sciences: asks for 15 but lists 13
 - [ ] **Agricultural Science and Technology** (`AG08`, Spring 2027 catalog, 1 requirements)
   - Agricultural Science and Technology Requirements / Supporting Courses (Courses equaling a minimum of 6 credits): check this condition: "Supporting Courses (Courses equaling a minimum of 6 credits)"
@@ -123,20 +122,18 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 - [ ] **Nutritional Science** (`1306H`, Spring 2027 catalog, 3 requirements)
   - Base Curriculum / Base curriculum for all Nutritional Science majors: has course sets inside a credit total
 - [ ] **Plant Biology** (`0107D`, Spring 2027 catalog, 3 requirements)
-  - Common Requirements / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Common Requirements / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Electives: needs 1 of 2 parts: check that they really are alternatives
 - [ ] **Sciences/Pre-Professional** (`0104E`, Spring 2027 catalog, 2 requirements)
-  - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+  - Animal Sciences Common Requirements: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
 - [ ] **Turf and Golf Course Management** (`0107E`, Spring 2027 catalog, 2 requirements)
-  - Common Requirements / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Common Requirements / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
 - [ ] **Urban Forestry** (`0107F`, Spring 2027 catalog, 2 requirements)
-  - Common Requirements / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Common Requirements / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
 ## ARCH
 
 - [ ] **Architecture - B.A.** (`0202A`, Spring 2027 catalog, 1 requirements)
-  - ARCH Major Courses / Math & Physics: courses that can replace MATH140 aren't shown
 - [ ] **Architecture - B.S.** (`02022`, Spring 2027 catalog, 1 requirements)
-  - ARCH Major Courses / Math & Physics: courses that can replace MATH140 aren't shown
 - [ ] **History and Theory of Architecture** (`AC03`, Spring 2027 catalog, 1 requirements)
   - History and Theory of Architecture - Requirements / Capstone Paper: no course list: "Capstone Paper"
 - [ ] **Artificial Intelligence in Architecture** (`AC05`, Spring 2027 catalog, 1 requirements)
@@ -144,6 +141,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 - [ ] **Construction Project Management** (`AC01`, Spring 2027 catalog, 1 requirements)
   - Construction Project Management Requirements / Summer Internship: no course list: "Summer Internship"
 - [ ] **Creative Placemaking** (`AC04`, Spring 2027 catalog, 1 requirements)
+  - Creative Placemaking - Requirements / Concentration in Architecture: asks for 6 credits of ARCH409, so it is repeated or taken for more credit
   - Creative Placemaking - Requirements / Electives May take no more than 3 elective credits from the same witho: check this condition: "Electives May take no more than 3 elective credits from the same without special approval by CRPM director"
 - [ ] **Real Estate Development** (`AC02`, Spring 2027 catalog, 1 requirements)
 - [ ] **Urban Studies** (`AC06`, Spring 2027 catalog, 1 requirements)
@@ -191,6 +189,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
   - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - German Language Track / Language courses Additional GERM, RUSS, Central/East European language: check this: "24 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
 - [ ] **East Asian Studies Certificate** (`9Z002`, Spring 2027 catalog, 2 requirements)
   - EAST Certificate Required Courses / Complete 6 credits of introduction to one of the following East Asian : has course sets inside a credit total
   - EAST Certificate Required Courses: check this total: At least 12 credits in total for this requirement.
@@ -253,6 +252,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - DANC Area of Emphasis: Option I Performance and Choreography / Complete at least 1 hour of TDPS479, DANC309 and DANC468 with the grad: check this condition: "Complete at least 1 hour of TDPS479, DANC309 and DANC468 with the grade of C- or higher to satisify this Dance Performance and Choreography requirement."
   - DANC Area of Emphasis: Option I Performance and Choreography / Complete at least 5 hours from the courses listed below with a grade o: check this condition: "Complete at least 5 hours from the courses listed below with a grade of C- or higher to satisfy this Dance Performance and Choreography requirement."
   - DANC Area of Emphasis: Option I Performance and Choreography: check this total: At least 12 credits in total for this requirement.
+  - DANC Area of Emphasis: Option II Production / Complete 3 credits TDPS479: check this: "3 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
   - DANC Area of Emphasis: Option II Production: check this total: At least 12 credits in total for this requirement.
   - DANC Area of Emphasis: Option III Education / Complete at least 12 credits from DANC338, DANC371, DANC405, DANC466 a: check this condition: "Complete at least 12 credits from DANC338, DANC371, DANC405, DANC466 and TDPS479 with a grade of C- or higher to satisfy the Dance Education Emphasis Requiremen"
 - [ ] **English Language and Literature** (`15010`, Spring 2027 catalog, 11 requirements)
@@ -363,6 +363,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
   - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - MUSC Jazz Performance Major Courses / Ensemble - Jazz Ensemble: MUSC229J: check this: "5 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
   - MUSC Jazz Performance Major Courses / Performance Attendance: asks for 4 but lists 1
 - [ ] **Jewish Studies** (`03990`, Spring 2027 catalog, 7 requirements)
   - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
@@ -479,6 +480,8 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Music Composition Performance Attendance / Must take MUSC099 6 times to satisfy the satisfy the Performance Atten: asks for 6 but lists 1
 - [ ] **Music Education** (`08320`, Spring 2027 catalog, 5 requirements)
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Music Performance Area / Choral/General, 7 courses from this list: check this: "7 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
+  - Music Performance Area / Instrumental: check this: "7 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
   - Major Professional Area / Additional Courses - Instrumental Music Education including a 2-credit: asks for 10 but lists 9
   - Major Professional Area / Additional Courses - Choral/Gen Music Education including a 2-credit M: asks for 6 but lists 5
   - Major Professional Area: needs 2 of 3 parts: check that they really are alternatives
@@ -563,6 +566,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
   - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - MUSC: Strings Performance / Ensemble: check this: "5 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
   - MUSC: Strings Performance / Performance Attendance: asks for 4 but lists 1
 - [ ] **Theatre** (`10070`, Spring 2027 catalog, 6 requirements)
   - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
@@ -571,6 +575,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
   - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Foundation Courses / TDPS479: check this: "4 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
 - [ ] **Voice Performance** (`1005V`, Spring 2027 catalog, 4 requirements)
   - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
   - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
@@ -578,6 +583,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
   - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - MUSC: Voice Performance Major Courses / Ensemble: check this: "5 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
   - MUSC: Voice Performance Major Courses / Performance Attendance: asks for 4 but lists 1
 - [ ] **Winds & Percussions Performance** (`1005W`, Spring 2027 catalog, 4 requirements)
   - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
@@ -586,6 +592,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
   - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - MUSC: Winds & Percussions Performance / Ensemble: check this: "5 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
   - MUSC: Winds & Percussions Performance / Performance Attendance: asks for 4 but lists 1
 - [ ] **Women, Gender and Sexuality Studies** (`49905`, Spring 2027 catalog, 7 requirements)
   - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
@@ -607,7 +614,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Finance Major Courses / Complete a total of 4 courses from the list below: NOTE: If taking BMG: check this condition: "Complete a total of 4 courses from the list below: NOTE: If taking BMGT349, 448, or 449 only 1 can apply."
   - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
 - [ ] **Information Systems** (`0702B`, Spring 2027 catalog, 4 requirements)
-  - Information Systems Major Courses / Complete all 4 courses: courses that can replace CMSC132 aren't shown
   - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
 - [ ] **International Business** (`0503I`, Spring 2027 catalog, 4 requirements)
   - International Business Major Courses / Complete four of the following courses - A maximum of one of the langu: check this condition: "Complete four of the following courses - A maximum of one of the language courses may be applied towards this four course requirement"
@@ -632,10 +638,10 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 ## BSOS
 
 - [ ] **African American and Africana Studies** (`22110`, Spring 2027 catalog, 6 requirements)
-  - AASP Methods (Must earn C- or higher) / Complete AASA210 and AAAS297 or AAAS395: courses that can replace STAT100 aren't shown
+  - AASP Methods (Must earn C- or higher) / Complete AASA210 and AAAS297 or AAAS395: STAT100 counted on the audit in place of AAAS297
   - AASP Civic Engagement & Social Justice Courses of Choice (Must earn C- or higher) / Cultural & Historical Analysis: part of the list isn't a course number
 - [ ] **African American and Africana Studies - Policy** (`2211P`, Spring 2027 catalog, 6 requirements)
-  - AASP Methods Courses (Must earn C- or higher) / Complete AASP210 and AASP395: courses that can replace STAT100 aren't shown
+  - AASP Methods Courses (Must earn C- or higher) / Complete AASP210 and AASP395: STAT100 counted on the audit in place of AAAS297
 - [ ] **Anthropology - B.A.** (`22020`, Spring 2027 catalog, 6 requirements)
   - ANTH Methods & Theory Courses (Must earn C- or higher) Choose 2 of the following options, 1 of which must be in your area of focus: needs 2 of 4 parts: check that they really are alternatives
   - ANTH Methods & Theory Courses (Must earn C- or higher) Choose 2 of the following options, 1 of which must be in your area of focus: check this total: At least 6 credits in total for this requirement.
@@ -652,21 +658,22 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Environmental Culture and Environment Restricted Electives In Anthropology / IN Anthropology: Complete 4 courses and 12 credits. At least 6 credits: check this condition: "IN Anthropology: Complete 4 courses and 12 credits. At least 6 credits must be 300/400 level courses. Must be completed with a grade of C- or higher."
 - [ ] **ENSP - Environmental Politics & Policy** (`2299H`, Spring 2027 catalog, 4 requirements)
   - ENSP: Environmental Politics and Policy Core Sciences: needs 4 of 5 parts: check that they really are alternatives
+  - Environmental Politics and Policy Requirements / Complete 24 credits including a "GVPT Course of Choice" with a grade o: check this: "24 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
   - Environmental Politics and Policy Restricted Electives: no course list
 - [ ] **ENSP - Global Environmental Change** (`2299V`, Spring 2027 catalog, 3 requirements)
-  - Global Environmental Change Core Requirements / Choose 1 course from the following areas with a grade of C- or higher.: courses that can replace CHEM131, CHEM132 aren't shown
+  - Global Environmental Change Core Requirements / Choose 1 course from the following areas with a grade of C- or higher.: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Global Environmental Change Required Courses / Lower Level Requirements Complete with a grade of C- or higher.: courses that can replace MATH141 aren't shown
   - Global Environmental Change Required Courses / Techniques & Methods: Select 3 courses and 9 credits in consultation w: courses that can replace MATH240, MATH241 aren't shown
   - Global Environmental Change Restricted Electives: check this total: At least 9 credits in total for this requirement.
 - [ ] **ENSP - Land Use** (`2299I`, Spring 2027 catalog, 3 requirements)
-  - Land Use Core Requirements / Complete 4 courses from the 5 groups with a grade of C- or higher.: courses that can replace CHEM131, CHEM132 aren't shown
+  - Land Use Core Requirements / Complete 4 courses from the 5 groups with a grade of C- or higher.: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Land Use Restricted Electives Complete 8 courses, including at least 1 course AND 3 credits in each of the 5 areas below: Must complete with a grade of C- or higher.: check this total: At least 8 courses in total for this requirement. Land Use Restricted Electives Complete 8 courses, including at least 1 course AND 3 credits in each of the 5 areas below: Must complete with a grade o
 - [ ] **ENSP - Marine & Coastal Management** (`2299X`, Spring 2027 catalog, 3 requirements)
-  - Marine and Coastal Management Core Requirements / Complete 1 CHEM set with a grade of C- or higher: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Marine and Coastal Management Core Requirements / Complete 1 CHEM set with a grade of C- or higher: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Marine and Coastal Management Required Courses: check this total: At least 8 courses in total for this requirement.
   - Marine and Coastal Management Restricted Electives: check any limits on each list: Graduate School Preparation Complete with a grade of C- or higher. **may use up to 2 courses below as Restricted Electiv
 - [ ] **ENSP - Society & Environmental Issues** (`2299K`, Spring 2026 catalog, 3 requirements)
-  - Society and Environmental Issues Core Requirements / Complete 2 courses from the 3 categories below with a grade of C- or h: courses that can replace CHEM131, CHEM132 aren't shown
+  - Society and Environmental Issues Core Requirements / Complete 2 courses from the 3 categories below with a grade of C- or h: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Society and Environmental Issues Restricted Electives / Complete 12 credits including at least 9 credits at the 300 or 400 lev: check this condition: "Complete 12 credits including at least 9 credits at the 300 or 400 level with a grade of C- or higher."
 - [ ] **Economics - B.A.** (`22040`, Spring 2027 catalog, 4 requirements)
 - [ ] **Economics - B.S.** (`2204S`, Spring 2027 catalog, 4 requirements)
@@ -682,19 +689,19 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - GIS Supporting Courses (Must earn C- or higher) Students must complete a minimum of 15 total Supporting Course credits. / Complete the remainder of the 15 credits from either the courses liste: no course list: "Complete the remainder of the 15 credits from either the courses listed below or courses approved by your GIS advisor."
   - GIS Supporting Courses (Must earn C- or higher) Students must complete a minimum of 15 total Supporting Course credits.: check this total: At least 15 credits in total for this requirement. GIS Supporting Courses (Must earn C- or higher) Students must complete a minimum of 15 total Supporting Course credits.
 - [ ] **Government and Politics - B.S.** (`2207S`, Spring 2027 catalog, 6 requirements)
-  - GVPT B.S. Skills Requirement (Must earn C- or higher) / Complete 2 Quantitative Skills course Must Earn a C- or higher: STAT100 + STAT400 counts, but the usual choices are hidden
+  - GVPT B.S. Skills Requirement (Must earn C- or higher) / Complete 2 Quantitative Skills course Must Earn a C- or higher: only STAT100, STAT400 and MATH141 are known to be on the Quantitative Skills list
 - [ ] **Government and Politics - B.A.** (`22070`, Spring 2027 catalog, 4 requirements)
   - Government & Politics B.A. Benchmarks / Complete one 200-level GVPT course with C- or higher. (May not be expe: check this condition: "Complete one 200-level GVPT course with C- or higher. (May not be experiential learning)"
-  - GVPT Skills Requirement (Must earn C- or higher) / Complete 1 Quantitative Skills course: MATH141 counts, but the usual choices are hidden
+  - GVPT Skills Requirement (Must earn C- or higher) / Complete 1 Quantitative Skills course: only STAT100, STAT400 and MATH141 are known to be on the Quantitative Skills list
   - GVPT Skills Requirement (Must earn C- or higher) / Complete either an Intermediate Foreign Language course or an addition: no course list: "Complete either an Intermediate Foreign Language course or an additional Quantitative Methods course"
   - AP, IB, and CLEP: AP, IB and CLEP credit has limits in this major. Check with an advisor.
 - [ ] **Hearing and Speech Sciences** (`12200`, Spring 2027 catalog, 2 requirements)
 - [ ] **International Relations - B.A.** (`2207I`, Spring 2027 catalog, 4 requirements)
   - International Relations - Bachelor of Arts Benchmark / Complete one 200-level GVPT course with C- or higher. (May not be expe: check this condition: "Complete one 200-level GVPT course with C- or higher. (May not be experiential learning)"
-  - GVPT International Relations Skills Requirement (Must earn C- or higher) / Complete 1 Quantitative Skills course: only STAT100 is known to count; the other choices are hidden
+  - GVPT International Relations Skills Requirement (Must earn C- or higher) / Complete 1 Quantitative Skills course: only STAT100, STAT400 and MATH141 are known to be on the Quantitative Skills list
   - AP, IB, and CLEP: AP, IB and CLEP credit has limits in this major. Check with an advisor.
 - [ ] **International Relations - B.S.** (`22100`, Spring 2027 catalog, 6 requirements)
-  - International Relations - B.S. Skills Requirement [Grade of C- or higher] / Complete 1 Quantitative Skills course: only STAT100 is known to count; the other choices are hidden
+  - International Relations - B.S. Skills Requirement [Grade of C- or higher] / Complete 1 Quantitative Skills course: only STAT100, STAT400 and MATH141 are known to be on the Quantitative Skills list
   - International Relations - B.S. Skills Requirement [Grade of C- or higher] / Additional Skills Complete Intermediate Foreign Language course OR an : no course list: "Additional Skills Complete Intermediate Foreign Language course OR an additional Quantitative Skills"
 - [ ] **African Studies** (`BS12`, Spring 2027 catalog, 4 requirements)
 - [ ] **Anti-Black Racism** (`BS15`, Spring 2027 catalog, 4 requirements)
@@ -726,7 +733,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 - [ ] **Sociology** (`BS13`, Spring 2027 catalog, 1 requirements)
 - [ ] **Survey Methodology** (`BS08`, Summer 2020 catalog, 2 requirements)
 - [ ] **Neuroscience - Behavioral and Cognitive Track** (`0425B`, Spring 2027 catalog, 4 requirements)
-  - NEUR Advanced Program Required Courses (15 cr.) / Statistics course: STAT400 counts, but the usual choices are hidden
   - Behavioral and Cognitive Track (15 cr.): check any limits on each list: Molecular, Cellular, and Physiological Track [OPTIONAL]; Research credit [OPTIONAL]
 - [ ] **Psychology - B.A.** (`20010`, Spring 2027 catalog, 5 requirements)
   - PSYC 400 Level Requirements (Must earn C- or higher) / Complete 2 400-level non-lab PSYC courses (may overlap with Thematic c: check this condition: "Complete 2 400-level non-lab PSYC courses (may overlap with Thematic courses) Restricted: PSCY478, 479"
@@ -735,7 +741,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - PSYC B.S. Track GPA for this requirement is calculated with Gateway BS MATH and BSCI courses. / Complete 1 BS Advanced Lab course: no course list: "Complete 1 BS Advanced Lab course"
   - PSYC B.S. Track GPA for this requirement is calculated with Gateway BS MATH and BSCI courses. / Complete 2 additional BS Advanced courses: no course list: "Complete 2 additional BS Advanced courses"
 - [ ] **Social Data Science** (`07910`, Spring 2027 catalog, 3 requirements)
-  - SDSC Benchmark I Courses / Math Course (Based on Track Requirement) For African-American Studies,: only MATH140 is known to count; the other choices are hidden
   - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
 - [ ] **Social Data Science - African American Studies** (`0791A`, Spring 2027 catalog, 5 requirements)
   - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
@@ -760,7 +765,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
   - Sociology Tracks / Track II Requirement: Nine credits of SOCY coursework at the 300 or 40: no course list: "Track II Requirement: Nine credits of SOCY coursework at the 300 or 400-level Speak with a SOCY Advisor for assistance."
 - [ ] **Sociology** (`22080`, Spring 2027 catalog, 5 requirements)
-  - SOCY Foundation Requirements (Must earn C- or higher) / Complete the following SOCY Foundation Courses: SOCY100, SOCY201, SOCY: courses that can replace STAT400 aren't shown
   - SOCY Substantive Courses: 300-400 level SOCY course (Must earn C- or higher) / Complete 1 300-400 level SOCY substantive course SOCY370 & SOCY441 may: check this condition: "Complete 1 300-400 level SOCY substantive course SOCY370 & SOCY441 may not be used to fulfill this requirement"
   - SOCY Substantive Courses: 400 level SOCY course (Must earn C- or higher) / Complete 1 400 level SOCY substantive course SOCY441 may not be used t: check this condition: "Complete 1 400 level SOCY substantive course SOCY441 may not be used to fulfill this requirement"
   - SOCY Credit Requirement (Must earn C- or higher): no course list: "10 courses"
@@ -775,11 +779,8 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Physical Science Specialization: needs 4 of 5 parts: check that they really are alternatives
 - [ ] **Atmospheric and Oceanic Science** (`1913A`, Spring 2027 catalog, 4 requirements)
   - Major Courses / Complete 6 credits from the following: *May not be satisified by cours: has course sets inside a credit total
-  - Mathematics Requirement / Block I: courses that can replace MATH241 aren't shown
-  - Mathematics Requirement / Block II: courses that can replace MATH140, MATH141 aren't shown
-  - Supporting Courses / General Chemistry w/ Lab: courses that can replace CHEM132 aren't shown
 - [ ] **Biochemistry** (`04140`, Spring 2027 catalog, 4 requirements)
-  - CHEM/BCHM: Lower Level Requirements / General Chemistry I and Intro to Lab Practices NOTE: Internal and exte: courses that can replace CHEM131 aren't shown
+  - CHEM/BCHM: Lower Level Requirements / General Chemistry I and Intro to Lab Practices NOTE: Internal and exte: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146)
   - CHEM/BCHM: Supporting Courses / Calculus: only MATH140 + MATH141 + MATH241 is known to count
 - [ ] **Biological Sciences - Cell Biology and Genetics** (`0404A`, Spring 2027 catalog, 4 requirements)
   - CEBG Advanced Program (27 cr.): check any limits on each list: Additional Cell Biology courses; [OPTIONAL] Additional CEBG courses; [OPTIONAL] Dept Honors Seminars (1 credit maximum)
@@ -801,41 +802,35 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Certificate: Scientific Foundations of Health and Disease / Complete 9 credits of elective. No more than 3 Special or Selected Top: check this condition: "Complete 9 credits of elective. No more than 3 Special or Selected Topics credits."
   - Certificate: Scientific Foundations of Health and Disease: check this total: At least 22 credits in total for this requirement.
 - [ ] **Chemistry - B.A.** (`1905A`, Spring 2027 catalog, 4 requirements)
-  - Chemistry BA - Lower Level Requirements / General Chemistry I and Intro to Lab Practices: only CHEM131 is known to count; the other choices are hidden
+  - Chemistry BA - Lower Level Requirements / General Chemistry I and Intro to Lab Practices: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146)
   - Chemistry BA - Lower Level Requirements / Level IV: no course list: "Level IV"
   - Chemistry BA - Supporting Courses / Take at least 3 credits from the following Lower Level STEM courses: MATH240 counts, but the usual choices are hidden
   - Chemistry BA - Supporting Courses / Choose a Mathematics sequence: only MATH140 + MATH141 is known to count; the other choices are hidden
 - [ ] **Chemistry - B.S.** (`19050`, Spring 2027 catalog, 4 requirements)
-  - CHEM/BCHM: Lower Level Requirements / General Chemistry I and Intro to Lab Practices NOTE: Internal and exte: courses that can replace CHEM131 aren't shown
+  - CHEM/BCHM: Lower Level Requirements / General Chemistry I and Intro to Lab Practices NOTE: Internal and exte: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146)
   - CHEM: Supporting Courses / Calculus: only MATH140 + MATH141 + MATH241 is known to count
   - Chemistry: Upper Level Electives (6 cr.): check for limits on each list: Take at least one course; [OPTIONAL] Chemistry Research (3 credits maximum)
 - [ ] **Computer Science - Education** (`0701D`, Spring 2027 catalog, 3 requirements)
-  - Computer Science Courses / 10 courses: courses that can replace CMSC131, CMSC132, CMSC250, CMSC216, CMSC330, CMSC351 aren't shown
 - [ ] **ENSP - Biodiversity and Conservation Biology** (`2299B`, Spring 2027 catalog, 4 requirements)
   - Biodiversity and Conservation Biology Prerequisites / Required prior to applying to the Biodiversity Concentration.: courses that can replace CHEM131, CHEM132, MATH140 aren't shown
-  - Biodiversity and Conservation Biology Core Requirements / Lab Sciences: courses that can replace CHEM131, CHEM132 aren't shown
-  - Biodiversity and Conservation Biology Requirements / Calculus II: only MATH141 is known to count; the other choices are hidden
+  - Biodiversity and Conservation Biology Core Requirements / Lab Sciences: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Biodiversity and Conservation Biology Restricted Electives / Restricted Electives: has course sets inside a credit total
   - Biodiversity and Conservation Biology Restricted Electives / Restricted Elective Lab: check this condition: "Restricted Elective Lab"
   - Biodiversity and Conservation Biology Restricted Electives: check this total: At least 15 credits in total for this requirement.
 - [ ] **ENSP - Environmental Geosciences & Restoration** (`2299Y`, Spring 2027 catalog, 3 requirements)
-  - Environmental Geosciences & Restoration Core Requirements / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Environmental Geosciences & Restoration Core Requirements / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Environmental Geosciences and Restoration: Area of Depth Complete 5 courses and 15 credits w/ a minimum of 6 cr from each of two areas -OR- w/ a minimum of 9 cr from one area: needs 1 of 4 parts: check that they really are alternatives
   - Environmental Geosciences and Restoration: Area of Depth Complete 5 courses and 15 credits w/ a minimum of 6 cr from each of two areas -OR- w/ a minimum of 9 cr from one area: check this total: At least 15 credits in total for this requirement. Environmental Geosciences and Restoration: Area of Depth Complete 5 courses and 15 credits w/ a minimum of 6 cr from each of two areas -OR- w/ a mini
 - [ ] **Geology - Geophysics Track** (`1914G`, Spring 2027 catalog, 5 requirements)
-  - Geophysics - Required Introductory Physics and Geology / Required Introductory Physics and Geology: courses that can replace MATH140, MATH141, MATH241 aren't shown
 - [ ] **Geology - Professional Track** (`19140`, Spring 2027 catalog, 4 requirements)
   - GEOL: Supporting Courses / Complete the following: only CHEM131 + CHEM132 + MATH140 + MATH141 is known to count; the other choices are hidden
 - [ ] **Geology - Secondary Education** (`1914E`, Spring 2027 catalog, 4 requirements)
   - Earth Sciences Supporting Courses / Complete the following: courses that can replace CHEM131, CHEM132, MATH140, MATH141 aren't shown
 - [ ] **Immersive Media Design BS** (`0704S`, Spring 2027 catalog, 3 requirements)
-  - IMDM Computing Foundation courses / Complete Eight CMSC Courses: courses that can replace CMSC131, CMSC132, CMSC250, CMSC216, CMSC330, CMSC351 aren't shown
 - [ ] **Mathematics - Secondary Education Track** (`1701E`, Spring 2027 catalog, 6 requirements)
-  - MATH: Secondary Education - Lower Level Block 1 / BLOCK I: courses that can replace MATH140, MATH141, MATH240, MATH241 aren't shown
-  - MATH: Secondary Education - Lower Level Block 2 / BLOCK II: courses that can replace MATH140, MATH141 aren't shown
-  - MATH: Secondary Education - Upper Level Requirements / Complete Upper Level STAT course: STAT400 counts, but the usual choices are hidden
+  - MATH: Secondary Education - Upper Level Requirements / Complete Upper Level STAT course: whether STAT410 counts
   - Mathematics - Seven 400 level courses / Students must complete a minimum of seven 400 Level courses. MATH/AMSC: check this condition: "Students must complete a minimum of seven 400 Level courses. MATH/AMSC/STAT courses at 400 level or higher (but cannot include MATH400, 461, 478, 480-484, STAT4"
-  - MATH: Secondary Educ Supporting Sequence Requirement / CHEM: courses that can replace CHEM131, CHEM132 aren't shown
+  - MATH: Secondary Educ Supporting Sequence Requirement / CHEM: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - MATH: Secondary Educ Supporting Sequence Requirement: needs 1 of 6 parts: check that they really are alternatives
 - [ ] **Actuarial Mathematics** (`CM01`, Spring 2027 catalog, 1 requirements)
 - [ ] **Astronomy** (`CM10`, Spring 2027 catalog, 1 requirements)
@@ -869,9 +864,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 - [ ] **Statistics** (`CM06`, Spring 2027 catalog, 1 requirements)
 - [ ] **Surficial Geology** (`CM07`, Spring 2027 catalog, 1 requirements)
 - [ ] **Neuroscience** (`04250`, Spring 2027 catalog, 2 requirements)
-  - NEUR Advanced Program Required Courses (15 cr.) / Statistics course: STAT400 counts, but the usual choices are hidden
 - [ ] **Neuroscience - Molecular, Cellular and Physiological Track** (`0425M`, Spring 2027 catalog, 4 requirements)
-  - NEUR Advanced Program Required Courses (15 cr.) / Statistics course: STAT400 counts, but the usual choices are hidden
   - Molecular, Cellular and Physiological Track / Molecular, Cellular and Physiological Track Needs 9 credits: has course sets inside a credit total
   - Molecular, Cellular and Physiological Track: check any limits on each list: Behavioral & Cognitive Track [OPTIONAL]; Research credit [OPTIONAL]
 - [ ] **Physical Sciences - Individualized Track** (`19010`, Spring 2027 catalog, 3 requirements)
@@ -881,15 +874,11 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Physical Sciences: Distributive Areas 24 credits must be completed from at least 3 different departments, with a minimum of 6 credits in each area. The plan and specific coursework must be approved by the Physical Science Committee. Possible depts: CHEM, PHYS, MATH, STAT, ASTR, GEOL,CMSC / Complete 6 credits in Area III: no course list: "Complete 6 credits in Area III"
   - Physical Sciences: Distributive Areas 24 credits must be completed from at least 3 different departments, with a minimum of 6 credits in each area. The plan and specific coursework must be approved by the Physical Science Committee. Possible depts: CHEM, PHYS, MATH, STAT, ASTR, GEOL,CMSC: check this total: At least 24 credits in total for this requirement. Physical Sciences: Distributive Areas 24 credits must be completed from at least 3 different departments, with a minimum of 6 credits in each area. T
 - [ ] **Physics** (`19020`, Spring 2027 catalog, 2 requirements)
-  - Courses Required for All Specializations / Math Requirements: only MATH140 + MATH141 is known to count; the other choices are hidden
   - Physics: Upper Level Major Courses / Advanced Physics Electives: Chosen in consultation with your major adv: no course list: "Advanced Physics Electives: Chosen in consultation with your major advisor."
 - [ ] **Physics - Applied Physics** (`1902A`, Spring 2027 catalog, 2 requirements)
-  - Courses Required for All Specializations / Math Requirements: only MATH140 + MATH141 is known to count; the other choices are hidden
 - [ ] **Physics - Biophysics** (`1902B`, Spring 2027 catalog, 2 requirements)
-  - Courses Required for All Specializations / Math Requirements: only MATH140 + MATH141 is known to count; the other choices are hidden
   - Physics: Biophysics Major Courses / Complete the following courses: has course sets inside a credit total
 - [ ] **Physics - Education** (`1902E`, Spring 2027 catalog, 3 requirements)
-  - Courses Required for All Specializations / Math Requirements: only MATH140 + MATH141 is known to count; the other choices are hidden
 ## EDUC
 
 - [ ] **Art Education** (`0831P`, Spring 2027 catalog, 2 requirements)
@@ -903,15 +892,13 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 - [ ] **Human Development** (`20090`, Spring 2027 catalog, 1 requirements)
   - Human Development - Required Courses / Pro-Seminar and Internship/Field Experience: asks for 3 but lists 2
 - [ ] **Mathematics Education** (`0833L`, Spring 2027 catalog, 5 requirements)
-  - Pre-Professional Content Requirements / Math Major Requirements: courses that can replace MATH140, MATH141, MATH240, MATH241, STAT400 aren't shown
   - Pre-Professional Content Requirements / 400 Level Math Elective May not Include MATH400, 461, 478, 480-484, AM: check this condition: "400 Level Math Elective May not Include MATH400, 461, 478, 480-484, AMSC462 or STAT464."
   - Programming Requirement / Programming Requirement: only CMSC131 is known to count; the other choices are hidden
-  - Science Sequence / Chemistry: courses that can replace CHEM131, CHEM132 aren't shown
+  - Science Sequence / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Science Sequence: needs 1 of 6 parts: check that they really are alternatives
 - [ ] **Mathematics Education - Terrapin Teachers** (`0833T`, Spring 2027 catalog, 5 requirements)
-  - Pre-Professional Content Requirements / Math Major Requirements: courses that can replace MATH140, MATH141, MATH240, MATH241, STAT400 aren't shown
   - Programming Requirement / Programming Requirement: only CMSC131 is known to count; the other choices are hidden
-  - Science Sequence / Chemistry: courses that can replace CHEM131, CHEM132 aren't shown
+  - Science Sequence / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Science Sequence: needs 1 of 6 parts: check that they really are alternatives
 - [ ] **Middle School Education** (`0804L`, Spring 2027 catalog, 2 requirements)
   - Pre-Professional Content Requirements / Mathematics Courses need to be completed with a grade of C- or higher.: courses that can replace MATH140 aren't shown
@@ -928,9 +915,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Secondary Education Minor Requirements: check this total: At least 15 credits in total for this requirement.
 - [ ] **TESOL and Dual Language Education** (`ED04`, Spring 2027 catalog, 1 requirements)
 - [ ] **Science Education - Terrapin Teachers** (`0834T`, Spring 2027 catalog, 3 requirements)
-  - Terrapin Teacher: Chemistry Requirements / Chemistry Major: courses that can replace MATH140, MATH141, MATH241 aren't shown
-  - Terrapin Teacher: Physics Requirements / Physics Major: courses that can replace MATH140, MATH141, MATH240, MATH241 aren't shown
-  - Terrapin Teacher: Agricultural Science & Technology / Required courses: courses that can replace CHEM131, CHEM132 aren't shown
+  - Terrapin Teacher: Agricultural Science & Technology / Required courses: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Terrapin Teacher: Agricultural Science & Technology / ANSC340 or AREC Restricted Elective: part of the list isn't a course number
   - Terrapin Teacher: Agricultural Science & Technology / ANSC Restricted Elective: no course list: "ANSC Restricted Elective"
   - Terrapin Teacher: Agricultural Science & Technology / ANSC/PLSC/LARC Restricted Elective: no course list: "ANSC/PLSC/LARC Restricted Elective"
@@ -943,6 +928,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Secondary Education: Social Studies Requirements Geography: written from the catalog, because the audit only says to ask an advisor
   - Secondary Education: Social Studies Requirements Government and Politics: written from the catalog, because the audit only says to ask an advisor; the catalog says this option is under review
   - Secondary Education: Social Studies Requirements History: written from the catalog, because the audit only says to ask an advisor
+  - Pre-Professional Education Requirements / Pre-Professional Social Studies Content Requirements - In addition to : check this: "24 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
   - Pre-Professional Education Requirements: needs 2 of 3 parts: check that they really are alternatives
 - [ ] **Science Education** (`0834L`, Spring 2027 catalog, 3 requirements)
   - Secondary Education: Agricultural Science & Technology: no rule on the audit, only text
@@ -964,16 +950,17 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Pre-Professional Requirements / MATH/STAT Requirement *MATH111 is will NOT satisfy this requirement: courses that can replace STAT100 aren't shown
   - Pre-Professional Requirements / English Literature: no course list: "English Literature"
   - Pre-Professional Requirements / Biological Lab Science: has course sets inside a credit total
+  - Professional Program - Special Education - Track 1 / Track 1 Semester IV (Spring only): check this: "15 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
+  - Professional Program - Special Education - Track 2 / Track 2 Semester IV (Spring only): check this: "15 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
 ## ENGR
 
 - [ ] **Aerospace Engineering** (`09020`, Spring 2027 catalog, 5 requirements)
-  - Basic Sciences (Minimum grade of C-) / Chemistry (Completed with CHEM271 & CHEM131): courses that can replace CHEM132 aren't shown
   - Technical Requirements (Minimum grade of C-): STAT400 counts, but the usual choices are hidden
 - [ ] **Biocomputational Engineering** (`09050`, Spring 2027 catalog, 5 requirements)
   - Basic Sciences Prerequisites (Minimum grade of C-) / Additional Chemistry: no course list: "Additional Chemistry"
   - Basic Sciences Prerequisites (Minimum grade of C-) / Math: no course list: "Math"
 - [ ] **Bioengineering** (`0903Z`, Spring 2027 catalog, 5 requirements)
-  - Basic Sciences (Minimum grade of C-) / Additional Chemistry: courses that can replace CHEM132 aren't shown
+  - Basic Sciences (Minimum grade of C-) / Additional Chemistry: CHEM136 as the usual lab
   - Major Technical Electives (Minimum grade of C-) / Choose 2 BIOE Foundational Courses To direct courses towards a specifi: no course list: "Choose 2 BIOE Foundational Courses To direct courses towards a specific content area, see BIOE Tracks and course lists here"
   - Major Technical Electives (Minimum grade of C-) / BIOE Electives; chosen in consultation with Advisor To direct courses : no course list: "BIOE Electives; chosen in consultation with Advisor To direct courses towards a specific content area, see BIOE Tracks and course lists here"
   - Major Technical Electives (Minimum grade of C-) / Bioscience Electives: See Approved list To direct courses towards a sp: no course list: "Bioscience Electives: See Approved list To direct courses towards a specific content area, see BIOE Tracks and course lists here"
@@ -983,21 +970,21 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Science, Techology, and Society Requirements / Complete 9 credits of Upper Level courses. Course selection will made : no course list: "Complete 9 credits of Upper Level courses. Course selection will made in conjunction with student's advisor."
   - Science, Techology, and Society Requirements: check this total: At least 21 credits in total for this requirement.
 - [ ] **Chemical Engineering** (`09060`, Spring 2027 catalog, 5 requirements)
-  - Basic Sciences (Minimum grade of C-) / Additional Chemistry: courses that can replace CHEM132 aren't shown
+  - Basic Sciences (Minimum grade of C-) / Additional Chemistry: CHEM136 as the usual lab
 - [ ] **Computer Engineering** (`09991`, Spring 2027 catalog, 5 requirements)
-  - Basic Sciences (Minimum grade of C-) / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
-  - Major Courses (Minimum grade of C-) / Computer Engineering Students must successfully complete CMSC131 or a : courses that can replace CMSC132, CMSC250, CMSC216, CMSC330, CMSC351 aren't shown
-  - Major Courses (Minimum grade of C-) / Electrical Engineering: courses that can replace STAT400 aren't shown
   - Technical Electives (Minimum grade of C-) A total of 26 credits of CP Technical Electives needed. CLICK HERE for a complete list of approved electives. / Category F: General Technical Elective: no course list: "Category F: General Technical Elective"
   - Technical Electives (Minimum grade of C-) A total of 26 credits of CP Technical Electives needed. CLICK HERE for a complete list of approved electives.: check this total: At least 26 credits in total for this requirement.
 - [ ] **Cyber-Physical Systems Engineering** (`07990`, Spring 2027 catalog, 6 requirements)
+  - Basic Sciences (Minimum grade of C-) / Chemistry: assumes UMD's same-credit courses count too: CHEM132 (CHEM136, CHEM177)
   - Basic Sciences (Minimum grade of C-) / Math (Completed MATH140, MATH141 and MATH240 OR MATH241 OR MATH246 OR : no course list: "Math (Completed MATH140, MATH141 and MATH240 OR MATH241 OR MATH246 OR ENEE290)"
   - Additional ENEB Gateway Courses / Programming Requirement: only CMSC131 is known to count; the other choices are hidden
 - [ ] **Electrical Engineering** (`09090`, Spring 2027 catalog, 6 requirements)
-  - Major Courses (Minimum grade of C-) / Foundation Courses: courses that can replace CMSC216 aren't shown
+  - Basic Sciences (Minimum grade of C-) / Chemistry (Completed with CHEM271 & CHEM131): assumes UMD's same-credit courses count too: CHEM132 (CHEM136, CHEM177)
+  - Major Courses (Minimum grade of C-) / Foundation Courses: ENEE150 as the usual course where CMSC216 was counted
   - Required Electrical Engineering Technical Electives (Minimum grade of C-) A total of 22 credits of EE Technical Electives needed. CLICK HERE for a complete list of approved electives.: check this total: At least 22 credits in total for this requirement.
   - General Technical Electives (Minimum grade of C-) For a complete list of approved electives, please see: LINK: Approved Electives / 3 credits of General Technical Electives: no course list: "3 credits of General Technical Electives"
 - [ ] **Fire Protection Engineering** (`0999A`, Spring 2027 catalog, 5 requirements)
+  - Basic Sciences (Minimum grade of C-) / Chemistry (Completed with CHEM271 & CHEM131): assumes UMD's same-credit courses count too: CHEM132 (CHEM136, CHEM177)
   - Technical Requirements (Minimum grade of C-) / 3 credits from 400 level ENFP electives. Chosen in consultation with t: no course list: "3 credits from 400 level ENFP electives. Chosen in consultation with the academic advisor."
   - Technical Requirements (Minimum grade of C-) / 3 credits from approved Math and Statistics courses: no course list: "3 credits from approved Math and Statistics courses"
   - Technical Requirements (Minimum grade of C-) / 6 credits of engineering coursework 300+, CHEM400+, CMSC400+, MATH400+: no course list: "6 credits of engineering coursework 300+, CHEM400+, CMSC400+, MATH400+ or PHYS400+. To be chosen in consultation with the academic advisor."
@@ -1009,7 +996,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 - [ ] **Mechanical Engineering** (`09100`, Spring 2027 catalog, 5 requirements)
   - Technical Electives (Minimum grade of C-) 15 credits from any Mechanical Engineering Technical Electives: check for limits on each list: ENME-TECH in major; ENME-TECH out of major
 - [ ] **Mechatronics Engineering** (`09210`, Spring 2027 catalog, 5 requirements)
-  - Basic Sciences (Minimum grade of C-) / Chemistry (Completed with CHEM271 & CHEM131): courses that can replace CHEM132 aren't shown
   - Technical Electives (Minimum grade of C-) 9 credits: check for limits on each list: ENMT-TECH in major; ENMT-TECH engineering out of major; ENMT-TECH out of major
 - [ ] **Computer Engineering** (`EN07`, Spring 2027 catalog, 1 requirements)
 - [ ] **Engineering Leadership Development** (`EN04`, Spring 2027 catalog, 1 requirements)
@@ -1030,12 +1016,10 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 
 - [ ] **Information Science** (`07011`, Spring 2027 catalog, 3 requirements)
   - Benchmark Requirement I and II / Benchmark I: Must be completed within the first 30 credits after decla: courses that can replace MATH140 aren't shown
-  - Benchmark Requirement I and II / Benchmark II: Must be completed within the first 60 credits after decl: courses that can replace STAT100 aren't shown
   - Major Electives / Must complete 5 300- or 400-level INST courses or approved non-INST co: no course list: "Must complete 5 300- or 400-level INST courses or approved non-INST courses. Contact your InfoSci Advisor. Click Here"
 - [ ] **Information Risk Management, Ethics, and Privacy** (`IN01`, Spring 2027 catalog, 1 requirements)
 - [ ] **Technology Innovation Leadership** (`IN02`, Spring 2027 catalog, 1 requirements)
 - [ ] **Technology and Information Design** (`07022`, Spring 2027 catalog, 3 requirements)
-  - Benchmark Requirement I and II / Benchmark II: The below courses must be completed with C- of higher wi: courses that can replace STAT100 aren't shown
   - Major Electives / Complte 18 credits of Electives: no course list: "Complte 18 credits of Electives"
 ## JOUR
 
@@ -1044,8 +1028,10 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - [JOUR] Concentration: Concentration: 12 credits of 300- or 400-level courses in one area outside JOUR and COMM, taken for a letter grade.
   - [JOUR] Upper Level Electives / 6 credits of UL electives must be 300/400-level courses from departmen: no course list: "6 credits of UL electives must be 300/400-level courses from departments outside of COMM or JOUR, but can be taken for either a regular A-F "
   - [JOUR] Upper Level Electives: check this total: At least 12 credits in total for this requirement.
+  - [JOUR] Major Courses / Journalism major course work: check this: "21 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
   - [JOUR] Liberal Arts Requirement: At least 65 credits of liberal arts and sciences courses.
 - [ ] **Journalism - Multi-Platform** (`0601G`, Spring 2027 catalog, 8 requirements)
+  - [JOUR] Major Courses / Journalism major course work: check this: "21 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
   - [JOUR] Upper-Level Requirement: no course list
   - [JOUR] Concentration: Concentration: 12 credits of 300- or 400-level courses in one area outside JOUR and COMM, taken for a letter grade.
   - [JOUR] Upper Level Electives: CMSC330 + CMSC351 counts, but the usual choices are hidden
@@ -1071,12 +1057,11 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 - [ ] **Science, Technology, Ethics & Policy** (`PP04`, Spring 2027 catalog, 1 requirements)
   - Science, Technology, Ethics & Policy Requirements: the course lists of the three concentration areas are on the program's website
 - [ ] **Public Policy** (`21020`, Spring 2027 catalog, 3 requirements)
-  - Public Policy Benchmark Requirements / Benchmark Requirement Two: courses that can replace STAT100 aren't shown
   - Public Policy Focus or PLCY Electives / PLCY Major Electives: no course list: "PLCY Major Electives"
 ## SPHL
 
 - [ ] **ENSP - Environmental Justice** (`22999`, Spring 2027 catalog, 4 requirements)
-  - Environmental Justice Core Requirements Biology, Chem, Economics and Earth Science or Geograpraphy / Select at least one course from each of the three groups: courses that can replace CHEM131, CHEM132 aren't shown
+  - Environmental Justice Core Requirements Biology, Chem, Economics and Earth Science or Geograpraphy / Select at least one course from each of the three groups: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Environmental Justice Restricted Electives: check for limits on each list: Upper Level; Lower Level (Optional)
 - [ ] **Family Science** (`1305F`, Spring 2027 catalog, 2 requirements)
 - [ ] **Global Health** (`12145`, Spring 2027 catalog, 4 requirements)
@@ -1092,9 +1077,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 - [ ] **Public Health Practice** (`08370`, Spring 2027 catalog, 6 requirements)
   - Public Health Practice - Health Electives / Complete 4 Health Elective courses with grades of C- or higher. To see: no course list: "Complete 4 Health Elective courses with grades of C- or higher. To see the list of courses that can be used to satisfy this requirement CLIC"
 - [ ] **Public Health Science** (`12140`, Spring 2027 catalog, 3 requirements)
-  - Public Health Science - Scientific Foundation / Math Requirement: MATH141 counts, but the usual choices are hidden
-  - Public Health Science - Scientific Foundation / Chemistry Requirement: courses that can replace CHEM131, CHEM132 aren't shown
-  - Public Health Science Foundation / Complete all the courses lited below wit a grade of C- or better.: courses that can replace STAT400 aren't shown
+  - Public Health Science - Scientific Foundation / Chemistry Requirement: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Public Health Science Options / Complete 12 credits of Public Health Science Option courses with grade: no course list: "Complete 12 credits of Public Health Science Option courses with grades of C- or higher. To see the list of courses that can be used to sati"
 - [ ] **Social Data Science - Public Health** (`0791H`, Spring 2027 catalog, 5 requirements)
   - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"

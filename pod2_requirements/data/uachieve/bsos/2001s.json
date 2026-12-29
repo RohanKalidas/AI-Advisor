@@ -1,37 +1,5 @@
 [
  {
-  "requirement_id": "psychology-b-s-credit-requirement",
-  "name": "Psychology - B.S.: PSYC Credit Requirement",
-  "category": "major",
-  "program": "Psychology-B-S-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "pool",
-   "patterns": [
-    "PSYC***"
-   ],
-   "exclude": [
-    "PSYC123",
-    "PSYC303",
-    "PSYC309G",
-    "PSYC309P",
-    "PSYC309R",
-    "PSYC389",
-    "PSYC409",
-    "PSYC468H",
-    "PSYC469H",
-    "PSYC478",
-    "PSYC479",
-    "PSYC498H",
-    "PSYC499H"
-   ],
-   "credits": 35.0
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": true
- },
- {
   "requirement_id": "psychology-b-s-gateway-courses",
   "name": "Psychology - B.S.: PSYC Gateway Courses",
   "category": "major",
@@ -96,7 +64,39 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "psychology-b-s-credit-requirement",
+  "name": "Psychology - B.S.: PSYC Credit Requirement",
+  "category": "major",
+  "program": "Psychology-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "PSYC***"
+   ],
+   "exclude": [
+    "PSYC123",
+    "PSYC303",
+    "PSYC309G",
+    "PSYC309P",
+    "PSYC309R",
+    "PSYC389",
+    "PSYC409",
+    "PSYC468H",
+    "PSYC469H",
+    "PSYC478",
+    "PSYC479",
+    "PSYC498H",
+    "PSYC499H"
+   ],
+   "credits": 35.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
  },
  {
   "requirement_id": "psychology-b-s-methods-requirement",
@@ -301,8 +301,8 @@
         "PSYC4**"
        ],
        "exclude": [
-        "PSCY478",
-        "PSCY479"
+        "PSYC478",
+        "PSYC479"
        ],
        "n": 2,
        "min_grade": "C-"

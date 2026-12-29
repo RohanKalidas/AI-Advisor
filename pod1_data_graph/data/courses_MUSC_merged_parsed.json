@@ -3706,17 +3706,34 @@
       "additional_info": "And permission of ARHU-School of Music department."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "MUSC251",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MUSC251",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "students who have taken courses with comparable content may contact the department"
+            }
+          ],
           "text": null
         },
         {
@@ -3725,7 +3742,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
+          "text": "permission of ARHU-School of Music department"
         }
       ],
       "text": null
@@ -3758,17 +3775,34 @@
       "additional_info": "And permission of ARHU-School of Music department."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "MUSC453",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MUSC453",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "students who have taken courses with comparable content may contact the department"
+            }
+          ],
           "text": null
         },
         {
@@ -3777,7 +3811,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
+          "text": "permission of ARHU-School of Music department"
         }
       ],
       "text": null
@@ -4268,17 +4302,34 @@
       "additional_info": "And permission of ARHU-School of Music department."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "MUSC251",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MUSC251",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "students who have taken courses with comparable content may contact the department"
+            }
+          ],
           "text": null
         },
         {
@@ -4287,7 +4338,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
+          "text": "permission of ARHU-School of Music department"
         }
       ],
       "text": null

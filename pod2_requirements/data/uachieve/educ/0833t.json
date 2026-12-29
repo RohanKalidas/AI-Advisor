@@ -1,5 +1,45 @@
 [
  {
+  "requirement_id": "mathematics-education-terrapin-teachers-pre-professional-education-requirements",
+  "name": "Mathematics Education - Terrapin Teachers: Pre-Professional Education Requirements",
+  "category": "major",
+  "program": "Mathematics-Education-Terrapin-Teachers-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "TLPL101"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL102"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDCI488M"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDHD426"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH274"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH470"
+    }
+   ],
+   "label": "Pre-Professional Education Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
   "requirement_id": "mathematics-education-terrapin-teachers-pre-professional-content-requirements",
   "name": "Mathematics Education - Terrapin Teachers: Pre-Professional Content Requirements",
   "category": "major",
@@ -12,30 +52,12 @@
      "kind": "all_of",
      "children": [
       {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "MATH140"
-        },
-        {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-        }
-       ]
+       "kind": "course",
+       "course_id": "MATH140"
       },
       {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "MATH141"
-        },
-        {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-        }
-       ]
+       "kind": "course",
+       "course_id": "MATH141"
       },
       {
        "kind": "any_of",
@@ -45,8 +67,12 @@
          "course_id": "MATH240"
         },
         {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+         "kind": "course",
+         "course_id": "MATH461"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH341"
         }
        ]
       },
@@ -58,8 +84,8 @@
          "course_id": "MATH241"
         },
         {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+         "kind": "course",
+         "course_id": "MATH340"
         }
        ]
       },
@@ -71,8 +97,12 @@
          "course_id": "STAT400"
         },
         {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+         "kind": "course",
+         "course_id": "DATA400"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENEE324"
         }
        ]
       },
@@ -196,10 +226,10 @@
      "kind": "all_of",
      "children": [
       {
-       "kind": "any_of",
+       "kind": "all_of",
        "children": [
         {
-         "kind": "all_of",
+         "kind": "any_of",
          "children": [
           {
            "kind": "course",
@@ -207,13 +237,30 @@
           },
           {
            "kind": "course",
-           "course_id": "CHEM132"
+           "course_id": "CHEM135"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM146"
           }
          ]
         },
         {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM132"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM136"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM177"
+          }
+         ]
         }
        ]
       },
@@ -355,46 +402,6 @@
      "label": "Astmospheric & Oceanic Science"
     }
    ]
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": false
- },
- {
-  "requirement_id": "mathematics-education-terrapin-teachers-pre-professional-education-requirements",
-  "name": "Mathematics Education - Terrapin Teachers: Pre-Professional Education Requirements",
-  "category": "major",
-  "program": "Mathematics-Education-Terrapin-Teachers-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "all_of",
-   "children": [
-    {
-     "kind": "course",
-     "course_id": "TLPL101"
-    },
-    {
-     "kind": "course",
-     "course_id": "TLPL102"
-    },
-    {
-     "kind": "course",
-     "course_id": "EDCI488M"
-    },
-    {
-     "kind": "course",
-     "course_id": "EDHD426"
-    },
-    {
-     "kind": "course",
-     "course_id": "MATH274"
-    },
-    {
-     "kind": "course",
-     "course_id": "MATH470"
-    }
-   ],
-   "label": "Pre-Professional Education Courses"
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,

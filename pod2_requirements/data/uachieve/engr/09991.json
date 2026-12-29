@@ -30,6 +30,26 @@
      "kind": "any_of",
      "children": [
       {
+       "kind": "course",
+       "course_id": "CHEM135",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM134",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
        "kind": "all_of",
        "children": [
         {
@@ -43,10 +63,6 @@
          "min_grade": "C-"
         }
        ]
-      },
-      {
-       "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
       }
      ],
      "label": "Chemistry"
@@ -133,74 +149,29 @@
      "kind": "all_of",
      "children": [
       {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "CMSC132",
-         "min_grade": "C-"
-        },
-        {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-        }
-       ]
+       "kind": "course",
+       "course_id": "CMSC132",
+       "min_grade": "C-"
       },
       {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "CMSC250",
-         "min_grade": "C-"
-        },
-        {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-        }
-       ]
+       "kind": "course",
+       "course_id": "CMSC250",
+       "min_grade": "C-"
       },
       {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "CMSC216",
-         "min_grade": "C-"
-        },
-        {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-        }
-       ]
+       "kind": "course",
+       "course_id": "CMSC216",
+       "min_grade": "C-"
       },
       {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "CMSC330",
-         "min_grade": "C-"
-        },
-        {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-        }
-       ]
+       "kind": "course",
+       "course_id": "CMSC330",
+       "min_grade": "C-"
       },
       {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "CMSC351",
-         "min_grade": "C-"
-        },
-        {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-        }
-       ]
+       "kind": "course",
+       "course_id": "CMSC351",
+       "min_grade": "C-"
       },
       {
        "kind": "any_of",
@@ -231,8 +202,9 @@
          "min_grade": "C-"
         },
         {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+         "kind": "course",
+         "course_id": "ENEE324",
+         "min_grade": "C-"
         }
        ]
       },

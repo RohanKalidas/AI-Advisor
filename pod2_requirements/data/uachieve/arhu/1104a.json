@@ -1714,11 +1714,20 @@
      "label": "Any 3 400-Level ITAL courses"
     },
     {
-     "kind": "pool",
-     "patterns": [
-      "ITAL478+"
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "patterns": [
+        "ITAL478+"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "text",
+       "text": "Take ITAL478 3 times."
+      }
      ],
-     "n": 1,
      "label": "Any 3 ITAL478 courses"
     }
    ]

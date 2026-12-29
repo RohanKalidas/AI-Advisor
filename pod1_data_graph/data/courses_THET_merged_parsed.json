@@ -519,6 +519,39 @@
           "concurrent_ok": false,
           "children": [],
           "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "THET114",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "TDPS201",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ARHU-School of Theatre, Dance & Performance Studies department"
         }
       ],
       "text": null
@@ -802,26 +835,60 @@
       "additional_info": "And must audition; and permission of ARHU-School of Theatre, Dance & Performance Studies department.Students must pay a $25 lab fee"
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "THET310",
-          "min_grade": null,
-          "concurrent_ok": true,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "other",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "permission of Instructor"
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "THET310",
+              "min_grade": null,
+              "concurrent_ok": true,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of Instructor"
+            }
+          ],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "must audition"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of ARHU-School of Theatre, Dance & Performance Studies department"
+            }
+          ],
+          "text": null
         }
       ],
       "text": null
@@ -1096,6 +1163,14 @@
           "concurrent_ok": false,
           "children": [],
           "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of ARHU-School of Theatre, Dance & Performance Studies department"
         }
       ],
       "text": null
@@ -2440,7 +2515,7 @@
       "additional_info": "And permission of ARHU-School of Theatre, Dance & Performance Studies department."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
@@ -2452,20 +2527,37 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "THET240",
+              "kind": "any_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "THET240",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "THET340",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "THET340",
+              "kind": "other",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": null
+              "text": "permission of instructor"
             }
           ],
           "text": null
@@ -2476,7 +2568,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "permission of instructor"
+          "text": "permission of ARHU-School of Theatre, Dance & Performance Studies department"
         }
       ],
       "text": null

@@ -1699,8 +1699,17 @@
      "label": "Major Academic Area"
     },
     {
-     "kind": "course",
-     "course_id": "MUSC099",
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MUSC099"
+      },
+      {
+       "kind": "text",
+       "text": "Take MUSC099 4 times."
+      }
+     ],
      "label": "Performance Attendance"
     },
     {

@@ -37,9 +37,9 @@ HIDDEN = "Other courses may count here too, but the audit this came from didn't 
 EVERYDAY = {"MATH140", "MATH141", "CHEM131", "CHEM132", "CMSC131", "STAT100"}
 GRADE = re.compile(r"(?:minimum grade of|grades? of(?: at least)?(?: an?)?|earn(?: an?)?|with an?)\s+([A-D][+-]?)(?![A-Za-z])"
                    r"|(?<![A-Za-z])([A-D][+-]?)\s+or\s+(?:higher|higer|better|above)", re.I)
-# Requirements about totals look at courses that other requirements already use.
+# Totals, and benchmarks (checkpoints on the way through a major), look at courses other requirements already use.
 TOTALS = re.compile(r"credit (?:requirement|check)|\d+ credit req|course check|lab count|(?:seven|eight) 400 level|verification|"
-                    r"upper-level credit|smith school of business req|required credits", re.I)
+                    r"upper-level credit|smith school of business req|required credits|benchmark", re.I)
 # Words that mean a list has a condition the list itself doesn't express.
 CONDITION = re.compile(r"at least (?!\d+ of)|minimum of|no more than|maximum|only \d|only one|different|may not|cannot|must include|"
                        r"not being used|of which|restricted|permission|in one |single ", re.I)
@@ -259,8 +259,11 @@ def choose(atoms, required, n, credits, grade, exclude, credits_of):
         if required and left > 0 and rest:
             node, problem = choose(rest, [], left, None, grade, exclude, credits_of)
             return _group("all_of", required + [node]), problem
-        if n == len(atoms):
+        only_wild = all(a["kind"] == "pool" and a.get("patterns") and not a.get("include") for a in atoms)
+        if n == len(atoms) and not (n > 1 and only_wild):        # two of "ECON 3xx, 4xx" is any two, not one of each
             return _group("all_of", atoms), None
+        if n == len(atoms):
+            return _pool(_flat(atoms), grade, n=n, exclude=exclude), None
         if n < len(atoms):
             if n == 1:
                 flat = _flat(atoms)
@@ -321,6 +324,7 @@ def _no_grade(title):
 
 
 def _excluded(title):
+    title = re.sub(r"\b[A-Z]{4}(?=\d)", lambda m: FIXES["typos"].get(m[0], m[0]), title)
     m = re.search(r"\b(?:excluding|except|cannot include|not include|restricted:?)\b(.*)", title, re.I)
     if not m:
         return []
@@ -386,7 +390,7 @@ class Audit:
         anywhere = any(t[0] == "unknown" or "****" in str(t) for t in tokens)
         if not atoms:
             info["shown"] = False
-            info["rule"], info["gap"] = self.hidden(title, taken, n, credits, status, grade, anywhere)
+            info["rule"], info["gap"] = self.hidden(title, taken, n, credits, status, grade, anywhere, pseudo)
             return info
 
         # Courses already taken drop off the list, so put them back, unless a wildcard covers them.
@@ -398,10 +402,16 @@ class Audit:
             sets = [have] if used == 1 and len(have) > 1 else [[c] for c in have]   # CHEM131 with its lab is one set
             known = [_group("all_of", [_course(c, grade) for c in s]) for s in sets] if used > 0 else []
             certain = n == 1 or pseudo in FIXES["certain"] or SEQUENCE.match(pseudo) or set(have) <= set(named_in(title))
+            if set(have) <= set(FIXES["twins"]["always"]):
+                known, sets, certain = [_group("all_of", [self.twin(c, grade) for c in s]) for s in sets] if used > 0 else [], [], True
+                info["gap"] = self.same_credit(have)
+            elif certain and pseudo in FIXES["certain"]:
+                known = [_group("all_of", [self.twin(c, grade) for c in s]) for s in sets] if used > 0 else []
             if not certain and n >= len(known) + len(atoms):       # they'd read as required, and they're only one choice
                 known = [_group("any_of", [k, {"kind": "text", "text": HIDDEN}]) for k in known]
-            known = [_group("any_of", [_course(c, grade) for c in swaps[s[0]] + s]) if s[0] in swaps else k
-                     for k, s in zip(known, sets)]
+            if sets:
+                known = [_group("any_of", [_course(c, grade) for c in swaps[s[0]] + s]) if s[0] in swaps else k
+                         for k, s in zip(known, sets)]
             atoms = known + atoms
             if n > 1 and not certain:
                 info["gap"] = f"courses that can replace {', '.join(have)} aren't shown"
@@ -430,11 +440,46 @@ class Audit:
             info["gap"] = info["gap"] or f'check this condition: "{title[:160]}"'
         if problem:
             info["gap"] = problem
+        short = self.short_of(rule, n, credits)
+        if short and not notes:
+            notes.append(short)
+            info["gap"] = info["gap"] or f'check this: "{short}"'
         info["rule"] = _group("all_of", [rule] + [{"kind": "text", "text": t} for t in notes])
         info["atoms"], info["all"] = atoms, rule["kind"] != "pool"
         return info
 
-    def hidden(self, title, taken, n, credits, status, grade, anywhere):
+    def least(self, node):
+        """(fewest courses, fewest credits) that meet a rule."""
+        if node["kind"] == "course":
+            return 1, self.credits_of(node)
+        if node["kind"] == "pool":
+            return (node["n"], 3 * node["n"]) if "n" in node else (node["credits"] / 3, node["credits"])
+        each = sorted(self.least(c) for c in node.get("children", []) if c["kind"] != "text")
+        if node["kind"] != "all_of":
+            each = each[:node.get("n", 1)]
+        return sum(c for c, _ in each), sum(c for _, c in each)
+
+    def short_of(self, rule, n, credits):
+        """The audit asks for more than its whole list adds up to: a course taken several times (MUSC099, 6 times),
+        or more chosen with an advisor. Say so, rather than let the rule look complete."""
+        courses, total = self.least(rule)
+        if n and courses < n:
+            if rule["kind"] == "course":
+                return f"Take {rule['course_id']} {n:g} times."
+            return f"{n:g} courses in all. Some of these are taken more than once, or others are chosen with an advisor."
+        if credits and not n and total < credits - 1:
+            return f"{credits:g} credits in all. Some of these are taken more than once, or others are chosen with an advisor."
+        return None
+
+    def twin(self, cid, grade):
+        """A course or any other course UMD treats as the same credit: CHEM131, CHEM135 or CHEM146."""
+        return _group("any_of", [_course(c, grade) for c in [cid] + FIXES["twins"]["same"].get(cid, [])])
+
+    def same_credit(self, taken):
+        pairs = [f"{c} ({', '.join(FIXES['twins']['same'][c])})" for c in taken if FIXES["twins"]["same"].get(c)]
+        return f"assumes UMD's same-credit courses count too: {'; '.join(pairs)}" if pairs else None
+
+    def hidden(self, title, taken, n, credits, status, grade, anywhere, pseudo=""):
         """A requirement whose list isn't on the audit. Returns (rule, gap)."""
         amount = f"{n:g} course{'s' if n != 1 else ''}" if n else f"{credits:g} credits"
         wording = {"kind": "text", "text": f"{title} ({amount})" if title else f"{amount}, chosen with an advisor"}
@@ -456,6 +501,8 @@ class Audit:
                 return _pool(names, grade, n=n), None
         if status not in ("OK", "IP", "") or not taken or anywhere or OPEN_ENDED.search(title) or credits >= 9:
             return wording, f'no course list: "{(title or amount)[:140]}"'
+        if set(taken) <= set(FIXES["twins"]["always"]) or pseudo in FIXES["certain"]:
+            return _group("all_of", [self.twin(c, grade) for c in taken]), self.same_credit(taken)
         if not set(taken) <= EVERYDAY or (taken == ["MATH141"] and not re.search(r"calculus ii\b", title, re.I)):
             # STAT400 counts for Communication, but planning it would drag in two calculus courses.
             wording["text"] += f". {' and '.join(taken)} would count, but the audit didn't list the other choices."
@@ -658,6 +705,20 @@ def only_lettered(catalog):
     return lettered - set(catalog)
 
 
+def _insists_on(rule):
+    if rule["kind"] == "course":
+        return {rule["course_id"]}
+    return {c for ch in rule.get("children", []) for c in _insists_on(ch)} if rule["kind"] == "all_of" else set()
+
+
+def share_repeats(recs):
+    """Two requirements that both insist on the same course can only be met by sharing it, so the smaller one does."""
+    for i, a in enumerate(recs):
+        for b in recs[i + 1:]:
+            if not a["overlap"] and not b["overlap"] and _insists_on(a["rule"]) & _insists_on(b["rule"]):
+                min(a, b, key=lambda r: len(_insists_on(r["rule"])))["overlap"] = True
+
+
 def any_letter(rule, lettered):
     """HIST208 on an audit's list means any of its versions, so match them all."""
     if rule["kind"] == "course" and rule["course_id"] in lettered:
@@ -700,6 +761,7 @@ def main(folders):
             a = Audit(path.read_text(encoding="utf-8"), catalog)
             a.college = path.name.split("_")[0]
             a.recs = [{**r, "rule": any_letter(r["rule"], lettered)} for r in a.requirements()]
+            share_repeats(a.recs)
             audits[a.code].append(a)
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.rglob("*.json"):

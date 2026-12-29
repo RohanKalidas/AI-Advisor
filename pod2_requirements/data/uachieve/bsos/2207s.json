@@ -70,7 +70,7 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
  },
  {
   "requirement_id": "government-and-politics-b-s-government-and-politics-bachelor-of-2",
@@ -86,7 +86,7 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
  },
  {
   "requirement_id": "government-and-politics-b-s-b-s-methods-requirements",
@@ -397,8 +397,37 @@
      "label": "Complete 1 Elementary level Foreign Language course Must Earn a C- or higher"
     },
     {
-     "kind": "text",
-     "text": "Complete 2 Quantitative Skills course Must Earn a C- or higher (2 courses). STAT100 and STAT400 would count, but the audit didn't list the other choices.",
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT100",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "STAT400",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH141",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses on the department's Quantitative Skills list count too."
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "A second Quantitative Skills course."
+      }
+     ],
      "label": "Complete 2 Quantitative Skills course Must Earn a C- or higher"
     }
    ]

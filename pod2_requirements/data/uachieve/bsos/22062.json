@@ -175,16 +175,25 @@
    "kind": "all_of",
    "children": [
     {
-     "kind": "course",
-     "course_id": "MATH140"
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH136"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      }
+     ]
     },
     {
-     "kind": "course",
-     "course_id": "MATH120"
-    },
-    {
-     "kind": "course",
-     "course_id": "MATH136"
+     "kind": "text",
+     "text": "12 more credits of supporting courses, approved by a Geographical Sciences advisor."
     }
    ],
    "label": "Supporting Courses Complete MATH120 & 12 credits approved by GEOG advisor"

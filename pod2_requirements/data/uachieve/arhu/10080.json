@@ -1832,8 +1832,17 @@
            "min_grade": "C-"
           },
           {
-           "kind": "course",
-           "course_id": "TDPS479",
+           "kind": "all_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "TDPS479"
+            },
+            {
+             "kind": "text",
+             "text": "3 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
+            }
+           ],
            "label": "Complete 3 credits TDPS479"
           }
          ]

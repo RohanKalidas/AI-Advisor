@@ -26,81 +26,37 @@
      "kind": "all_of",
      "children": [
       {
-       "kind": "all_of",
-       "children": [
-        {
-         "kind": "pool",
-         "patterns": [
-          "MUSP119-119"
-         ],
-         "n": 1
-        },
-        {
-         "kind": "pool",
-         "patterns": [
-          "MUSP120-120"
-         ],
-         "n": 1
-        }
+       "kind": "pool",
+       "patterns": [
+        "MUSP119-119",
+        "MUSP120-120"
        ],
+       "n": 2,
        "label": "18 Credits of lessons"
       },
       {
-       "kind": "all_of",
-       "children": [
-        {
-         "kind": "pool",
-         "patterns": [
-          "MUSP217-217"
-         ],
-         "n": 1
-        },
-        {
-         "kind": "pool",
-         "patterns": [
-          "MUSP218-218"
-         ],
-         "n": 1
-        }
-       ]
+       "kind": "pool",
+       "patterns": [
+        "MUSP217-217",
+        "MUSP218-218"
+       ],
+       "n": 2
       },
       {
-       "kind": "all_of",
-       "children": [
-        {
-         "kind": "pool",
-         "patterns": [
-          "MUSP315-315"
-         ],
-         "n": 1
-        },
-        {
-         "kind": "pool",
-         "patterns": [
-          "MUSP316-316"
-         ],
-         "n": 1
-        }
-       ]
+       "kind": "pool",
+       "patterns": [
+        "MUSP315-315",
+        "MUSP316-316"
+       ],
+       "n": 2
       },
       {
-       "kind": "all_of",
-       "children": [
-        {
-         "kind": "pool",
-         "patterns": [
-          "MUSP419-419"
-         ],
-         "n": 1
-        },
-        {
-         "kind": "pool",
-         "patterns": [
-          "MUSP420-420"
-         ],
-         "n": 1
-        }
-       ]
+       "kind": "pool",
+       "patterns": [
+        "MUSP419-419",
+        "MUSP420-420"
+       ],
+       "n": 2
       }
      ]
     },
@@ -224,8 +180,17 @@
   "program": "Music-Professional-Winds-and-Percussion-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "course",
-   "course_id": "MUSC099",
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MUSC099"
+    },
+    {
+     "kind": "text",
+     "text": "Take MUSC099 6 times."
+    }
+   ],
    "label": "Music Performance Attendance"
   },
   "source_url": "https://uachieve.umd.edu/",
