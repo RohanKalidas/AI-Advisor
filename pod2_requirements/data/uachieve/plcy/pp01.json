@@ -1,0 +1,80 @@
+[
+ {
+  "requirement_id": "public-leadership-minor-public-leadership-requirements",
+  "name": "Public Leadership minor: Public Leadership Requirements",
+  "category": "minor",
+  "program": "Public-Leadership-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "PLCY288A",
+        "PLCY309",
+        "PLCY311",
+        "PLCY313",
+        "PLCY380",
+        "PLCY388A",
+        "PLCY388F",
+        "PLCY388I"
+       ],
+       "n": 2,
+       "label": "Select 2 courses in Leadership and Public Policy"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "AASP101",
+        "AAAS101",
+        "AASP314",
+        "AMST202",
+        "AMST212",
+        "HESI318",
+        "HESI418",
+        "HIST222",
+        "LASC234",
+        "LASC235",
+        "LEAD217",
+        "LEAD315",
+        "PSYC221",
+        "PSYC362",
+        "PSYC424",
+        "SOCY432",
+        "SOCY425",
+        "WGSS425"
+       ],
+       "credits": 6.0,
+       "label": "The remaining credit hours can be completed with the following courses"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLCY201"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLCY302"
+        }
+       ],
+       "label": "Select 1 Anchor course"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

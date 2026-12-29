@@ -1,0 +1,51 @@
+[
+ {
+  "requirement_id": "media-technology-and-democracy-minor-media-technology-and-democracy-requirements",
+  "name": "Media, Technology and Democracy minor: Media, Technology and Democracy Requirements",
+  "category": "minor",
+  "program": "Media-Technology-and-Democracy-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "JOUR200",
+     "label": "Complete JOUR200"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "CPMS225",
+      "JOUR150",
+      "JOUR175",
+      "JOUR281",
+      "JOUR282",
+      "JOUR283",
+      "JOUR284",
+      "JOUR289I"
+     ],
+     "credits": 3.0,
+     "label": "Complete one Lower Level Elective"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "JOUR447",
+      "JOUR452",
+      "JOUR453",
+      "JOUR455",
+      "JOUR456",
+      "JOUR458",
+      "JOUR459"
+     ],
+     "credits": 9.0,
+     "label": "Complete three Upper Level Electives"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

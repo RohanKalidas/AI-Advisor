@@ -1,0 +1,62 @@
+[
+ {
+  "requirement_id": "african-american-studies-certificate-african-american-studies-certificate-requirements",
+  "name": "African American Studies Certificate: African American Studies Certificate Requirements",
+  "category": "minor",
+  "program": "African-American-Studies-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AAAS100"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS101"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS202"
+        }
+       ],
+       "label": "Segment 1: Foundation Courses"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "AAAS3**",
+        "AAAS4**"
+       ],
+       "credits": 9.0,
+       "label": "Segment 2: AASP upper division level electives (300 level or above)"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "AAAS400",
+        "AAAS402"
+       ],
+       "credits": 3.0,
+       "label": "Segment 3: 3 credit-hour Seminar"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 21 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

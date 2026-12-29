@@ -1,0 +1,216 @@
+[
+ {
+  "requirement_id": "women-gender-and-sexuality-studies-minor-lower-level-requirements",
+  "name": "Women, Gender, and Sexuality Studies minor: Lower Level Requirements",
+  "category": "minor",
+  "program": "Women-Gender-and-Sexuality-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "LGBT200"
+      },
+      {
+       "kind": "course",
+       "course_id": "WGSS105"
+      },
+      {
+       "kind": "course",
+       "course_id": "WGSS200"
+      },
+      {
+       "kind": "course",
+       "course_id": "WGSS205"
+      },
+      {
+       "kind": "course",
+       "course_id": "WGSS250"
+      },
+      {
+       "kind": "course",
+       "course_id": "WGSS263"
+      }
+     ],
+     "label": "Complete one of the following"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "FMSC190",
+      "HIST215",
+      "LGBT200",
+      "LGBT264",
+      "LGBT298",
+      "WGSS105",
+      "WGSS115",
+      "WGSS200",
+      "WGSS205",
+      "WGSS210",
+      "WGSS211",
+      "WGSS212",
+      "WGSS230",
+      "WGSS250",
+      "WGSS255",
+      "WGSS263",
+      "WGSS265",
+      "WGSS267",
+      "WGSS271",
+      "WGSS275",
+      "WGSS280",
+      "WGSS290",
+      "WGSS291",
+      "WGSS298"
+     ],
+     "credits": 3.0,
+     "label": "Complete 3 credits in a Lower Level Core or Elective"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "women-gender-and-sexuality-studies-minor-upper-level-requirements",
+  "name": "Women, Gender, and Sexuality Studies minor: Upper Level Requirements",
+  "category": "minor",
+  "program": "Women-Gender-and-Sexuality-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "WGSS301",
+     "label": "Complete WGSS 301"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "AASP493",
+      "AMST320",
+      "ANTH403",
+      "CCJS346",
+      "CINE423",
+      "COMM324",
+      "ENGL329A",
+      "ENGL329C",
+      "CMLT498L",
+      "ENGL329Y",
+      "ENGL362",
+      "ENGL388D",
+      "FMSC310",
+      "FMSC330",
+      "HESI422",
+      "HIST338A",
+      "HIST360",
+      "WGSS498M",
+      "HIST412",
+      "HIST467",
+      "HLTH377",
+      "HLTH424",
+      "JAPN316",
+      "JWST373",
+      "LGBT310",
+      "LGBT327",
+      "LGBT350",
+      "LGBT359",
+      "ENGL359",
+      "LGBT386",
+      "LGBT398",
+      "LGBT411",
+      "LGBT448",
+      "LGBT448C",
+      "LGBT448W",
+      "LGBT448Y",
+      "ENGL439D",
+      "LGBT488",
+      "LGBT499",
+      "PLCY311",
+      "PSYC354",
+      "SOCY335",
+      "SOCY435",
+      "SOCY470",
+      "SPAN412",
+      "SPAN433",
+      "SPAN471",
+      "WGSS302",
+      "WGSS314",
+      "WGSS315",
+      "WGSS319",
+      "WGSS320",
+      "WGSS325",
+      "WGSS326",
+      "WGSS330",
+      "WGSS336",
+      "WGSS348",
+      "ENGL348",
+      "WGSS358",
+      "WGSS360",
+      "WGSS368",
+      "WGSS370",
+      "WGSS378",
+      "WGSS379",
+      "WGSS408",
+      "ENGL408",
+      "WGSS410",
+      "WGSS420",
+      "WGSS425",
+      "WGSS428",
+      "WGSS444",
+      "ENGL444",
+      "WGSS448",
+      "ENGL448",
+      "WGSS452",
+      "WGSS455",
+      "WGSS456",
+      "WGSS457",
+      "WGSS458",
+      "WGSS468",
+      "WGSS469",
+      "WGSS471",
+      "WGSS486",
+      "WGSS488",
+      "WGSS489",
+      "WGSS491",
+      "WGSS492",
+      "WGSS497",
+      "WGSS498",
+      "WGSS498Z",
+      "WGSS499"
+     ],
+     "credits": 3.0,
+     "label": "Complete 3 credits in an Upper Level Core or Elective"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "LGBT411",
+      "LGBT448",
+      "LGBT488",
+      "LGBT499",
+      "WGSS410",
+      "WGSS428",
+      "WGSS468",
+      "WGSS486",
+      "WGSS488",
+      "WGSS489",
+      "WGSS497",
+      "WGSS498Z",
+      "WGSS499"
+     ],
+     "credits": 3.0,
+     "label": "Complete 3 credits in a 400 level Core course"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

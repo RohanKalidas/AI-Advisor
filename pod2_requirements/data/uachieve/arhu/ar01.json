@@ -1,0 +1,151 @@
+[
+ {
+  "requirement_id": "black-womens-studies-minor-foundation-courses-introductory-course",
+  "name": "Black Women's Studies minor: Foundation Courses Introductory Course",
+  "category": "minor",
+  "program": "Black-Womens-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AASP298I"
+      },
+      {
+       "kind": "course",
+       "course_id": "WGSS263"
+      }
+     ],
+     "label": "Introduction to Black Women's Studies"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AASP298B"
+      },
+      {
+       "kind": "course",
+       "course_id": "WGSS265"
+      }
+     ],
+     "label": "Constructions of Manhood and Womanhood in the Black Community"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "WMST264"
+      },
+      {
+       "kind": "course",
+       "course_id": "LGBT264"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "black-womens-studies-minor-foundation-courses-historical-courses",
+  "name": "Black Women's Studies minor: Foundation Courses Historical Courses",
+  "category": "minor",
+  "program": "Black-Womens-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AASP313"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS313"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "WGSS314"
+      }
+     ],
+     "label": "Black Women in U.S. History"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AASP498I"
+      },
+      {
+       "kind": "course",
+       "course_id": "HIST360"
+      },
+      {
+       "kind": "course",
+       "course_id": "WMST498M"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "AASP398G"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "black-womens-studies-minor-electives-please-see-your-minor-advisor",
+  "name": "Black Women's Studies minor: Electives Please see your minor advisor for a list of approved elective courses.",
+  "category": "minor",
+  "program": "Black-Womens-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "text",
+       "text": "Upper Level Electives (2 courses)",
+       "label": "Upper Level Electives"
+      },
+      {
+       "kind": "text",
+       "text": "One course must be Comparative or Non-U.S. (1 course)",
+       "label": "One course must be Comparative or Non-U.S."
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 9 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

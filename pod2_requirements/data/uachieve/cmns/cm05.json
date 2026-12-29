@@ -1,0 +1,59 @@
+[
+ {
+  "requirement_id": "meteorology-minor-minor-requirements",
+  "name": "Meteorology minor: Minor Requirements",
+  "category": "minor",
+  "program": "Meteorology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AOSC400",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AOSC401",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Complete AOSC400 and AOSC401 with grades of C- or better."
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "AOSC4**"
+       ],
+       "include": [
+        "AOSC123",
+        "AOSC200",
+        "GEOL437",
+        "GEOL452",
+        "GEOG446",
+        "GEOG447",
+        "GEOG472"
+       ],
+       "n": 3,
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,175 @@
+[
+ {
+  "requirement_id": "archaeology-minor-prerequisites",
+  "name": "Archaeology minor: Prerequisites",
+  "category": "minor",
+  "program": "Archaeology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ANTH240"
+    },
+    {
+     "kind": "course",
+     "course_id": "CLAS180"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARTH200"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "archaeology-minor-archaeological-methods-and-practice",
+  "name": "Archaeology minor: Archaeological Methods and Practice",
+  "category": "minor",
+  "program": "Archaeology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ANTH305"
+    },
+    {
+     "kind": "course",
+     "course_id": "CLAS305"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARTH305"
+    },
+    {
+     "kind": "course",
+     "course_id": "JWST319Y"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "archaeology-minor-fieldwork-experience",
+  "name": "Archaeology minor: Fieldwork Experience",
+  "category": "minor",
+  "program": "Archaeology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ARTH369M",
+    "ANTH496",
+    "ARCH481",
+    "ARCH483",
+    "CLAS369",
+    "CLAS380",
+    "JWST369T",
+    "HIST369B"
+   ],
+   "credits": 3.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "archaeology-minor-supporting-courses",
+  "name": "Archaeology minor: Supporting Courses",
+  "category": "minor",
+  "program": "Archaeology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ANTH241",
+      "ANTH298D",
+      "ANTH298M",
+      "ANTH298P",
+      "ANTH340",
+      "ANTH440",
+      "ANTH442",
+      "ANTH445",
+      "ANTH446",
+      "ANTH447",
+      "ANTH448A",
+      "ANTH448B",
+      "ANTH448D",
+      "ANTH448F",
+      "ANTH448P",
+      "ANTH448Q",
+      "ANTH496",
+      "ANTH688F",
+      "ANTH688Z",
+      "ANTH689B",
+      "ANTH689D",
+      "ANTH689Q",
+      "ARCH224",
+      "ARCH422",
+      "ARCH423",
+      "ARCH481",
+      "ARTH250",
+      "ARTH275",
+      "ARTH290",
+      "ARTH303",
+      "ARTH370",
+      "ARTH436",
+      "CLAS308",
+      "CLAS315",
+      "CLAS330",
+      "CLAS331",
+      "CLAS409",
+      "GEOG210",
+      "GEOG211",
+      "GEOG372",
+      "GEOG373",
+      "GEOG415",
+      "GEOG472",
+      "GEOG473",
+      "GEOG475",
+      "GEOL342",
+      "HISP200",
+      "HIST219I",
+      "HIST219T",
+      "HIST250",
+      "HIST298C",
+      "HIST310",
+      "HIST371",
+      "JWST219Q",
+      "JWST225",
+      "JWST231",
+      "JWST289J",
+      "JWST326",
+      "JWST429Q",
+      "LARC121",
+      "LARC160",
+      "LARC263",
+      "LARC450",
+      "RELS219A",
+      "RELS219Q",
+      "RELS429Q"
+     ],
+     "credits": 6.0
+    },
+    {
+     "kind": "text",
+     "text": "6 credits in supporting courses, chosen in consultation with the minor advisor. Subject matter must include a significant focus on archaeology."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

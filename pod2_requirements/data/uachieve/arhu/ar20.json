@@ -1,0 +1,72 @@
+[
+ {
+  "requirement_id": "italian-language-and-culture-minor-required-courses-i",
+  "name": "Italian Language and Culture minor: Required Courses I",
+  "category": "minor",
+  "program": "Italian-Language-and-Culture-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ITAL204",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ITAL207",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete ITAL204 and ITAL207 with a grade of C- or higher"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "italian-language-and-culture-minor-required-courses-ii",
+  "name": "Italian Language and Culture minor: Required Courses II",
+  "category": "minor",
+  "program": "Italian-Language-and-Culture-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ITAL301",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ITAL311",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete ITAL301 and ITAL311 with a grade of C- or higher"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "italian-language-and-culture-minor-additional-courses",
+  "name": "Italian Language and Culture minor: Additional Courses",
+  "category": "minor",
+  "program": "Italian-Language-and-Culture-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ITAL3**",
+    "ITAL4**"
+   ],
+   "credits": 3.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

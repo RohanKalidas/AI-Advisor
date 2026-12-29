@@ -1,0 +1,60 @@
+[
+ {
+  "requirement_id": "computer-engineering-minor-computer-engineering-minor-requirements",
+  "name": "Computer Engineering minor: Computer Engineering Minor Requirements",
+  "category": "minor",
+  "program": "Computer-Engineering-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENEE244",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE245",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE350",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE351",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Computer Engineering Minor: Requirements Must complete all courses with a C- or higher."
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENEE359F",
+      "ENEE359X",
+      "ENEE436",
+      "ENEE440",
+      "ENEE446",
+      "ENEE456",
+      "ENEE457",
+      "ENEE459C",
+      "ENEE459P",
+      "ENEE459V"
+     ],
+     "credits": 6.0,
+     "min_grade": "C-"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

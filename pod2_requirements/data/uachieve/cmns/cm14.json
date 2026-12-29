@@ -1,0 +1,74 @@
+[
+ {
+  "requirement_id": "geophysics-minor-geophysics-minor-requirements",
+  "name": "Geophysics minor: Geophysics Minor Requirements",
+  "category": "minor",
+  "program": "Geophysics-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "GEOL100"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOL120"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL110"
+        }
+       ],
+       "label": "Minor Requirements - Introductory"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "GEOL446",
+        "GEOL447",
+        "GEOL457"
+       ],
+       "n": 2,
+       "label": "Minor Requirements - Upper Level"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "GEOL341",
+        "GEOL412",
+        "GEOL446",
+        "GEOL447",
+        "GEOL455",
+        "GEOL456",
+        "GEOL457",
+        "GEOL499"
+       ],
+       "n": 2,
+       "label": "Minor Electives"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 16 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

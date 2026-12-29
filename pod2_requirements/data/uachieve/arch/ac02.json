@@ -1,0 +1,90 @@
+[
+ {
+  "requirement_id": "real-estate-development-minor-real-estate-development-requirements",
+  "name": "Real Estate Development minor: Real Estate Development Requirements",
+  "category": "minor",
+  "program": "Real-Estate-Development-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "RDEV250"
+        },
+        {
+         "kind": "course",
+         "course_id": "ARCH271"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "RDEV270"
+        },
+        {
+         "kind": "course",
+         "course_id": "BMGT220"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "RDEV350"
+      },
+      {
+       "kind": "course",
+       "course_id": "RDEV450"
+      }
+     ],
+     "label": "Required Courses - Complete all 4"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ARCH430",
+      "ARCH435",
+      "ARCH463",
+      "AGNR301",
+      "URSP372",
+      "LARC461",
+      "LARC452",
+      "LARC489B",
+      "LARC689B",
+      "BMGT340",
+      "BMGT350",
+      "BMGT364",
+      "BMGT380",
+      "BMGT461",
+      "BMGT461N",
+      "BMGT496",
+      "PUAF313",
+      "COMM330",
+      "COMM385",
+      "COMM425",
+      "ENSP330",
+      "ENSP340",
+      "HESI315",
+      "RDEV470",
+      "RDEV471",
+      "ECON490"
+     ],
+     "n": 1,
+     "label": "Elective - Complete 1"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

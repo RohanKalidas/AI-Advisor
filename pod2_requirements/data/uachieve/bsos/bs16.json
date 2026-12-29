@@ -1,0 +1,102 @@
+[
+ {
+  "requirement_id": "economics-minor-economics-minor-requirements",
+  "name": "Economics minor: Economics Minor Requirements",
+  "category": "minor",
+  "program": "Economics-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ECON200",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON201",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "ECON Foundation Courses Complete ECON200 and ECON201 with a grade of C- or better"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ECON305",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON306",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON325",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON326",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "patterns": [
+          "ECON3**",
+          "ECON4**"
+         ],
+         "n": 1,
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "From the Economics department's approved list."
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "patterns": [
+          "ECON4**"
+         ],
+         "n": 2,
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "From the Economics department's approved list."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 18 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

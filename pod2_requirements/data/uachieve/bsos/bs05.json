@@ -1,0 +1,116 @@
+[
+ {
+  "requirement_id": "middle-east-studies-minor-area-distribution",
+  "name": "Middle East Studies minor: Area Distribution",
+  "category": "minor",
+  "program": "Middle-East-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "n_of",
+   "n": 2,
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ARAB221",
+      "ARAB282",
+      "GVPT447",
+      "GVPT455",
+      "GVPT485",
+      "HIST120",
+      "HIST314",
+      "HIST392",
+      "HIST492"
+     ],
+     "n": 1,
+     "label": "The Arab World"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PERS351"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS353"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS452"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS454"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS455"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS456"
+      }
+     ],
+     "label": "Iran and the Iranian World"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "HIST282",
+      "JWST234",
+      "HIST283",
+      "JWST235",
+      "HIST376",
+      "JWST342",
+      "JWST466"
+     ],
+     "n": 1,
+     "label": "Jewish and Israel"
+    },
+    {
+     "kind": "course",
+     "course_id": "HIST491",
+     "label": "Turkish and Ottoman"
+    },
+    {
+     "kind": "text",
+     "text": "Diaspora Studies (1 course)",
+     "label": "Diaspora Studies"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "middle-east-studies-minor-pre-modern-courses",
+  "name": "Middle East Studies minor: Pre-Modern Courses",
+  "category": "minor",
+  "program": "Middle-East-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Complete 2 courses (6 credits) that focus on the pre-modern period. Chosen in consultation with the Minor Advisor. (2 courses)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "middle-east-studies-minor-electives",
+  "name": "Middle East Studies minor: Electives",
+  "category": "minor",
+  "program": "Middle-East-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Complete 3 credits from approved Middle East Studies courses. Chosen in consultation with the Minor Advisor. (3 credits)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

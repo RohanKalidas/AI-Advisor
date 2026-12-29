@@ -1,0 +1,74 @@
+[
+ {
+  "requirement_id": "military-studies-minor-military-studies-requirements",
+  "name": "Military Studies minor: Military Studies Requirements",
+  "category": "minor",
+  "program": "Military-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ARSC300"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARSC301"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARSC400"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARSC401"
+      }
+     ],
+     "label": "Complete these 4 courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GVPT200",
+      "GVPT280",
+      "GVPT289L",
+      "GVPT354",
+      "GVPT360",
+      "GVPT456",
+      "HIST224",
+      "HIST225",
+      "HIST240",
+      "HIST266",
+      "HIST353",
+      "HIST355",
+      "HIST357"
+     ],
+     "n": 1,
+     "label": "Complete 1 course from Global Affairs"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BMGT360",
+      "BMGT364",
+      "JOUR283",
+      "SOCY120",
+      "SOCY464",
+      "SOCY465",
+      "SOCY869",
+      "BSST334"
+     ],
+     "n": 1,
+     "label": "Complete 1 course from Military Affairs"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

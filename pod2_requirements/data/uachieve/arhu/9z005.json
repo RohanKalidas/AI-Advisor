@@ -1,0 +1,134 @@
+[
+ {
+  "requirement_id": "latin-american-studies-certificate-latin-american-studies-certificate",
+  "name": "Latin American Studies Certificate: Latin American Studies Certificate",
+  "category": "minor",
+  "program": "Latin-American-Studies-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "LACS234",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN234",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT234",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 course from LASC234, SPAN234, PORT234 with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "LACS235",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN235",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT235",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 course from LASC235, SPAN235, PORT235 with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "HIST250",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "HIST251",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "LACS250",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "LACS251",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 course from HIST250, HIST251, LASC250 or LASC251 with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "LACS458",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN458",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT458",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 course from LASC458, SPAN458, PORT458 with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "latin-american-studies-certificate-additional-courses",
+  "name": "Latin American Studies Certificate: Additional Courses",
+  "category": "minor",
+  "program": "Latin-American-Studies-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "9 credits, chosen with an advisor"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "latin-american-studies-certificate-foreign-language-competency",
+  "name": "Latin American Studies Certificate: Foreign Language Competency",
+  "category": "minor",
+  "program": "Latin-American-Studies-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Complete 1 intermediate-level or higher language course with a grade of C- or higher. Chosen in consultation with the Latin American Studies advisor. (1 course)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

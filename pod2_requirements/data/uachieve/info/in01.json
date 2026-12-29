@@ -1,0 +1,37 @@
+[
+ {
+  "requirement_id": "information-risk-management-ethics-and-privacy-minor-information-risk-management-ethics-and-privacy",
+  "name": "Information Risk Management, Ethics, and Privacy minor: Information Risk Management, Ethics, and Privacy Requirements",
+  "category": "minor",
+  "program": "Information-Risk-Management-Ethics-and-Privacy-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "INST364"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST366"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST456"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST455"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST461"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

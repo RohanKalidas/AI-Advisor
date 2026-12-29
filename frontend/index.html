@@ -166,6 +166,10 @@
     background: rgba(255, 255, 255, 0.08) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none' stroke='%23eadfdb' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='m1 1 4 4 4-4'/></svg>") no-repeat right 14px center; }
   select.input option { background: #2b2021; color: var(--text); }
 
+  .minor-row { display: flex; justify-content: space-between; gap: 10px; padding: 0 2px 8px; font-size: 13.5px; }
+  .minor-row button { font-size: 12.5px; color: var(--muted); }
+  .minor-row button:hover { color: var(--text); }
+
   /* Graduation term picker: a small glass calendar instead of the OS dropdown. */
   .picker-btn { display: flex; align-items: center; justify-content: space-between; gap: 10px; text-align: left; cursor: pointer; }
   .picker-btn svg { color: var(--muted); transition: transform .15s; }
@@ -400,6 +404,11 @@
         </button>
         <select id="grad" hidden><option value="">Not set</option></select>
       </div>
+      <div class="field-row" id="minorField" hidden>
+        <label for="minor">Minor or certificate</label>
+        <div id="minorList"></div>
+        <select id="minor" class="input"><option value="">Add one</option></select>
+      </div>
       <div class="field-row">
         <label for="interests">Interests</label>
         <input type="text" id="interests" class="input" placeholder="machine learning, security" autocomplete="off">
@@ -473,7 +482,8 @@
 
 <script>
 const MAX_HISTORY = 10, MAX_MSG = 4000, MAX_Q = 2000;
-const state = { parsed: null, history: [], busy: false, file: null };
+const state = { parsed: null, history: [], busy: false, file: null, minors: [] };
+const MAX_MINORS = 2;
 const $ = id => document.getElementById(id);
 
 const ICONS = {
@@ -616,10 +626,12 @@ function addMsg(role, text, opts = {}) {
 
 function buildProfile() {
   const grad = $("grad").value ? Number($("grad").value) : null;
+  const minors = state.minors;
   const interests = $("interests").value.split(",").map(s => s.trim().slice(0, 60)).filter(Boolean).slice(0, 10);
-  if (!state.parsed && !grad && !interests.length) return null;
+  if (!state.parsed && !grad && !interests.length && !minors.length) return null;
   const base = state.parsed || { courses: [], programs: [], catalog_year: null, unreadable: [] };
-  return { ...base, target_graduation_term: grad || base.target_graduation_term || null, interests };
+  const programs = [...new Set([...base.programs, ...minors.map(m => m.program)])];
+  return { ...base, programs, target_graduation_term: grad || base.target_graduation_term || null, interests };
 }
 
 async function ask(question) {
@@ -762,6 +774,29 @@ function renderAudit(p) {
   $("planBtn").hidden = false; hidePlanErr();
 }
 
+/* ---------- minors ---------- */
+function renderMinors() {
+  const out = $("minorList"); out.replaceChildren();
+  for (const m of state.minors) {
+    const row = el("div", "minor-row");
+    row.appendChild(el("span", "", m.name));
+    const x = el("button", "", "Remove"); x.type = "button"; x.setAttribute("aria-label", "Remove " + m.name);
+    x.addEventListener("click", () => { state.minors = state.minors.filter(o => o !== m); renderMinors(); });
+    row.appendChild(x); out.appendChild(row);
+  }
+  for (const o of $("minor").options) o.disabled = state.minors.some(m => m.program === o.value);
+  $("minor").hidden = state.minors.length >= MAX_MINORS;
+}
+$("minor").addEventListener("change", e => {
+  const o = e.target.selectedOptions[0];
+  if (o.value) state.minors.push({ program: o.value, name: o.textContent });
+  e.target.value = ""; renderMinors();
+});
+fetch("/minors").then(r => r.ok ? r.json() : []).then(list => {
+  for (const m of list) { const o = el("option", "", m.name); o.value = m.program; $("minor").appendChild(o); }
+  $("minorField").hidden = !list.length;
+}).catch(() => {});
+
 /* ---------- four-year plan ---------- */
 function showPlanErr(t) { $("planErr").textContent = t; $("planErr").hidden = false; }
 function hidePlanErr() { $("planErr").hidden = true; }
@@ -818,7 +853,7 @@ function renderPlan(plan, names) {
   const notes = el("div", "plan-notes");
   for (const i of plan.issues.filter(i => i.severity === "error")) notes.appendChild(el("div", "e", i.message));
   // Warnings the student has to act on: an assumed math placement, or a needed course we have no data for.
-  for (const i of plan.issues.filter(i => i.severity === "warning" && /math placement|catalog data|you meet this condition|condition to check yourself|Gen Eds don't fit/.test(i.message)))
+  for (const i of plan.issues.filter(i => i.severity === "warning" && /math placement|catalog data|Shared courses|you meet this condition|condition to check yourself|Gen Eds don't fit/.test(i.message)))
     notes.appendChild(el("div", "", i.message + "."));
   const est = plan.issues.filter(i => i.code === "OFFERING_UNCONFIRMED").length;
   if (est) notes.appendChild(el("div", "", "Estimated means the schedule isn't published yet, so it's based on past semesters."));
@@ -858,7 +893,7 @@ async function generatePlan() {
   try {
     const r = await fetch("/plan/generate", {
       method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ profile: { ...profile, target_graduation_term: grad }, start_term: start, graduation_term: grad, max_credits_per_term: 15 })
+      body: JSON.stringify({ profile: { ...profile, target_graduation_term: grad }, start_term: start, graduation_term: grad, max_credits_per_term: state.minors.length ? 17 : 15 })
     });
     if (!r.ok) { let d = ""; try { d = (await r.json()).detail; } catch (_) {} throw new Error(typeof d === "string" && d ? d : "status " + r.status); }
     const plan = await r.json();

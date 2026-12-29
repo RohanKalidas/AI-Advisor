@@ -1,0 +1,83 @@
+[
+ {
+  "requirement_id": "german-language-literature-and-culture-minor-required-courses",
+  "name": "German Language, Literature and Culture minor: Required Courses",
+  "category": "minor",
+  "program": "German-Language-Literature-and-Culture-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "text",
+     "text": "Language: (3 credits)",
+     "label": "Language"
+    },
+    {
+     "kind": "text",
+     "text": "Literature: (3 credits)",
+     "label": "Literature"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GERS320",
+      "GERS322",
+      "GERS399",
+      "GERS401",
+      "GERS403",
+      "GERS421",
+      "GERS422",
+      "GERS424",
+      "GERS431",
+      "GERS432",
+      "GERS433",
+      "GERS434",
+      "GERS435",
+      "GERS436",
+      "GERS439",
+      "GERS449",
+      "GERS489"
+     ],
+     "credits": 3.0,
+     "label": "Culture"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GERS204",
+      "GERS301",
+      "GERS302",
+      "GERS315",
+      "GERS316",
+      "GERS319",
+      "GERS320",
+      "GERS321",
+      "GERS322",
+      "GERS399",
+      "GERS401",
+      "GERS403",
+      "GERS421",
+      "GERS422",
+      "GERS424",
+      "GERS431",
+      "GERS432",
+      "GERS433",
+      "GERS434",
+      "GERS435",
+      "GERS436",
+      "GERS439",
+      "GERS449",
+      "GERS473",
+      "GERS479",
+      "GERS489"
+     ],
+     "credits": 6.0
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "requirement_id": "climate-change-fluency-minor-climate-change-fluency-requirements",
+  "name": "Climate Change Fluency minor: Climate Change Fluency Requirements",
+  "category": "minor",
+  "program": "Climate-Change-Fluency-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AOSC123"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL123"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "AOSC365"
+      }
+     ],
+     "label": "Required Courses"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "AOSC200",
+        "AOSC247",
+        "AOSC360",
+        "AOSC375",
+        "GEOL375",
+        "AOSC401",
+        "AOSC433",
+        "CHEM433",
+        "AOSC437",
+        "GEOL437",
+        "AOSC440",
+        "GEOG440"
+       ],
+       "credits": 9.0
+      },
+      {
+       "kind": "text",
+       "text": "Electives Choose at least 3; 2 of which need to be at the upper level"
+      }
+     ],
+     "label": "Electives Choose at least 3; 2 of which need to be at the upper level"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

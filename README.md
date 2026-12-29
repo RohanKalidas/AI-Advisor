@@ -76,19 +76,24 @@ It ends with a list of the prerequisite wording the parser couldn't read, most c
 changing the parser, run `python -m pod1_data_graph.pull_all --reparse` to update the saved data without
 downloading again.
 
-## The majors
+## The majors and minors
 
-CS, Math and Civil Engineering were written by hand from the UMD catalog. Every other major comes from
+CS, Math and Civil Engineering were written by hand from the UMD catalog, and so were the two minors in
+`data/catalog_minors/`. Every other major, minor and certificate comes from
 uAchieve what-if audits, converted by `pod2_requirements/from_uachieve.py`:
 
     python -m pod2_requirements.from_uachieve <folder of saved audits>
 
-- **What to check:** `pod2_requirements/review/every_major.md` lists each major and the places its audit was
+Each run rewrites `data/uachieve/`, so the folder must hold the majors and the minors together.
+
+- **What to check:** `pod2_requirements/review/every_major.md` lists each one and the places its audit was
   unclear. A rule stays `"verified": false` until a second person has compared it with the catalog.
 - **To correct a rule**, change `pod2_requirements/uachieve_fixes.json` and run the converter again. Edits to the
   files in `data/uachieve/` are overwritten.
 - **Hidden lists:** an audit doesn't show the other choices for a requirement its student already met. Pass a second
   folder of audits from a student with fewer credits and the fuller version of each major is used.
+- **Minors:** students pick up to two in the sidebar (`GET /minors`), and the plan covers them with the major. UMD lets
+  a major and a minor share two courses, so the planner warns when a plan shares more.
 - **Never commit an audit.** It lists the courses a student took.
 
 To add a major by hand, copy the shape of `mathematics_major/`, then list its audit code under `existing` in

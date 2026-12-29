@@ -1,0 +1,47 @@
+[
+ {
+  "requirement_id": "artificial-intelligence-in-architecture-minor-artificial-intelligence-in-architecture-requirments",
+  "name": "Artificial Intelligence in Architecture minor: Artificial Intelligence in Architecture Requirments",
+  "category": "minor",
+  "program": "Artificial-Intelligence-in-Architecture-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ARCH230"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHIL211"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARCH418J"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARCH418D"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARCH470"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Program Requirements. A minor should have no fewer than 15 and no more than 24."
+    }
+   ],
+   "label": "Program Requirements. A minor should have no fewer than 15 and no more than 24."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

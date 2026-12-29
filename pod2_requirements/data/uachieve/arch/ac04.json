@@ -1,0 +1,137 @@
+[
+ {
+  "requirement_id": "creative-placemaking-minor-creative-placemaking-requirements",
+  "name": "Creative Placemaking minor: Creative Placemaking - Requirements",
+  "category": "minor",
+  "program": "Creative-Placemaking-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ARCH350",
+     "label": "Complete ARCH350"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ARCH409",
+       "label": "Concentration in Architecture"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ARTT426",
+        "ARTT427",
+        "ARHU439"
+       ],
+       "credits": 6.0,
+       "label": "Concentration in Visual Arts"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "AASP101",
+        "AAAS101",
+        "AASP298L",
+        "AAST200",
+        "AMST202",
+        "AMST205",
+        "AMST210",
+        "AMST298Q",
+        "AMST328",
+        "ANTH266",
+        "ARCH170",
+        "ARCH225",
+        "ARCH226",
+        "ARCH270",
+        "ARCH271",
+        "ARCH386",
+        "ARCH428",
+        "ARCH429",
+        "ARCH430",
+        "ARCH443",
+        "ARCH456",
+        "ARCH458",
+        "ARCH470",
+        "ARCH478",
+        "ARCH479",
+        "ARCH483",
+        "ARCH488",
+        "ARCH489",
+        "ARHU380",
+        "ARTH240",
+        "ARTH260",
+        "ARTH261",
+        "ARTH262",
+        "ARTH265",
+        "ARTH289",
+        "ARTH337",
+        "ARTH386",
+        "ARTH389",
+        "ARTH472",
+        "ARTT200",
+        "ARTT208",
+        "ARTT210",
+        "ARTT255",
+        "ARTT260",
+        "ARTT269",
+        "ARTT455",
+        "ARTT460",
+        "BMGT289A",
+        "ECON175",
+        "ENGL125",
+        "ENGL142",
+        "ENGL146",
+        "ENGL327",
+        "ENGL361",
+        "ENGL378",
+        "GEOL120",
+        "HISP200",
+        "HISP319",
+        "HIST135",
+        "HIST222",
+        "HIST232",
+        "HIST286",
+        "HIST289V",
+        "HIST361",
+        "HIST466",
+        "HLSA484",
+        "JWST274",
+        "JWST275",
+        "LARC151",
+        "LARC263",
+        "MUSC210",
+        "PHSC430",
+        "PLCY100",
+        "PLCY201",
+        "PSYC354",
+        "RDEV478",
+        "SOCY241",
+        "URSP250",
+        "URSP372",
+        "URSP488"
+       ],
+       "credits": 6.0
+      },
+      {
+       "kind": "text",
+       "text": "Electives May take no more than 3 elective credits from the same without special approval by CRPM director"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

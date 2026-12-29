@@ -1,0 +1,55 @@
+[
+ {
+  "requirement_id": "technology-entrepreneurship-and-corporate-innovation-minor-technology-entrepreneurship-requirements",
+  "name": "Technology Entrepreneurship and Corporate Innovation minor: Technology Entrepreneurship Requirements",
+  "category": "minor",
+  "program": "Technology-Entrepreneurship-and-Corporate-Innovation-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ENES140",
+      "ENES210",
+      "ENES461",
+      "HEIP143",
+      "HEIP241"
+     ],
+     "credits": 3.0,
+     "label": "Technology Entrepreneurship Requirements"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENES210",
+      "ENES461",
+      "HEIP240",
+      "ENES464",
+      "ENES460",
+      "ENES462",
+      "ENES463",
+      "ENES465",
+      "ENES471",
+      "HLMN470",
+      "SMLP470",
+      "HLMN471",
+      "SMLP471",
+      "ENES466",
+      "HLMN472",
+      "SMLP472",
+      "HLMN473",
+      "SMLP473",
+      "SMLP474"
+     ],
+     "credits": 12.0,
+     "label": "Technology Entrepreneurship Electives"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

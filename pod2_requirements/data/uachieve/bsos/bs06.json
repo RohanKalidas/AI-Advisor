@@ -1,0 +1,140 @@
+[
+ {
+  "requirement_id": "neuroscience-minor-neuroscience-minor-requirements",
+  "name": "Neuroscience minor: Neuroscience Minor Requirements",
+  "category": "minor",
+  "program": "Neuroscience-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PSYC300",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC409",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Required Courses. Complete with a grade of C- or better."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "NEUR405",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC407",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC417",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete one of the following courses with a grade of C- or better."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PSYC304",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC406",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI446",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete one of the following courses with a grade of C- or better."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PSYC302",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC403",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI360",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete one of the following courses with a grade of C- or better."
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BSCI338A",
+      "BSCI338D",
+      "BSCI450",
+      "CMSC289I",
+      "CMSC421",
+      "HESP300",
+      "HESP305",
+      "HESP311",
+      "HESP407",
+      "HESP422",
+      "KNES385",
+      "KNES462",
+      "KNES498C",
+      "KNES498P",
+      "LING240",
+      "LING449E",
+      "NEUR305",
+      "NEUR306",
+      "PHIL485",
+      "PSYC210",
+      "PSYC310",
+      "PSYC341",
+      "PSYC402",
+      "PSYC404",
+      "PSYC411",
+      "PSYC414",
+      "PSYC417",
+      "PSYC440",
+      "PSYC442",
+      "PSYC489G",
+      "NACS641",
+      "NACS642",
+      "NACS643",
+      "NACS644",
+      "NACS728Y",
+      "PSYC764"
+     ],
+     "n": 2,
+     "min_grade": "C-",
+     "label": "Complete two elective courses with a grade of C- or better."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

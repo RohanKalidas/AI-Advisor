@@ -1,0 +1,89 @@
+[
+ {
+  "requirement_id": "lesbian-gay-bisexual-and-transgender-studies-minor-lgbtq-foundation-courses",
+  "name": "Lesbian, Gay, Bisexual and Transgender Studies minor: LGBTQ Foundation Courses",
+  "category": "minor",
+  "program": "Lesbian-Gay-Bisexual-and-Transgender-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "LGBT200"
+    },
+    {
+     "kind": "course",
+     "course_id": "LGBT310"
+    }
+   ],
+   "label": "Complete both of the following"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "lesbian-gay-bisexual-and-transgender-studies-minor-lgbtq-capstone-course",
+  "name": "Lesbian, Gay, Bisexual and Transgender Studies minor: LGBTQ Capstone Course",
+  "category": "minor",
+  "program": "Lesbian-Gay-Bisexual-and-Transgender-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "LGBT411"
+    },
+    {
+     "kind": "course",
+     "course_id": "LGBT475"
+    },
+    {
+     "kind": "course",
+     "course_id": "LGBT488"
+    }
+   ],
+   "label": "Complete one upper level elective"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "lesbian-gay-bisexual-and-transgender-studies-minor-lgbtq-electives",
+  "name": "Lesbian, Gay, Bisexual and Transgender Studies minor: LGBTQ Electives",
+  "category": "minor",
+  "program": "Lesbian-Gay-Bisexual-and-Transgender-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "LGBT1**",
+      "LGBT2**",
+      "LGBT3**",
+      "LGBT4**"
+     ],
+     "n": 1,
+     "label": "Complete one elective"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "LGBT3**",
+      "LGBT4**"
+     ],
+     "n": 1,
+     "label": "Complete one upper level elective"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

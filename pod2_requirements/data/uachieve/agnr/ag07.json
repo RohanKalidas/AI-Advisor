@@ -1,0 +1,52 @@
+[
+ {
+  "requirement_id": "sustainability-studies-minor-sustainability-studies-requirements",
+  "name": "Sustainability Studies minor: Sustainability Studies Requirements",
+  "category": "minor",
+  "program": "Sustainability-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AGNR301",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY301",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete AGNR301 OR PLCY301/PUAF301"
+    },
+    {
+     "kind": "text",
+     "text": "Complete 1 course in Science and Technology (1 course)",
+     "label": "Complete 1 course in Science and Technology"
+    },
+    {
+     "kind": "text",
+     "text": "Complete 1 course from Policy and Institutions (1 course)",
+     "label": "Complete 1 course from Policy and Institutions"
+    },
+    {
+     "kind": "text",
+     "text": "Complete 1 course from Social and Human Dimensions (1 course)",
+     "label": "Complete 1 course from Social and Human Dimensions"
+    },
+    {
+     "kind": "text",
+     "text": "Complete 1 additional course from Science & Technology, Policy & Institutions, OR Social & Human Dimensions (1 course)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

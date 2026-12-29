@@ -1,0 +1,68 @@
+[
+ {
+  "requirement_id": "latin-american-and-caribbean-studies-minor-latin-american-studies-minor-requirements",
+  "name": "Latin American and Caribbean Studies minor: Latin American Studies Minor Requirements",
+  "category": "minor",
+  "program": "Latin-American-and-Caribbean-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "LACS234",
+      "SPAN234",
+      "LACS235",
+      "SPAN235"
+     ],
+     "credits": 3.0,
+     "label": "Issues in Latin American Studies I or II"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "LACS250",
+      "HIST250",
+      "HIST251"
+     ],
+     "credits": 3.0,
+     "label": "History of Colonial Latin America"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "LACS486",
+      "LACS369",
+      "LACS458",
+      "LACS499"
+     ],
+     "credits": 3.0,
+     "label": "Internship in Latin American/Caribbean Studies"
+    },
+    {
+     "kind": "text",
+     "text": "Two 300 or 400 level elective courses (6 credits)",
+     "label": "Two 300 or 400 level elective courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "latin-american-and-caribbean-studies-minor-foreign-language-competency",
+  "name": "Latin American and Caribbean Studies minor: Foreign Language Competency",
+  "category": "minor",
+  "program": "Latin-American-and-Caribbean-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Complete 1 intermediate-level or higher language course with a grade of C- or higher. Chosen in consultation with the Latin American Studies advisor. (1 course)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

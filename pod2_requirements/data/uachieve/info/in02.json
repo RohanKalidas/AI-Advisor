@@ -1,0 +1,37 @@
+[
+ {
+  "requirement_id": "technology-innovation-leadership-minor-technology-innovation-leadership-requirements",
+  "name": "Technology Innovation Leadership minor: Technology Innovation Leadership Requirements",
+  "category": "minor",
+  "program": "Technology-Innovation-Leadership-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "INST363"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST407"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST457"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST453"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST463"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

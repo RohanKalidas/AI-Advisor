@@ -1,0 +1,101 @@
+[
+ {
+  "requirement_id": "global-terrorism-studies-minor-global-terrorism-minor-requirements",
+  "name": "Global Terrorism Studies minor: Global Terrorism Minor - Requirements",
+  "category": "minor",
+  "program": "Global-Terrorism-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSST200",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSST377",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSST386",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSST399T",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Complete 3 courses with grades of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSST331",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSST335",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Innovative Ideas Requirement Complete one course with grade of C- or higher."
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "BSST***"
+     ],
+     "credits": 6.0,
+     "min_grade": "C-"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ANTH265",
+      "AREC345",
+      "AREC365",
+      "ENES269",
+      "ENES316",
+      "ENES464",
+      "ENES472",
+      "ENES474",
+      "GEOG330",
+      "GVPT200",
+      "GVPT204",
+      "GVPT206",
+      "GVPT210",
+      "GVPT280",
+      "GVPT282",
+      "GVPT306",
+      "GVPT309",
+      "GVPT354",
+      "GVPT359",
+      "GVPT409J",
+      "GVPT409K"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Global Perspectives Complete one of the following with grades of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

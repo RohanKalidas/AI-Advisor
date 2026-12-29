@@ -1,0 +1,47 @@
+[
+ {
+  "requirement_id": "army-leadership-studies-minor-army-leadership-studies-requirements",
+  "name": "Army Leadership Studies minor: Army Leadership Studies Requirements",
+  "category": "minor",
+  "program": "Army-Leadership-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ARMY301"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARMY302"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARMY401"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARMY402"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "HIST224"
+      },
+      {
+       "kind": "course",
+       "course_id": "HIST225"
+      }
+     ]
+    }
+   ],
+   "label": "Complete ARMY301, 302, 401, 402 and HIST224 OR HIST225"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

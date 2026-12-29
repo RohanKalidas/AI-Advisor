@@ -1,0 +1,73 @@
+[
+ {
+  "requirement_id": "french-minor-required-courses",
+  "name": "French minor: Required Courses",
+  "category": "minor",
+  "program": "French-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "FREN204",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "FREN250",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "FREN301",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "FREN387",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete FREN204, 250, 301 and 389 with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "french-minor-other-required-courses",
+  "name": "French minor: Other Required Courses",
+  "category": "minor",
+  "program": "French-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "FREN4**"
+     ],
+     "include": [
+      "FREN302",
+      "FREN303",
+      "FREN311",
+      "FREN312",
+      "FREN351",
+      "FREN352"
+     ],
+     "credits": 9.0,
+     "min_grade": "C-"
+    },
+    {
+     "kind": "text",
+     "text": "Complete 6 credits from FREN302 or 303, 311 or 312, 351, 352, and at least one course at 400 level with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

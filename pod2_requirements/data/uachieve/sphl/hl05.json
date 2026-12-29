@@ -1,0 +1,49 @@
+[
+ {
+  "requirement_id": "kinesiology-sport-commerce-and-culture-minor-sport-commerce-and-culture-minor-requirements",
+  "name": "Kinesiology - Sport, Commerce, and Culture minor: Sport, Commerce, and Culture Minor Requirements",
+  "category": "minor",
+  "program": "Kinesiology-Sport-Commerce-and-Culture-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "KNES1**"
+     ],
+     "include": [
+      "KNES156"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "A 100-level KNES activity course"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES287",
+     "label": "Take KNES287"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "KNES225",
+      "KNES285",
+      "KNES289B",
+      "KNES342",
+      "KNES346",
+      "KNES347",
+      "KNES484",
+      "KNES485"
+     ],
+     "n": 4,
+     "label": "Choose four of the following"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

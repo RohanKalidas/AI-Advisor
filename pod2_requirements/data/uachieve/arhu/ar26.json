@@ -1,0 +1,166 @@
+[
+ {
+  "requirement_id": "u-s-latina-o-studies-minor-lower-level-courses",
+  "name": "U.S. Latina/o Studies minor: Lower Level Courses",
+  "category": "minor",
+  "program": "U-S-Latina-o-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "USLT201",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "USLT202",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete USLT201 and 202 with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "u-s-latina-o-studies-minor-upper-level-courses",
+  "name": "U.S. Latina/o Studies minor: Upper Level Courses",
+  "category": "minor",
+  "program": "U-S-Latina-o-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "USLT488",
+   "min_grade": "C-",
+   "label": "Complete USLT488 with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "u-s-latina-o-studies-minor-upper-level-electives",
+  "name": "U.S. Latina/o Studies minor: Upper Level Electives",
+  "category": "minor",
+  "program": "U-S-Latina-o-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "n_of",
+   "n": 2,
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "USLT498"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH468C"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH688Y"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG410"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY424"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY441"
+      }
+     ],
+     "label": "Social Sciences courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "USLT320",
+      "USLT319A",
+      "AMST438E",
+      "USLT403",
+      "USLT498I",
+      "AMST498N",
+      "USLT420",
+      "USLT498A",
+      "AMST498G",
+      "USLT430",
+      "USLT498N",
+      "AMST498W",
+      "USLT450",
+      "USLT498D",
+      "AMST498C",
+      "USLT460",
+      "USLT498R",
+      "AMST498B",
+      "USLT480",
+      "USLT498C",
+      "AMST498P",
+      "USLT498",
+      "ENGL379",
+      "ENGL428",
+      "HIST319F",
+      "HIST319I",
+      "HIST319Q",
+      "HIST419Z",
+      "THET489B",
+      "WMST488B",
+      "WMST498A"
+     ],
+     "n": 1,
+     "label": "Humanities courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "USLT498"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCP312"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCP418C"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCP420"
+      }
+     ],
+     "label": "Education Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "USLT498",
+      "SPAN408",
+      "SPAN422",
+      "SPAN450",
+      "SPAN480",
+      "SPAN471",
+      "SPAN472",
+      "SPAN473",
+      "SPAN478"
+     ],
+     "n": 1,
+     "label": "Language Courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

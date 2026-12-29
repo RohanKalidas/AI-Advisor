@@ -1,0 +1,86 @@
+[
+ {
+  "requirement_id": "engineering-leadership-development-minor-engineering-leadership-requirements",
+  "name": "Engineering Leadership Development minor: Engineering Leadership Requirements",
+  "category": "minor",
+  "program": "Engineering-Leadership-Development-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENES317",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENES424",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENES472",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ENCE320",
+           "min_grade": "C-"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENCE312",
+           "min_grade": "C-"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENCE325",
+           "min_grade": "C-"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "EDHI338",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Complete all of the following courses"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENES316",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "Another approved elective."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 16 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

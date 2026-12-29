@@ -1,0 +1,41 @@
+[
+ {
+  "requirement_id": "nuclear-engineering-minor-requirements",
+  "name": "Nuclear Engineering minor: Requirements",
+  "category": "minor",
+  "program": "Nuclear-Engineering-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENME430",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENME431",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENME432",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENRE447",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "text",
+     "text": "A fifth 3-credit course, chosen with the minor's advisor. The minor is for Clark School students."
+    }
+   ]
+  },
+  "source_url": "https://enme.umd.edu/undergrad/minors/nuclear-eng-minor",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

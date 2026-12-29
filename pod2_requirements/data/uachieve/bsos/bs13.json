@@ -1,0 +1,54 @@
+[
+ {
+  "requirement_id": "sociology-minor-sociology-minor-requirements",
+  "name": "Sociology minor: Sociology Minor Requirements",
+  "category": "minor",
+  "program": "Sociology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "SOCY100",
+     "min_grade": "C-",
+     "label": "Complete SOCY100 with a grade of C- or better."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "SOCY200",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY230",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete SOCY200 OR SOCY230 with a grade of C- or better"
+    },
+    {
+     "kind": "course",
+     "course_id": "SOCY241",
+     "min_grade": "C-",
+     "label": "Complete SOCY241 with a grade of C- or better"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "SOCY3**",
+      "SOCY4**"
+     ],
+     "credits": 9.0,
+     "min_grade": "C-"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

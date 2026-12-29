@@ -1,0 +1,80 @@
+[
+ {
+  "requirement_id": "disability-studies-minor-disability-studies-minor-requirements",
+  "name": "Disability Studies minor: Disability Studies Minor Requirements",
+  "category": "minor",
+  "program": "Disability-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHSE205",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "EDSP289I",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "EDSP220",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "HESP202",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BMGT360",
+      "COMM382",
+      "EDHD310",
+      "EDSP220",
+      "EDSP311",
+      "EDSP376",
+      "EDSP470",
+      "EDSP476",
+      "EDSP498",
+      "ENME444",
+      "FMSC330",
+      "HESP202",
+      "HESP397",
+      "HESP402",
+      "HESP489",
+      "HESP499",
+      "INST466",
+      "KNES334",
+      "PLCY302",
+      "PSYC354",
+      "SOCY335"
+     ],
+     "n": 3,
+     "label": "Elective Courses Must complete 3 courses for 9 credits"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

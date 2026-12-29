@@ -1,0 +1,86 @@
+[
+ {
+  "requirement_id": "chesapeake-bay-watersheds-and-water-resources-minor-minor-core-requirements-chesapeake-bay-water",
+  "name": "Chesapeake Bay - Watersheds and Water Resources minor: Minor Core Requirements: Chesapeake Bay Water",
+  "category": "minor",
+  "program": "Chesapeake-Bay-Watersheds-and-Water-Resources-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENST333"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOL452"
+    }
+   ],
+   "label": "Core Requirements"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "chesapeake-bay-watersheds-and-water-resources-minor-minor-electives-choose-three-of-the",
+  "name": "Chesapeake Bay - Watersheds and Water Resources minor: Minor Electives: Choose Three of the Following Courses",
+  "category": "minor",
+  "program": "Chesapeake-Bay-Watersheds-and-Water-Resources-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ENST373",
+      "ENST417",
+      "ENST423",
+      "ENST430",
+      "ENST450",
+      "ENST453",
+      "ENST485",
+      "GEOG441",
+      "GEOL340",
+      "GEOL435",
+      "GEOL451",
+      "GEOL453",
+      "GEOL460"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "At least one GEOL or ENST course"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENST373",
+      "ENST417",
+      "ENST423",
+      "ENST430",
+      "ENST450",
+      "ENST453",
+      "ENST485",
+      "GEOG441",
+      "GEOL340",
+      "GEOL435",
+      "GEOL451",
+      "GEOL453",
+      "GEOL460",
+      "AOSC421",
+      "AREC200",
+      "BSCI467"
+     ],
+     "n": 2,
+     "min_grade": "C-",
+     "label": "Two more electives"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

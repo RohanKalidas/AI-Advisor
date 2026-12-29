@@ -1,0 +1,147 @@
+[
+ {
+  "requirement_id": "anti-black-racism-minor-anti-black-racism-core-courses",
+  "name": "Anti-Black Racism minor: Anti-Black Racism Core Courses",
+  "category": "minor",
+  "program": "Anti-Black-Racism-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "ABRM330"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "anti-black-racism-minor-anti-black-racism-tracks-choose-one",
+  "name": "Anti-Black Racism minor: Anti-Black Racism Tracks Choose one",
+  "category": "minor",
+  "program": "Anti-Black-Racism-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "AMST310",
+     "label": "Arts and Humanities Track"
+    },
+    {
+     "kind": "course",
+     "course_id": "AAAS101",
+     "label": "Behavioral and Social Sciences Track"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL287",
+     "label": "Education Track"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY288",
+     "label": "Public Policy Track"
+    },
+    {
+     "kind": "course",
+     "course_id": "HLTH460",
+     "label": "Public Health Track"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "anti-black-racism-minor-anti-black-racism-electives",
+  "name": "Anti-Black Racism minor: Anti-Black Racism Electives",
+  "category": "minor",
+  "program": "Anti-Black-Racism-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "AAAS100",
+    "AAAS187",
+    "AAAS202",
+    "AAAS210",
+    "AAAS211",
+    "AAAS230",
+    "AAAS298",
+    "AAAS301",
+    "AAAS310",
+    "AAAS313",
+    "AAAS320",
+    "AAAS413",
+    "AAAS443",
+    "AAAS498",
+    "AMST290",
+    "AMST328",
+    "USLT320",
+    "ANTH412",
+    "ANTH433",
+    "ARTH362",
+    "CCJS370",
+    "CMLT235",
+    "CMLT277",
+    "COMM360",
+    "ENGL130",
+    "ENGL234",
+    "ENGL360",
+    "ENGL368",
+    "ENGL438",
+    "ENGL448",
+    "ENGL459",
+    "ENGL470",
+    "ENGL471",
+    "ENGL472",
+    "ENGL479",
+    "FMSC381",
+    "FMSC420",
+    "HESI202",
+    "HESI220",
+    "LEAD418",
+    "HIST254",
+    "HLTH240",
+    "HLTH460",
+    "JOUR453",
+    "KNES401",
+    "LGBT448",
+    "MIEH330",
+    "PLCY288",
+    "PLCY388",
+    "PSYC354",
+    "SOCY224",
+    "SOCY424",
+    "TLPL288",
+    "TLPL475",
+    "TLPL476",
+    "TLPL481",
+    "URSP372",
+    "USLT403",
+    "WGSS370",
+    "WGSS428"
+   ],
+   "credits": 6.0,
+   "label": "Electives"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "anti-black-racism-minor-anti-black-racism-capstone",
+  "name": "Anti-Black Racism minor: Anti-Black Racism Capstone",
+  "category": "minor",
+  "program": "Anti-Black-Racism-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "ABRM450"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

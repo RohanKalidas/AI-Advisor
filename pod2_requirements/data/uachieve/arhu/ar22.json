@@ -1,0 +1,31 @@
+[
+ {
+  "requirement_id": "korean-studies-minor-korean-language-related-courses",
+  "name": "Korean Studies minor: Korean Language-related Courses",
+  "category": "minor",
+  "program": "Korean-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "text",
+     "text": "Complete 6 credits from Korean Language-related courses with a grade of C- or higher. (6 credits)",
+     "label": "Complete 6 credits from Korean Language-related courses with a grade of C- or higher."
+    },
+    {
+     "kind": "text",
+     "text": "Complete 3 credits from courses with East Asian content with a grade of C- or higher. (3 credits)",
+     "label": "Complete 3 credits from courses with East Asian content with a grade of C- or higher."
+    },
+    {
+     "kind": "text",
+     "text": "Complete 6 credits from Korea-related courses, or courses with East Asian content with a grade of C- or higher. Other courses may be applicable at the discretion of the minor advisor. (6 credits)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

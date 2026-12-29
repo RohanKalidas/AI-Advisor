@@ -1,0 +1,71 @@
+[
+ {
+  "requirement_id": "video-production-and-documentary-filmmaking-minor-video-production-and-documentary-filmmaking-requirements",
+  "name": "Video Production and Documentary Filmmaking minor: Video Production and Documentary Filmmaking Requirements",
+  "category": "minor",
+  "program": "Video-Production-and-Documentary-Filmmaking-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "JOUR347"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "JOUR281"
+        },
+        {
+         "kind": "course",
+         "course_id": "JOUR402"
+        }
+       ]
+      }
+     ],
+     "label": "Required Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "JOUR368L",
+      "JOUR368O",
+      "JOUR368T"
+     ],
+     "credits": 3.0,
+     "label": "Choose ONE from a menu of basic production courses including"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "JOUR368C",
+      "JOUR368E",
+      "JOUR368I",
+      "JOUR368J",
+      "JOUR368L",
+      "JOUR368O",
+      "JOUR368T",
+      "JOUR368U",
+      "JOUR368W",
+      "JOUR368X",
+      "JOUR370",
+      "JOUR383",
+      "CINE310",
+      "CINE415"
+     ],
+     "n": 2,
+     "label": "Choose two to five courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

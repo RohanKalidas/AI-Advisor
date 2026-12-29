@@ -1,0 +1,95 @@
+[
+ {
+  "requirement_id": "music-and-culture-minor-music-and-culture-requirements-200-level",
+  "name": "Music and Culture minor: Music and Culture Requirements 200 Level",
+  "category": "minor",
+  "program": "Music-and-Culture-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "MUSC204",
+    "MUSC210",
+    "MUSC215",
+    "MUSC220",
+    "MUSC289I"
+   ],
+   "credits": 6.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-and-culture-minor-music-and-culture-requirements-400-level",
+  "name": "Music and Culture minor: Music and Culture Requirements 400 Level",
+  "category": "minor",
+  "program": "Music-and-Culture-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "include": [
+          "MUSC436",
+          "MUSC448F",
+          "MUSC438D",
+          "MUSC438E",
+          "MUSC438K",
+          "MUSC438L",
+          "MUSC438M",
+          "MUSC438O",
+          "MUSC438P",
+          "MUSC438S",
+          "MUSC438X"
+         ],
+         "credits": 9.0
+        },
+        {
+         "kind": "text",
+         "text": "Three 400-level courses including at least two MUSC438 area studies courses (MUSC435, 436 and MUSC448F may also be used to satisfy this requirement)"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSC129G"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSC129K"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSC129L"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSC129Q"
+        }
+       ],
+       "label": "Performance Courses"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 13 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

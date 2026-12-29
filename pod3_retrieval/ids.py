@@ -118,11 +118,26 @@ def _major_phrases(name: str) -> set[str]:
     return out | ({f"{short} major", f"{short} degree"} if short else set())
 
 
-# Every major from the uAchieve audits. One phrase can name several ("economics major" is the B.A. and the B.S.).
+def _minor_phrases(name: str) -> set[str]:
+    """Ways to ask for a minor: "Statistics" -> "statistics minor", "minor in statistics", "stats minor"."""
+    if name.endswith(" Certificate"):
+        base = name.removesuffix(" Certificate")
+        return {name, f"certificate in {base}"}
+    names = {name, *{"Computer Science": ("cs",), "Mathematics": ("math",), "Statistics": ("stat",), "Economics": ("econ",),
+                     "General Business": ("business",), "Actuarial Mathematics": ("actuarial",),
+                     "Innovation and Entrepreneurship": ("entrepreneurship",),
+                     "Science, Technology, Ethics & Policy": ("step",),
+                     "Geographic Information Science": ("gis",), "Neuroscience": ("neuro",),
+                     "American Sign Language": ("asl",)}.get(name, ())}
+    return {f"{n} minor" for n in names} | {f"minor in {n}" for n in names}
+
+
+# Every major and minor from the uAchieve audits. One phrase can name several ("economics major" is the B.A. and the B.S.).
 for _entry in json.loads((ROOT / "pod2_requirements" / "programs.json").read_text(encoding="utf-8")).values():
     if len(_entry["programs"]) == 1:
         _key = _entry["programs"][0]
-        PROGRAM_ALIASES[_key] = tuple(sorted({*PROGRAM_ALIASES.get(_key, ()), *_major_phrases(_entry["name"])}))
+        PROGRAM_ALIASES[_key] = tuple(sorted({*PROGRAM_ALIASES.get(_key, ()), *(
+            _minor_phrases if _key.endswith("-minor") else _major_phrases)(_entry["name"])}))
 
 # Programs that are part of a larger one: a hit on a CS track's requirement answers a
 # "CS major" phrase, so the whole CS-major program isn't expanded on top of it.
@@ -381,5 +396,8 @@ def extract_ids(
             # "my track" means the track alone, not the whole CS major
             tracks = [p for p in programs if p in PROGRAM_PARENTS]
             programs = tracks or programs
+        minors = [p for p in programs if p.endswith("-minor")]
+        if " minor " in t and minors and not _has_any(t, ("major", "degree")):
+            programs = minors                 # "what do I still need for my minor?"
         requirement_ids = matcher.program_requirements(programs)
     return course_ids, requirement_ids

@@ -1,0 +1,282 @@
+[
+ {
+  "requirement_id": "asian-american-studies-minor-asian-american-studies-minor-requirements",
+  "name": "Asian American Studies minor: Asian American Studies Minor Requirements",
+  "category": "minor",
+  "program": "Asian-American-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "AAST200"
+          },
+          {
+           "kind": "course",
+           "course_id": "AMST298C"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "AAST201"
+          },
+          {
+           "kind": "course",
+           "course_id": "HIST221"
+          }
+         ]
+        }
+       ],
+       "label": "AAST Foundational Course Select one of the following"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "AAST421",
+        "AAST422",
+        "AAST424",
+        "AAST440",
+        "AAST443",
+        "AAST498",
+        "AAST499"
+       ],
+       "n": 1,
+       "label": "Upper Division Courses"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 6 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "asian-american-studies-minor-asian-american-studies-minor-electives-select",
+  "name": "Asian American Studies minor: Asian American Studies Minor Electives Select 9 credits of additional AAST or other approved courses Of these three (3) ",
+  "category": "minor",
+  "program": "Asian-American-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "AAST200",
+        "AAST201",
+        "AAST222",
+        "AAST233",
+        "AAST250",
+        "AAST350",
+        "AAST351",
+        "AAST355",
+        "AAST363",
+        "AAST378",
+        "AAST388",
+        "AAST394",
+        "AAST420",
+        "AAST421",
+        "AAST424",
+        "AAST440",
+        "AAST443",
+        "AAST422",
+        "AAST498"
+       ],
+       "n": 2,
+       "label": "Two (2) must be AAST electives"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "AASP100",
+        "AASP101",
+        "AAAS101",
+        "AASP187",
+        "AASP200",
+        "AASP202",
+        "AASP210",
+        "AAAS210",
+        "AASP230",
+        "AASP298",
+        "AASP298B",
+        "AASP298C",
+        "AASP298L",
+        "ENGL234",
+        "AASP301",
+        "AAAS301",
+        "AASP310",
+        "AAAS310",
+        "AASP313",
+        "AAAS313",
+        "AASP377",
+        "AASP413",
+        "AASP487",
+        "AASP498E",
+        "AASP498K",
+        "AASP499C",
+        "AAST222",
+        "HIST222",
+        "AAST398F",
+        "AAST398W",
+        "AAST422",
+        "AAST498G",
+        "AAST498W",
+        "AMST498R",
+        "AAST498Y",
+        "AMST212",
+        "AMST213",
+        "AMST290",
+        "AMST298Q",
+        "ENGL235",
+        "AMST498W",
+        "ANTH260",
+        "ANTH264",
+        "ANTH265",
+        "ANTH298D",
+        "WMST298D",
+        "ANTH310",
+        "ANTH403",
+        "ANTH411",
+        "ANTH412",
+        "ANTH433",
+        "ANTH456",
+        "ARAB253",
+        "ARHU158G",
+        "ARTH290",
+        "ARTH362",
+        "ARTH484",
+        "ARTH488A",
+        "BSCV301",
+        "CCJS370",
+        "CHIN301",
+        "CLAS340",
+        "CMLT235",
+        "CMLT270",
+        "CMLT275",
+        "CMLT277",
+        "CMLT280",
+        "COMM324",
+        "COMM360",
+        "COMM382",
+        "EALL300",
+        "EDSP470",
+        "EDSP476",
+        "ENGL130",
+        "ENGL316",
+        "ENGL349J",
+        "ENGL360",
+        "ENGL428Y",
+        "ENGL448C",
+        "ENGL470",
+        "FMSC110S",
+        "FMSC190",
+        "FMSC310",
+        "FMSC330",
+        "FMSC381",
+        "FMSC420",
+        "GVPT200",
+        "GVPT289L",
+        "GVPT409E",
+        "GVPT449G",
+        "GVPT459A",
+        "HIST255",
+        "HIST284",
+        "HIST285",
+        "HIST289A",
+        "HIST289Y",
+        "HIST354",
+        "HIST360",
+        "HIST416",
+        "HIST429Z",
+        "HLTH240",
+        "HLTH424",
+        "HONR268L",
+        "IMMR400",
+        "INST466",
+        "JOUR453",
+        "JWST373",
+        "KNES225",
+        "KNES287",
+        "LGBT200",
+        "LGBT265",
+        "LGBT310",
+        "WGSS310",
+        "LGBT488E",
+        "MUSC215",
+        "PLCY288A",
+        "PLCY302",
+        "PSYC232",
+        "PSYC354",
+        "SLLC286",
+        "SOCY224",
+        "SOCY225",
+        "SOCY325",
+        "SOCY335",
+        "SOCY470",
+        "TLPL443",
+        "URSP372",
+        "USLT201",
+        "USLT202",
+        "USLT403",
+        "USLT430",
+        "WGSS200",
+        "WGSS211",
+        "WGSS250",
+        "WGSS263",
+        "AASP298I",
+        "WGSS291",
+        "WGSS298D",
+        "WGSS298N",
+        "HIST289N",
+        "WGSS302",
+        "WGSS336",
+        "PSYC336",
+        "WGSS428O",
+        "JOUR428O",
+        "WGSS452",
+        "JOUR452",
+        "WGSS458O",
+        "JOUR458O",
+        "WGSS471",
+        "HLTH471",
+        "WGSS487",
+        "WGSS488F",
+        "WGSS498Z"
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Asian American Studies Minor Electives Select 9 credits of additional AAST or other approved courses Of these three (3) elective courses, at least two (2) must be upper-division (300- or 400-level)."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

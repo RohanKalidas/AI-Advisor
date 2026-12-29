@@ -1,0 +1,53 @@
+[
+ {
+  "requirement_id": "innovation-and-entrepreneurship-minor-entrepreneurial-leadership-requirements",
+  "name": "Innovation and Entrepreneurship minor: Entrepreneurial Leadership Requirements",
+  "category": "minor",
+  "program": "Innovation-and-Entrepreneurship-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BMGT461M"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT365"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT366"
+      }
+     ],
+     "label": "Core Courses Complete all 3 courses for 9 credits"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BMGT289A",
+      "BMGT289B",
+      "BMGT289E",
+      "BMGT362",
+      "BMGT369",
+      "BMGT382",
+      "BMGT352",
+      "BMGT467",
+      "BMGT468R",
+      "BMGT468T",
+      "BMGT468Z"
+     ],
+     "credits": 6.0,
+     "label": "Complete 6 credits from the following courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

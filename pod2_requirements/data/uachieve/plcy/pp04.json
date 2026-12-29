@@ -1,0 +1,35 @@
+[
+ {
+  "requirement_id": "science-technology-ethics-and-policy-minor-science-technology-ethics-and-policy-requirements",
+  "name": "Science, Technology, Ethics & Policy minor: Science, Technology, Ethics & Policy Requirements",
+  "category": "minor",
+  "program": "Science-Technology-Ethics-and-Policy-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENES240",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES440",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "text",
+     "text": "9 credits from the three concentration areas: political implications of science and technology; sustainability, social responsibility and design; information economy."
+    },
+    {
+     "kind": "text",
+     "text": "6 more approved credits at the 300 or 400 level. ENES240 needs a B- or better to go on to ENES440."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

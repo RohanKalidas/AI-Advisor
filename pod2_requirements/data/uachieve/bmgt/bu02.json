@@ -1,0 +1,79 @@
+[
+ {
+  "requirement_id": "general-business-minor-general-business-requirements",
+  "name": "General Business minor: General Business Requirements",
+  "category": "minor",
+  "program": "General-Business-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BMGT220"
+          },
+          {
+           "kind": "course",
+           "course_id": "BMGT221"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BMIN210"
+        },
+        {
+         "kind": "course",
+         "course_id": "BMGT210"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BMIN345"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMIN355"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMIN395"
+      }
+     ],
+     "label": "Core Courses Complete all of the following 3 credit courses"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "BMIN305",
+        "BMIN375"
+       ],
+       "credits": 3.0
+      },
+      {
+       "kind": "text",
+       "text": "Elective Courses Select 1 course, for a maximum of 3 credits"
+      }
+     ],
+     "label": "Elective Courses Select 1 course, for a maximum of 3 credits"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

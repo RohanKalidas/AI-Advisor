@@ -1,0 +1,79 @@
+[
+ {
+  "requirement_id": "computational-finance-minor-minor-computational-finance-requirements",
+  "name": "Computational Finance minor: Minor: Computational Finance Requirements",
+  "category": "minor",
+  "program": "Computational-Finance-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BUFN400"
+      },
+      {
+       "kind": "course",
+       "course_id": "BUFN403"
+      },
+      {
+       "kind": "course",
+       "course_id": "CMSC320"
+      }
+     ],
+     "label": "Required Courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BUFN401"
+      },
+      {
+       "kind": "course",
+       "course_id": "BUFN402"
+      }
+     ],
+     "label": "Complete one finance course"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CMSC421"
+      },
+      {
+       "kind": "course",
+       "course_id": "CMSC422"
+      },
+      {
+       "kind": "course",
+       "course_id": "CMSC470"
+      },
+      {
+       "kind": "course",
+       "course_id": "CMSC471"
+      },
+      {
+       "kind": "course",
+       "course_id": "CMSC472"
+      },
+      {
+       "kind": "course",
+       "course_id": "CMSC474"
+      }
+     ],
+     "label": "Complete one computer science course"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

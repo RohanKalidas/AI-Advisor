@@ -1,0 +1,126 @@
+[
+ {
+  "requirement_id": "human-development-minor-human-development-minor-requirements",
+  "name": "Human Development minor: Human Development Minor Requirements",
+  "category": "minor",
+  "program": "Human-Development-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "EDHD200"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDHD306"
+          }
+         ]
+        },
+        {
+         "kind": "text",
+         "text": "EDHD200 & EDHD306 (Required) EDHD306 is a required course for the EDHD Minor; students may not substitute any other research course with the exception of students who apply to the minor and who have taken FMSC302 or PSYC300 may substitute either course for EDHD306."
+        }
+       ]
+      },
+      {
+       "kind": "n_of",
+       "n": 2,
+       "children": [
+        {
+         "kind": "pool",
+         "include": [
+          "EDHD201",
+          "EDHD231",
+          "EDHD241",
+          "EDHD310",
+          "EDHD405",
+          "EDHD420",
+          "EDHD425",
+          "EDHD426",
+          "EDHD436",
+          "EDHD460"
+         ],
+         "n": 1,
+         "label": "Area I: Cognitive"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "EDHD221"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDHD402"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDHD421"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDHD445"
+          }
+         ],
+         "label": "Area II: Social"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "QMMS251"
+          },
+          {
+           "kind": "course",
+           "course_id": "QMMS451"
+          }
+         ],
+         "label": "Area III: Research"
+        },
+        {
+         "kind": "pool",
+         "include": [
+          "EDHD230",
+          "EDHD320",
+          "EDHD400",
+          "EDHD411",
+          "EDHD412",
+          "EDHD413",
+          "EDHD414",
+          "EDHD440"
+         ],
+         "n": 1,
+         "label": "Area IV: Lifespan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    },
+    {
+     "kind": "text",
+     "text": "One research-related independent study course (EDHD228, EDHD319, EDHD386, EDHD489 or EDHD498) can also count, for up to 3 credits."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

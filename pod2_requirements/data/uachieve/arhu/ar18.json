@@ -1,0 +1,74 @@
+[
+ {
+  "requirement_id": "latin-language-and-literature-minor-required-courses",
+  "name": "Latin Language & Literature minor: Required Courses",
+  "category": "minor",
+  "program": "Latin-Language-and-Literature-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "LATN101",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "LATN102",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "LATN201",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete LATN101, 102 and 201 with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "latin-language-and-literature-minor-300-level-reading-courses",
+  "name": "Latin Language & Literature minor: 300 Level Reading Courses",
+  "category": "minor",
+  "program": "Latin-Language-and-Literature-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "LATN301",
+    "LATN302",
+    "LATN303",
+    "LATN351"
+   ],
+   "credits": 6.0,
+   "min_grade": "C-",
+   "label": "Complete 6 credits from LATN301, 302, 303, 351 with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "latin-language-and-literature-minor-400-level-reading-courses",
+  "name": "Latin Language & Literature minor: 400 Level Reading Courses",
+  "category": "minor",
+  "program": "Latin-Language-and-Literature-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "LATN4**"
+   ],
+   "credits": 3.0,
+   "min_grade": "C-",
+   "label": "Complete 3 credits from 400 level reading courses with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "requirement_id": "tesol-and-dual-language-education-minor-second-language-education-minor-requirements",
+  "name": "TESOL and Dual Language Education minor: Second Language Education Minor Requirements",
+  "category": "minor",
+  "program": "TESOL-and-Dual-Language-Education-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL440"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL442"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL443"
+      }
+     ],
+     "label": "Complete these required courses: TLPL440, TLPL442 and TLPL443"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "TLPL441"
+        },
+        {
+         "kind": "course",
+         "course_id": "TLPL444"
+        }
+       ],
+       "label": "TESOL Specific courses are TLPL441 and TLPL444"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "TLPL445",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "One SLLC language course, chosen with the advisor."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

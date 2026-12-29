@@ -1,0 +1,85 @@
+[
+ {
+  "requirement_id": "atmospheric-sciences-minor-minor-requirements",
+  "name": "Atmospheric Sciences minor: Minor Requirements",
+  "category": "minor",
+  "program": "Atmospheric-Sciences-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AOSC431",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AOSC432",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Must complete AOSC431 and AOSC432 with grades of C- or higher."
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "AOSC4**"
+       ],
+       "include": [
+        "AOSC123",
+        "AOSC200"
+       ],
+       "n": 2,
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL437",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL446",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL447",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL452",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL472",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Complete 1 Geology Course with a C- or beter."
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

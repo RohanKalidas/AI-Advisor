@@ -1,0 +1,58 @@
+[
+ {
+  "requirement_id": "american-sign-language-minor-american-sign-language-requirements",
+  "name": "American Sign Language minor: American Sign Language Requirements",
+  "category": "minor",
+  "program": "American-Sign-Language-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHSE376"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHSE476"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHSE477"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHSE480"
+      }
+     ],
+     "label": "Required Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "TLPL253",
+      "TLPL441",
+      "TLPL442",
+      "TLPL443",
+      "HESP420",
+      "EDHD241",
+      "EDHD310",
+      "EDHD411",
+      "EDHD425",
+      "EDSP411",
+      "LING200",
+      "LING400"
+     ],
+     "credits": 3.0,
+     "label": "Elective Course Complete one from below"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "requirement_id": "planetary-sciences-minor-required-courses-at-least-3-credits",
+  "name": "Planetary Sciences minor: Required Courses At least 3 credits must be at the 300-400 level.",
+  "category": "minor",
+  "program": "Planetary-Sciences-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ASTR100"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR101"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR131"
+        }
+       ],
+       "label": "ASTR100 or 101 or 131"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "GEOL100"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOL120"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL110"
+        }
+       ],
+       "label": "GEOL100 and 110, or GEOL120 and 110"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ASTR330"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR430"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL212"
+        }
+       ],
+       "label": "ASTR330 or 430, or GEOL212"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ASTR220",
+        "ASTR230",
+        "ASTR380",
+        "ASTR435",
+        "GEOL322",
+        "GEOL340",
+        "GEOL412",
+        "GEOL437",
+        "GEOL446",
+        "GEOL499"
+       ],
+       "n": 3
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Required Courses At least 3 credits must be at the 300-400 level."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

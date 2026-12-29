@@ -1,0 +1,183 @@
+[
+ {
+  "requirement_id": "leadership-studies-minor-leadership-studies-minor-requirements",
+  "name": "Leadership Studies minor: Leadership Studies Minor Requirements",
+  "category": "minor",
+  "program": "Leadership-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "LEAD217"
+      },
+      {
+       "kind": "course",
+       "course_id": "LEAD315"
+      },
+      {
+       "kind": "course",
+       "course_id": "LEAD417"
+      }
+     ],
+     "label": "Core Course Requirements - Must complete all three"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "LEAD318"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "LEAD320"
+          },
+          {
+           "kind": "course",
+           "course_id": "LEAD321"
+          }
+         ]
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "HESI320"
+          },
+          {
+           "kind": "course",
+           "course_id": "HESI321"
+          }
+         ]
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "EDCP320"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDCP321"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI220"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI221"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI418"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI421"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HESI422"
+        },
+        {
+         "kind": "course",
+         "course_id": "HESI423"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI424"
+      }
+     ],
+     "label": "HESI/LEAD Leadership Elective - Must complete One"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "AGNR323",
+        "BMGT361",
+        "BMGT364",
+        "BSCV301",
+        "BSOS301",
+        "COMM324",
+        "COMM330",
+        "COMM420",
+        "COMM424",
+        "COMM461",
+        "COMM469",
+        "EDCP220",
+        "EDCP310",
+        "EDCP312",
+        "EDCP320",
+        "EDCP321",
+        "EDCP386",
+        "EDHD230",
+        "EDHD402",
+        "EDHD421",
+        "EDHI338",
+        "GEMS208",
+        "HESI220",
+        "HESI221",
+        "HESI318L",
+        "HESI320",
+        "HESI321",
+        "HESI418",
+        "HESI418G",
+        "HESI420",
+        "HESI422",
+        "HESI470",
+        "HESI489",
+        "HESI498",
+        "JOUR300",
+        "JOUR402",
+        "LEAD318",
+        "LEAD320",
+        "LEAD321",
+        "PLCY201",
+        "PLCY311",
+        "PLCY313",
+        "PSYC221",
+        "PSYC334",
+        "PSYC361",
+        "WGSS250"
+       ],
+       "credits": 3.0
+      },
+      {
+       "kind": "text",
+       "text": "3 Elective Credits Note: EDHI338 is usually a 1-credit course. If you take this course as an elective for the Minor you will still need at least 2 additional credits at the 300/400 level to fulfill one elective course."
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

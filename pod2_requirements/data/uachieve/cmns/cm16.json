@@ -1,0 +1,77 @@
+[
+ {
+  "requirement_id": "geochemistry-minor-geochemistry-requirements",
+  "name": "Geochemistry minor: Geochemistry Requirements",
+  "category": "minor",
+  "program": "Geochemistry-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL100"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL120"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL110"
+      }
+     ],
+     "label": "Minor Requirements - Introductory"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL322"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL444"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL445"
+        }
+       ]
+      }
+     ],
+     "label": "Minor Requirements - Upper Level"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GEOL435",
+      "GEOL436",
+      "GEOL443",
+      "GEOL444",
+      "GEOL445",
+      "GEOL471",
+      "GEOL499"
+     ],
+     "n": 2,
+     "label": "Minor Electives"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

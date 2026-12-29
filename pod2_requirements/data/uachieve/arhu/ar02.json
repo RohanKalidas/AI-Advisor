@@ -1,0 +1,114 @@
+[
+ {
+  "requirement_id": "music-performance-minor-basic-requirement",
+  "name": "Music Performance minor: [MINOR: Music Perf] Basic Requirement",
+  "category": "minor",
+  "program": "Music-Performance-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MUSC140",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MUSC130",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC204",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC205",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC210",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC215",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC220",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC289I",
+       "min_grade": "C-"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-performance-minor-ensemble-requirement",
+  "name": "Music Performance minor: [MINOR: Music Perf] Ensemble Requirement",
+  "category": "minor",
+  "program": "Music-Performance-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "MUSC329",
+   "min_grade": "C-",
+   "label": "Complete credits with a grade of C- or higher"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-performance-minor-performance-requirement",
+  "name": "Music Performance minor: [MINOR: Music Perf] Performance Requirement",
+  "category": "minor",
+  "program": "Music-Performance-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MUSP302",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSP303",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSP402",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSP403",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete MUSP302, MUSP303, MUSP402, and MUSP403 with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

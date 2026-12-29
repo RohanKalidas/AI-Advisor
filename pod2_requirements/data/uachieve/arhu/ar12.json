@@ -1,0 +1,102 @@
+[
+ {
+  "requirement_id": "spanish-literature-linguistics-and-culture-minor-core-courses",
+  "name": "Spanish - Literature, Linguistics, and Culture minor: Core Courses",
+  "category": "minor",
+  "program": "Spanish-Literature-Linguistics-and-Culture-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "SPAN207",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "SPAN301",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "SPAN303",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "SPAN311",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN316",
+       "min_grade": "C-"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "spanish-literature-linguistics-and-culture-minor-spanish-culture-civilization-and-literature-or",
+  "name": "Spanish - Literature, Linguistics, and Culture minor: Spanish Culture, Civilization and Literature OR Latin American Literatures and Cultures",
+  "category": "minor",
+  "program": "Spanish-Literature-Linguistics-and-Culture-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "SPAN325",
+    "SPAN331",
+    "SPAN332",
+    "SPAN333",
+    "SPAN361",
+    "SPAN362",
+    "SPAN363"
+   ],
+   "n": 1,
+   "min_grade": "C-",
+   "label": "Complete 1 course from the list of SPAN courses below with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "spanish-literature-linguistics-and-culture-minor-400-level-course",
+  "name": "Spanish - Literature, Linguistics, and Culture minor: 400 Level Course",
+  "category": "minor",
+  "program": "Spanish-Literature-Linguistics-and-Culture-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "SPAN4**"
+     ],
+     "n": 1
+    },
+    {
+     "kind": "course",
+     "course_id": "SPAN425"
+    },
+    {
+     "kind": "course",
+     "course_id": "SPAN426"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]
