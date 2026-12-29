@@ -110,70 +110,79 @@
    "kind": "all_of",
    "children": [
     {
-     "kind": "course",
-     "course_id": "BCHM463"
-    },
-    {
-     "kind": "course",
-     "course_id": "NFSC112"
-    },
-    {
-     "kind": "course",
-     "course_id": "NFSC341"
-    },
-    {
-     "kind": "course",
-     "course_id": "NFSC386"
-    },
-    {
-     "kind": "course",
-     "course_id": "NFSC398"
-    },
-    {
-     "kind": "course",
-     "course_id": "NFSC412"
-    },
-    {
-     "kind": "course",
-     "course_id": "NFSC421"
-    },
-    {
-     "kind": "course",
-     "course_id": "NFSC423"
-    },
-    {
-     "kind": "course",
-     "course_id": "NFSC430"
-    },
-    {
-     "kind": "course",
-     "course_id": "NFSC431"
-    },
-    {
-     "kind": "any_of",
+     "kind": "all_of",
      "children": [
       {
        "kind": "course",
-       "course_id": "PLSC110"
+       "course_id": "BCHM463"
       },
       {
        "kind": "course",
-       "course_id": "PLSC112"
+       "course_id": "NFSC112"
+      },
+      {
+       "kind": "course",
+       "course_id": "NFSC341"
+      },
+      {
+       "kind": "course",
+       "course_id": "NFSC386"
+      },
+      {
+       "kind": "course",
+       "course_id": "NFSC398"
+      },
+      {
+       "kind": "course",
+       "course_id": "NFSC412"
+      },
+      {
+       "kind": "course",
+       "course_id": "NFSC421"
+      },
+      {
+       "kind": "course",
+       "course_id": "NFSC423"
+      },
+      {
+       "kind": "course",
+       "course_id": "NFSC430"
+      },
+      {
+       "kind": "course",
+       "course_id": "NFSC431"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC110"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC112"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC130"
+        },
+        {
+         "kind": "course",
+         "course_id": "AGST130"
+        }
+       ]
       }
      ]
     },
     {
-     "kind": "any_of",
-     "children": [
-      {
-       "kind": "course",
-       "course_id": "PLSC130"
-      },
-      {
-       "kind": "course",
-       "course_id": "AGST130"
-      }
-     ]
+     "kind": "text",
+     "text": "54 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
     }
    ],
    "label": "Required courses for Fermentation Science majors"

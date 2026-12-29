@@ -1893,23 +1893,12 @@
          "n": 2
         },
         {
-         "kind": "all_of",
-         "children": [
-          {
-           "kind": "pool",
-           "patterns": [
-            "ARTT3**"
-           ],
-           "n": 1
-          },
-          {
-           "kind": "pool",
-           "patterns": [
-            "ARTT4**"
-           ],
-           "n": 1
-          }
+         "kind": "pool",
+         "patterns": [
+          "ARTT3**",
+          "ARTT4**"
          ],
+         "n": 2,
          "label": "Studio Art Electives"
         },
         {

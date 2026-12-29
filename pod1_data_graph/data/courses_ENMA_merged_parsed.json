@@ -1093,11 +1093,45 @@
       "additional_info": "Or permission of ENGR-Materials Science & Engineering department; and permission of instructor."
     },
     "prereq_tree": {
-      "kind": "course",
-      "course_id": "ENMA300",
+      "kind": "any_of",
+      "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "ENMA300",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of ENGR-Materials Science & Engineering department"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of instructor"
+            }
+          ],
+          "text": null
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],

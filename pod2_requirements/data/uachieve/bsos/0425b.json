@@ -338,8 +338,33 @@
      "label": "Neuroscience courses"
     },
     {
-     "kind": "text",
-     "text": "Statistics course (1 course). STAT400 would count, but the audit didn't list the other choices.",
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PSYC200"
+      },
+      {
+       "kind": "course",
+       "course_id": "BIOM301"
+      },
+      {
+       "kind": "course",
+       "course_id": "EPIB315"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT400"
+      },
+      {
+       "kind": "course",
+       "course_id": "DATA400"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT464"
+      }
+     ],
      "label": "Statistics course"
     }
    ]

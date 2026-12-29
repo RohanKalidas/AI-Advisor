@@ -1645,11 +1645,20 @@
      "label": "Lessons"
     },
     {
-     "kind": "pool",
-     "patterns": [
-      "MUSC329+"
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "patterns": [
+        "MUSC329+"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "text",
+       "text": "5 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
+      }
      ],
-     "n": 1,
      "label": "Ensemble"
     },
     {
@@ -1699,8 +1708,17 @@
      "label": "Major Academic Area"
     },
     {
-     "kind": "course",
-     "course_id": "MUSC099",
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MUSC099"
+      },
+      {
+       "kind": "text",
+       "text": "Take MUSC099 4 times."
+      }
+     ],
      "label": "Performance Attendance"
     },
     {

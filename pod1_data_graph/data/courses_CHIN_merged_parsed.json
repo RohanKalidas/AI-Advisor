@@ -737,17 +737,34 @@
       "additional_info": "And must have taken a placement interview offered by the department for Non-majors."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "CHIN301",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHIN301",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "students who have taken courses with comparable content may contact the department"
+            }
+          ],
           "text": null
         },
         {
@@ -756,7 +773,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
+          "text": "must have taken a placement interview offered by the department for Non-majors"
         }
       ],
       "text": null
@@ -974,17 +991,34 @@
       "additional_info": "And must have taken a placement interview offered by the department for Non-majors."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "CHIN302",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHIN302",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "students who have taken courses with comparable content may contact the department"
+            }
+          ],
           "text": null
         },
         {
@@ -993,7 +1027,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
+          "text": "must have taken a placement interview offered by the department for Non-majors"
         }
       ],
       "text": null
@@ -1026,17 +1060,34 @@
       "additional_info": "And must have taken a placement interview offered by the department for Non-majors."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "CHIN401",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHIN401",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "students who have taken courses with comparable content may contact the department"
+            }
+          ],
           "text": null
         },
         {
@@ -1045,7 +1096,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
+          "text": "must have taken a placement interview offered by the department for Non-majors"
         }
       ],
       "text": null
@@ -1146,17 +1197,34 @@
       "additional_info": "And must have taken a placement interview offered by the department for Non-majors."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "CHIN402",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHIN402",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of ARHU-School of Languages, Literatures, and Cultures department"
+            }
+          ],
           "text": null
         },
         {
@@ -1165,7 +1233,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "permission of ARHU-School of Languages, Literatures, and Cultures department"
+          "text": "must have taken a placement interview offered by the department for Non-majors"
         }
       ],
       "text": null
@@ -1197,17 +1265,34 @@
       "additional_info": "And must have taken a placement interview offered by the department for Non-majors."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "CHIN402",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHIN402",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "students who have taken courses with comparable content may contact the department"
+            }
+          ],
           "text": null
         },
         {
@@ -1216,7 +1301,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "students who have taken courses with comparable content may contact the department"
+          "text": "must have taken a placement interview offered by the department for Non-majors"
         }
       ],
       "text": null

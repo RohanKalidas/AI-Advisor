@@ -1456,51 +1456,68 @@
       "additional_info": "Or permission of JOUR-Philip Merrill College of Journalism.  Jointly offered with: JOUR652."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "JOUR152",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "course",
-          "course_id": "JOUR201",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
-              "course_id": "JOUR347",
+              "course_id": "JOUR152",
               "min_grade": null,
-              "concurrent_ok": true,
+              "concurrent_ok": false,
               "children": [],
               "text": null
             },
             {
               "kind": "course",
-              "course_id": "JOUR370",
+              "course_id": "JOUR201",
               "min_grade": null,
-              "concurrent_ok": true,
+              "concurrent_ok": false,
               "children": [],
+              "text": null
+            },
+            {
+              "kind": "any_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "JOUR347",
+                  "min_grade": null,
+                  "concurrent_ok": true,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "JOUR370",
+                  "min_grade": null,
+                  "concurrent_ok": true,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             }
           ],
           "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of JOUR-Philip Merrill College of Journalism"
         }
       ],
       "text": null

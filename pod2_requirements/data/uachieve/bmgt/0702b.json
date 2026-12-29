@@ -231,17 +231,34 @@
        "children": [
         {
          "kind": "course",
+         "course_id": "BMGT302"
+        },
+        {
+         "kind": "course",
          "course_id": "CMSC132"
         },
         {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+         "kind": "course",
+         "course_id": "INST326"
         }
        ]
       },
       {
-       "kind": "course",
-       "course_id": "BMGT402"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BMGT402"
+        },
+        {
+         "kind": "course",
+         "course_id": "CMSC424"
+        },
+        {
+         "kind": "course",
+         "course_id": "INST327"
+        }
+       ]
       },
       {
        "kind": "course",

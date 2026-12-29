@@ -412,7 +412,7 @@
       "additional_info": "Or permission of instructor."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
@@ -424,28 +424,45 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "LBSC602",
+              "kind": "all_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "LBSC602",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "LBSC671",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "LBSC631",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "LBSC671",
+              "kind": "other",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "LBSC631",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
+              "text": "must have completed an additional 9 credits"
             }
           ],
           "text": null
@@ -456,7 +473,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "must have completed an additional 9 credits"
+          "text": "permission of instructor"
         }
       ],
       "text": null

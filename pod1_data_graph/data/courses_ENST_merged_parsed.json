@@ -1056,7 +1056,7 @@
       "additional_info": "And must be in Environmental Sci & Tech program; or must be in Environmental Sci & Tech: Ecological Tech Design program; or must be in Environmental Sci & Tech: Environmental Health program; or must be in Environmental Sci & Tech: Soil & Watershed Science program; or must be in Environmental Sci & Tech: Natural Resources Mgmt program.  Jointly offered with ENST605.     Jointly offered with MEES698Z. Credit granted for ENST405 or MEES698Z."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
@@ -1068,16 +1068,33 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "MATH140",
+              "kind": "any_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "MATH140",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "MATH120",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
               "kind": "course",
-              "course_id": "MATH120",
+              "course_id": "MATH220",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
@@ -1087,11 +1104,52 @@
           "text": null
         },
         {
-          "kind": "course",
-          "course_id": "MATH220",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "must be in Environmental Sci & Tech program"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "must be in Environmental Sci & Tech: Ecological Tech Design program"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "must be in Environmental Sci & Tech: Environmental Health program"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "must be in Environmental Sci & Tech: Soil & Watershed Science program"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "must be in Environmental Sci & Tech: Natural Resources Mgmt program"
+            }
+          ],
           "text": null
         }
       ],

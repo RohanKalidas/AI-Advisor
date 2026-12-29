@@ -9,8 +9,21 @@
    "kind": "all_of",
    "children": [
     {
-     "kind": "text",
-     "text": "Math Requirement (1 course). MATH141 would count, but the audit didn't list the other choices.",
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH136"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      }
+     ],
      "label": "Math Requirement"
     },
     {
@@ -68,8 +81,12 @@
          "course_id": "CHEM131"
         },
         {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+         "kind": "course",
+         "course_id": "CHEM135"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM146"
         }
        ]
       },
@@ -81,8 +98,12 @@
          "course_id": "CHEM132"
         },
         {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+         "kind": "course",
+         "course_id": "CHEM136"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM177"
         }
        ]
       },
@@ -117,12 +138,13 @@
      "children": [
       {
        "kind": "course",
-       "course_id": "STAT400",
+       "course_id": "EPIB315",
        "min_grade": "C-"
       },
       {
-       "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+       "kind": "course",
+       "course_id": "STAT400",
+       "min_grade": "C-"
       }
      ]
     },

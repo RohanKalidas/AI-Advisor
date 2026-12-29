@@ -77,29 +77,25 @@
        "children": [
         {
          "kind": "course",
-         "course_id": "CHEM132",
+         "course_id": "CHEM136",
          "min_grade": "C-"
         },
         {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+         "kind": "course",
+         "course_id": "CHEM132",
+         "min_grade": "C-"
         }
        ]
       },
       {
-       "kind": "all_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "CHEM231",
-         "min_grade": "C-"
-        },
-        {
-         "kind": "course",
-         "course_id": "CHEM232",
-         "min_grade": "C-"
-        }
-       ]
+       "kind": "course",
+       "course_id": "CHEM231",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM232",
+       "min_grade": "C-"
       }
      ],
      "label": "Additional Chemistry"

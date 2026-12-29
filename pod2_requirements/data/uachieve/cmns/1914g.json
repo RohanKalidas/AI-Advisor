@@ -12,30 +12,12 @@
      "kind": "all_of",
      "children": [
       {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "MATH140"
-        },
-        {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-        }
-       ]
+       "kind": "course",
+       "course_id": "MATH140"
       },
       {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "MATH141"
-        },
-        {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-        }
-       ]
+       "kind": "course",
+       "course_id": "MATH141"
       },
       {
        "kind": "any_of",
@@ -45,8 +27,8 @@
          "course_id": "MATH241"
         },
         {
-         "kind": "text",
-         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+         "kind": "course",
+         "course_id": "MATH340"
         }
        ]
       },

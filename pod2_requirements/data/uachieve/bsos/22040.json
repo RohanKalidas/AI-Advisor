@@ -124,25 +124,13 @@
    "kind": "all_of",
    "children": [
     {
-     "kind": "all_of",
-     "children": [
-      {
-       "kind": "pool",
-       "patterns": [
-        "ECON4**"
-       ],
-       "n": 1,
-       "min_grade": "C-"
-      },
-      {
-       "kind": "pool",
-       "patterns": [
-        "ECON3**"
-       ],
-       "n": 1,
-       "min_grade": "C-"
-      }
+     "kind": "pool",
+     "patterns": [
+      "ECON4**",
+      "ECON3**"
      ],
+     "n": 2,
+     "min_grade": "C-",
      "label": "Complete 2 ECON 300 or 400 Level Approved Courses of Choice"
     },
     {
@@ -167,19 +155,13 @@
   "program": "Economics-B-A-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "any_of",
-   "children": [
-    {
-     "kind": "course",
-     "course_id": "ECON386",
-     "min_grade": "C-"
-    },
-    {
-     "kind": "course",
-     "course_id": "ECON300",
-     "min_grade": "C-"
-    }
-   ]
+   "kind": "pool",
+   "patterns": [
+    "ECON3**",
+    "ECON4**"
+   ],
+   "credits": 3,
+   "min_grade": "C-"
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,

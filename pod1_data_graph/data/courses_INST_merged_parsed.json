@@ -9446,51 +9446,68 @@
       "additional_info": "Or permission of instructor."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "INST627",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
-              "course_id": "LBSC690",
+              "course_id": "INST627",
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "LBSC671",
+              "kind": "any_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "INFM603",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "LBSC690",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "LBSC671",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "INFM603",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             }
           ],
           "text": null
+        },
+        {
+          "kind": "other",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": "permission of instructor"
         }
       ],
       "text": null
@@ -10391,7 +10408,7 @@
       "additional_info": "Or permission of instructor."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
@@ -10403,28 +10420,53 @@
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "INST631",
+              "kind": "all_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "INST631",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "INST632",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "INST717",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "INST632",
+              "kind": "other",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": null
+              "text": "must have completed Research Methods"
             },
             {
-              "kind": "course",
-              "course_id": "INST717",
+              "kind": "other",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": null
+              "text": "permission of INFO-College of Information Studies"
             }
           ],
           "text": null
@@ -10435,15 +10477,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "must have completed Research Methods"
-        },
-        {
-          "kind": "other",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
-          "text": "permission of INFO-College of Information Studies"
+          "text": "permission of instructor"
         }
       ],
       "text": null

@@ -12,32 +12,41 @@
      "kind": "all_of",
      "children": [
       {
-       "kind": "course",
-       "course_id": "JOUR152"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "JOUR152"
+        },
+        {
+         "kind": "course",
+         "course_id": "JOUR200"
+        },
+        {
+         "kind": "course",
+         "course_id": "JOUR201"
+        },
+        {
+         "kind": "course",
+         "course_id": "JOUR320"
+        },
+        {
+         "kind": "course",
+         "course_id": "JOUR352"
+        },
+        {
+         "kind": "course",
+         "course_id": "JOUR396"
+        },
+        {
+         "kind": "course",
+         "course_id": "JOUR402"
+        }
+       ]
       },
       {
-       "kind": "course",
-       "course_id": "JOUR200"
-      },
-      {
-       "kind": "course",
-       "course_id": "JOUR201"
-      },
-      {
-       "kind": "course",
-       "course_id": "JOUR320"
-      },
-      {
-       "kind": "course",
-       "course_id": "JOUR352"
-      },
-      {
-       "kind": "course",
-       "course_id": "JOUR396"
-      },
-      {
-       "kind": "course",
-       "course_id": "JOUR402"
+       "kind": "text",
+       "text": "21 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
       }
      ],
      "label": "Journalism major course work"

@@ -293,26 +293,43 @@
       "additional_info": "Or MATH113. Preparation for MATH220 or MATH140. If purchasing used books additional software may be required."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "other",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": "Must have math eligibility of MATH115 or higher"
+          "children": [
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "Must have math eligibility of MATH115 or higher"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "math eligibility is based on the Math Placement Exam or the successful completion of MATH003 with appropriate eligibility"
+            }
+          ],
+          "text": null
         },
         {
-          "kind": "other",
-          "course_id": null,
+          "kind": "course",
+          "course_id": "MATH113",
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "math eligibility is based on the Math Placement Exam or the successful completion of MATH003 with appropriate eligibility"
+          "text": null
         }
       ],
       "text": null
@@ -371,6 +388,31 @@
           "min_grade": "C-",
           "concurrent_ok": false,
           "children": [],
+          "text": null
+        },
+        {
+          "kind": "all_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "must have math eligibility of MATH120 or higher"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "math eligibility is based on the Math Placement Test"
+            }
+          ],
           "text": null
         }
       ],
@@ -4742,11 +4784,45 @@
       "additional_info": "And MATH620; or students who have taken courses with comparable content may contact the department."
     },
     "prereq_tree": {
-      "kind": "course",
-      "course_id": "MATH600",
+      "kind": "all_of",
+      "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
-      "children": [],
+      "children": [
+        {
+          "kind": "course",
+          "course_id": "MATH600",
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
+          "course_id": null,
+          "min_grade": null,
+          "concurrent_ok": false,
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH620",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "students who have taken courses with comparable content may contact the department"
+            }
+          ],
+          "text": null
+        }
+      ],
       "text": null
     },
     "coreq_ids": [],

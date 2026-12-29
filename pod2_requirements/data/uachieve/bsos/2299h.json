@@ -299,39 +299,48 @@
    "kind": "all_of",
    "children": [
     {
-     "kind": "course",
-     "course_id": "ECON201",
-     "min_grade": "C-"
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ECON201",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GVPT170",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GVPT200",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GVPT280",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GVPT306",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GVPT417",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP330",
+       "min_grade": "C-"
+      }
+     ]
     },
     {
-     "kind": "course",
-     "course_id": "GVPT170",
-     "min_grade": "C-"
-    },
-    {
-     "kind": "course",
-     "course_id": "GVPT200",
-     "min_grade": "C-"
-    },
-    {
-     "kind": "course",
-     "course_id": "GVPT280",
-     "min_grade": "C-"
-    },
-    {
-     "kind": "course",
-     "course_id": "GVPT306",
-     "min_grade": "C-"
-    },
-    {
-     "kind": "course",
-     "course_id": "GVPT417",
-     "min_grade": "C-"
-    },
-    {
-     "kind": "course",
-     "course_id": "ENSP330",
-     "min_grade": "C-"
+     "kind": "text",
+     "text": "24 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
     }
    ],
    "label": "Complete 24 credits including a \"GVPT Course of Choice\" with a grade of C- or higher."

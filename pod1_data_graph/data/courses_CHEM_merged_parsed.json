@@ -740,73 +740,90 @@
       "additional_info": "Or permission of CMNS-Chemistry & Biochemistry department.  James Clark School of Engineering. Students must pay a $100 lab materials fee."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "any_of",
+          "kind": "all_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "CHEM131",
+              "kind": "any_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CHEM131",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CHEM135",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CHEM146",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "CHEM135",
+              "kind": "any_of",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CHEM132",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CHEM136",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CHEM177",
+                  "min_grade": null,
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "CHEM146",
+              "kind": "other",
+              "course_id": null,
               "min_grade": null,
               "concurrent_ok": false,
               "children": [],
-              "text": null
-            }
-          ],
-          "text": null
-        },
-        {
-          "kind": "any_of",
-          "course_id": null,
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [
-            {
-              "kind": "course",
-              "course_id": "CHEM132",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "CHEM136",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
-            },
-            {
-              "kind": "course",
-              "course_id": "CHEM177",
-              "min_grade": null,
-              "concurrent_ok": false,
-              "children": [],
-              "text": null
+              "text": "a grade of C- in the prerequisites is required of College of Computer, Mathematical, and Natural Sciences majors and recommended for all students"
             }
           ],
           "text": null
@@ -817,7 +834,7 @@
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": "a grade of C- in the prerequisites is required of College of Computer, Mathematical, and Natural Sciences majors and recommended for all students"
+          "text": "permission of CMNS-Chemistry & Biochemistry department"
         }
       ],
       "text": null
@@ -1921,33 +1938,75 @@
       "additional_info": "And MATH241; or permission of CMNS-Atmospheric & Oceanic Science department; or permission of CMNS-Chemistry & Biochemistry department. Cross-listed with: AOSC433."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "CHEM131",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "CHEM131",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHEM135",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "CHEM146",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         },
         {
-          "kind": "course",
-          "course_id": "CHEM135",
+          "kind": "any_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "course",
-          "course_id": "CHEM146",
-          "min_grade": null,
-          "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "MATH241",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of CMNS-Atmospheric & Oceanic Science department"
+            },
+            {
+              "kind": "other",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": "permission of CMNS-Chemistry & Biochemistry department"
+            }
+          ],
           "text": null
         }
       ],
@@ -2362,61 +2421,120 @@
       "additional_info": "And minimum grade of C- in MATH141. And minimum grade of C- in PHYS260 and PHYS261; or minimum grade of C- in PHYS142."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "CHEM135",
-          "min_grade": "C-",
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "all_of",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
-              "course_id": "CHEM271",
+              "course_id": "CHEM135",
               "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "CHEM272",
-              "min_grade": "C-",
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CHEM271",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CHEM272",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CHEM276",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CHEM277",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             }
           ],
           "text": null
         },
         {
-          "kind": "all_of",
+          "kind": "course",
+          "course_id": "MATH141",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "CHEM276",
-              "min_grade": "C-",
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "PHYS260",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHYS261",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
               "kind": "course",
-              "course_id": "CHEM277",
+              "course_id": "PHYS142",
               "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
@@ -2458,61 +2576,120 @@
       "additional_info": "And minimum grade of C- in MATH141. And minimum grade of C- in PHYS260 and PHYS261; or minimum grade of C- in PHYS142."
     },
     "prereq_tree": {
-      "kind": "any_of",
+      "kind": "all_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "CHEM135",
-          "min_grade": "C-",
-          "concurrent_ok": false,
-          "children": [],
-          "text": null
-        },
-        {
-          "kind": "all_of",
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
               "kind": "course",
-              "course_id": "CHEM271",
+              "course_id": "CHEM135",
               "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],
               "text": null
             },
             {
-              "kind": "course",
-              "course_id": "CHEM272",
-              "min_grade": "C-",
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CHEM271",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CHEM272",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
+              "text": null
+            },
+            {
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "CHEM276",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "CHEM277",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             }
           ],
           "text": null
         },
         {
-          "kind": "all_of",
+          "kind": "course",
+          "course_id": "MATH141",
+          "min_grade": "C-",
+          "concurrent_ok": false,
+          "children": [],
+          "text": null
+        },
+        {
+          "kind": "any_of",
           "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [
             {
-              "kind": "course",
-              "course_id": "CHEM276",
-              "min_grade": "C-",
+              "kind": "all_of",
+              "course_id": null,
+              "min_grade": null,
               "concurrent_ok": false,
-              "children": [],
+              "children": [
+                {
+                  "kind": "course",
+                  "course_id": "PHYS260",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                },
+                {
+                  "kind": "course",
+                  "course_id": "PHYS261",
+                  "min_grade": "C-",
+                  "concurrent_ok": false,
+                  "children": [],
+                  "text": null
+                }
+              ],
               "text": null
             },
             {
               "kind": "course",
-              "course_id": "CHEM277",
+              "course_id": "PHYS142",
               "min_grade": "C-",
               "concurrent_ok": false,
               "children": [],

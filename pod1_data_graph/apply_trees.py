@@ -18,7 +18,7 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
-from contract import Course
+from contract import Course, PrereqNode
 from pod1_data_graph.prereq_parser import parse_prereq
 
 DATA = Path(__file__).parent / "data"
@@ -49,9 +49,38 @@ def add_parsed_fields(rec):
     Safe to run again on an already parsed record, for example after improving the parser."""
     raw = rec.get("raw") or {}
     return {**rec,
-            "prereq_tree": parse_prereq(repair_prereq_text(raw)).model_dump(mode="json"),
+            "prereq_tree": prereq_tree(raw).model_dump(mode="json"),
             "coreq_ids": parse_coreqs(raw.get("coreqs"))[0],
             "cross_listed_ids": parse_cross_listed(raw, rec["course_id"])}
+
+
+def cut_off_sentences(raw):
+    """The rest of the prerequisites, when umd.io put it in additional_info: [("and" or "or", sentence)].
+
+    The catalog writes "Minimum grade of C- in CHEM131 and CHEM132. And minimum grade of C- in BSCI170 and
+    BSCI171; or ...". umd.io keeps the first sentence in prereqs and moves the others to the start of
+    additional_info. Only sentences at the very start that begin with And or Or belong to the prerequisites."""
+    if not (raw.get("prereqs") or "").strip():
+        return []
+    out = []
+    for sentence in re.split(r"\.\s*(?=[A-Z(])", (raw.get("additional_info") or "").strip()):
+        m = re.match(r"(And|Or)\s+(.*)", sentence.strip(), re.S)
+        if not m:
+            break
+        if re.search(r"in the prerequisites|\(Doctoral\)|\(Master's\)", m[2]):
+            continue                 # a note about grades in the courses above, or a way in for graduate students only
+        out.append((m[1].lower(), m[2].strip().rstrip(".") + "."))
+    return out
+
+
+def prereq_tree(raw):
+    """The whole prerequisite as one tree, with any sentences umd.io cut off joined back on."""
+    tree = parse_prereq(repair_prereq_text(raw))
+    for joiner, sentence in cut_off_sentences(raw):
+        more = parse_prereq(sentence)
+        kind = "all_of" if joiner == "and" else "any_of"
+        tree = PrereqNode(kind=kind, children=(tree.children if tree.kind == kind and tree.children else [tree]) + [more])
+    return tree
 
 
 def repair_prereq_text(raw):

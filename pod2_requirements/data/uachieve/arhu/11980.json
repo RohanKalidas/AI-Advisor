@@ -1844,11 +1844,20 @@
          "label": "Three additional literature or civilization courses at the 4xx level"
         },
         {
-         "kind": "pool",
-         "patterns": [
-          "ITAL478+"
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "pool",
+           "patterns": [
+            "ITAL478+"
+           ],
+           "n": 1
+          },
+          {
+           "kind": "text",
+           "text": "Take ITAL478 3 times."
+          }
          ],
-         "n": 1,
          "label": "3 one-credit colloquium courses."
         }
        ]

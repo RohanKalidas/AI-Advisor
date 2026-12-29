@@ -29,7 +29,15 @@
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/electrical-and-computer/quantum-science-engineering-minor/",
   "https://data.umd.edu/prospective/",
   "https://www.rhsmith.umd.edu/programs/undergraduate/academics/academic-minors",
-  "https://provost.umd.edu/leadership/minors"
+  "https://provost.umd.edu/leadership/minors",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/sociology/sociology-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/public-policy/public-policy-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/electrical-and-computer/computer-engineering-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/mechanical-engineering/mechanical-engineering-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/criminology-criminal-justice/criminology-criminal-justice-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/government-politics/government-politics-major/",
+  "https://arch.umd.edu/programs/undergraduate-programs/ba-bs-architecture",
+  "https://sph.umd.edu/sites/default/files/2026-09/PHSC%20Sample%20Plan%20&%20Checklist.pdf"
  ],
  "lists": {
   "A-BMGT-LLCR-1": {
@@ -2646,6 +2654,832 @@
     ]
    },
    "gap": "the audit says ENST252, which isn't in the catalog; ANSC252 (Diseases of Wildlife) is, so it's probably a typo"
+  },
+  "A-02022-8": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH120"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH140"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "PHYS121"
+     }
+    ]
+   }
+  },
+  "R-02022-7": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH120"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH140"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "PHYS121"
+     }
+    ]
+   }
+  },
+  "A-NEUR-STAT": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "PSYC200"
+     },
+     {
+      "kind": "course",
+      "course_id": "BIOM301"
+     },
+     {
+      "kind": "course",
+      "course_id": "EPIB315"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     },
+     {
+      "kind": "course",
+      "course_id": "DATA400"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT464"
+     }
+    ]
+   }
+  },
+  "A-PHSC-MATH": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH136"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-PHSC-SBS": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "EPIB315"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT400"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "SPHL100"
+     },
+     {
+      "kind": "course",
+      "course_id": "HLTH366"
+     },
+     {
+      "kind": "course",
+      "course_id": "EPIB301"
+     },
+     {
+      "kind": "course",
+      "course_id": "HLSA300"
+     },
+     {
+      "kind": "course",
+      "course_id": "MIEH300"
+     },
+     {
+      "kind": "course",
+      "course_id": "KNES320"
+     },
+     {
+      "kind": "course",
+      "course_id": "PHSC415"
+     },
+     {
+      "kind": "course",
+      "course_id": "PHSC450"
+     },
+     {
+      "kind": "course",
+      "course_id": "PHSC497"
+     }
+    ]
+   }
+  },
+  "A-SOCY-FR2": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "SOCY201"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT400"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "SOCY100"
+     },
+     {
+      "kind": "course",
+      "course_id": "SOCY202"
+     },
+     {
+      "kind": "course",
+      "course_id": "SOCY203"
+     },
+     {
+      "kind": "course",
+      "course_id": "SOCY230"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "SOCY200"
+       },
+       {
+        "kind": "course",
+        "course_id": "SOCY241"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-SDSC-BEN2": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH115"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH120"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH140"
+       }
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "Economics, Geographical Sciences, Psychology and Public Health tracks need MATH120 or higher."
+     }
+    ]
+   }
+  },
+  "A-AOSC-SUPP-1": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM131"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM132"
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM135"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM136"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-MSED-UPL3": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT410"
+     }
+    ]
+   },
+   "gap": "whether STAT410 counts"
+  },
+  "A-ENAE-CHEM3": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "CHEM131"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM271"
+     }
+    ]
+   }
+  },
+  "A-ENMT-CHEM3": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "CHEM131"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM271"
+     }
+    ]
+   }
+  },
+  "A-BIOE-CHEM": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM136"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM132"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM231"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM232"
+     }
+    ]
+   },
+   "gap": "CHEM136 as the usual lab"
+  },
+  "A-CHBE-CHEM": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM136"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM132"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM231"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM232"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM241"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM242"
+     }
+    ]
+   },
+   "gap": "CHEM136 as the usual lab"
+  },
+  "A-CMPE-ENEE": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "STAT400"
+       },
+       {
+        "kind": "course",
+        "course_id": "ENEE324"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE200"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE205"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE222"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE244"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE245"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE101"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "ENEE304"
+       },
+       {
+        "kind": "course",
+        "course_id": "ENEE322"
+       },
+       {
+        "kind": "course",
+        "course_id": "ENEE323"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE350"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE446"
+     }
+    ]
+   }
+  },
+  "A-AASP-MTHD1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "AAAS210"
+       },
+       {
+        "kind": "course",
+        "course_id": "AASP210"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "AAAS297"
+       },
+       {
+        "kind": "course",
+        "course_id": "AAAS395"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT100"
+       }
+      ]
+     }
+    ]
+   },
+   "gap": "STAT100 counted on the audit in place of AAAS297"
+  },
+  "A-AASP-MTD1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "AAAS210"
+       },
+       {
+        "kind": "course",
+        "course_id": "AASP210"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "AAAS297"
+       },
+       {
+        "kind": "course",
+        "course_id": "AAAS395"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT100"
+       }
+      ]
+     }
+    ]
+   },
+   "gap": "STAT100 counted on the audit in place of AAAS297"
+  },
+  "A-GVPT-MAJ2C": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "STAT100"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     },
+     {
+      "kind": "text",
+      "text": "Other courses on the department's Quantitative Skills list count too."
+     }
+    ]
+   },
+   "gap": "only STAT100, STAT400 and MATH141 are known to be on the Quantitative Skills list"
+  },
+  "A-GVPT-IRSR3": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "STAT100"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     },
+     {
+      "kind": "text",
+      "text": "Other courses on the department's Quantitative Skills list count too."
+     }
+    ]
+   },
+   "gap": "only STAT100, STAT400 and MATH141 are known to be on the Quantitative Skills list"
+  },
+  "A-IR-SR3": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "STAT100"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     },
+     {
+      "kind": "text",
+      "text": "Other courses on the department's Quantitative Skills list count too."
+     }
+    ]
+   },
+   "gap": "only STAT100, STAT400 and MATH141 are known to be on the Quantitative Skills list"
+  },
+  "A-GVPT-BSSR2": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "STAT100"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT400"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH141"
+       },
+       {
+        "kind": "text",
+        "text": "Other courses on the department's Quantitative Skills list count too."
+       }
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "A second Quantitative Skills course."
+     }
+    ]
+   },
+   "gap": "only STAT100, STAT400 and MATH141 are known to be on the Quantitative Skills list"
+  },
+  "A-ECON-XL": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "ECON3**",
+     "ECON4**"
+    ],
+    "credits": 3
+   }
+  },
+  "A-CMPE-CHEM3@09991": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "CHEM135"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM131"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM134"
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM131"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM132"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-BMGT-MAJB-4": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "BMGT302"
+       },
+       {
+        "kind": "course",
+        "course_id": "CMSC132"
+       },
+       {
+        "kind": "course",
+        "course_id": "INST326"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "BMGT402"
+       },
+       {
+        "kind": "course",
+        "course_id": "CMSC424"
+       },
+       {
+        "kind": "course",
+        "course_id": "INST327"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "BMGT403"
+     },
+     {
+      "kind": "course",
+      "course_id": "BMGT407"
+     }
+    ]
+   }
+  },
+  "A-ENEE-MAJ1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "ENEE150"
+       },
+       {
+        "kind": "course",
+        "course_id": "CMSC216"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE200"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE205"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE222"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE244"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE245"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE101"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE304"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE305"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE323"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE324"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE350"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE382"
+     }
+    ]
+   },
+   "gap": "ENEE150 as the usual course where CMSC216 was counted"
+  },
+  "A-CEOS-SUPP1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH120"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH136"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH140"
+       }
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "12 more credits of supporting courses, approved by a Geographical Sciences advisor."
+     }
+    ]
+   }
+  },
+  "A-CRPM-ARCH": {
+   "rule": {
+    "kind": "course",
+    "course_id": "ARCH409"
+   },
+   "gap": "asks for 6 credits of ARCH409, so it is repeated or taken for more credit"
   }
  },
  "text_only": {
@@ -2757,7 +3591,19 @@
   "CM13-THRY",
   "CM13-ALG",
   "CM13-ANAL",
-  "CM13-PROB"
+  "CM13-PROB",
+  "ENSP-PREQ",
+  "ENSP-CORW",
+  "ENSP-CORT",
+  "ENSP-CORD",
+  "ENSP-CORL",
+  "ENSP-CORV",
+  "ENSP-CORI",
+  "ENSP-CORX",
+  "ENSP-CORK",
+  "ENSP-CORB",
+  "ENSP-CORY",
+  "ENSP-CORJ"
  ],
  "tracks": [
   {
@@ -3354,7 +4200,25 @@
   ]
  },
  "certain": [
-  "A-SDSC-BEN1"
+  "A-SDSC-BEN1",
+  "A-AREC-FOUND2",
+  "A-AOSC-MATH1",
+  "A-AOSC-MATH2",
+  "A-CSED-MAJ1-1",
+  "A-ENSP-REQB-2",
+  "A-GEO-PHY-REQ",
+  "A-IMDM-C-CMSC",
+  "A-MATH-MLL1",
+  "A-MATH-MLL2",
+  "A-PHYS-UNIV-2",
+  "A-EDMA-CONT1",
+  "A-TTMA-CONT1",
+  "A-TTSC-CHEM1",
+  "A-TTSC-PHYS",
+  "A-CMPE-CMSC",
+  "A-BSIS-BK2",
+  "A-TAID-BK2",
+  "A-PLCY-BMK2"
  ],
  "requirements": {
   "_about": "Whole requirements to use in place of what the audit shows, read from the pages in 'sources'.",
@@ -4696,7 +5560,8 @@
   "_about": "Departments misspelled on the audits, or written another way.",
   "AASS": "AAAS",
   "BCSI": "BSCI",
-  "HSIT": "HIST"
+  "HSIT": "HIST",
+  "PSCY": "PSYC"
  },
  "first_parts": {
   "_about": "How the parts of a requirement combine when the audit only gives a count. pick: any one of the first N parts, plus the rest. always: the first N parts, plus enough of the rest to reach the count.",
@@ -4737,5 +5602,39 @@
     "Nuclear-Engineering-minor"
    ]
   }
+ },
+ "twins": {
+  "_about": "Courses UMD treats as the same: its 'Credit only granted for' notes allow just one of each group. 'always' are applied wherever an audit shows only the first; the rest only for lists named in 'certain'.",
+  "same": {
+   "CHEM131": [
+    "CHEM135",
+    "CHEM146"
+   ],
+   "CHEM132": [
+    "CHEM136",
+    "CHEM177"
+   ],
+   "MATH240": [
+    "MATH461",
+    "MATH341"
+   ],
+   "MATH241": [
+    "MATH340"
+   ],
+   "STAT100": [
+    "DATA100"
+   ],
+   "STAT400": [
+    "DATA400",
+    "ENEE324"
+   ],
+   "CMSC131": [
+    "CMSC133"
+   ]
+  },
+  "always": [
+   "CHEM131",
+   "CHEM132"
+  ]
  }
 }

@@ -89,12 +89,21 @@
      "kind": "all_of",
      "children": [
       {
-       "kind": "course",
-       "course_id": "EDHD390"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "EDHD390"
+        },
+        {
+         "kind": "course",
+         "course_id": "EDHD398"
+        }
+       ]
       },
       {
-       "kind": "course",
-       "course_id": "EDHD398"
+       "kind": "text",
+       "text": "3 courses in all. Some of these are taken more than once, or others are chosen with an advisor."
       }
      ],
      "label": "Pro-Seminar and Internship/Field Experience"

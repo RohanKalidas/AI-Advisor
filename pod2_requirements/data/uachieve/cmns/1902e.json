@@ -43,24 +43,15 @@
      "label": "Complete the following PHYS courses"
     },
     {
-     "kind": "any_of",
+     "kind": "all_of",
      "children": [
       {
-       "kind": "all_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "MATH140"
-        },
-        {
-         "kind": "course",
-         "course_id": "MATH141"
-        }
-       ]
+       "kind": "course",
+       "course_id": "MATH140"
       },
       {
-       "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+       "kind": "course",
+       "course_id": "MATH141"
       }
      ],
      "label": "Math Requirements"

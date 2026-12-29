@@ -97,8 +97,17 @@
      "label": "Professional Courses"
     },
     {
-     "kind": "course",
-     "course_id": "TLPL478A"
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL478A"
+      },
+      {
+       "kind": "text",
+       "text": "Take TLPL478A 2 times."
+      }
+     ]
     }
    ]
   },

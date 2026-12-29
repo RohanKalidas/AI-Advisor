@@ -701,10 +701,11 @@ class Planner:
         terms = _terms_between(req.start_term, req.effective_graduation_term)
 
         def plannable(cid):
-            """Worth choosing: in the catalog, offered in the window, no unparsed or permission prerequisite."""
+            """Worth choosing: in the catalog, offered in the window, and its prerequisites can be read and reached."""
             course = self.courses.get(cid)
             return (course is not None and not _has_other(course.prereq_tree)
-                    and any(_offer_rank(course, t, terms) in (0, 1) for t in terms))
+                    and any(_offer_rank(course, t, terms) in (0, 1) for t in terms)
+                    and not _dead_end(cid, self.courses, have))
 
         applies = [r for r in self.requirements if r.program is None or r.program in profile.programs]
         known = {r.program for r in self.requirements}

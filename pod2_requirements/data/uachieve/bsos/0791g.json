@@ -12,8 +12,17 @@
      "kind": "all_of",
      "children": [
       {
-       "kind": "course",
-       "course_id": "STAT100"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT100"
+        },
+        {
+         "kind": "course",
+         "course_id": "DATA100"
+        }
+       ]
       },
       {
        "kind": "course",
@@ -47,7 +56,7 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
  },
  {
   "requirement_id": "social-data-science-sociology-benchmark-ii-courses-sociology",
@@ -62,7 +71,7 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
  },
  {
   "requirement_id": "social-data-science-sociology-core-courses",

@@ -82,7 +82,7 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
  },
  {
   "requirement_id": "international-relations-b-a-international-relations-major-courses",
@@ -511,8 +511,18 @@
        "min_grade": "C-"
       },
       {
+       "kind": "course",
+       "course_id": "STAT400",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141",
+       "min_grade": "C-"
+      },
+      {
        "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+       "text": "Other courses on the department's Quantitative Skills list count too."
       }
      ],
      "label": "Complete 1 Quantitative Skills course"

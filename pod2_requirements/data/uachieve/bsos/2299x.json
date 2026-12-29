@@ -139,10 +139,10 @@
      "label": "Complete 1 Biology course with a grade of C- or higher"
     },
     {
-     "kind": "any_of",
+     "kind": "all_of",
      "children": [
       {
-       "kind": "all_of",
+       "kind": "any_of",
        "children": [
         {
          "kind": "course",
@@ -151,14 +151,35 @@
         },
         {
          "kind": "course",
-         "course_id": "CHEM132",
+         "course_id": "CHEM135",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM146",
          "min_grade": "C-"
         }
        ]
       },
       {
-       "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM132",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM136",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM177",
+         "min_grade": "C-"
+        }
+       ]
       }
      ],
      "label": "Complete 1 CHEM set with a grade of C- or higher"
@@ -255,7 +276,7 @@
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
-  "allow_overlap": false
+  "allow_overlap": true
  },
  {
   "requirement_id": "ensp-marine-and-coastal-management-marine-and-coastal-management-required-courses",

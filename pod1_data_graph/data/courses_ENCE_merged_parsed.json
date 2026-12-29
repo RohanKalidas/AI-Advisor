@@ -3683,26 +3683,43 @@
       "additional_info": "Or students who have taken courses with comparable content may contact the department."
     },
     "prereq_tree": {
-      "kind": "all_of",
+      "kind": "any_of",
       "course_id": null,
       "min_grade": null,
       "concurrent_ok": false,
       "children": [
         {
-          "kind": "course",
-          "course_id": "ENCE302",
+          "kind": "all_of",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
-          "children": [],
+          "children": [
+            {
+              "kind": "course",
+              "course_id": "ENCE302",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            },
+            {
+              "kind": "course",
+              "course_id": "ENCE360",
+              "min_grade": null,
+              "concurrent_ok": false,
+              "children": [],
+              "text": null
+            }
+          ],
           "text": null
         },
         {
-          "kind": "course",
-          "course_id": "ENCE360",
+          "kind": "other",
+          "course_id": null,
           "min_grade": null,
           "concurrent_ok": false,
           "children": [],
-          "text": null
+          "text": "students who have taken courses with comparable content may contact the department"
         }
       ],
       "text": null

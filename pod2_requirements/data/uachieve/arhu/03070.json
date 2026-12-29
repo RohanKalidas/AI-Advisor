@@ -1666,28 +1666,37 @@
        "kind": "all_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "GERS101"
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "GERS101"
+          },
+          {
+           "kind": "course",
+           "course_id": "GERS102"
+          },
+          {
+           "kind": "course",
+           "course_id": "GERS201"
+          },
+          {
+           "kind": "course",
+           "course_id": "GERS202"
+          },
+          {
+           "kind": "course",
+           "course_id": "GERS301"
+          },
+          {
+           "kind": "course",
+           "course_id": "GERS302"
+          }
+         ]
         },
         {
-         "kind": "course",
-         "course_id": "GERS102"
-        },
-        {
-         "kind": "course",
-         "course_id": "GERS201"
-        },
-        {
-         "kind": "course",
-         "course_id": "GERS202"
-        },
-        {
-         "kind": "course",
-         "course_id": "GERS301"
-        },
-        {
-         "kind": "course",
-         "course_id": "GERS302"
+         "kind": "text",
+         "text": "24 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
         }
        ]
       }
