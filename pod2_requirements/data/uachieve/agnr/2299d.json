@@ -1,0 +1,478 @@
+[
+ {
+  "requirement_id": "ensp-environmental-economics-environmental-economics-core-requirements",
+  "name": "ENSP - Environmental Economics: Environmental Economics Core Requirements",
+  "category": "major",
+  "program": "ENSP-Environmental-Economics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP101"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP102"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP400"
+      }
+     ],
+     "label": "ENSP"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENSP305",
+      "ENSP306",
+      "ENSP330",
+      "ENSP340",
+      "ENSP342",
+      "ENSP350",
+      "ENSP370"
+     ],
+     "n": 1,
+     "label": "Applied Science"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Calculus"
+    },
+    {
+     "kind": "text",
+     "text": "Statistics (1 course). STAT400 would count, but the audit didn't list the other choices.",
+     "label": "Statistics"
+    },
+    {
+     "kind": "n_of",
+     "n": 4,
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI161"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI106"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AOSC200"
+        },
+        {
+         "kind": "course",
+         "course_id": "AOSC201"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST200"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOG201"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG211"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL100"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL110"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL120"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL110"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC240"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC241"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON200"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG130"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG140"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG202"
+      }
+     ],
+     "label": "4 courses from the 5 categories below"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-environmental-economics-choose-one-economics-foundation",
+  "name": "ENSP - Environmental Economics: Choose one economics foundation",
+  "category": "major",
+  "program": "ENSP-Environmental-Economics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "label": "Environmental Economics - Economics Foundation Track 1",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH141"
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "STAT400"
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON201"
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON326"
+        }
+       ],
+       "label": "Track 1"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Environmental Economics - Economics Foundation Track 2",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH141"
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON201"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ECON230"
+          },
+          {
+           "kind": "course",
+           "course_id": "BMGT230"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "AREC326"
+        }
+       ],
+       "label": "Track 2"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-environmental-economics-environmental-economics-restricted-electives-inside-electives",
+  "name": "ENSP - Environmental Economics: Environmental Economics Restricted Electives Inside Electives",
+  "category": "major",
+  "program": "ENSP-Environmental-Economics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "n_of",
+     "n": 4,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AREC446"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC453"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AREC454"
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON484"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC455"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC456"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AREC481"
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON481"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON454"
+      }
+     ],
+     "label": "Complete Four"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "AREC365",
+      "AREC382",
+      "ENSP305",
+      "AREC430",
+      "AREC433",
+      "AREC445",
+      "AREC489L",
+      "AREC422",
+      "ECON422",
+      "ECON456"
+     ],
+     "n": 1,
+     "label": "Complete One"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-environmental-economics-environmental-economics-restricted-electives-outside-economics",
+  "name": "ENSP - Environmental Economics: Environmental Economics Restricted Electives Outside Economics 12 credits in 1 Supporting Area below",
+  "category": "major",
+  "program": "ENSP-Environmental-Economics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ANTH450",
+      "GEOG342",
+      "GEOG331",
+      "GEOG372",
+      "GEOG373",
+      "GEOG431",
+      "GEOG435",
+      "GEOG437",
+      "GEOG442",
+      "GVPT200",
+      "GVPT306",
+      "HIST405",
+      "SOCY305",
+      "SOCY333",
+      "SOCY410"
+     ],
+     "credits": 12.0,
+     "label": "Area 1 - Social Science"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "CHEM231",
+      "CHEM232",
+      "ENST413",
+      "ENST423",
+      "ENST440",
+      "ENST441",
+      "ENST451",
+      "GEOL340",
+      "GEOL341",
+      "GEOL452",
+      "LARC450"
+     ],
+     "credits": 12.0,
+     "label": "Area 2- Earth Science"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BSCI207",
+      "BSCI361",
+      "BSCI363",
+      "BSCI366",
+      "BSCI370",
+      "BSCI374",
+      "BSCI460",
+      "BSCI461",
+      "BSCI462",
+      "BSCI463",
+      "BSCI473",
+      "ENST373",
+      "ENST450",
+      "ENST460",
+      "ENST461",
+      "ENST479"
+     ],
+     "credits": 12.0,
+     "label": "Area 3- Life Science"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "MATH240",
+      "MATH241",
+      "ECON321",
+      "ECON414",
+      "ECON415",
+      "ECON422",
+      "ECON425"
+     ],
+     "credits": 12.0,
+     "label": "Area 4- Prep for Graduate Work"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

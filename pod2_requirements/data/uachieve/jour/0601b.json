@@ -1,0 +1,409 @@
+[
+ {
+  "requirement_id": "journalism-broadcast-news-abstract-thinking-choose-one-option",
+  "name": "Journalism - Broadcast News: Abstract thinking: choose one option",
+  "category": "major",
+  "program": "Journalism-Broadcast-News-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "label": "[JOUR] Abstract Thinking - Statistics",
+     "children": [
+      {
+       "kind": "text",
+       "text": "1 course, chosen with an advisor. STAT400 would count, but the audit didn't list the other choices."
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "[JOUR] Abstract Thinking Math Option",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH140"
+          },
+          {
+           "kind": "course",
+           "course_id": "CMSC131"
+          }
+         ]
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "[JOUR] Abstract Thinking Math and Foreign Language Combination Option",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "text",
+         "text": "Combination Option (2 courses). CMSC131 and CMSC250 would count, but the audit didn't list the other choices.",
+         "label": "Combination Option"
+        },
+        {
+         "kind": "text",
+         "text": "At least 6 credits in total for this requirement."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "journalism-broadcast-news-requirements-outside-the-college",
+  "name": "Journalism - Broadcast News: [JOUR] Requirements Outside the College",
+  "category": "major",
+  "program": "Journalism-Broadcast-News-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "COMM107",
+      "ARCH403",
+      "BSST340",
+      "COMM107A",
+      "COMM107B",
+      "COMM107C",
+      "COMM200",
+      "CPBE225",
+      "HLTH420",
+      "INAG110",
+      "INAG110S",
+      "JOUR130",
+      "LARC330",
+      "THET285"
+     ],
+     "n": 1,
+     "label": "Public Speaking Requirement"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "SOCY100"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY105"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC100"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC221"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH260"
+      }
+     ],
+     "label": "Social Science Requirement"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "HIST200"
+      },
+      {
+       "kind": "course",
+       "course_id": "HIST201"
+      }
+     ],
+     "label": "United States History Requirement"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ECON200"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON201"
+      }
+     ],
+     "label": "Economics Requirement"
+    },
+    {
+     "kind": "course",
+     "course_id": "GVPT170",
+     "label": "Government and Politics Requirement"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "journalism-broadcast-news-upper-level-requirement",
+  "name": "Journalism - Broadcast News: [JOUR] Upper-Level Requirement",
+  "category": "major",
+  "program": "Journalism-Broadcast-News-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "[JOUR] Upper-Level Requirement (27 credits)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "journalism-broadcast-news-concentration",
+  "name": "Journalism - Broadcast News: [JOUR] Concentration",
+  "category": "major",
+  "program": "Journalism-Broadcast-News-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Concentration: 12 credits of 300- or 400-level courses in one area outside JOUR and COMM, taken for a letter grade."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "journalism-broadcast-news-upper-level-electives",
+  "name": "Journalism - Broadcast News: [JOUR] Upper Level Electives",
+  "category": "major",
+  "program": "Journalism-Broadcast-News-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "text",
+       "text": "6 credits of UL electives must be 300/400-level courses from departments outside of COMM or JOUR, but can be taken for either a regular A-F grade or pass/fail. Experiential learning courses, including those in other departments, must be approved by JOUR for the student to receive credit. (6 credits)"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "JOUR321"
+        },
+        {
+         "kind": "course",
+         "course_id": "JOUR410"
+        },
+        {
+         "kind": "course",
+         "course_id": "JOUR470"
+        }
+       ],
+       "label": "6 credits from JOUR321-389, JOUR410-469, 470-479"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 12 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "journalism-broadcast-news-broadcast-news",
+  "name": "Journalism - Broadcast News: [JOUR] Broadcast News",
+  "category": "major",
+  "program": "Journalism-Broadcast-News-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "JOUR347"
+    },
+    {
+     "kind": "course",
+     "course_id": "JOUR360"
+    },
+    {
+     "kind": "course",
+     "course_id": "JOUR361"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "journalism-broadcast-news-major-courses",
+  "name": "Journalism - Broadcast News: [JOUR] Major Courses",
+  "category": "major",
+  "program": "Journalism-Broadcast-News-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "JOUR152"
+      },
+      {
+       "kind": "course",
+       "course_id": "JOUR200"
+      },
+      {
+       "kind": "course",
+       "course_id": "JOUR201"
+      },
+      {
+       "kind": "course",
+       "course_id": "JOUR320"
+      },
+      {
+       "kind": "course",
+       "course_id": "JOUR352"
+      },
+      {
+       "kind": "course",
+       "course_id": "JOUR396"
+      },
+      {
+       "kind": "course",
+       "course_id": "JOUR402"
+      }
+     ],
+     "label": "Journalism major course work"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "JOUR347",
+      "JOUR370"
+     ],
+     "credits": 3.0,
+     "label": "Visual Media"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "JOUR202",
+      "JOUR347",
+      "JOUR360",
+      "JOUR370",
+      "JOUR371"
+     ],
+     "credits": 3.0,
+     "label": "Exploration"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "JOUR410-469"
+     ],
+     "credits": 3.0,
+     "label": "Journalism Society"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "JOUR321-389"
+     ],
+     "credits": 6.0,
+     "label": "Journalism Skills"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "JOUR470-479"
+     ],
+     "credits": 3.0,
+     "label": "Journalism Research Methods"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "JOUR325",
+      "JOUR327",
+      "JOUR328F",
+      "JOUR328N",
+      "JOUR328R",
+      "JOUR353",
+      "JOUR355",
+      "JOUR357",
+      "JOUR362",
+      "JOUR364",
+      "JOUR367",
+      "JOUR368E",
+      "JOUR368K"
+     ],
+     "credits": 3.0,
+     "label": "Journalism Capstone Experience"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "JOUR321-389",
+      "JOUR410-469",
+      "JOUR470-479"
+     ],
+     "credits": 3.0,
+     "label": "Additional Journalism Skills, Society or Research Methods"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "journalism-broadcast-news-liberal-arts-requirement",
+  "name": "Journalism - Broadcast News: [JOUR] Liberal Arts Requirement",
+  "category": "major",
+  "program": "Journalism-Broadcast-News-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "At least 65 credits of liberal arts and sciences courses."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

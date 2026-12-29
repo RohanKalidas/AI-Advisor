@@ -1,0 +1,357 @@
+[
+ {
+  "requirement_id": "mechanical-engineering-professional-writing-for-engineering-majors",
+  "name": "Mechanical Engineering: Professional Writing for Engineering Majors",
+  "category": "major",
+  "program": "Mechanical-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ENGL39*"
+   ],
+   "n": 1,
+   "label": "Complete a Fundamental Studies Professional Writing course. (FSPW)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "mechanical-engineering-basic-sciences",
+  "name": "Mechanical Engineering: Basic Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Mechanical-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM135",
+       "min_grade": "C-",
+       "label": "Chemistry"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM134",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Chemistry (Completed CHEM131 & CHEM134)"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS270",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS271",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Physics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH241",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH246",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Math"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mechanical-engineering-engineering-sciences",
+  "name": "Mechanical Engineering: Engineering Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Mechanical-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENES100",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES102",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES220",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES221",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES232",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Engineering"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mechanical-engineering-major-courses",
+  "name": "Mechanical Engineering: Major Courses (Minimum grade of C-)",
+  "category": "major",
+  "program": "Mechanical-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENES200",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE200",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENME202",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE202",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENME272",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENME414",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "ENME331",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENME332",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENME350",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENME351",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENME361",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENME371",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENME382",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENME392",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENME400",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENME462",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENME472",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "ENME Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mechanical-engineering-technical-electives-15-credits-from-any",
+  "name": "Mechanical Engineering: Technical Electives (Minimum grade of C-) 15 credits from any Mechanical Engineering Technical Electives",
+  "category": "major",
+  "program": "Mechanical-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ENME489",
+    "ENME401",
+    "ENME406",
+    "ENME407",
+    "ENME408",
+    "ENME410",
+    "ENME413",
+    "ENME416",
+    "ENME420",
+    "ENME421",
+    "ENME422",
+    "ENME423",
+    "ENME424",
+    "ENME425",
+    "ENME426",
+    "ENME427",
+    "ENME430",
+    "ENME431",
+    "ENME432",
+    "ENME433",
+    "ENME434",
+    "ENME435",
+    "ENME436",
+    "ENME440",
+    "ENME441",
+    "ENME442",
+    "ENME444",
+    "ENME445",
+    "ENME454",
+    "ENME460",
+    "ENME461",
+    "ENME464",
+    "ENME465",
+    "ENME466",
+    "ENME470",
+    "ENME467",
+    "ENME473",
+    "ENME474",
+    "ENME484",
+    "ENME480",
+    "ENME481",
+    "ENME483",
+    "ENME485",
+    "ENME486",
+    "ENME488",
+    "ENRE447",
+    "ENRE489G",
+    "ENAE324",
+    "MATH430",
+    "MATH461",
+    "MATH462",
+    "MATH463",
+    "MATH464",
+    "PHYS420"
+   ],
+   "credits": 15.0,
+   "min_grade": "C-"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

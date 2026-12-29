@@ -1,0 +1,440 @@
+[
+ {
+  "requirement_id": "ensp-society-and-environmental-issues-society-and-environmental-issues-core-requirements",
+  "name": "ENSP - Society & Environmental Issues: Society and Environmental Issues Core Requirements",
+  "category": "major",
+  "program": "ENSP-Society-and-Environmental-Issues-major",
+  "catalog_year": 2025,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP101",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP102",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP400",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete the following ENSP courses with a grade of C- or higher."
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENSP305",
+      "ENSP306",
+      "ENSP330",
+      "ENSP340",
+      "ENSP342",
+      "ENSP350",
+      "ENSP370"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete 1 Applied Science and Policy course with a grade of C- or higher"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Complete 1 Calculus course with a grade of C- or higher"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "SOCY201",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "BIOM301",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON230",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG306",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC200",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 Statistics course with a grade of C- or higher."
+    },
+    {
+     "kind": "n_of",
+     "n": 2,
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180",
+           "min_grade": "C-"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI161",
+           "min_grade": "C-"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI160",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI106",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AOSC200",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AOSC201",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST200",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOG201",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG211",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL100",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL110",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL120",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL110",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Complete 2 courses from the 3 categories below with a grade of C- or higher."
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AREC240",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AREC241",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOG100",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG130",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG140",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG202",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Complete 1 course from EACH category below with a with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-society-and-environmental-issues-society-and-environmental-issues-requirements",
+  "name": "ENSP - Society & Environmental Issues: Society and Environmental Issues Requirements",
+  "category": "major",
+  "program": "ENSP-Society-and-Environmental-Issues-major",
+  "catalog_year": 2025,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "SOCY100",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "SOCY105",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY202",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY203",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "SOCY305",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "SOCY405",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY441",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete the following courses with a grade of C- or higher."
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "SOCY415",
+      "SOCY431",
+      "SOCY498"
+     ],
+     "n": 2,
+     "label": "Select two"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "SOCY230"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY410"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY411"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY412"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY399"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY386"
+      }
+     ],
+     "label": "Select one"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GVPT200"
+      },
+      {
+       "kind": "course",
+       "course_id": "GVPT273"
+      },
+      {
+       "kind": "course",
+       "course_id": "GVPT306"
+      },
+      {
+       "kind": "course",
+       "course_id": "GVPT417"
+      }
+     ],
+     "label": "Select one (gvpt)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-society-and-environmental-issues-society-and-environmental-issues-restricted-electives",
+  "name": "ENSP - Society & Environmental Issues: Society and Environmental Issues Restricted Electives",
+  "category": "major",
+  "program": "ENSP-Society-and-Environmental-Issues-major",
+  "catalog_year": 2025,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ANTH448F",
+      "ANTH450",
+      "ANTH468L",
+      "ANTH468O",
+      "ANTH469P",
+      "AREC345",
+      "AREC365",
+      "ENST440",
+      "FGSM340",
+      "FGSM370",
+      "FGSM398",
+      "GEOG330",
+      "GEOG331",
+      "GEOG332",
+      "GEOG415",
+      "GEOG431",
+      "GEOG435",
+      "GVPT306",
+      "GVPT417",
+      "HIST405",
+      "HIST408F",
+      "LARC461",
+      "PUAF302",
+      "PUAF311",
+      "PUAF313",
+      "PUAF388D",
+      "PUAF388G",
+      "URSP372",
+      "ANTH222",
+      "ANTH266",
+      "ANTH298C",
+      "ARCH271",
+      "ARCH289I",
+      "AREC200",
+      "CMLT270",
+      "GVPT200",
+      "GVPT273",
+      "PUAF201",
+      "URSP250"
+     ],
+     "credits": 12.0,
+     "min_grade": "C-"
+    },
+    {
+     "kind": "text",
+     "text": "Complete 12 credits including at least 9 credits at the 300 or 400 level with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

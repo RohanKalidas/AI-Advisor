@@ -1,0 +1,106 @@
+[
+ {
+  "requirement_id": "human-development-human-development-required-courses",
+  "name": "Human Development: Human Development - Required Courses",
+  "category": "major",
+  "program": "Human-Development-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "EDHD200"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD201"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD320"
+      }
+     ],
+     "label": "Gateway Courses"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "EDHD306"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "QMMS251"
+        },
+        {
+         "kind": "course",
+         "course_id": "QMMS451"
+        }
+       ]
+      }
+     ],
+     "label": "Statistics Requirements"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "EDHD411",
+      "EDHD412",
+      "EDHD413",
+      "EDHD440",
+      "EDHD460"
+     ],
+     "n": 3,
+     "label": "CORE Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "EDHD221",
+      "EDHD230",
+      "EDHD231",
+      "EDHD241",
+      "EDHD251",
+      "EDHD310",
+      "EDHD400",
+      "EDHD402",
+      "EDHD405",
+      "EDHD414",
+      "EDHD420",
+      "EDHD421",
+      "EDHD425",
+      "EDHD430",
+      "EDHD488"
+     ],
+     "n": 4,
+     "label": "Human Development Electives"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "EDHD390"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD398"
+      }
+     ],
+     "label": "Pro-Seminar and Internship/Field Experience"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

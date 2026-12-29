@@ -12,7 +12,9 @@ Never log audit text or the parsed profile: they are student records.
 from __future__ import annotations
 
 import io
+import json
 import re
+from pathlib import Path
 
 from contract import StudentProfile, TakenCourse
 
@@ -51,7 +53,12 @@ _TRACKS = {
     "quantum information": "CS-quantum-information",
 }
 
-# Majors with degree rules: audit title -> (program, {track name: program}). Any other major is still
+# Every program uAchieve has, by the code on the audit: {"2204S": {"name": "Economics - B.S.", "programs":
+# ["Economics-B-S-major"], ...}}. Written by pod2_requirements/from_uachieve.py. `programs` is empty for
+# programs without set requirements.
+PROGRAMS = json.loads((Path(__file__).resolve().parents[1] / "pod2_requirements" / "programs.json").read_text(encoding="utf-8"))
+
+# Majors to recognize by title when the audit's code isn't known: audit title -> (program, {track name: program}). Any other major is still
 # read, named after its title ("Biological-Sciences-major"), and noted as not having rules yet.
 _MAJORS = {
     "mathematics": ("MATH-major", {
@@ -108,6 +115,11 @@ def _program(lines: list[str], text: str) -> tuple[list[str], list[str]]:
     code_m = _PROGRAM_CODE.search(text)
     code = code_m.group(1).upper() if code_m else ""
 
+    known = PROGRAMS.get(code)
+    if known and known["programs"]:
+        return list(known["programs"]), []
+    if known:
+        return [f"{_slug(known['name'])}-major"], [f"{known['name']} has no set requirements to plan from: {known['note']}"]
     if not (title.lower().startswith("computer science") or code in _CODE_TRACKS):
         return _other_major(title)
 
@@ -122,6 +134,10 @@ def _program(lines: list[str], text: str) -> tuple[list[str], list[str]]:
     return programs, ["CS track not found on the audit, so only the CS major was read"]
 
 
+def _slug(name: str) -> str:
+    return re.sub(r"[^A-Za-z]+", "-", name).strip("-")
+
+
 def _other_major(title: str) -> tuple[list[str], list[str]]:
     """A major other than CS, from the audit's title line ("Mathematics - Applied Mathematics Track")."""
     if not title or re.search(r"\d", title):
@@ -130,8 +146,7 @@ def _other_major(title: str) -> tuple[list[str], list[str]]:
     major = re.sub(r"\s+major$", "", major, flags=re.I)
     known = _MAJORS.get(major.lower())
     if not known:
-        slug = re.sub(r"[^A-Za-z]+", "-", major).strip("-")
-        return [f"{slug}-major"], [f"TerpAdvisr doesn't have the {major} degree requirements yet. Course and "
+        return [f"{_slug(major)}-major"], [f"TerpAdvisr doesn't have the {major} degree requirements yet. Course and "
                                    "eligibility questions work, but a plan will only cover Gen Eds"]
     program, tracks = known
     for name, track in tracks.items():

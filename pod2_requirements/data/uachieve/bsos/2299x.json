@@ -1,0 +1,464 @@
+[
+ {
+  "requirement_id": "ensp-marine-and-coastal-management-marine-and-coastal-management-core-requirements",
+  "name": "ENSP - Marine & Coastal Management: Marine and Coastal Management Core Requirements",
+  "category": "major",
+  "program": "ENSP-Marine-and-Coastal-Management-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP101",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP102",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP400",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete the following ENSP courses with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP305",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP306",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP330",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP340",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP350",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP370",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete the following ENSP courses with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Complete 1 Calculus course with a grade of C- or higher"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BIOM301",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG306",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 Statistics course with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180",
+           "min_grade": "C-"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI161",
+           "min_grade": "C-"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI160",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI106",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 Biology course with a grade of C- or higher"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM132",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Complete 1 CHEM set with a grade of C- or higher"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOG201",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG211",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AOSC200",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AOSC201",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Complete 2 Earth Science sets with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AREC240",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC241",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON200",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 Economics course with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG130",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG156",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG170",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG172",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 GEOG courses with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-marine-and-coastal-management-marine-and-coastal-management-required-courses",
+  "name": "ENSP - Marine & Coastal Management: Marine and Coastal Management Required Courses",
+  "category": "major",
+  "program": "ENSP-Marine-and-Coastal-Management-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "AOSC375",
+           "min_grade": "C-"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOL375",
+           "min_grade": "C-"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "ENSP342",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG441",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST450",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Upper Level Requirements Complete with a grade of C- or higher"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOG272",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG373",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Technical Requirements Complete with a grade of C- or higher."
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP386",
+       "min_grade": "C-",
+       "label": "Complete ENSP386 with a grade of C- or higher"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 8 courses in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-marine-and-coastal-management-marine-and-coastal-management-restricted-electives",
+  "name": "ENSP - Marine & Coastal Management: Marine and Coastal Management Restricted Electives",
+  "category": "major",
+  "program": "ENSP-Marine-and-Coastal-Management-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "n_of",
+     "n": 2,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AOSC400",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AOSC401",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI375",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI473",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST200",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST314",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST373",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOG340",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL340",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG472",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG473",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL452",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL453",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Coastal Science Complete 2 courses with a grade of C- or higher."
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ANTH450",
+      "ANTH454",
+      "AREC453",
+      "AREC454",
+      "AREC455",
+      "ENSP330",
+      "ENSP340",
+      "GEOG415",
+      "GEOG431"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Management Complete 1 course with a grade of C- or higher."
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "CHEM231",
+      "CHEM232",
+      "PHYS141",
+      "ANTH450",
+      "ANTH454",
+      "AREC453",
+      "AREC454",
+      "AREC455",
+      "ENSP330",
+      "ENSP340",
+      "GEOG415",
+      "GEOG431"
+     ],
+     "credits": 9.0,
+     "label": "The rest of the requirement"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

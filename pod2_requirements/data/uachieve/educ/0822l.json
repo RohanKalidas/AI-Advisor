@@ -1,0 +1,365 @@
+[
+ {
+  "requirement_id": "early-childhood-education-gateway-courses",
+  "name": "Early Childhood Education: Gateway Courses",
+  "category": "major",
+  "program": "Early-Childhood-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH212"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH213"
+      }
+     ],
+     "label": "Mathematics"
+    },
+    {
+     "kind": "text",
+     "text": "A physical science course with its lab (it can also be the Gen Ed natural science lab).",
+     "label": "Physical Science and Lab ***CHECK ON PULLING IN FROM GEN ED***"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "patterns": [
+        "ANTH***",
+        "BSCI***",
+        "ENST***",
+        "PLSC***"
+       ],
+       "include": [
+        "BSCI124",
+        "BSCI125",
+        "CHEM104"
+       ],
+       "credits": 4.0
+      },
+      {
+       "kind": "text",
+       "text": "Also accepted: ****"
+      }
+     ],
+     "label": "Biological Science and Lab ***CHECK ON PULLING IN FROM GEN ED***"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "early-childhood-education-pre-professional-content-requirements",
+  "name": "Early Childhood Education: Pre-Professional Content Requirements",
+  "category": "major",
+  "program": "Early-Childhood-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "EDHD220",
+     "min_grade": "B-",
+     "label": "Field Experience (Must earn B- or higher)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "EDHD210"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDSP211"
+      }
+     ],
+     "label": "Foundations of Early Childhood Ed **These courses are co-requisites"
+    },
+    {
+     "kind": "course",
+     "course_id": "HESP202",
+     "label": "Intro to Hearing and Speech Sciences"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL360"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL250"
+      }
+     ],
+     "label": "Foundation of Education"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "MUED155",
+      "ARTT100",
+      "ARTT110",
+      "ARTH221",
+      "EDCI246",
+      "TLPL202",
+      "EDCI301",
+      "TLPL331",
+      "THET222"
+     ],
+     "n": 1,
+     "label": "Creative Arts"
+    },
+    {
+     "kind": "course",
+     "course_id": "PSYC100",
+     "label": "Intro to Psychology"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "SOCY100"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY105"
+      }
+     ],
+     "label": "Sociology"
+    },
+    {
+     "kind": "course",
+     "course_id": "HIST200",
+     "label": "U.S. History before 1865"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT100"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Statistics"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "early-childhood-education-professional-program",
+  "name": "Early Childhood Education: Professional Program",
+  "category": "major",
+  "program": "Early-Childhood-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "EDSP420"
+        },
+        {
+         "kind": "course",
+         "course_id": "EDHD434"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD425"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD314"
+      }
+     ],
+     "label": "Semester I (Fall only)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "EDSP430"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP433"
+          }
+         ]
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "EDHD415"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDHD424"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD431"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDSP423"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDSP315"
+      }
+     ],
+     "label": "Semester II (Spring only)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "EDHD322"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD323"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD441"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD442"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD443"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD444"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDSP321"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDSP417"
+      }
+     ],
+     "label": "Semester III (Fall only)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "EDHD437"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD432"
+      }
+     ],
+     "label": "Semester IV (Spring only)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "early-childhood-education-choose-one-track",
+  "name": "Early Childhood Education: Choose one track",
+  "category": "major",
+  "program": "Early-Childhood-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "label": "Early Childhood - Track I Birth through 5 Years",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "EDSP430"
+        },
+        {
+         "kind": "course",
+         "course_id": "EDSP433"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Early Childhood - Track II Preschool through 3rd grade",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "EDHD415"
+        },
+        {
+         "kind": "course",
+         "course_id": "EDHD424"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

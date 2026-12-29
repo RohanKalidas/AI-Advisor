@@ -1,0 +1,164 @@
+[
+ {
+  "requirement_id": "music-professional-voice-freshman-orientation-requirement",
+  "name": "Music (Professional) - Voice: ARHU Freshman Orientation Requirement",
+  "category": "major",
+  "program": "Music-Professional-Voice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-voice-major-performance-area",
+  "name": "Music (Professional) - Voice: Major Performance Area",
+  "category": "major",
+  "program": "Music-Professional-Voice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "MUSP119B",
+      "MUSP120B",
+      "MUSP217B",
+      "MUSP218B",
+      "MUSP315B",
+      "MUSP316B",
+      "MUSP419B",
+      "MUSP420B"
+     ],
+     "n": 1,
+     "label": "Lessons 18 credits chosen from"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MUSC123"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC126"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC127"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC226"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC227"
+      }
+     ],
+     "label": "Diction and Movements Courses - 5 credits"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC379",
+     "label": "Opera Workshop"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "MUSC329+"
+     ],
+     "n": 1,
+     "label": "8 credits of Ensemble"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-voice-major-academic-area",
+  "name": "Music (Professional) - Voice: Major Academic Area",
+  "category": "major",
+  "program": "Music-Professional-Voice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "MUSC4**"
+   ],
+   "include": [
+    "MUSC102",
+    "MUSC103",
+    "MUSC202",
+    "MUSC150",
+    "MUSC151",
+    "MUSC250",
+    "MUSC251",
+    "MUSC260",
+    "MUSC360",
+    "MUSC361",
+    "MUSC450",
+    "MUSC490",
+    "MUSC443",
+    "MUSC400V"
+   ],
+   "credits": 43.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-voice-music-world-language-requirement",
+  "name": "Music (Professional) - Voice: Music World Language Requirement",
+  "category": "major",
+  "program": "Music-Professional-Voice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ITAL103",
+      "FREN103",
+      "GERS103"
+     ],
+     "n": 2
+    },
+    {
+     "kind": "text",
+     "text": "Complete the equivalent of 1 semester each of 2 different langues chosen from Italian, French or German at the accelerated elementary level (103.)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-voice-music-performance-attendance",
+  "name": "Music (Professional) - Voice: Music Performance Attendance",
+  "category": "major",
+  "program": "Music-Professional-Voice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "MUSC099+"
+   ],
+   "n": 6,
+   "label": "Music Performance Attendance"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

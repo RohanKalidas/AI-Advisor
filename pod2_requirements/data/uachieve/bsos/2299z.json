@@ -1,0 +1,511 @@
+[
+ {
+  "requirement_id": "ensp-culture-and-environment-culture-and-environment-core-requirements",
+  "name": "ENSP - Culture and Environment: ENSP: Culture and Environment Core Requirements",
+  "category": "major",
+  "program": "ENSP-Culture-and-Environment-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP101",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP102",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP400",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete the following ENSP courses with a grade of C- or higher."
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENSP305",
+      "ENSP306",
+      "ENSP330",
+      "ENSP340",
+      "ENSP342",
+      "ENSP350",
+      "ENSP370"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete 1 Applied Science and Policy course with a with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Complete 1 Calculus course with a grade of C- or higher"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BIOM301",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON230",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG306",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC200",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY201",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 Statistics course with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-culture-and-environment-culture-and-environment-core-sciences",
+  "name": "ENSP - Culture and Environment: ENSP: Culture and Environment Core Sciences",
+  "category": "major",
+  "program": "ENSP-Culture-and-Environment-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "n_of",
+   "n": 4,
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI180",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI161",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI160",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Biology: Complete BSCI160 & 161 with a grade of C- or higher."
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM131",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM132",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "General Chemistry I: Complete CHEM131 & 132 with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENST200",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "GEOL100",
+           "min_grade": "C-"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOL120",
+           "min_grade": "C-"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL110",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOG201",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG211",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AOSC200",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AOSC201",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Earth Sciences: Complete one of the following courses with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AREC240",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC241",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON200",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Economics: Complete one of the following courses with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG130",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG170",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG202",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Geography: Complete one of the following courses with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-culture-and-environment-culture-and-environment-requirements",
+  "name": "ENSP - Culture and Environment: ENSP: Culture and Environment Requirements",
+  "category": "major",
+  "program": "ENSP-Culture-and-Environment-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ANTH222",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH322",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete ANTH222 and ANTH322 with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ANTH240",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ANTH340",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Complete ANTH240 and 340 OR ANTH260 and 360 with a grade of C- or higher"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ANTH260"
+        },
+        {
+         "kind": "course",
+         "course_id": "ANTH360"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-culture-and-environment-environmental-culture-and-environment-restricted-electives",
+  "name": "ENSP - Culture and Environment: Environmental Culture and Environment Restricted Electives In Anthropology",
+  "category": "major",
+  "program": "ENSP-Culture-and-Environment-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "n_of",
+     "n": 4,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ANTH242",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH323",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH341",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ANTH448F",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ANTH451",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH450",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH452",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ANTH448Q",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ANTH453",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH454",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH464",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH468D",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH468L",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "IN Anthropology: Complete 4 courses and 12 credits. At least 6 credits must be 300/400 level courses. Must be completed with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-culture-and-environment-environmental-culture-and-environment-restricted-electives-2",
+  "name": "ENSP - Culture and Environment: Environmental Culture and Environment Restricted Electives Outside Anthropology",
+  "category": "major",
+  "program": "ENSP-Culture-and-Environment-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "BSCI135",
+    "BSCI361",
+    "BSCI363",
+    "ENST214",
+    "ENST233",
+    "ENST404",
+    "ENST440",
+    "GEOG130",
+    "GEOG202",
+    "GEOG328",
+    "GEOG330",
+    "GEOG332",
+    "GEOG333",
+    "GEOG372",
+    "GEOG373",
+    "GEOG413",
+    "GEOG416",
+    "GEOG423",
+    "GEOG431",
+    "GVPT200",
+    "GVPT273",
+    "GVPT306",
+    "HIST189B",
+    "HIST205",
+    "HIST405",
+    "SOCY100",
+    "SOCY105",
+    "SOCY200",
+    "SOCY230",
+    "SOCY405",
+    "SOCY441",
+    "MIEH275",
+    "MIEH300",
+    "MIEH321",
+    "MIEH330",
+    "MIEH331"
+   ],
+   "credits": 15.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-culture-and-environment-culture-and-environment-core-field-methods",
+  "name": "ENSP - Culture and Environment: ENSP: Culture and Environment Core Field Methods",
+  "category": "major",
+  "program": "ENSP-Culture-and-Environment-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ENSP306",
+    "ENSP386",
+    "ENSP499",
+    "ANTH468O",
+    "ANTH495",
+    "ANTH496"
+   ],
+   "credits": 3.0,
+   "min_grade": "C-",
+   "label": "Complete 3 - 6 credits with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

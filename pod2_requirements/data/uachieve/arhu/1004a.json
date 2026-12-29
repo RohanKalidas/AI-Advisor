@@ -1,0 +1,245 @@
+[
+ {
+  "requirement_id": "music-theory-freshman-orientation-requirement",
+  "name": "Music Theory: ARHU Freshman Orientation Requirement",
+  "category": "major",
+  "program": "Music-Theory-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-theory-music-theory-performance-area",
+  "name": "Music Theory: Music Theory: Performance Area",
+  "category": "major",
+  "program": "Music-Theory-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSP109",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP110",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP207",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP208",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP305",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "MUSC229+",
+        "MUSC329+"
+       ],
+       "n": 5,
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-theory-music-theory-major-academic-area",
+  "name": "Music Theory: Music Theory: Major Academic Area",
+  "category": "major",
+  "program": "Music-Theory-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSC102",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSC103",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSC150",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSC151",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSC250",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSC251",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSC360",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSC361",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "MUSC4**"
+         ],
+         "n": 1,
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC450",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSC460",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSC472",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC461",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC464",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC260",
+       "min_grade": "C-",
+       "label": "Complete Music as Global Culture with a grade of C- or higher."
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 42 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-theory-music-theory-electives",
+  "name": "Music Theory: Music Theory: Electives",
+  "category": "major",
+  "program": "Music-Theory-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "MUSC448F",
+    "MUSC455",
+    "MUSC460",
+    "MUSC465",
+    "MUSC472",
+    "MUSC499"
+   ],
+   "n": 2,
+   "min_grade": "C-"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-theory-music-theory-performance-attendance",
+  "name": "Music Theory: Music Theory: Performance Attendance",
+  "category": "major",
+  "program": "Music-Theory-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "MUSC099",
+   "label": "Must take MUSC099 6 times to satisfy the Performance Attendance Requirement."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

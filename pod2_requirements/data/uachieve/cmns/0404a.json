@@ -1,0 +1,870 @@
+[
+ {
+  "requirement_id": "biological-sciences-cell-biology-and-genetics-advanced-program-lab-count",
+  "name": "Biological Sciences - Cell Biology and Genetics: CEBG Advanced Program: Lab Count",
+  "category": "major",
+  "program": "Biological-Sciences-Cell-Biology-and-Genetics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI331"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI332"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI330"
+      }
+     ],
+     "label": "Upper-Level Lab #1"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BCHM464"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI374"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI379L"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI389L"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI399L"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI405"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI411"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI412"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI414"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI415"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI420"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI425"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI421"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI430"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI338L"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI434"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI435"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI442"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI353"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI454"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI422"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI423"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI455"
+      }
+     ],
+     "label": "Upper-Level Lab #2"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "biological-sciences-cell-biology-and-genetics-basic-program",
+  "name": "Biological Sciences - Cell Biology and Genetics: BSCI Basic Program",
+  "category": "major",
+  "program": "Biological-Sciences-Cell-Biology-and-Genetics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI180"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI161"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI171"
+        }
+       ]
+      }
+     ],
+     "label": "Principles of Biology labs"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI160"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI170"
+      }
+     ],
+     "label": "Principles of Biology lectures"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI207",
+     "label": "Principles of Biology III"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI222",
+     "label": "Genetics"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "biological-sciences-cell-biology-and-genetics-supporting-courses",
+  "name": "Biological Sciences - Cell Biology and Genetics: BSCI Supporting Courses",
+  "category": "major",
+  "program": "Biological-Sciences-Cell-Biology-and-Genetics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH135"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141"
+      }
+     ],
+     "label": "Discrete Math for Life Sciences or Calculus II"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH136"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      }
+     ],
+     "label": "Calculus for Life Sciences or Calculus I"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM131"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM132"
+      }
+     ],
+     "label": "General Chemistry I with Lab"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM237"
+      }
+     ],
+     "label": "Organic Chemistry I with Lab"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM241"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM242"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM247"
+      }
+     ],
+     "label": "Organic Chemistry II with Lab"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM271"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM276"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM272"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM277"
+        }
+       ]
+      }
+     ],
+     "label": "General Chemistry Energetics with Bioanalytical Lab"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS131"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS161"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS141"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS331"
+      }
+     ],
+     "label": "Physics I"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS132"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS142"
+      }
+     ],
+     "label": "Physics II"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "biological-sciences-cell-biology-and-genetics-advanced-program",
+  "name": "Biological Sciences - Cell Biology and Genetics: CEBG Advanced Program (27 cr.)",
+  "category": "major",
+  "program": "Biological-Sciences-Cell-Biology-and-Genetics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI331"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI332"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI330"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BCHM461"
+      },
+      {
+       "kind": "course",
+       "course_id": "BCHM462"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI410"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI420"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI421"
+        }
+       ]
+      }
+     ],
+     "label": "Required Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BSCI338O",
+      "BSCI343",
+      "BSCI353",
+      "BSCI404",
+      "BSCI406",
+      "BSCI417",
+      "BSCI422",
+      "BSCI430",
+      "BSCI432",
+      "BSCI433",
+      "BSCI436",
+      "BSCI442",
+      "BSCI443",
+      "BSCI455",
+      "BSCI339E",
+      "BSCI339F",
+      "BSCI339Q"
+     ],
+     "n": 1,
+     "label": "Cell Biology"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BSCI381",
+      "BSCI348E",
+      "BSCI382",
+      "BSCI402",
+      "BSCI405",
+      "BSCI407",
+      "BSCI411",
+      "BSCI412",
+      "BSCI414",
+      "BSCI415",
+      "BSCI416",
+      "BCHM465",
+      "BSCI338K",
+      "BSCI339B",
+      "BSCI339J",
+      "BSCI348D"
+     ],
+     "n": 1,
+     "label": "Genetics"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BCHM461",
+      "BCHM462",
+      "BCHM463",
+      "BCHM464",
+      "BCHM465",
+      "BCHM485",
+      "BSCI330",
+      "BSCI331",
+      "BSCI332",
+      "BSCI333",
+      "BSCI334",
+      "BSCI335",
+      "BSCI337",
+      "BSCI338A",
+      "BSCI338B",
+      "BSCI338E",
+      "BSCI338G",
+      "BSCI338L",
+      "BSCI338N",
+      "BSCI338O",
+      "BSCI338P",
+      "BSCI338Q",
+      "BSCI338R",
+      "BSCI338W",
+      "BSCI338X",
+      "BSCI338Y",
+      "BSCI339A",
+      "BSCI339B",
+      "BSCI339D",
+      "BSCI339E",
+      "BSCI339F",
+      "BSCI339G",
+      "BSCI339I",
+      "BSCI339J",
+      "BSCI339K",
+      "BSCI339L",
+      "BSCI339M",
+      "BSCI339N",
+      "BSCI339P",
+      "BSCI339Q",
+      "BSCI339V",
+      "BSCI339W",
+      "BSCI342",
+      "BSCI343",
+      "BSCI348A",
+      "BSCI348E",
+      "BSCI348J",
+      "BSCI348M",
+      "BSCI348P",
+      "BSCI348R",
+      "BSCI349",
+      "BSCI353",
+      "BSCI355",
+      "BSCI357",
+      "BSCI360",
+      "BSCI361",
+      "BSCI362",
+      "BSCI363",
+      "BSCI366",
+      "BSCI370",
+      "BSCI373",
+      "BSCI374",
+      "BSCI379G",
+      "BSCI379H",
+      "BSCI379L",
+      "BSCI379P",
+      "BSCI381",
+      "BSCI382",
+      "BSCI389",
+      "BSCI389H",
+      "BSCI389L",
+      "BSCI390",
+      "BSCI391",
+      "BSCI392",
+      "BSCI393",
+      "BSCI394",
+      "BSCI399",
+      "BSCI399H",
+      "BSCI399L",
+      "BSCI400",
+      "BSCI401",
+      "BSCI402",
+      "BSCI403",
+      "BSCI404",
+      "BSCI405",
+      "BSCI406",
+      "BSCI407",
+      "BSCI410",
+      "BSCI411",
+      "BSCI412",
+      "BSCI414",
+      "BSCI415",
+      "BSCI416",
+      "BSCI417",
+      "BSCI420",
+      "BSCI421",
+      "BSCI422",
+      "BSCI423",
+      "BSCI424",
+      "BSCI425",
+      "BSCI426",
+      "BSCI427",
+      "BSCI430",
+      "BSCI431",
+      "BSCI432",
+      "BSCI433",
+      "BSCI434",
+      "BSCI435",
+      "BSCI436",
+      "BSCI437",
+      "BSCI439A",
+      "BSCI439B",
+      "BSCI439C",
+      "BSCI439D",
+      "BSCI441",
+      "BSCI442",
+      "BSCI443",
+      "BSCI446",
+      "BSCI447",
+      "BSCI450",
+      "BSCI451",
+      "BSCI452",
+      "BSCI453",
+      "BSCI454",
+      "BSCI455",
+      "BSCI456",
+      "BSCI460",
+      "BSCI461",
+      "BSCI462",
+      "BSCI463",
+      "BSCI464",
+      "BSCI465",
+      "BSCI467",
+      "BSCI470",
+      "BSCI471",
+      "BSCI473",
+      "BSCI474",
+      "BSCI475",
+      "BSCI476",
+      "BSCI477",
+      "BSCI480",
+      "BSCI481",
+      "BSCI483",
+      "BSCI484",
+      "BSCI485",
+      "BSCI493",
+      "BSCI494",
+      "CHEM399A",
+      "CHEM399B",
+      "CHEM399C",
+      "CHEM399X",
+      "CHEM401",
+      "CHEM403",
+      "CHEM425",
+      "CHEM433",
+      "CHEM441",
+      "CHEM460",
+      "CHEM474",
+      "CHEM481",
+      "CHEM482",
+      "CHEM483",
+      "CHEM484"
+     ],
+     "credits": 3.0,
+     "label": "Enrichment"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BSCI338L",
+      "BSCI423",
+      "BSCI439E",
+      "BSCI439G",
+      "BSCI439I",
+      "BSCI439J",
+      "BSCI439K",
+      "BSCI454",
+      "STAT400",
+      "BSCI223",
+      "BSCI283",
+      "BSCI339T",
+      "BSCI339V",
+      "BSCI374",
+      "BSCI425",
+      "BSCI427",
+      "BSCI435",
+      "BSCI437",
+      "BCHM464",
+      "BSCI378H",
+      "BSCI398H",
+      "BSCI338O",
+      "BSCI343",
+      "BSCI353",
+      "BSCI404",
+      "BSCI406",
+      "BSCI417",
+      "BSCI422",
+      "BSCI430",
+      "BSCI432",
+      "BSCI433",
+      "BSCI436",
+      "BSCI442",
+      "BSCI443",
+      "BSCI455",
+      "BSCI339E",
+      "BSCI339F",
+      "BSCI339Q",
+      "BSCI381",
+      "BSCI348E",
+      "BSCI382",
+      "BSCI402",
+      "BSCI405",
+      "BSCI407",
+      "BSCI411",
+      "BSCI412",
+      "BSCI414",
+      "BSCI415",
+      "BSCI416",
+      "BCHM465",
+      "BSCI338K",
+      "BSCI339B",
+      "BSCI339J",
+      "BSCI348D",
+      "BCHM461",
+      "BCHM462",
+      "BCHM463",
+      "BCHM485",
+      "BSCI330",
+      "BSCI331",
+      "BSCI332",
+      "BSCI333",
+      "BSCI334",
+      "BSCI335",
+      "BSCI337",
+      "BSCI338A",
+      "BSCI338B",
+      "BSCI338E",
+      "BSCI338G",
+      "BSCI338N",
+      "BSCI338P",
+      "BSCI338Q",
+      "BSCI338R",
+      "BSCI338W",
+      "BSCI338X",
+      "BSCI338Y",
+      "BSCI339A",
+      "BSCI339D",
+      "BSCI339G",
+      "BSCI339I",
+      "BSCI339K",
+      "BSCI339L",
+      "BSCI339M",
+      "BSCI339N",
+      "BSCI339P",
+      "BSCI339W",
+      "BSCI342",
+      "BSCI348A",
+      "BSCI348J",
+      "BSCI348M",
+      "BSCI348P",
+      "BSCI348R",
+      "BSCI349",
+      "BSCI355",
+      "BSCI357",
+      "BSCI360",
+      "BSCI361",
+      "BSCI362",
+      "BSCI363",
+      "BSCI366",
+      "BSCI370",
+      "BSCI373",
+      "BSCI379G",
+      "BSCI379H",
+      "BSCI379L",
+      "BSCI379P",
+      "BSCI389",
+      "BSCI389H",
+      "BSCI389L",
+      "BSCI390",
+      "BSCI391",
+      "BSCI392",
+      "BSCI393",
+      "BSCI394",
+      "BSCI399",
+      "BSCI399H",
+      "BSCI399L",
+      "BSCI400",
+      "BSCI401",
+      "BSCI403",
+      "BSCI410",
+      "BSCI420",
+      "BSCI421",
+      "BSCI424",
+      "BSCI426",
+      "BSCI431",
+      "BSCI434",
+      "BSCI439A",
+      "BSCI439B",
+      "BSCI439C",
+      "BSCI439D",
+      "BSCI441",
+      "BSCI446",
+      "BSCI447",
+      "BSCI450",
+      "BSCI451",
+      "BSCI452",
+      "BSCI453",
+      "BSCI456",
+      "BSCI460",
+      "BSCI461",
+      "BSCI462",
+      "BSCI463",
+      "BSCI464",
+      "BSCI465",
+      "BSCI467",
+      "BSCI470",
+      "BSCI471",
+      "BSCI473",
+      "BSCI474",
+      "BSCI475",
+      "BSCI476",
+      "BSCI477",
+      "BSCI480",
+      "BSCI481",
+      "BSCI483",
+      "BSCI484",
+      "BSCI485",
+      "BSCI493",
+      "BSCI494",
+      "CHEM399A",
+      "CHEM399B",
+      "CHEM399C",
+      "CHEM399X",
+      "CHEM401",
+      "CHEM403",
+      "CHEM425",
+      "CHEM433",
+      "CHEM441",
+      "CHEM460",
+      "CHEM474",
+      "CHEM481",
+      "CHEM482",
+      "CHEM483",
+      "CHEM484"
+     ],
+     "credits": 2.0,
+     "label": "The rest of the requirement"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

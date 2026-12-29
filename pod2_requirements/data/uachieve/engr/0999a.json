@@ -1,0 +1,372 @@
+[
+ {
+  "requirement_id": "fire-protection-engineering-professional-writing-for-engineering-majors",
+  "name": "Fire Protection Engineering: Professional Writing for Engineering Majors",
+  "category": "major",
+  "program": "Fire-Protection-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ENGL39*"
+   ],
+   "n": 1,
+   "label": "Complete a Fundamental Studies Professional Writing course. (FSPW)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "fire-protection-engineering-basic-sciences",
+  "name": "Fire Protection Engineering: Basic Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Fire-Protection-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM135",
+       "min_grade": "C-",
+       "label": "Chemistry"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM134",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Chemistry (Completed with CHEM131 & CHEM134)"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM271",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Chemistry (Completed with CHEM271 & CHEM131)"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Physics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH240",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH246",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Math"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "fire-protection-engineering-engineering-sciences",
+  "name": "Fire Protection Engineering: Engineering Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Fire-Protection-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENES100",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES102",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES220",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES221",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES232",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Engineering"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "fire-protection-engineering-major-courses",
+  "name": "Fire Protection Engineering: Major Courses (Minimum grade of C-)",
+  "category": "major",
+  "program": "Fire-Protection-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENFP201",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENFP250",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENFP300",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENFP310",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENFP350",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENFP405",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENFP621",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENFP410",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENFP610",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "ENFP411",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENFP413",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENFP613",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENFP415",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENFP651",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "ENFP420",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENFP425",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENFP426",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENFP440",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENFP627",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENFP312",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENME332",
+       "min_grade": "C-"
+      }
+     ]
+    }
+   ],
+   "label": "ENFP Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "fire-protection-engineering-technical-requirements",
+  "name": "Fire Protection Engineering: Technical Requirements (Minimum grade of C-)",
+  "category": "major",
+  "program": "Fire-Protection-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "text",
+     "text": "3 credits from 400 level ENFP electives. Chosen in consultation with the academic advisor. (3 credits)",
+     "label": "3 credits from 400 level ENFP electives. Chosen in consultation with the academic advisor."
+    },
+    {
+     "kind": "text",
+     "text": "3 credits from approved Math and Statistics courses (3 credits)",
+     "label": "3 credits from approved Math and Statistics courses"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM400",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "CMSC400",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH400",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS400",
+       "min_grade": "C-"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -12,7 +12,7 @@ import re
 from collections import Counter
 
 from contract import (REQUIRED_CHECKS, Course, Issue, Plan, PlanRequest, PlannedCourse, PlannedSemester,
-                      Requirement, StudentProfile, TakenCourse, pool_matches)
+                      Requirement, RuleNode, StudentProfile, TakenCourse, pattern_matches, pool_matches)
 from pod4_audit_plan.gen_ed import REQUIREMENT_NEEDS, GenEdPlanner, as_taken, remaining
 from pod1_data_graph.evaluator import PrereqEvaluatorImpl, GRADES, grade_meets, is_permission, _rank
 
@@ -34,6 +34,16 @@ def _assumed(courses):
         if HONORS_RE.fullmatch(t.course_id):     # MATH141H also counts as MATH141
             out.append(t.model_copy(update={"course_id": t.course_id[:-1], "status": "completed", "grade": grade}))
     return out
+
+# A calculus course covers the math below it: nobody takes MATH115 after MATH140, though some prerequisites
+# only name MATH115. Only the planner assumes this; eligibility answers use the catalog's exact wording.
+_CALCULUS = ("MATH120", "MATH130", "MATH136", "MATH140")
+_COVERED = {**dict.fromkeys(("MATH107", "MATH113", "MATH115"), _CALCULUS), "MATH120": ("MATH130", "MATH136", "MATH140")}
+
+
+def _covered(course_id, have):
+    return any(c in have for c in _COVERED.get(course_id, ()))
+
 
 def _best_attempts(taken):
     """One TakenCourse per course id: the best attempt, ranked the same way as PrereqEvaluatorImpl."""
@@ -68,12 +78,17 @@ def _rule_state(rule, available: set, credits_map: dict, grades: dict = None) ->
 
     if k == "all_of":
         statuses = []
-        for ch in getattr(rule, "children", []):
+        children = getattr(rule, "children", [])
+        # A course two parts both name (a seminar listed under two semesters) counts for both.
+        named = Counter(cid for ch in children for cid in _always(ch))
+        shared = {cid for cid, times in named.items() if times > 1}
+        # Parts that name their courses go before "any 400-level course", which would use them up.
+        for ch in sorted(children, key=_has_pool):
             st, cons = _rule_state(ch, curr_avail, credits_map, grades)
             statuses.append(st)
             if st == "unsatisfied":
                 return "unsatisfied", set()
-            curr_avail -= cons
+            curr_avail -= cons - shared
             total_consumed |= cons
         return ("unverified" if "unverified" in statuses else "satisfied"), total_consumed
 
@@ -122,6 +137,10 @@ def _rule_state(rule, available: set, credits_map: dict, grades: dict = None) ->
 def _pool_order(rule, cid):
     """Which of a student's courses a pool uses first: earlier departments, then lower numbers, so
     "MATH or STAT" doesn't use up the STAT course another requirement needs."""
+    if rule.patterns and cid not in (rule.include or []):
+        i = next((i for i, p in enumerate(rule.patterns) if pattern_matches(p, cid)), None)
+        if i is not None:
+            return (i, cid)
     depts = rule.depts or []
     return (depts.index(cid[:4]) if cid[:4] in depts else len(depts), cid)
 
@@ -153,6 +172,66 @@ def _pools(rule):
     return [p for ch in rule.children for p in _pools(ch)] if rule.kind == "all_of" else []
 
 
+def _has_pool(rule):
+    return rule.kind == "pool" or any(_has_pool(ch) for ch in rule.children)
+
+
+def _unmet(rule, have, depth=0):
+    """Roughly how many more courses a rule needs, to compare tracks and options. None if code can't read any of it."""
+    k = rule.kind
+    if k == "course":
+        return 0 if _met(rule.course_id, rule.min_grade, have) else 1
+    if k == "pool":
+        mine = sum(pool_matches(rule, cid) for cid in have)
+        return max(0, (rule.n if rule.n is not None else rule.credits / 3) - mine)
+    if k in ("text", "dynamic_ulc"):
+        return None
+    if k == "credits_of":
+        return max(0, rule.credits / 3 - sum(_rule_met(ch, have) for ch in rule.children))
+    each = [_unmet(ch, have) for ch in rule.children]
+    known = sorted(x for x in each if x is not None)
+    if not known:
+        return None
+    if k == "all_of":
+        return sum(known) + 2 * each.count(None)      # a part code can't read isn't free
+    return sum(known[:1 if k == "any_of" else rule.n])
+
+
+def _settle(rule, have, picked):
+    """The rule with one option chosen wherever the options include "any course that fits", so the plan can
+    fill it: the one needing the fewest more courses. Options that only list courses are left for _pick_courses.
+    The names of the options chosen are added to `picked`, for the student to see."""
+    if not rule.children:
+        return rule
+    if rule.kind in ("any_of", "n_of") and _has_pool(rule):
+        n = 1 if rule.kind == "any_of" else rule.n
+        costs = [(_unmet(ch, have), i) for i, ch in enumerate(rule.children)]
+        best = sorted((c, i) for c, i in costs if c is not None)[:n]
+        chosen = [rule.children[i] for _, i in sorted(best, key=lambda b: b[1])]
+        # Worth telling the student about when there was a real choice between named parts.
+        if len(best) < len(rule.children) and all(ch.label for ch in rule.children):
+            picked += [ch.label for ch in chosen]
+        chosen = [_settle(ch, have, picked) for ch in chosen]
+        if not chosen:
+            return rule
+        return chosen[0] if len(chosen) == 1 else RuleNode(kind="all_of", children=chosen)
+    return rule.model_copy(update={"children": [_settle(ch, have, picked) for ch in rule.children]})
+
+
+def _always(rule):
+    """Course ids a rule needs whatever the student chooses."""
+    if rule.kind == "course":
+        return {rule.course_id}
+    return {cid for ch in rule.children for cid in _always(ch)} if rule.kind == "all_of" else set()
+
+
+def _named_parts(rule):
+    """The parts of a rule that list their courses, without the pools."""
+    if rule.kind == "all_of":
+        return [p for ch in rule.children for p in _named_parts(ch)]
+    return [] if rule.kind in ("pool", "text", "dynamic_ulc") else [rule]
+
+
 def _specific_first(requirements):
     """Requirements that name their courses, then ones that accept any course of a kind, so "any
     400-level elective" never uses up a course that something else needs by name."""
@@ -180,6 +259,24 @@ def _mentions(node, course_id):
     if node.kind == "course":
         return node.course_id == course_id
     return any(_mentions(ch, course_id) for ch in node.children)
+
+
+def _tree_courses(node):
+    return {node.course_id} if node.kind == "course" else {c for ch in node.children for c in _tree_courses(ch)}
+
+
+def _texts(node):
+    """The conditions in a prerequisite tree that aren't courses."""
+    return [node.text] if node.kind == "other" else [t for ch in node.children for t in _texts(ch)]
+
+
+def _concurrent(node):
+    """Courses a prerequisite tree allows in the same term."""
+    if node is None:
+        return []
+    if node.kind == "course":
+        return [node.course_id] if node.concurrent_ok else []
+    return [cid for ch in node.children for cid in _concurrent(ch)]
 
 
 def _met(course_id, min_grade, have):
@@ -247,7 +344,7 @@ def _prereq_courses(node, have, courses, prefer=lambda cid: True):
     if node is None or node.kind == "other":
         return []
     if node.kind == "course":
-        return [] if _met(node.course_id, node.min_grade, have) else [node.course_id]
+        return [] if _met(node.course_id, node.min_grade, have) or _covered(node.course_id, have) else [node.course_id]
     if node.kind == "all_of":
         return [cid for ch in node.children for cid in _prereq_courses(ch, have, courses, prefer)]
     options = [_prereq_courses(ch, have, courses, prefer) for ch in node.children]   # any_of
@@ -292,7 +389,17 @@ def _pick_courses(rule, have, prefer=lambda cid: True, extra=lambda cid: 0, dept
     if k == "course":
         return [] if _met(rule.course_id, rule.min_grade, have) else [rule.course_id]
     if k == "all_of":
-        return [cid for ch in rule.children for cid in _pick_courses(ch, have, prefer, extra, dept)]
+        out, left = [], dict(have)               # left: courses an earlier part hasn't already used
+        for ch in rule.children:
+            if ch.kind == "course":
+                picks = _pick_courses(ch, have, prefer, extra, dept)
+            else:                                # two parts with the same choices ("lab 1", "lab 2") need two courses
+                picks = _pick_courses(ch, left, lambda cid: prefer(cid) and cid not in out, extra, dept)
+                if ch.kind in ("any_of", "n_of"):
+                    _, used = _rule_state(ch, set(left) | set(picks), {}, {**left, **{p: "A+" for p in picks}})
+                    left = {cid: g for cid, g in left.items() if cid not in used}
+            out += [cid for cid in picks if cid not in out]
+        return out
     if k not in ("any_of", "n_of"):
         return []
     need = 1 if k == "any_of" else rule.n
@@ -346,7 +453,9 @@ def _is_upper(cid, dept):
 
 def _pool_depts(rule):
     """Departments a rule's pools draw from."""
-    return [d for d in rule.depts or []] if rule.kind == "pool" else [d for ch in rule.children for d in _pool_depts(ch)]
+    if rule.kind == "pool":      # each department once, however long the list is
+        return list(dict.fromkeys((rule.depts or []) + [x[:4] for x in (rule.patterns or []) + (rule.include or [])]))
+    return [d for ch in rule.children for d in _pool_depts(ch)]
 
 
 def _major_dept(requirements):
@@ -400,6 +509,16 @@ class Planner:
         self.evaluator = PrereqEvaluatorImpl(courses)
         self.gen_ed = GenEdPlanner(self.courses) if any(r.category == "gen_ed" for r in requirements) else None
 
+    def _check(self, course_id, profile):
+        """The evaluator's answer, counting lower math as done once calculus is."""
+        have = {t.course_id: t for t in profile.courses}
+        extra = [TakenCourse(course_id=low, grade="A+", status=max(
+                    (have[c].status for c in calc if c in have), key=lambda s: s != "in_progress"))
+                 for low, calc in _COVERED.items() if low not in have and _covered(low, have)]
+        if extra:
+            profile = profile.model_copy(update={"courses": list(profile.courses) + extra})
+        return self.evaluator.check(course_id, profile)
+
     def validate(self, profile: StudentProfile, plan: Plan, max_credits: float = 18) -> Plan:
         issues, out = [], []
         skipped = set()    # checks that could not be fully performed
@@ -426,7 +545,7 @@ class Planner:
                     if not confirmed:
                         issues.append(Issue(severity="warning", code="OFFERING_UNCONFIRMED", course_id=pc.course_id,
                                             message=f"{pc.course_id} is not confirmed for {sem.label}"))
-                    res = self.evaluator.check(pc.course_id, snapshot)
+                    res = self._check(pc.course_id, snapshot)
                     kinds = ", ".join(b.kind for b in res.blockers)
                     if res.status == "not_eligible":
                         issues.append(Issue(severity="error", code="PREREQ_UNMET", course_id=pc.course_id,
@@ -474,7 +593,8 @@ class Planner:
             if not req.verified:
                 st = "unverified"
             else:
-                st, consumed = _rule_state(req.rule, have, credit_map, grades)
+                # A requirement that shares courses ("35 credits of PSYC in all") sees every course.
+                st, consumed = _rule_state(req.rule, set(grades) if req.allow_overlap else have, credit_map, grades)
                 if st == "satisfied" and not getattr(req, "allow_overlap", False):
                     have -= consumed
                     
@@ -517,6 +637,12 @@ class Planner:
                 message=f"TerpAdvisr doesn't have the degree requirements for {names} yet, so this isn't a full plan. "
                         "Course and prerequisite questions still work")] + extra_issues)
         dept = _major_dept(applies)
+        choices, settled = [], []             # tracks and options this plan picked, and the rules with them filled in
+        for r in applies:
+            picked = []
+            settled.append(r.model_copy(update={"rule": _settle(r.rule, have, picked)}))
+            choices += [(r, p) for p in picked]
+        applies = settled
         must = {cid for r in applies if r.rule.kind in ("course", "all_of")
                 for cid in _pick_courses(r.rule, have, plannable, dept=dept or "")}      # courses every plan includes
 
@@ -526,13 +652,11 @@ class Planner:
             course = self.courses.get(cid)
             if course is None:
                 return 0
-            planned = {**have, **{m: "A+" for m in must}, cid: "A+"}
+            planned = {**have, **{m: "A+" for m in must if m != cid}}       # not itself: MATH140 doesn't cover its own MATH115
             return len(_prereq_courses(course.prereq_tree, planned, self.courses, plannable))
 
         wanted = []
-        for r in self.requirements:
-            if r.program is not None and r.program not in profile.programs:
-                continue
+        for r in applies:
             for cid in _pick_courses(r.rule, have, plannable, extra, dept or ""):
                 if cid not in wanted:
                     wanted.append(cid)
@@ -542,7 +666,7 @@ class Planner:
             course = self.courses.get(queue.pop(0))
             if course is None:
                 continue
-            planned = {**have, **{w: "A+" for w in wanted}}
+            planned = {**have, **{w: "A+" for w in wanted if w != course.course_id}}
             for pre in _prereq_courses(course.prereq_tree, planned, self.courses, plannable):
                 if pre in self.courses and pre not in wanted:
                     wanted.append(pre)
@@ -553,14 +677,27 @@ class Planner:
                    for cid in remaining}
                    
         caps = {t: MAJOR_COURSES_PER_TERM for t in terms}  # 2 courses a term in the major to start
-        semesters, left = self._schedule(profile, assumed, remaining, unlocks, terms, req, caps, dept)
+        # The department to spread out is the one most of the plan is in, not the one the rules mention most.
+        busiest = Counter(cid[:4] for cid in remaining).most_common()
+        spread = next((d for d, n in busiest if n == busiest[0][1] and d == dept), busiest[0][0]) if busiest else dept
+        early = self._too_early(profile, terms)
+        semesters, left = self._schedule(profile, assumed, remaining, unlocks, terms, req, caps, spread, early)
+        if left:                                           # only keep to the usual pace if everything still fits
+            semesters, left = min((semesters, left), self._schedule(profile, assumed, remaining, unlocks, terms, req,
+                                                                    dict.fromkeys(terms, MAX_MAJOR_COURSES_PER_TERM),
+                                                                    spread, early), key=lambda x: len(x[1]))
+            if left:
+                early = lambda cid, term: False
+                semesters, left = self._schedule(profile, assumed, remaining, unlocks, terms, req, caps, spread, early)
+            else:
+                semesters, left = self._schedule(profile, assumed, remaining, unlocks, terms, req, caps, spread, early)
         while left:                                        # can't finish by graduation: allow one more
             best = None                                    # major course in the term where it helps most
             for t in terms:
                 if caps[t] >= MAX_MAJOR_COURSES_PER_TERM:
                     continue
                 trial = {**caps, t: caps[t] + 1}
-                sems, rest = self._schedule(profile, assumed, remaining, unlocks, terms, req, trial, dept)
+                sems, rest = self._schedule(profile, assumed, remaining, unlocks, terms, req, trial, spread, early)
                 key = (len(rest), caps[t])                 # fits the most, then the lightest term
                 if len(rest) < len(left) and (best is None or key < best[0]):
                     best = (key, trial, sems, rest)
@@ -573,17 +710,26 @@ class Planner:
         # Never drop a needed course silently: a plan missing one must not look fine.
         dropped = [Issue(severity="error", code="REQUIREMENT_UNMET", course_id=cid,
                          message=f"{cid} is needed but couldn't be scheduled by "
-                                 f"{_label(terms[-1]) if terms else 'graduation'}")
+                                 f"{_label(terms[-1]) if terms else 'graduation'}{self._why_not(cid, wanted)}")
                    for cid in left]
         dropped += [Issue(severity="warning", code="RULE_UNVERIFIED", course_id=cid,
                           message=f"{cid} is needed but isn't in the catalog data, so it isn't in this plan")
                     for cid in wanted if cid not in self.courses]
+        dropped += [Issue(severity="warning", code="RULE_UNVERIFIED", requirement_id=r.requirement_id,
+                          message=f"This plan uses the option \"{p}\" for {r.name}. Other options are allowed too")
+                    for r, p in choices]
         dropped += short
         return plan.model_copy(update={"issues": plan.issues + dropped})
 
+    def _why_not(self, cid, wanted):
+        """" because ..." when a prerequisite is a course the catalog data doesn't have (often a new one)."""
+        tree = self.courses[cid].prereq_tree
+        missing = sorted(x for x in _tree_courses(tree) if x not in self.courses) if tree else []
+        return f". Its prerequisite {', '.join(missing)} isn't in the catalog data" if missing else ""
+
     def _gen_ed_needs(self, profile, semesters):
         major = [r for r in self.requirements if r.category == "major" and r.program in profile.programs]
-        required = {cid for r in major if r.rule.kind in ("course", "all_of") for cid in _named(r.rule)}
+        required = {cid for r in major for cid in _always(r.rule)}
         return remaining(list(profile.courses) + as_taken(semesters), self.courses, _major_dept(major), required)
 
     def gen_ed_slots(self, profile):
@@ -616,15 +762,20 @@ class Planner:
         issues, used = [], set()
         grades = {**have, **{cid: "A+" for cid in wanted}}
         credit = lambda cid: self.courses[cid].credits_min if cid in self.courses else 3
-        for r in _specific_first(applies):
-            everything = set(grades)
-            available = everything - used
+        for r in sorted(applies, key=lambda r: (bool(_pools(r.rule)), r.allow_overlap)):
+            everything = set(grades)          # "35 credits of PSYC in all" goes last: it counts what the others chose
+            available = everything if r.allow_overlap else everything - used
             if not _pools(r.rule):
                 if not r.allow_overlap:
                     # The state is per course list, so a partly met rule still claims what it names.
                     st, consumed = _rule_state(r.rule, available, {c: credit(c) for c in everything}, grades)
                     used |= consumed
                 continue
+            for part in _named_parts(r.rule):         # "BSCI330, and two more BSCI": BSCI330 isn't one of the two
+                _, mine = _rule_state(part, available, {c: credit(c) for c in everything}, grades)
+                available = available - mine
+                if not r.allow_overlap:
+                    used |= mine
             for pool in _pools(r.rule):
                 target = pool.n if pool.n is not None else pool.credits
                 size = (lambda ids: len(ids)) if pool.n is not None else (lambda ids: sum(map(credit, ids)))
@@ -635,15 +786,20 @@ class Planner:
                     mine.pop()
                 if size(mine) < target:
                     options = sorted((cid for cid, c in self.courses.items()
-                                      if pool_matches(pool, cid) and cid not in grades and c.credits_min >= 3
-                                      and not _IRREGULAR_RE.match(cid) and plannable(cid)),
-                                     key=lambda cid: (_pool_order(pool, cid)[0], extra(cid),
+                                      if pool_matches(pool, cid) and cid not in grades and plannable(cid)
+                                      and (cid in (pool.include or [])
+                                           or (c.credits_min >= 3 and not _IRREGULAR_RE.match(cid)))),
+                                     key=lambda cid: (_pool_order(pool, cid)[0], bool(_IRREGULAR_RE.match(cid)), extra(cid),
                                                       -len(self.courses[cid].semesters_offered), cid))
                     for cid in options:
                         if size(mine) >= target:
                             break
                         # Not two courses that only give credit once, like MATH240 and MATH461.
                         if any(_same_credit(self.courses[cid], other) for other in grades):
+                            continue
+                        # A wildcard shouldn't pick another version of a course the plan has, or ENGL101 as an elective.
+                        if cid not in (pool.include or []) and (cid[4] == "1" and any(p.endswith("***") for p in pool.patterns or [])
+                                                                or any(cid[:7] == other[:7] for other in grades)):
                             continue
                         mine.append(cid)
                         wanted.append(cid)
@@ -656,7 +812,21 @@ class Planner:
                 available = available - set(mine)
         return issues
 
-    def _schedule(self, profile, assumed, remaining, unlocks, terms, req, caps, dept):
+    def _too_early(self, profile, terms):
+        """A test for courses to hold back: 400-level courses before junior year, and Professional Writing before
+        there has been room for Academic Writing. Based on credits earned, at about 15 a term."""
+        earned = sum(t.credits or 3 for t in {t.course_id: t for t in profile.courses}.values())
+        standing = {t: earned + 15 * i for i, t in enumerate(terms)}
+
+        def early(cid, term):
+            tree = self.courses[cid].prereq_tree
+            wording = " ".join(_texts(tree)).lower() if tree else ""
+            if "academic writing" in wording or "professional writing" in wording:
+                return standing[term] < 45
+            return cid[4] == "4" and standing[term] < 45
+        return early
+
+    def _schedule(self, profile, assumed, remaining, unlocks, terms, req, caps, dept, early=lambda cid, term: False):
         """Place courses term by term, at most caps[term] courses in the major's department and
         max_credits_per_term credits a term. Returns the semesters and the courses that didn't fit before graduation."""
         semesters, assumed, remaining = [], list(assumed), list(remaining)
@@ -665,7 +835,10 @@ class Planner:
             chosen, total = [], 0.0
             ranked = sorted((_offer_rank(self.courses[cid], term, terms), -unlocks[cid], cid)
                             for cid in remaining
-                            if _offer_rank(self.courses[cid], term, terms) is not None)
+                            if _offer_rank(self.courses[cid], term, terms) is not None and not early(cid, term))
+            limit = req.max_credits_per_term
+            if term == terms[0] and self.gen_ed and "FSAW" in self._gen_ed_needs(profile, []).missing_codes():
+                limit = max(limit - 3, 12)                # room for Academic Writing in the first term
             # Two passes: the second adds courses that may be taken alongside one just chosen.
             for rank, _, cid in ranked + ranked:
                 if any(pc.course_id == cid for pc in chosen):
@@ -673,7 +846,12 @@ class Planner:
                 snapshot = StudentProfile(courses=assumed + _together(pc.course_id for pc in chosen),
                                           programs=profile.programs)
                 course = self.courses[cid]
-                res = self.evaluator.check(cid, snapshot)
+                res = self._check(cid, snapshot)
+                partner = None
+                if res.status == "not_eligible":
+                    partner = self._partner(cid, remaining, chosen, assumed, profile, term, terms, req, total)
+                    if partner:
+                        res = self._check(cid, self._with(assumed, profile, chosen, [partner]))
                 # Permission, a condition about the student, or a catalog note code can't read. The course
                 # is still planned once its prerequisite courses are done, and validate warns about it.
                 only_permission = (res.status == "unknown"
@@ -682,19 +860,43 @@ class Planner:
                     continue                    # an unparsed prerequisite is never planned
                 if only_permission and _prereq_courses(course.prereq_tree, done, self.courses):
                     continue                    # "X and Y, or permission": wait until X and Y are done
-                if total + course.credits_min > req.max_credits_per_term:
+                if total + course.credits_min > limit:
                     continue
                 if dept and cid.startswith(dept) and sum(pc.course_id.startswith(dept) for pc in chosen) >= caps[term]:
                     continue
                 chosen.append(PlannedCourse(course_id=cid, credits=course.credits_min,
                                             offering_confirmed=(rank == 0)))
                 total += course.credits_min
+                if partner:
+                    other = self.courses[partner]
+                    chosen.append(PlannedCourse(course_id=partner, credits=other.credits_min,
+                                                offering_confirmed=term in other.semesters_offered))
+                    total += other.credits_min
             if chosen:
                 semesters.append(PlannedSemester(term=term, label=_label(term), courses=chosen))
                 placed = {pc.course_id for pc in chosen}
                 remaining = [cid for cid in remaining if cid not in placed]
                 assumed += [TakenCourse(course_id=pc.course_id, grade="A+", credits=pc.credits) for pc in chosen]
         return semesters, remaining
+
+    def _with(self, assumed, profile, chosen, more):
+        return StudentProfile(courses=list(assumed) + _together([pc.course_id for pc in chosen] + more),
+                              programs=profile.programs)
+
+    def _partner(self, cid, remaining, chosen, assumed, profile, term, terms, req, total):
+        """A course that has to be taken in the same term as `cid`, when each asks for the other (CHEM276 and
+        its lab CHEM277). Neither is ever eligible alone, so they are only scheduled as a pair."""
+        placed = {pc.course_id for pc in chosen}
+        for other in _concurrent(self.courses[cid].prereq_tree):
+            if (other not in remaining or other in placed or other == cid
+                    or cid not in _concurrent(self.courses[other].prereq_tree)
+                    or _offer_rank(self.courses[other], term, terms) is None
+                    or total + self.courses[cid].credits_min + self.courses[other].credits_min > req.max_credits_per_term):
+                continue
+            if all(self._check(a, self._with(assumed, profile, chosen, [b])).status != "not_eligible"
+                   for a, b in ((cid, other), (other, cid))):
+                return other
+        return None
 
     def _add_electives(self, profile, have, wanted, plannable):
         """Upper-level electives ("six credits from CMSC3XX or CMSC4XX excluding ..."). A course

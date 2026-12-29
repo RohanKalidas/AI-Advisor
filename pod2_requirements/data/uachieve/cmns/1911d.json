@@ -1,0 +1,159 @@
+[
+ {
+  "requirement_id": "astronomy-data-science-courses-required-for-all-specializations",
+  "name": "Astronomy - Data Science: Courses Required for All Specializations",
+  "category": "major",
+  "program": "Astronomy-Data-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ASTR130"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR131"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR232"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR310"
+        }
+       ],
+       "label": "Required Introductory Astronomy Courses"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS171"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS265"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS272"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS273"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS275"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS276"
+        }
+       ],
+       "label": "Required Introductory Physics Courses"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH141"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH241"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH243"
+        }
+       ],
+       "label": "Supporting Mathematics Courses"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 6 courses in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "astronomy-data-science-data-science-specialization",
+  "name": "Astronomy - Data Science: Data Science Specialization",
+  "category": "major",
+  "program": "Astronomy-Data-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ASTR320",
+      "ASTR406",
+      "ASTR410",
+      "ASTR415",
+      "ASTR421",
+      "ASTR422",
+      "ASTR430",
+      "ASTR435",
+      "ASTR450",
+      "ASTR480",
+      "ASTR498"
+     ],
+     "credits": 9.0,
+     "label": "Advanced Astronomy Courses"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "DATA320"
+      },
+      {
+       "kind": "course",
+       "course_id": "DATA350"
+      }
+     ],
+     "label": "Advanced Data Science Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "STAT401",
+      "MATH416",
+      "MATH423",
+      "MATH464",
+      "STAT430"
+     ],
+     "credits": 9.0,
+     "label": "Three of the following"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

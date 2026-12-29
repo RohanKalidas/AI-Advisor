@@ -1,0 +1,195 @@
+[
+ {
+  "requirement_id": "public-health-science-public-health-science-scientific-foundation",
+  "name": "Public Health Science: Public Health Science - Scientific Foundation",
+  "category": "major",
+  "program": "Public-Health-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "text",
+     "text": "Math Requirement (1 course). MATH141 would count, but the audit didn't list the other choices.",
+     "label": "Math Requirement"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI180"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI171"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI170"
+      }
+     ],
+     "label": "Biology Requirement"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI201"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI202"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI222"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI223"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM231"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM232"
+      }
+     ],
+     "label": "Chemistry Requirement"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "public-health-science-public-health-science-foundation",
+  "name": "Public Health Science: Public Health Science Foundation",
+  "category": "major",
+  "program": "Public-Health-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT400",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "SPHL100",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "HLTH366",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "EPIB301",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "HLSA300",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MIEH300",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES320",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "PHSC415",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "PHSC450",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "PHSC497",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete all the courses lited below wit a grade of C- or better."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "public-health-science-public-health-science-options",
+  "name": "Public Health Science: Public Health Science Options",
+  "category": "major",
+  "program": "Public-Health-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Complete 12 credits of Public Health Science Option courses with grades of C- or higher. To see the list of courses that can be used to satisfy this requirement CLICK HERE (12 credits)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

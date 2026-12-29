@@ -1,0 +1,233 @@
+[
+ {
+  "requirement_id": "social-data-science-public-health-benchmark-i-courses",
+  "name": "Social Data Science - Public Health: SDSC Benchmark I Courses",
+  "category": "major",
+  "program": "Social-Data-Science-Public-Health-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT100"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "SDSB123"
+      },
+      {
+       "kind": "course",
+       "course_id": "SDSB233"
+      }
+     ],
+     "label": "Benchmark I Core Courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "social-data-science-public-health-benchmark-ii-courses-public-health",
+  "name": "Social Data Science - Public Health: SDSC Benchmark II Courses - Public Health",
+  "category": "major",
+  "program": "Social-Data-Science-Public-Health-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "SPHL100",
+   "label": "Benchmark II Track Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "social-data-science-public-health-core-courses",
+  "name": "Social Data Science - Public Health: SDSC Core Courses",
+  "category": "major",
+  "program": "Social-Data-Science-Public-Health-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "SDSB326"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST327"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST366"
+    },
+    {
+     "kind": "course",
+     "course_id": "SDSI414"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST462"
+    },
+    {
+     "kind": "course",
+     "course_id": "SDSB340"
+    }
+   ],
+   "label": "Complete the 6 courses listed below."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "social-data-science-public-health-core-electives-and-capstone",
+  "name": "Social Data Science - Public Health: SDSC Core Electives and Capstone",
+  "category": "major",
+  "program": "Social-Data-Science-Public-Health-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "INST346"
+        },
+        {
+         "kind": "course",
+         "course_id": "INST377"
+        },
+        {
+         "kind": "course",
+         "course_id": "INST398R"
+        },
+        {
+         "kind": "course",
+         "course_id": "INST452"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG373"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG377"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective requirement and the Track II requirement."
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "SDSI492"
+      },
+      {
+       "kind": "course",
+       "course_id": "SDSI496"
+      }
+     ],
+     "label": "Must complete the Capstone course Choose one"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "social-data-science-public-health-public-health-tracks",
+  "name": "Social Data Science - Public Health: Public Health Tracks",
+  "category": "major",
+  "program": "Social-Data-Science-Public-Health-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "EPIB301"
+      },
+      {
+       "kind": "course",
+       "course_id": "EPIB315"
+      },
+      {
+       "kind": "course",
+       "course_id": "HLTH200"
+      }
+     ],
+     "label": "Track I Requirement"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "EPIB330",
+      "EPIB463",
+      "FMSC310",
+      "FMSC332",
+      "FMSC460",
+      "HLSA300",
+      "HLSA465",
+      "HLSA484",
+      "HLTH377",
+      "HLTH424",
+      "HLTH431",
+      "HLTH434",
+      "HLTH460",
+      "PHSC401",
+      "PHSC412"
+     ],
+     "credits": 9.0
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

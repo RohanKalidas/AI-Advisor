@@ -1,0 +1,524 @@
+[
+ {
+  "requirement_id": "ensp-biodiversity-and-conservation-biology-biodiversity-and-conservation-biology-prerequisites",
+  "name": "ENSP - Biodiversity and Conservation Biology: Biodiversity and Conservation Biology Prerequisites",
+  "category": "major",
+  "program": "ENSP-Biodiversity-and-Conservation-Biology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "n_of",
+   "n": 5,
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "CHEM131"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM132"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH140"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENSP101"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENSP102"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI180"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI161"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI160"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI106"
+    }
+   ],
+   "label": "Required prior to applying to the Biodiversity Concentration."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-biodiversity-and-conservation-biology-biodiversity-and-conservation-biology-core-requirements",
+  "name": "ENSP - Biodiversity and Conservation Biology: Biodiversity and Conservation Biology Core Requirements",
+  "category": "major",
+  "program": "ENSP-Biodiversity-and-Conservation-Biology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP101"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP102"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP400"
+      }
+     ],
+     "label": "ENSP"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENSP305",
+      "ENSP306",
+      "ENSP330",
+      "ENSP340",
+      "ENSP342",
+      "ENSP350",
+      "ENSP370"
+     ],
+     "n": 1,
+     "label": "Applied Science and Policy"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Calculus I"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BIOM301"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG306"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC200"
+      }
+     ],
+     "label": "Statistics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM131"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM132"
+          }
+         ]
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI161"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOG201"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG211"
+        }
+       ]
+      }
+     ],
+     "label": "Lab Sciences"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AREC240"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC241"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG130"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG140"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG202"
+      }
+     ],
+     "label": "One course from ECON or GEOG"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-biodiversity-and-conservation-biology-biodiversity-and-conservation-biology-requirements",
+  "name": "ENSP - Biodiversity and Conservation Biology: Biodiversity and Conservation Biology Requirements",
+  "category": "major",
+  "program": "ENSP-Biodiversity-and-Conservation-Biology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI171"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI170"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI207"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI222"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI361"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI363"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI370"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM241"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM242"
+        }
+       ]
+      }
+     ],
+     "label": "Complete the following courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH141"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Calculus II"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-biodiversity-and-conservation-biology-biodiversity-and-conservation-biology-restricted-electives",
+  "name": "ENSP - Biodiversity and Conservation Biology: Biodiversity and Conservation Biology Restricted Electives",
+  "category": "major",
+  "program": "ENSP-Biodiversity-and-Conservation-Biology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "include": [
+          "BSCI334",
+          "BSCI335",
+          "BSCI337",
+          "BSCI338",
+          "BSCI360",
+          "BSCI373",
+          "BSCI392",
+          "BSCI393",
+          "BSCI400",
+          "BSCI401",
+          "BSCI403",
+          "BSCI405",
+          "BSCI426",
+          "BSCI435",
+          "BSCI460",
+          "BSCI462",
+          "BSCI467",
+          "BSCI473",
+          "BSCI475",
+          "BSCI477",
+          "BSCI480",
+          "BSCI481",
+          "BSCI483",
+          "BSCI484",
+          "BSCI487",
+          "BSCI494",
+          "ENST403",
+          "ENST450",
+          "ENST452",
+          "GEOG371",
+          "GEOG418",
+          "GEOG442",
+          "GEOL453",
+          "PLSC471",
+          "PLSC481",
+          "PLSC489O"
+         ],
+         "credits": 12.0
+        },
+        {
+         "kind": "text",
+         "text": "Restricted Electives"
+        }
+       ],
+       "label": "Restricted Electives"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "all_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "BSCI334"
+            },
+            {
+             "kind": "course",
+             "course_id": "BSCI335"
+            }
+           ]
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI337"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI338"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI360"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI392"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI393"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI400"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI405"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI460"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI462"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI473"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI475"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI480"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI481"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENST403"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENST450"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENST452"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOG418"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOG442"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOG453"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC471"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC481"
+          }
+         ]
+        },
+        {
+         "kind": "text",
+         "text": "Restricted Elective Lab"
+        }
+       ],
+       "label": "Restricted Elective Lab"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

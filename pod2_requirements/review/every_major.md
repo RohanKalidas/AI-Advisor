@@ -1,0 +1,927 @@
+# Every major: what to check
+
+Written by `pod2_requirements/from_uachieve.py`. Don't edit it by hand; tick majors off in your own copy.
+
+Compare each major with its page in the UMD catalog. When every requirement matches, set `verified` to true
+and `verified_on` to the date. The lines under a major are the places the audit was unclear, so start there.
+
+## AGNR
+
+- [ ] **AGST - Agronomy** (`0101A`, Spring 2027 catalog, 3 requirements)
+  - Benchmark Requirements / Benchmark 1 - Complete MATH113: only MATH140 is known to count; the other choices are hidden
+  - Benchmark Requirements / Benchmark 2 Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+  - AGST Major Core Courses / Foundational Science Courses: courses that can replace CHEM131, CHEM132 aren't shown
+  - Agronomy Requirements / AGST, PLSC or ANSC Upper Level (greater or equal to 300) restricted el: no course list: "AGST, PLSC or ANSC Upper Level (greater or equal to 300) restricted elective course. This course will be chosen in consultation with the aca"
+  - Agronomy Requirements / AREC or BMGT Upper Level (greater or equal to 300) restricted elective: no course list: "AREC or BMGT Upper Level (greater or equal to 300) restricted elective course. This course will be chosen in consultation with the academic "
+  - Agronomy Requirements / AGST or PLSC Upper Level (greater or equal to 300) restricted elective: no course list: "AGST or PLSC Upper Level (greater or equal to 300) restricted elective course. These courses will be chosen in consultation with the academi"
+  - Agronomy Requirements / ENST Upper Level (greater or equal to 300) restricted elective course.: no course list: "ENST Upper Level (greater or equal to 300) restricted elective course. This course will be chosen in consultation with the academic advisor."
+  - Agronomy Requirements / Multidiscipline Upper Level (greater or equal to 300) restricted elect: no course list: "Multidiscipline Upper Level (greater or equal to 300) restricted elective course. Course is restricted to Edcation, Computer Application or "
+- [ ] **AGST - Environmental Horticulture** (`0101B`, Spring 2027 catalog, 3 requirements)
+  - Benchmark Requirements / Benchmark 1 - Complete MATH113: only MATH140 is known to count; the other choices are hidden
+  - Benchmark Requirements / Benchmark 2 Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+  - AGST Major Core Courses / Foundational Science Courses: courses that can replace CHEM131, CHEM132 aren't shown
+  - Major Courses / Lower level (greater or equal to 100) restricted elective. Select 2 of: has course sets inside a credit total
+  - Major Courses / Upper level (greater or equal to 300) restricted electives (6-8 credit: check this condition: "Upper level (greater or equal to 300) restricted electives (6-8 credits total) Select 2 of the following"
+- [ ] **AGST - Secondary Ed** (`0101E`, Spring 2027 catalog, 3 requirements)
+  - Benchmark Requirements / Benchmark 2 Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+  - AGST Major Core Courses / Foundational Science Courses: courses that can replace CHEM131, CHEM132 aren't shown
+  - Industry/Extension (2) / AREC/PLSC/LARC Restricted Elective Added by Advisor: no course list: "AREC/PLSC/LARC Restricted Elective Added by Advisor"
+- [ ] **Environmental Resource Economics** (`0111D`, Spring 2027 catalog, 3 requirements)
+  - AREC Foundational Courses / Statistics Requirement: courses that can replace STAT100 aren't shown
+  - Environmental Resource Economics - Upper Level / 5 (15 credits) courses from the list below Other upper-level AREC cour: check this condition: "5 (15 credits) courses from the list below Other upper-level AREC courses with permission of advisor"
+  - FIELDS: FIELDS: three courses from one field of study outside AREC. The audit didn't list the fields.
+- [ ] **Agricultural Science and Technology** (`01010`, Spring 2027 catalog, 2 requirements)
+  - Major Courses / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Major Courses / Math: only MATH140 is known to count; the other choices are hidden
+  - Major Electives / One accounting, education, computer or policy course. Chosen in consul: no course list: "One accounting, education, computer or policy course. Chosen in consultation with the advisor."
+- [ ] **Agribusiness** (`0111C`, Spring 2027 catalog, 3 requirements)
+  - AREC Foundational Courses / Statistics Requirement: courses that can replace STAT100 aren't shown
+  - FIELDS / Student Designed Field This field requires a written proposal listing : no course list: "Student Designed Field This field requires a written proposal listing at least 3 courses totaling at least 9 credits. The proposal must be s"
+  - FIELDS: needs 1 of 3 parts: check that they really are alternatives
+- [ ] **Agriculture and Resource Economics** (`01110`, Spring 2027 catalog, 3 requirements)
+  - AREC Foundational Courses / Statistics Requirement: courses that can replace STAT100 aren't shown
+  - FIELDS: FIELDS: three courses from one field of study outside AREC. The audit didn't list the fields.
+- [ ] **Animal Biotechnology** (`0104F`, Spring 2027 catalog, 3 requirements)
+  - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+  - Animal Biotechnology Electives / Electives: PHYS121, PHYS122 if PreVet/Grad School BIOM301 and ANSC447 : no course list: "Electives: PHYS121, PHYS122 if PreVet/Grad School BIOM301 and ANSC447 are Recommended"
+- [ ] **Animal Care and Management** (`0104A`, Spring 2027 catalog, 2 requirements)
+  - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+- [ ] **Combined Agriculture & Veterinary Science** (`1299D`, Spring 2027 catalog, 2 requirements)
+  - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+- [ ] **Dietetics** (`1307D`, Spring 2027 catalog, 3 requirements)
+- [ ] **ENSP - Environment and Agriculture** (`2299T`, Spring 2027 catalog, 3 requirements)
+  - ENSP: Environment and Agriculture Core / Calculus: only MATH140 is known to count; the other choices are hidden
+  - ENSP: Environment and Agriculture Core / Complete all 3 courses: courses that can replace CHEM131, CHEM132 aren't shown
+  - Environment and Agriculture Restricted Electives / Choose 5 courses in one area, which together with ENSP386 provides int: check this condition: "Choose 5 courses in one area, which together with ENSP386 provides integration and skill development. Area 1. Crop production and plant protection"
+  - Environment and Agriculture Restricted Electives / Area 2. Human dimensions: part of the list isn't a course number
+- [ ] **ENSP - Environmental Economics** (`2299D`, Spring 2027 catalog, 4 requirements)
+  - Environmental Economics Core Requirements / Calculus: only MATH140 is known to count; the other choices are hidden
+  - Environmental Economics Core Requirements / Statistics: STAT400 counts, but the usual choices are hidden
+  - Environmental Economics Core Requirements / 4 courses from the 5 categories below: courses that can replace CHEM131, CHEM132 aren't shown
+  - Environmental Economics - Economics Foundation Track 1 / Track 1: courses that can replace MATH141, STAT400 aren't shown
+  - Environmental Economics - Economics Foundation Track 2 / Track 2: courses that can replace MATH141 aren't shown
+  - Environmental Economics Restricted Electives Outside Economics 12 credits in 1 Supporting Area below / Area 2- Earth Science: has course sets inside a credit total
+  - Environmental Economics Restricted Electives Outside Economics 12 credits in 1 Supporting Area below: needs 1 of 4 parts: check that they really are alternatives
+- [ ] **ENSP - Soil, Water, and Land Resources** (`2299L`, Spring 2027 catalog, 3 requirements)
+  - Soil, Water and Land Resources Core Requirements / All 4 courses below: courses that can replace CHEM131, CHEM132 aren't shown
+- [ ] **ENSP - Wildlife Ecology and Management** (`2299W`, Spring 2027 catalog, 3 requirements)
+  - Wildlife Ecology and Management Core Requirements / Calculus: only MATH140 is known to count; the other choices are hidden
+  - Wildlife Ecology and Management Core Requirements / All 3 courses below: courses that can replace CHEM131, CHEM132 aren't shown
+  - Wildlife Ecology and Management Restricted Electives 18 credits, including at least 3 courses & 9 credits each from Area 1 and Area 2.: check this total: At least 18 credits in total for this requirement. Wildlife Ecology and Management Restricted Electives 18 credits, including at least 3 courses & 9 credits each from Area 1 and Area 2.
+- [ ] **ENST - Ecological Technology Design** (`0199A`, Spring 2027 catalog, 3 requirements)
+  - ENST - Core / Math & Statistics: MATH140 + STAT400 counts, but the usual choices are hidden
+  - ENST - Core: needs 5 of 7 parts: check that they really are alternatives
+  - ENST - Core: check this total: At least 40 credits in total for this requirement.
+  - Ecological Technology Design - Concentration / Concentartion Depth - Design Complete at least 9 credits (3 courses): check this condition: "Concentartion Depth - Design Complete at least 9 credits (3 courses)"
+  - Ecological Technology Design - Technical Electives: check for limits on each list: Urban Ecosystems and Human Dimensions; Sustainable Technology; Wetlands; Ecology and Ecosystem Management
+- [ ] **ENST - Ecosystem Health** (`0199B`, Spring 2027 catalog, 3 requirements)
+  - ENST - Core / Math & Statistics: MATH140 + STAT400 counts, but the usual choices are hidden
+  - ENST - Core: needs 5 of 7 parts: check that they really are alternatives
+  - ENST - Core: check this total: At least 40 credits in total for this requirement.
+  - Ecosystem Health - Technical Electives: check for limits on each list: Environmental Health; Environmental Science and Management; Ecological Processes; Human Health; Chemistry Depth; Cultural or Social Dimensions
+- [ ] **ENST - Natural Resource Management** (`0199D`, Spring 2027 catalog, 3 requirements)
+  - ENST - Core / Math & Statistics: MATH140 + STAT400 counts, but the usual choices are hidden
+  - ENST - Core: needs 5 of 7 parts: check that they really are alternatives
+  - ENST - Core: check this total: At least 40 credits in total for this requirement.
+  - Applied Ecology and Natural Resources - Technical Elective: check for limits on each list: Wildlife and Habitats; Wetlands and Waterways; Urban Sustainability
+- [ ] **ENST - Soil and Watershed Science** (`0199C`, Spring 2027 catalog, 3 requirements)
+  - ENST - Core / Math & Statistics: MATH140 + STAT400 counts, but the usual choices are hidden
+  - ENST - Core: needs 5 of 7 parts: check that they really are alternatives
+  - ENST - Core: check this total: At least 40 credits in total for this requirement.
+  - Soil and Watershed Science - Concentration / Concentartion Depth - Soil Sciences Complete at least 13 credits (4 co: check this condition: "Concentartion Depth - Soil Sciences Complete at least 13 credits (4 courses)"
+  - Soil and Watershed Science - Concentration / Concentration Depth - Soil Sciences Complete at least 3 credits (1-3 c: check this condition: "Concentration Depth - Soil Sciences Complete at least 3 credits (1-3 courses)"
+  - Soil and Watershed Science - Concentration: check this total: At least 23 credits in total for this requirement.
+  - Soil and Watershed Science - Technical Electives: check for limits on each list: Agriculture and Sustainable Land Use; Soil Ecology; Geosciences
+- [ ] **Equine Studies** (`0104C`, Spring 2027 catalog, 2 requirements)
+  - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+  - Equine Studies / Fundamental Courses Students must complete ALL courses listed: has course sets inside a credit total
+  - Equine Studies: needs 2 of 3 parts: check that they really are alternatives
+- [ ] **Fermentation Science** (`01131`, Spring 2027 catalog, 3 requirements)
+- [ ] **Food Science** (`01130`, Spring 2027 catalog, 3 requirements)
+- [ ] **Horticulture & Crop Production** (`0107B`, Spring 2027 catalog, 2 requirements)
+  - Common Requirements / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+- [ ] **Laboratory Animal Management** (`0104D`, Spring 2027 catalog, 2 requirements)
+  - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+  - Laboratory Animal Management / Fundamental Courses Student must complete ALL courses listed: has course sets inside a credit total
+- [ ] **Landscape Architecture** (`02040`, Spring 2027 catalog, 2 requirements)
+  - Benchmark Requirements (Minimum grade of C-): courses that can replace MATH140 aren't shown
+  - Major Courses (Minimum grade of C-) / Math (Math 113 or (or higher level math course): only MATH140 is known to count; the other choices are hidden
+  - Major Courses (Minimum grade of C-) / Career Preparation: asks for 2 but lists 1
+  - Major Courses (Minimum grade of C-) / LARC Upper Level Restricted Electives: check this condition: "LARC Upper Level Restricted Electives"
+- [ ] **Landscape Management** (`0107C`, Spring 2027 catalog, 2 requirements)
+  - Common Requirements / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Landscape Management Requirements / Plant Sciences: asks for 15 but lists 13
+- [ ] **Nutritional Science** (`1306H`, Spring 2027 catalog, 3 requirements)
+  - Base Curriculum / Base curriculum for all Nutritional Science majors: has course sets inside a credit total
+- [ ] **Plant Biology** (`0107D`, Spring 2027 catalog, 3 requirements)
+  - Common Requirements / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Electives: needs 1 of 2 parts: check that they really are alternatives
+- [ ] **Sciences/Pre-Professional** (`0104E`, Spring 2027 catalog, 2 requirements)
+  - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+- [ ] **Turf and Golf Course Management** (`0107E`, Spring 2027 catalog, 2 requirements)
+  - Common Requirements / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+- [ ] **Urban Forestry** (`0107F`, Spring 2027 catalog, 2 requirements)
+  - Common Requirements / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+## ARCH
+
+- [ ] **Architecture - B.A.** (`0202A`, Spring 2027 catalog, 1 requirements)
+  - ARCH Major Courses / Math & Physics: courses that can replace MATH140 aren't shown
+- [ ] **Architecture - B.S.** (`02022`, Spring 2027 catalog, 1 requirements)
+  - ARCH Major Courses / Math & Physics: courses that can replace MATH140 aren't shown
+- [ ] **Real Estate and the Built Environment** (`05110`, Spring 2027 catalog, 4 requirements)
+## ARHU
+
+- [ ] **American Studies** (`03130`, Spring 2027 catalog, 4 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - American Studies Major Courses / Complete any 200 level AMST course.: no course list: "Complete any 200 level AMST course."
+  - American Studies Major Courses / Focus Area: 4 courses at the 300-400 level outside of AMST. Determined: no course list: "Focus Area: 4 courses at the 300-400 level outside of AMST. Determined in consultation with your advisor. Specific minors or double majors r"
+- [ ] **Arabic Studies** (`11120`, Spring 2027 catalog, 6 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Arabic Electives: check for limits on each list: Foundation Electives (a minimum of 9 credits); Optional Electives (a maximum of 9 credits, including at least one 3-credit course taught in Arabic)
+- [ ] **Art History** (`10030`, Spring 2027 catalog, 4 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - ARTH Major Courses / Supporting Courses Supporting area courses must be prior approved by t: no course list: "Supporting Courses Supporting area courses must be prior approved by the Undergraduate Director or an Art History Advisor."
+- [ ] **Art Studio** (`10020`, Spring 2027 catalog, 5 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - General Requirements - Track 1 / Intermediate Courses Complete 3 courses from at least two areas: check this condition: "Intermediate Courses Complete 3 courses from at least two areas"
+- [ ] **Central European, Russian, & Eurasian Studies** (`03070`, Spring 2027 catalog, 5 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+- [ ] **Chinese** (`11070`, Spring 2027 catalog, 6 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Electives: no course list
+- [ ] **Cinema and Media Studies** (`10100`, Spring 2027 catalog, 7 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - FILM History and Theory Foundation: check this total: At least 3 courses in total for this requirement.
+  - CINE Critical Studies Track / Complete 12 credits with four courses in CINE: no course list: "Complete 12 credits with four courses in CINE"
+  - CINE Critical Studies Track: check this total: At least 18 credits in total for this requirement.
+  - CINE Film Production Track: check this total: At least 18 credits in total for this requirement.
+  - 400-Level Course Check / At lease 2 courses at the 400 level: no course list: "At lease 2 courses at the 400 level"
+- [ ] **Classics** (`15040`, Spring 2027 catalog, 4 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Option B: Latin and Greek (Latin primary) / Select 18 credits in LATN courses: no course list: "Select 18 credits in LATN courses"
+  - Option B: Latin and Greek (Greek primary) / Select 18 credits in GREK courses: no course list: "Select 18 credits in GREK courses"
+  - Option B: Latin and Greek (Greek primary) / Select 12 credits in LATN courses: no course list: "Select 12 credits in LATN courses"
+- [ ] **Communication** (`1506A`, Spring 2027 catalog, 7 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - COMM Foundational Requirements / STATISTICAL ANALYSIS REQUIREMENT: STAT400 counts, but the usual choices are hidden
+  - Communication Studies / APPLIED I ONLY 3 CREDITS OF COMM386 WILL BE COUNTED: check this condition: "APPLIED I ONLY 3 CREDITS OF COMM386 WILL BE COUNTED"
+- [ ] **Dance** (`10080`, Spring 2027 catalog, 6 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - DANC Area of Emphasis: Option I Performance and Choreography / Complete at least 1 hour of TDPS479, DANC309 and DANC468 with the grad: check this condition: "Complete at least 1 hour of TDPS479, DANC309 and DANC468 with the grade of C- or higher to satisify this Dance Performance and Choreography requirement."
+  - DANC Area of Emphasis: Option I Performance and Choreography / Complete at least 5 hours from the courses listed below with a grade o: check this condition: "Complete at least 5 hours from the courses listed below with a grade of C- or higher to satisfy this Dance Performance and Choreography requirement."
+  - DANC Area of Emphasis: Option I Performance and Choreography: check this total: At least 12 credits in total for this requirement.
+  - DANC Area of Emphasis: Option II Production: check this total: At least 12 credits in total for this requirement.
+  - DANC Area of Emphasis: Option III Education / Complete at least 12 credits from DANC338, DANC371, DANC405, DANC466 a: check this condition: "Complete at least 12 credits from DANC338, DANC371, DANC405, DANC466 and TDPS479 with a grade of C- or higher to satisfy the Dance Education Emphasis Requiremen"
+- [ ] **English Language and Literature** (`15010`, Spring 2027 catalog, 11 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Element 2 > Historical Studies / Beginning, Medieval and/or Early Modern Periods: no course list: "Beginning, Medieval and/or Early Modern Periods"
+  - Element 2 > Historical Studies / Long Eighteenth Century.: no course list: "Long Eighteenth Century."
+  - Element 2 > Historical Studies / Long Nineteenth Century.: no course list: "Long Nineteenth Century."
+  - Element 2 > Historical Studies / Modern and/or Contemporary Periods.: no course list: "Modern and/or Contemporary Periods."
+  - Element 2 > Historical Studies: needs 3 of 4 parts: check that they really are alternatives
+  - Element 3 > Literary and Cultural Studies Track / 1 course in Form, Genres, and Poetics: no course list: "1 course in Form, Genres, and Poetics"
+  - Element 3 > Literary and Cultural Studies Track / 1 course in National, Transitional, and/or Global Literatures: no course list: "1 course in National, Transitional, and/or Global Literatures"
+  - Element 3 > Literary and Cultural Studies Track / 2 track electives: no course list: "2 track electives"
+  - Element 3 > Language, Writing, and Rhetoric Track / 1 course in History, Analysis, and Theory: no course list: "1 course in History, Analysis, and Theory"
+  - Element 3 > Language, Writing, and Rhetoric Track / 1 course in Practice, Performance, and Pedagogy: no course list: "1 course in Practice, Performance, and Pedagogy"
+  - Element 3 > Language, Writing, and Rhetoric Track / 2 track electives: no course list: "2 track electives"
+  - Element 3 > Media Studies Track / Print and Script: no course list: "Print and Script"
+  - Element 3 > Media Studies Track / Music and Sound: no course list: "Music and Sound"
+  - Element 3 > Media Studies Track / Image and Moving Image: no course list: "Image and Moving Image"
+  - Element 3 > Media Studies Track / Digital Cultures: no course list: "Digital Cultures"
+  - Element 3 > Media Studies Track: needs 2 of 4 parts: check that they really are alternatives
+  - Element 3 > Creative Writing Track / 1 200-level writing workshop: no course list: "1 200-level writing workshop"
+  - Element 3 > Creative Writing Track / 1 300-level writing workshop: no course list: "1 300-level writing workshop"
+  - Element 5 > Perspectives, Methods, and Writing / 1 course in Advanced Writing: no course list: "1 course in Advanced Writing"
+  - Element 5 > Perspectives, Methods, and Writing / 1 course in Methods: no course list: "1 course in Methods"
+  - Element 5 > Perspectives, Methods, and Writing / 1 course in Differences and Diasporas: no course list: "1 course in Differences and Diasporas"
+- [ ] **French** (`11020`, Spring 2027 catalog, 4 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Core Sequence / 4 additional 400 level courses Only one course could be taught in Engl: check this condition: "4 additional 400 level courses Only one course could be taught in English with grade greater than or equal to C-"
+- [ ] **German Studies** (`11030`, Spring 2027 catalog, 8 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - German Studies: Area Requirement Language Courses / Select a minimum of 6 credits of the following language courses.: check this condition: "Select a minimum of 6 credits of the following language courses."
+  - German Studies: Area Requirement Literature / Select a minimum of 6 credits of the following literature courses.: check this condition: "Select a minimum of 6 credits of the following literature courses."
+  - German Studies: Area Requirement Culture / Select a minimum of 6 credits of the following culture courses.: check this condition: "Select a minimum of 6 credits of the following culture courses."
+- [ ] **Global Culture and Thought** (`06990`, Spring 2027 catalog, 6 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - GLBC Language Study-- Single Language Option Complete 12 credits at the 200-level or above in one language: needs 1 of 12 parts: check that they really are alternatives
+  - GLBC Language Study -- Two Languages Option Complete 6 credits at the 200-level or above in each of two languages: needs 2 of 12 parts: check that they really are alternatives
+  - Global Culture and Thought Experiential Learning / This requirement may be satisfied through approved education abroad; d: no course list: "This requirement may be satisfied through approved education abroad; domestic or international internships and/or participation in on-campus"
+  - GLBC 3xx/4xx Level Electives -- Single Language Option Complete 15 credits in one SLLC Program GLBC350 can be used in place of a language course: needs 1 of 12 parts: check that they really are alternatives
+- [ ] **History** (`22050`, Spring 2027 catalog, 10 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - History Electives: check for limits on each list: Lower Level; Upper Level
+  - History Co-requirements Pre - Post 1750 / Complete one Post-1750 course: part of the list isn't a course number
+  - History Co-requirements Geographic areas: needs 3 of 6 parts: check that they really are alternatives
+  - AP and IB Restriction No more than 6 credits may be fulfilled by AP or IB credit: No more than 6 credits of the major may come from AP or IB credit.
+- [ ] **Human-Centered Artificial Intelligence** (`07902`, Spring 2027 catalog, 7 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Language and Cognition Specialization / Must complete a minimum of two PHIL Courses: check this condition: "Must complete a minimum of two PHIL Courses"
+  - Language and Cognition Specialization / Must complete a minimum of two LING Courses: check this condition: "Must complete a minimum of two LING Courses"
+  - Language and Cognition Specialization: check this total: At least 6 courses in total for this requirement.
+  - Law, Policy, and Governance Specialization: check this total: At least 21 credits in total for this requirement.
+- [ ] **Immersive Media Design BA** (`0704A`, Spring 2027 catalog, 6 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - IMDM Emerging Creatives Foundation courses / MATH115 or higher: MATH141 counts, but the usual choices are hidden
+  - IMDM Emerging Creatives IMDM courses / Complete Nine IMDM Courses: courses that can replace CMSC131 aren't shown
+- [ ] **Italian Studies** (`1104A`, Spring 2027 catalog, 6 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - 400 Level Courses / Any 3 ITAL478 courses: asks for 3 but lists 1
+- [ ] **Japanese** (`11080`, Spring 2027 catalog, 6 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Elective Courses / 6 credits from any Japanese Language, Literature, or Linguistics, or o: no course list: "6 credits from any Japanese Language, Literature, or Linguistics, or other approved courses at the 300 or above with a C- or higher. (Chosen"
+- [ ] **Jazz Performance** (`1005J`, Spring 2027 catalog, 4 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - MUSC Jazz Performance Major Courses / Performance Attendance: asks for 4 but lists 1
+- [ ] **Jewish Studies** (`03990`, Spring 2027 catalog, 7 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Complete Three of the following from at least Two areas: needs 2 of 3 parts: check that they really are alternatives
+  - Complete Three of the following from at least Two areas: check this total: Complete Three of the following from at least Two areas
+  - Language Enhanced Track / Area of Emphasis Nine Credits at the 3XX-4XX Level: no course list: "Area of Emphasis Nine Credits at the 3XX-4XX Level"
+- [ ] **Linguistics** (`15050`, Spring 2027 catalog, 5 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Grammars and Cognition Track / Complete 2 courses in LING, PSYC, HESP, PHIL or CMSC with a grade of C: no course list: "Complete 2 courses in LING, PSYC, HESP, PHIL or CMSC with a grade of C- or higher to satisfy the Electives Requirement. Courses must be appr"
+  - Language Track Complete 12 credits in a single language with a grade of C- or higer. At least 3 credits must be 200-level or above.: needs 1 of 15 parts: check that they really are alternatives
+- [ ] **Music (Professional) - Piano** (`1004P`, Spring 2027 catalog, 5 requirements)
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+- [ ] **Music (Professional) - Winds and Percussion** (`1004W`, Spring 2027 catalog, 6 requirements)
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Major Performance Area - Lessons: check this total: At least 18 credits in total for this requirement.
+  - Music Performance Attendance / Music Performance Attendance: asks for 6 but lists 1
+- [ ] **Music (Professional) - Jazz** (`1004J`, Spring 2027 catalog, 5 requirements)
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Major Performance Area - Lessons: check this total: At least 18 credits in total for this requirement.
+- [ ] **Music (Professional) - Strings** (`1004S`, Spring 2027 catalog, 6 requirements)
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Major Performance Area - Lessons: check this total: At least 18 credits in total for this requirement.
+  - Music Performance Attendance / Music Performance Attendance: asks for 6 but lists 1
+- [ ] **Music (Professional) - Voice** (`1004V`, Spring 2027 catalog, 5 requirements)
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Music World Language Requirement / Complete the equivalent of 1 semester each of 2 different langues chos: check this condition: "Complete the equivalent of 1 semester each of 2 different langues chosen from Italian, French or German at the accelerated elementary level (103.)"
+- [ ] **Music Composition** (`1004B`, Spring 2027 catalog, 4 requirements)
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Music Composition Major Performance Area: check this total: At least 34 credits in total for this requirement.
+  - Music Composition Major Academic Area: check this total: At least 47 credits in total for this requirement.
+  - Music Composition Performance Attendance / Must take MUSC099 6 times to satisfy the satisfy the Performance Atten: asks for 6 but lists 1
+- [ ] **Music Education** (`08320`, Spring 2027 catalog, 5 requirements)
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Major Professional Area / Additional Courses - Instrumental Music Education including a 2-credit: asks for 10 but lists 9
+  - Major Professional Area / Additional Courses - Choral/Gen Music Education including a 2-credit M: asks for 6 but lists 5
+  - Major Professional Area: needs 2 of 3 parts: check that they really are alternatives
+- [ ] **Music Theory** (`1004A`, Spring 2027 catalog, 5 requirements)
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Music Theory: Performance Area: check this total: At least 15 credits in total for this requirement.
+  - Music Theory: Major Academic Area: check this total: At least 42 credits in total for this requirement.
+  - Music Theory: Performance Attendance / Must take MUSC099 6 times to satisfy the Performance Attendance Requir: asks for 6 but lists 1
+- [ ] **Persian Studies** (`03090`, Spring 2027 catalog, 6 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+- [ ] **Philosophy** (`15090`, Spring 2027 catalog, 6 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Upper Level Distribution Requirement / At least 18 credits at the 300 level or above.: check this condition: "At least 18 credits at the 300 level or above."
+  - Upper Level Distribution Requirement / At least 2 courses at the 400 level: no course list: "At least 2 courses at the 400 level"
+  - PHIL Credit Requirement / A total of at least 36 hours in philosophy. Up to nine credits from ou: check this condition: "A total of at least 36 hours in philosophy. Up to nine credits from outside of PHIL may be counted towards the philosophy degree upon departmental approval."
+- [ ] **Philosophy, Politics and Economics** (`15092`, Spring 2027 catalog, 4 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+- [ ] **Piano Performance** (`1005P`, Spring 2027 catalog, 4 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - MUSC: Piano Performance / Performance Attendance: asks for 4 but lists 1
+- [ ] **Public Service Interpreting and Translation** (`11011`, Spring 2027 catalog, 5 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+- [ ] **Religions of the Ancient Middle East** (`15100`, Spring 2027 catalog, 6 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+- [ ] **Romance Languages** (`11980`, Spring 2027 catalog, 5 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Italian Courses / 3 one-credit colloquium courses.: asks for 3 but lists 1
+- [ ] **Russian Language & Literature** (`11060`, Spring 2027 catalog, 5 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+- [ ] **Spanish Language, Literatures, and Cultures** (`11050`, Spring 2027 catalog, 6 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - Supporting Courses / 9 credits in a single area other than Spanish, 6 of which must be at t: no course list: "9 credits in a single area other than Spanish, 6 of which must be at the 300-400 level (Chosen in consultation with the major advisor)"
+- [ ] **Strings Performance** (`1005S`, Spring 2027 catalog, 4 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - MUSC: Strings Performance / Performance Attendance: asks for 4 but lists 1
+- [ ] **Theatre** (`10070`, Spring 2027 catalog, 6 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+- [ ] **Voice Performance** (`1005V`, Spring 2027 catalog, 4 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - MUSC: Voice Performance Major Courses / Performance Attendance: asks for 4 but lists 1
+- [ ] **Winds & Percussions Performance** (`1005W`, Spring 2027 catalog, 4 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - MUSC: Winds & Percussions Performance / Performance Attendance: asks for 4 but lists 1
+- [ ] **Women, Gender and Sexuality Studies** (`49905`, Spring 2027 catalog, 7 requirements)
+  - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
+  - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
+  - ARHU Global Engagement Requirement / Option 3: Individually-designed Engagement Experience Students may als: no course list: "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learnin"
+  - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
+  - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
+  - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+  - WGSS Upper Level Requirements / Upper Level Core (ULC) Minimum of 9 credits: check this condition: "Upper Level Core (ULC) Minimum of 9 credits"
+  - WGSS Upper Level Requirements / Upper Level Elective (ULE) Minimum of 6 credits: check this condition: "Upper Level Elective (ULE) Minimum of 6 credits"
+  - WGSS Upper Level Requirements: check this total: At least 18 credits in total for this requirement.
+## BMGT
+
+- [ ] **Accounting - Business and Accounting Advisory** (`0503B`, Spring 2027 catalog, 5 requirements)
+  - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
+- [ ] **Accounting - Public Accounting** (`0503A`, Spring 2027 catalog, 5 requirements)
+  - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
+- [ ] **Finance** (`0503F`, Spring 2027 catalog, 5 requirements)
+  - Finance Major Courses / Complete a total of 4 courses from the list below: NOTE: If taking BMG: check this condition: "Complete a total of 4 courses from the list below: NOTE: If taking BMGT349, 448, or 449 only 1 can apply."
+  - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
+- [ ] **Information Systems** (`0702B`, Spring 2027 catalog, 4 requirements)
+  - Information Systems Major Courses / Complete all 4 courses: courses that can replace CMSC132 aren't shown
+  - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
+- [ ] **International Business** (`0503I`, Spring 2027 catalog, 4 requirements)
+  - International Business Major Courses / Complete four of the following courses - A maximum of one of the langu: check this condition: "Complete four of the following courses - A maximum of one of the language courses may be applied towards this four course requirement"
+  - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
+- [ ] **Management** (`0503G`, Spring 2027 catalog, 4 requirements)
+  - Management Major Courses: check any limits on each list: Complete 4 courses from the list below: Note: A maximum combined total of 6 credits of BMGT468 and BMGT469 coursework ca
+  - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
+- [ ] **Management - Entrepreneurship** (`0503E`, Spring 2027 catalog, 5 requirements)
+  - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
+- [ ] **Marketing** (`0503M`, Spring 2027 catalog, 4 requirements)
+  - Marketing Major Courses: check any limits on each list: Complete 3 courses from the list below: Maximum of three credits in BMGT357 Maximum of six credits in BMGT458
+  - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
+- [ ] **Operations Management** (`0503R`, Spring 2027 catalog, 4 requirements)
+  - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
+- [ ] **Supply Chain Management** (`0503T`, Spring 2027 catalog, 4 requirements)
+  - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
+## BSOS
+
+- [ ] **African American and Africana Studies** (`22110`, Spring 2027 catalog, 6 requirements)
+  - AASP Methods (Must earn C- or higher) / Complete AASA210 and AAAS297 or AAAS395: courses that can replace STAT100 aren't shown
+  - AASP Civic Engagement & Social Justice Courses of Choice (Must earn C- or higher) / Cultural & Historical Analysis: part of the list isn't a course number
+- [ ] **African American and Africana Studies - Policy** (`2211P`, Spring 2027 catalog, 6 requirements)
+  - AASP Methods Courses (Must earn C- or higher) / Complete AASP210 and AASP395: courses that can replace STAT100 aren't shown
+- [ ] **Anthropology - B.A.** (`22020`, Spring 2027 catalog, 6 requirements)
+  - ANTH Methods & Theory Courses (Must earn C- or higher) Choose 2 of the following options, 1 of which must be in your area of focus: needs 2 of 4 parts: check that they really are alternatives
+  - ANTH Methods & Theory Courses (Must earn C- or higher) Choose 2 of the following options, 1 of which must be in your area of focus: check this total: At least 6 credits in total for this requirement.
+  - ANTH Quantitative Skills Courses (Must earn C- or higher) / Complete 1 Quantitative Skills course: MATH141 counts, but the usual choices are hidden
+  - ANTH Supporting Courses (Must earn C- or higher) / Complete 18 credits of Supporting Sequence courses (approved by Facult: no course list: "Complete 18 credits of Supporting Sequence courses (approved by Faculty Advisor)"
+- [ ] **Anthropology - B.S.** (`2202S`, Spring 2027 catalog, 6 requirements)
+  - ANTH Methods & Theory Courses (Must earn C- or higher) Choose 2 of the following options, 1 of which must be in your area of focus: needs 2 of 4 parts: check that they really are alternatives
+  - ANTH Quantitative Requirement (Must earn C- or higher) / Complete 2 of the following Quantitative Skills courses MATH107 or STA: only MATH140 + MATH141 is known to count; the other choices are hidden
+  - ANTH Specialization Science Courses of Choice (Must earn C- or higher) / Complete 9 credits of Science Courses of Choice: no course list: "Complete 9 credits of Science Courses of Choice"
+- [ ] **Criminology and Criminal Justice** (`22091`, Spring 2027 catalog, 2 requirements)
+- [ ] **Criminology and Criminal Justice (limited enrollment)** (`2209L`, Spring 2027 catalog, 2 requirements)
+- [ ] **ENSP - Culture and Environment** (`2299Z`, Spring 2027 catalog, 6 requirements)
+  - ENSP: Culture and Environment Core Requirements / Complete 1 Calculus course with a grade of C- or higher: only MATH140 is known to count; the other choices are hidden
+  - ENSP: Culture and Environment Core Sciences: needs 4 of 5 parts: check that they really are alternatives
+  - Environmental Culture and Environment Restricted Electives In Anthropology / IN Anthropology: Complete 4 courses and 12 credits. At least 6 credits: check this condition: "IN Anthropology: Complete 4 courses and 12 credits. At least 6 credits must be 300/400 level courses. Must be completed with a grade of C- or higher."
+- [ ] **ENSP - Environmental Politics & Policy** (`2299H`, Spring 2027 catalog, 4 requirements)
+  - ENSP: Environmental Politics and Policy Core Requirements / Complete 1 Calculus course with a grade of C- or higher: only MATH140 is known to count; the other choices are hidden
+  - ENSP: Environmental Politics and Policy Core Sciences: needs 4 of 5 parts: check that they really are alternatives
+  - Environmental Politics and Policy Restricted Electives: no course list
+- [ ] **ENSP - Global Environmental Change** (`2299V`, Spring 2027 catalog, 3 requirements)
+  - Global Environmental Change Core Requirements / Complete 1 Calculus course with a grade of C- or higher: only MATH140 is known to count; the other choices are hidden
+  - Global Environmental Change Core Requirements / Choose 1 course from the following areas with a grade of C- or higher.: courses that can replace CHEM131, CHEM132 aren't shown
+  - Global Environmental Change Required Courses / Lower Level Requirements Complete with a grade of C- or higher.: courses that can replace MATH141 aren't shown
+  - Global Environmental Change Required Courses / Techniques & Methods: Select 3 courses and 9 credits in consultation w: courses that can replace MATH240, MATH241 aren't shown
+  - Global Environmental Change Restricted Electives: check this total: At least 9 credits in total for this requirement.
+- [ ] **ENSP - Land Use** (`2299I`, Spring 2027 catalog, 3 requirements)
+  - Land Use Core Requirements / Complete 1 Caculus course with a grade of C- or higher.: only MATH140 is known to count; the other choices are hidden
+  - Land Use Core Requirements / Complete 4 courses from the 5 groups with a grade of C- or higher.: courses that can replace CHEM131, CHEM132 aren't shown
+  - Land Use Restricted Electives Complete 8 courses, including at least 1 course AND 3 credits in each of the 5 areas below: Must complete with a grade of C- or higher.: check this total: At least 8 courses in total for this requirement. Land Use Restricted Electives Complete 8 courses, including at least 1 course AND 3 credits in each of the 5 areas below: Must complete with a grade o
+- [ ] **ENSP - Marine & Coastal Management** (`2299X`, Spring 2027 catalog, 3 requirements)
+  - Marine and Coastal Management Core Requirements / Complete 1 Calculus course with a grade of C- or higher: only MATH140 is known to count; the other choices are hidden
+  - Marine and Coastal Management Core Requirements / Complete 1 CHEM set with a grade of C- or higher: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Marine and Coastal Management Required Courses: check this total: At least 8 courses in total for this requirement.
+  - Marine and Coastal Management Restricted Electives: check any limits on each list: Graduate School Preparation Complete with a grade of C- or higher. **may use up to 2 courses below as Restricted Electiv
+- [ ] **ENSP - Society & Environmental Issues** (`2299K`, Spring 2026 catalog, 3 requirements)
+  - Society and Environmental Issues Core Requirements / Complete 1 Calculus course with a grade of C- or higher: only MATH140 is known to count; the other choices are hidden
+  - Society and Environmental Issues Core Requirements / Complete 2 courses from the 3 categories below with a grade of C- or h: courses that can replace CHEM131, CHEM132 aren't shown
+  - Society and Environmental Issues Restricted Electives / Complete 12 credits including at least 9 credits at the 300 or 400 lev: check this condition: "Complete 12 credits including at least 9 credits at the 300 or 400 level with a grade of C- or higher."
+- [ ] **Economics - B.A.** (`22040`, Spring 2027 catalog, 4 requirements)
+- [ ] **Economics - B.S.** (`2204S`, Spring 2027 catalog, 4 requirements)
+- [ ] **Geo Sci - Computational Earth Observation Science** (`22062`, Spring 2027 catalog, 5 requirements)
+- [ ] **Geographical Sciences** (`22060`, Spring 2027 catalog, 6 requirements)
+  - GEOG Upper Level Electives (Must earn C- or higher) Technical courses may not be used.: check this total: GEOG Upper Level Electives (Must earn C- or higher) Technical courses may not be used.
+  - GEOG Quantitative Requirement (Must earn C- or higher): check this total: At least 3 credits in total for this requirement.
+  - GEOG Supporting Courses (Must earn C- or higher) Students must complete a minimum of 15 total Supporting Course credits.: check this total: At least 15 credits in total for this requirement. GEOG Supporting Courses (Must earn C- or higher) Students must complete a minimum of 15 total Supporting Course credits.
+  - GEOG 35 Credit Requirement (Must earn C- or higher) / Complete the 35 credits in GEOG 200 courses numbered 200 and above. (N: check this condition: "Complete the 35 credits in GEOG 200 courses numbered 200 and above. (No more than one GEOG Techniques course may be used in the 35 total credits needed.)"
+- [ ] **Geographical Sciences - Geospatial Data Science** (`22061`, Spring 2027 catalog, 7 requirements)
+  - Upper Level Geography Course (Must earn C- or higher) / Complete 1 upper level Geography course chosen in conjunction with you: no course list: "Complete 1 upper level Geography course chosen in conjunction with your advisor."
+  - GIS Quantitative Requirement (Must earn C- or higher): check this total: At least 3 credits in total for this requirement.
+  - GIS Supporting Courses (Must earn C- or higher) Students must complete a minimum of 15 total Supporting Course credits. / Complete MATH120, 130, 140: only MATH140 is known to count; the other choices are hidden
+  - GIS Supporting Courses (Must earn C- or higher) Students must complete a minimum of 15 total Supporting Course credits. / Complete the remainder of the 15 credits from either the courses liste: no course list: "Complete the remainder of the 15 credits from either the courses listed below or courses approved by your GIS advisor."
+  - GIS Supporting Courses (Must earn C- or higher) Students must complete a minimum of 15 total Supporting Course credits.: check this total: At least 15 credits in total for this requirement. GIS Supporting Courses (Must earn C- or higher) Students must complete a minimum of 15 total Supporting Course credits.
+- [ ] **Government and Politics - B.S.** (`2207S`, Spring 2027 catalog, 6 requirements)
+  - GVPT B.S. Skills Requirement (Must earn C- or higher) / Complete 2 Quantitative Skills course Must Earn a C- or higher: STAT100 + STAT400 counts, but the usual choices are hidden
+- [ ] **Government and Politics - B.A.** (`22070`, Spring 2027 catalog, 4 requirements)
+  - Government & Politics B.A. Benchmarks / Complete one 200-level GVPT course with C- or higher. (May not be expe: check this condition: "Complete one 200-level GVPT course with C- or higher. (May not be experiential learning)"
+  - GVPT Skills Requirement (Must earn C- or higher) / Complete 1 Quantitative Skills course: MATH141 counts, but the usual choices are hidden
+  - GVPT Skills Requirement (Must earn C- or higher) / Complete either an Intermediate Foreign Language course or an addition: no course list: "Complete either an Intermediate Foreign Language course or an additional Quantitative Methods course"
+  - AP, IB, and CLEP: AP, IB and CLEP credit has limits in this major. Check with an advisor.
+- [ ] **Hearing and Speech Sciences** (`12200`, Spring 2027 catalog, 2 requirements)
+- [ ] **International Relations - B.A.** (`2207I`, Spring 2027 catalog, 4 requirements)
+  - International Relations - Bachelor of Arts Benchmark / Complete one 200-level GVPT course with C- or higher. (May not be expe: check this condition: "Complete one 200-level GVPT course with C- or higher. (May not be experiential learning)"
+  - GVPT International Relations Skills Requirement (Must earn C- or higher) / Complete 1 Quantitative Skills course: only STAT100 is known to count; the other choices are hidden
+  - AP, IB, and CLEP: AP, IB and CLEP credit has limits in this major. Check with an advisor.
+- [ ] **International Relations - B.S.** (`22100`, Spring 2027 catalog, 6 requirements)
+  - International Relations - B.S. Skills Requirement [Grade of C- or higher] / Complete 1 Quantitative Skills course: only STAT100 is known to count; the other choices are hidden
+  - International Relations - B.S. Skills Requirement [Grade of C- or higher] / Additional Skills Complete Intermediate Foreign Language course OR an : no course list: "Additional Skills Complete Intermediate Foreign Language course OR an additional Quantitative Skills"
+- [ ] **Neuroscience - Behavioral and Cognitive Track** (`0425B`, Spring 2027 catalog, 4 requirements)
+  - NEUR Advanced Program Required Courses (15 cr.) / Statistics course: STAT400 counts, but the usual choices are hidden
+  - Behavioral and Cognitive Track (15 cr.): check any limits on each list: Molecular, Cellular, and Physiological Track [OPTIONAL]; Research credit [OPTIONAL]
+- [ ] **Psychology - B.A.** (`20010`, Spring 2027 catalog, 5 requirements)
+  - PSYC 400 Level Requirements (Must earn C- or higher) / Complete 2 400-level non-lab PSYC courses (may overlap with Thematic c: check this condition: "Complete 2 400-level non-lab PSYC courses (may overlap with Thematic courses) Restricted: PSCY478, 479"
+- [ ] **Psychology - B.S.** (`2001S`, Spring 2027 catalog, 6 requirements)
+  - PSYC 400 Level Requirements (Must earn C- or higher) / Complete 2 400-level non-lab PSYC courses (may overlap with Thematic c: check this condition: "Complete 2 400-level non-lab PSYC courses (may overlap with Thematic courses) Restricted: PSCY478, 479"
+  - PSYC B.S. Track GPA for this requirement is calculated with Gateway BS MATH and BSCI courses. / Complete 1 BS Advanced Lab course: no course list: "Complete 1 BS Advanced Lab course"
+  - PSYC B.S. Track GPA for this requirement is calculated with Gateway BS MATH and BSCI courses. / Complete 2 additional BS Advanced courses: no course list: "Complete 2 additional BS Advanced courses"
+- [ ] **Social Data Science** (`07910`, Spring 2027 catalog, 3 requirements)
+  - SDSC Benchmark I Courses / Benchmark I Core Courses: courses that can replace STAT100 aren't shown
+  - SDSC Benchmark I Courses / Math Course (Based on Track Requirement) For African-American Studies,: only MATH140 is known to count; the other choices are hidden
+  - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
+- [ ] **Social Data Science - African American Studies** (`0791A`, Spring 2027 catalog, 5 requirements)
+  - SDSC Benchmark I Courses / Benchmark I Core Courses: courses that can replace STAT100 aren't shown
+  - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
+- [ ] **Social Data Science - Anthropology** (`0791B`, Spring 2027 catalog, 5 requirements)
+  - SDSC Benchmark I Courses / Benchmark I Core Courses: courses that can replace STAT100 aren't shown
+  - SDSC ANTH Benchmark II Courses: no rule on the audit, only text
+  - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
+  - Anthropology Health Track / Choose 9 credits from either the Health, Heritage, or Environment grou: no course list: "Choose 9 credits from either the Health, Heritage, or Environment group. Speak with an SDSC Advisor for assistance."
+  - Anthropology Heritage Track / Choose 9 credits from either the Health, Heritage, or Environment grou: no course list: "Choose 9 credits from either the Health, Heritage, or Environment group. Speak with an SDSC Advisor for assistance."
+- [ ] **Social Data Science - Criminology** (`0791I`, Spring 2027 catalog, 5 requirements)
+  - SDSC Benchmark I Courses / Benchmark I Core Courses: courses that can replace STAT100 aren't shown
+  - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
+- [ ] **Social Data Science - Economics** (`0791C`, Spring 2027 catalog, 5 requirements)
+  - SDSC Benchmark I Courses / Benchmark I Core Courses: courses that can replace STAT100 aren't shown
+  - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
+- [ ] **Social Data Science - Geographical Sciences** (`0791D`, Spring 2027 catalog, 5 requirements)
+  - SDSC Benchmark I Courses / Benchmark I Core Courses: courses that can replace STAT100 aren't shown
+  - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
+- [ ] **Social Data Science - Government and Politics** (`0791E`, Spring 2027 catalog, 5 requirements)
+  - SDSC Benchmark I Courses / Benchmark I Core Courses: courses that can replace STAT100 aren't shown
+  - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
+  - Government and Politics Track / Choose 6 credits of approved 300 - 400 level courses. Speak withh a SD: no course list: "Choose 6 credits of approved 300 - 400 level courses. Speak withh a SDSC Advisor for assistance."
+- [ ] **Social Data Science - Psychology** (`0791F`, Spring 2027 catalog, 5 requirements)
+  - SDSC Benchmark I Courses / Benchmark I Core Courses: courses that can replace STAT100 aren't shown
+  - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
+  - Psychology Tracks / Track II Requirement: Choose 9 credits of approved coursework at the 3: no course list: "Track II Requirement: Choose 9 credits of approved coursework at the 300 or or 400-level. Speak with a SDSC Advisor for assistance."
+- [ ] **Social Data Science - Sociology** (`0791G`, Spring 2027 catalog, 5 requirements)
+  - SDSC Benchmark I Courses / Benchmark I Core Courses: courses that can replace STAT100 aren't shown
+  - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
+  - Sociology Tracks / Track II Requirement: Nine credits of SOCY coursework at the 300 or 40: no course list: "Track II Requirement: Nine credits of SOCY coursework at the 300 or 400-level Speak with a SOCY Advisor for assistance."
+- [ ] **Sociology** (`22080`, Spring 2027 catalog, 5 requirements)
+  - SOCY Foundation Requirements (Must earn C- or higher) / Complete the following SOCY Foundation Courses: SOCY100, SOCY201, SOCY: courses that can replace STAT400 aren't shown
+  - SOCY Substantive Courses: 300-400 level SOCY course (Must earn C- or higher) / Complete 1 300-400 level SOCY substantive course SOCY370 & SOCY441 may: check this condition: "Complete 1 300-400 level SOCY substantive course SOCY370 & SOCY441 may not be used to fulfill this requirement"
+  - SOCY Substantive Courses: 400 level SOCY course (Must earn C- or higher) / Complete 1 400 level SOCY substantive course SOCY441 may not be used t: check this condition: "Complete 1 400 level SOCY substantive course SOCY441 may not be used to fulfill this requirement"
+  - SOCY Credit Requirement (Must earn C- or higher): no course list: "10 courses"
+## CMNS
+
+- [ ] **Astronomy** (`19110`, Spring 2027 catalog, 2 requirements)
+  - Courses Required for All Specializations: check this total: At least 6 courses in total for this requirement.
+- [ ] **Astronomy - Data Science** (`1911D`, Spring 2027 catalog, 2 requirements)
+  - Courses Required for All Specializations: check this total: At least 6 courses in total for this requirement.
+- [ ] **Astronomy - Physical Science** (`1911P`, Spring 2027 catalog, 2 requirements)
+  - Courses Required for All Specializations: check this total: At least 6 courses in total for this requirement.
+  - Physical Science Specialization: needs 4 of 5 parts: check that they really are alternatives
+- [ ] **Atmospheric and Oceanic Science** (`1913A`, Spring 2027 catalog, 4 requirements)
+  - Major Courses / Complete 6 credits from the following: *May not be satisified by cours: has course sets inside a credit total
+  - Mathematics Requirement / Block I: courses that can replace MATH241 aren't shown
+  - Mathematics Requirement / Block II: courses that can replace MATH140, MATH141 aren't shown
+  - Supporting Courses / General Chemistry w/ Lab: courses that can replace CHEM132 aren't shown
+- [ ] **Biochemistry** (`04140`, Spring 2027 catalog, 4 requirements)
+  - CHEM/BCHM: Lower Level Requirements / General Chemistry I and Intro to Lab Practices NOTE: Internal and exte: courses that can replace CHEM131 aren't shown
+  - CHEM/BCHM: Supporting Courses / Calculus: MATH140 + MATH141 + MATH241 counts, but the usual choices are hidden
+- [ ] **Biological Sciences - Cell Biology and Genetics** (`0404A`, Spring 2027 catalog, 4 requirements)
+  - CEBG Advanced Program (27 cr.): check any limits on each list: Additional Cell Biology courses; [OPTIONAL] Additional CEBG courses; [OPTIONAL] Dept Honors Seminars (1 credit maximum)
+- [ ] **Biological Sciences - Ecology & Evolution** (`0404B`, Spring 2027 catalog, 4 requirements)
+  - ECEV Advanced Program (27 cr.) / Statistics Course: STAT400 counts, but the usual choices are hidden
+  - ECEV Advanced Program (27 cr.) / Enrichment: has course sets inside a credit total
+  - ECEV Advanced Program (27 cr.): check any limits on each list: [OPTIONAL] 300-level area courses; Additional 400-level area courses; [OPTIONAL] Dept Honors Seminars (1 credit maximum)
+- [ ] **Biological Sciences - General Biology** (`0404C`, Spring 2027 catalog, 4 requirements)
+  - GENB Advanced Program (27 cr.) / Quantitative Course: MATH240 counts, but the usual choices are hidden
+  - GENB Advanced Program (27 cr.): check any limits on each list: Additional Genetics & Evolution Courses; Additional Cell Bio, Development, Physiology Courses; Additional Ecology, Behavior & Organismal Courses; [OPTIONAL] Microbiology Course; [OPTIONAL] Dept Honors Seminars (1 credit maximum); [OPTIONAL] Research & Undergrad Teaching Practicum (3 credit maximum)
+- [ ] **Biological Sciences - Individualized Studies** (`0404F`, Spring 2027 catalog, 3 requirements)
+  - Individual Studies Advanced Program / Required Courses - 6 credits in Biochemisty and/or Quantitative course: no course list: "Required Courses - 6 credits in Biochemisty and/or Quantitative coursework. Requires advisor approval."
+  - Individual Studies Advanced Program / Area Courses. Requires advisor approval.: no course list: "Area Courses. Requires advisor approval."
+  - Individual Studies Advanced Program: check this total: At least 27 credits in total for this requirement.
+- [ ] **Biological Sciences - Microbiology** (`0404D`, Spring 2027 catalog, 4 requirements)
+  - MICB Advanced Program (27 cr.) / Enrichment: has course sets inside a credit total
+  - MICB Advanced Program (27 cr.): check this total: At least 27 credits in total for this requirement.
+- [ ] **Biological Sciences - Physiology & Neurobiology** (`0404E`, Spring 2027 catalog, 4 requirements)
+  - PHNB Advanced Program (27 cr.): check this total: At least 27 credits in total for this requirement.
+- [ ] **Chemistry - B.A.** (`1905A`, Spring 2027 catalog, 4 requirements)
+  - Chemistry BA - Lower Level Requirements / General Chemistry I and Intro to Lab Practices: only CHEM131 is known to count; the other choices are hidden
+  - Chemistry BA - Lower Level Requirements / Level IV: no course list: "Level IV"
+  - Chemistry BA - Supporting Courses / Take at least 3 credits from the following Lower Level STEM courses: MATH240 counts, but the usual choices are hidden
+  - Chemistry BA - Supporting Courses / Choose a Mathematics sequence: only MATH140 + MATH141 is known to count; the other choices are hidden
+- [ ] **Chemistry - B.S.** (`19050`, Spring 2027 catalog, 4 requirements)
+  - CHEM/BCHM: Lower Level Requirements / General Chemistry I and Intro to Lab Practices NOTE: Internal and exte: courses that can replace CHEM131 aren't shown
+  - CHEM: Supporting Courses / Calculus: MATH140 + MATH141 + MATH241 counts, but the usual choices are hidden
+  - Chemistry: Upper Level Electives (6 cr.): check for limits on each list: Take at least one course; [OPTIONAL] Chemistry Research (3 credits maximum)
+- [ ] **Computer Science - Education** (`0701D`, Spring 2027 catalog, 3 requirements)
+  - Computer Science Courses / 10 courses: courses that can replace CMSC131, CMSC132, CMSC250, CMSC216, CMSC330, CMSC351 aren't shown
+- [ ] **ENSP - Biodiversity and Conservation Biology** (`2299B`, Spring 2027 catalog, 4 requirements)
+  - Biodiversity and Conservation Biology Prerequisites / Required prior to applying to the Biodiversity Concentration.: courses that can replace CHEM131, CHEM132, MATH140 aren't shown
+  - Biodiversity and Conservation Biology Core Requirements / Calculus I: only MATH140 is known to count; the other choices are hidden
+  - Biodiversity and Conservation Biology Core Requirements / Lab Sciences: courses that can replace CHEM131, CHEM132 aren't shown
+  - Biodiversity and Conservation Biology Requirements / Calculus II: only MATH141 is known to count; the other choices are hidden
+  - Biodiversity and Conservation Biology Restricted Electives / Restricted Electives: has course sets inside a credit total
+  - Biodiversity and Conservation Biology Restricted Electives / Restricted Elective Lab: check this condition: "Restricted Elective Lab"
+  - Biodiversity and Conservation Biology Restricted Electives: check this total: At least 15 credits in total for this requirement.
+- [ ] **ENSP - Environmental Geosciences & Restoration** (`2299Y`, Spring 2027 catalog, 3 requirements)
+  - Environmental Geosciences & Restoration Core Requirements / Calculus: only MATH140 is known to count; the other choices are hidden
+  - Environmental Geosciences & Restoration Core Requirements / Statistics: STAT400 counts, but the usual choices are hidden
+  - Environmental Geosciences & Restoration Core Requirements / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Environmental Geosciences and Restoration: Area of Depth Complete 5 courses and 15 credits w/ a minimum of 6 cr from each of two areas -OR- w/ a minimum of 9 cr from one area: needs 1 of 4 parts: check that they really are alternatives
+  - Environmental Geosciences and Restoration: Area of Depth Complete 5 courses and 15 credits w/ a minimum of 6 cr from each of two areas -OR- w/ a minimum of 9 cr from one area: check this total: At least 15 credits in total for this requirement. Environmental Geosciences and Restoration: Area of Depth Complete 5 courses and 15 credits w/ a minimum of 6 cr from each of two areas -OR- w/ a mini
+- [ ] **Geology - Geophysics Track** (`1914G`, Spring 2027 catalog, 5 requirements)
+  - Geophysics - Required Introductory Physics and Geology / Required Introductory Physics and Geology: courses that can replace MATH140, MATH141, MATH241 aren't shown
+- [ ] **Geology - Professional Track** (`19140`, Spring 2027 catalog, 4 requirements)
+  - GEOL: Supporting Courses / Complete the following: only CHEM131 + CHEM132 + MATH140 + MATH141 is known to count; the other choices are hidden
+- [ ] **Geology - Secondary Education** (`1914E`, Spring 2027 catalog, 4 requirements)
+  - Earth Sciences Supporting Courses / Complete the following: courses that can replace CHEM131, CHEM132, MATH140, MATH141 aren't shown
+- [ ] **Immersive Media Design BS** (`0704S`, Spring 2027 catalog, 3 requirements)
+  - IMDM Computing Foundation courses / Complete Eight CMSC Courses: courses that can replace CMSC131, CMSC132, CMSC250, CMSC216, CMSC330, CMSC351 aren't shown
+- [ ] **Mathematics - Secondary Education Track** (`1701E`, Spring 2027 catalog, 6 requirements)
+  - MATH: Secondary Education - Lower Level Block 1 / BLOCK I: courses that can replace MATH140, MATH141, MATH240, MATH241 aren't shown
+  - MATH: Secondary Education - Lower Level Block 2 / BLOCK II: courses that can replace MATH140, MATH141 aren't shown
+  - MATH: Secondary Education - Upper Level Requirements / Complete Upper Level STAT course: STAT400 counts, but the usual choices are hidden
+  - Mathematics - Seven 400 level courses / Students must complete a minimum of seven 400 Level courses. MATH/AMSC: check this condition: "Students must complete a minimum of seven 400 Level courses. MATH/AMSC/STAT courses at 400 level or higher (but cannot include MATH400, 461, 478, 480-484, STAT4"
+  - MATH: Secondary Educ Supporting Sequence Requirement / CHEM: courses that can replace CHEM131, CHEM132 aren't shown
+  - MATH: Secondary Educ Supporting Sequence Requirement: needs 1 of 6 parts: check that they really are alternatives
+- [ ] **Neuroscience** (`04250`, Spring 2027 catalog, 2 requirements)
+  - NEUR Advanced Program Required Courses (15 cr.) / Statistics course: STAT400 counts, but the usual choices are hidden
+- [ ] **Neuroscience - Molecular, Cellular and Physiological Track** (`0425M`, Spring 2027 catalog, 4 requirements)
+  - NEUR Advanced Program Required Courses (15 cr.) / Statistics course: STAT400 counts, but the usual choices are hidden
+  - Molecular, Cellular and Physiological Track / Molecular, Cellular and Physiological Track Needs 9 credits: has course sets inside a credit total
+  - Molecular, Cellular and Physiological Track: check any limits on each list: Behavioral & Cognitive Track [OPTIONAL]; Research credit [OPTIONAL]
+- [ ] **Physical Sciences - Individualized Track** (`19010`, Spring 2027 catalog, 3 requirements)
+  - Physical Sciences: Basic Requirements / Mathematics: MATH140, MATH141, and one other math course for which MAT: MATH140 + MATH141 + MATH240 counts, but the usual choices are hidden
+  - Physical Sciences: Basic Requirements / Science/Technical Elective: Discuss with PSCI Advisor.: no course list: "Science/Technical Elective: Discuss with PSCI Advisor."
+  - Physical Sciences: Distributive Areas 24 credits must be completed from at least 3 different departments, with a minimum of 6 credits in each area. The plan and specific coursework must be approved by the Physical Science Committee. Possible depts: CHEM, PHYS, MATH, STAT, ASTR, GEOL,CMSC / Complete 6 hours in Area I: no course list: "Complete 6 hours in Area I"
+  - Physical Sciences: Distributive Areas 24 credits must be completed from at least 3 different departments, with a minimum of 6 credits in each area. The plan and specific coursework must be approved by the Physical Science Committee. Possible depts: CHEM, PHYS, MATH, STAT, ASTR, GEOL,CMSC / Complete 6 credits in Area II: no course list: "Complete 6 credits in Area II"
+  - Physical Sciences: Distributive Areas 24 credits must be completed from at least 3 different departments, with a minimum of 6 credits in each area. The plan and specific coursework must be approved by the Physical Science Committee. Possible depts: CHEM, PHYS, MATH, STAT, ASTR, GEOL,CMSC / Complete 6 credits in Area III: no course list: "Complete 6 credits in Area III"
+  - Physical Sciences: Distributive Areas 24 credits must be completed from at least 3 different departments, with a minimum of 6 credits in each area. The plan and specific coursework must be approved by the Physical Science Committee. Possible depts: CHEM, PHYS, MATH, STAT, ASTR, GEOL,CMSC: check this total: At least 24 credits in total for this requirement. Physical Sciences: Distributive Areas 24 credits must be completed from at least 3 different departments, with a minimum of 6 credits in each area. T
+- [ ] **Physics** (`19020`, Spring 2027 catalog, 2 requirements)
+  - Courses Required for All Specializations / Math Requirements: only MATH140 + MATH141 is known to count; the other choices are hidden
+  - Physics: Upper Level Major Courses / Advanced Physics Electives: Chosen in consultation with your major adv: no course list: "Advanced Physics Electives: Chosen in consultation with your major advisor."
+- [ ] **Physics - Applied Physics** (`1902A`, Spring 2027 catalog, 2 requirements)
+  - Courses Required for All Specializations / Math Requirements: only MATH140 + MATH141 is known to count; the other choices are hidden
+- [ ] **Physics - Biophysics** (`1902B`, Spring 2027 catalog, 2 requirements)
+  - Courses Required for All Specializations / Math Requirements: only MATH140 + MATH141 is known to count; the other choices are hidden
+  - Physics: Biophysics Major Courses / Complete the following courses: has course sets inside a credit total
+- [ ] **Physics - Education** (`1902E`, Spring 2027 catalog, 3 requirements)
+  - Courses Required for All Specializations / Math Requirements: only MATH140 + MATH141 is known to count; the other choices are hidden
+## EDUC
+
+- [ ] **Art Education** (`0831P`, Spring 2027 catalog, 2 requirements)
+  - Professional Program / Professional Seminar in Education - Fall Senior Year: 1 credit of TLPL: asks for 2 but lists 1
+- [ ] **Early Childhood Education** (`0822L`, Spring 2027 catalog, 4 requirements)
+  - Gateway Courses / Biological Science and Lab ***CHECK ON PULLING IN FROM GEN ED***: has course sets inside a credit total
+  - Pre-Professional Content Requirements / Statistics: only STAT100 is known to count; the other choices are hidden
+- [ ] **Elementary Education** (`0802L`, Spring 2027 catalog, 4 requirements)
+  - Area of Emphasis / Chosen in consulation with your Education Advisor: no course list: "Chosen in consulation with your Education Advisor"
+- [ ] **Human Development** (`20090`, Spring 2027 catalog, 1 requirements)
+  - Human Development - Required Courses / Pro-Seminar and Internship/Field Experience: asks for 3 but lists 2
+- [ ] **Mathematics Education** (`0833L`, Spring 2027 catalog, 5 requirements)
+  - Pre-Professional Content Requirements / Math Major Requirements: courses that can replace MATH140, MATH141, MATH240, MATH241, STAT400 aren't shown
+  - Pre-Professional Content Requirements / 400 Level Math Elective May not Include MATH400, 461, 478, 480-484, AM: check this condition: "400 Level Math Elective May not Include MATH400, 461, 478, 480-484, AMSC462 or STAT464."
+  - Programming Requirement / Programming Requirement: only CMSC131 is known to count; the other choices are hidden
+  - Science Sequence / Chemistry: courses that can replace CHEM131, CHEM132 aren't shown
+  - Science Sequence: needs 1 of 6 parts: check that they really are alternatives
+- [ ] **Mathematics Education - Terrapin Teachers** (`0833T`, Spring 2027 catalog, 5 requirements)
+  - Pre-Professional Content Requirements / Math Major Requirements: courses that can replace MATH140, MATH141, MATH240, MATH241, STAT400 aren't shown
+  - Programming Requirement / Programming Requirement: only CMSC131 is known to count; the other choices are hidden
+  - Science Sequence / Chemistry: courses that can replace CHEM131, CHEM132 aren't shown
+  - Science Sequence: needs 1 of 6 parts: check that they really are alternatives
+- [ ] **Middle School Education** (`0804L`, Spring 2027 catalog, 2 requirements)
+  - Pre-Professional Content Requirements / Mathematics Courses need to be completed with a grade of C- or higher.: courses that can replace MATH140 aren't shown
+- [ ] **Science Education - Terrapin Teachers** (`0834T`, Spring 2027 catalog, 3 requirements)
+  - Terrapin Teacher: Chemistry Requirements / Chemistry Major: courses that can replace MATH140, MATH141, MATH241 aren't shown
+  - Terrapin Teacher: Physics Requirements / Physics Major: courses that can replace MATH140, MATH141, MATH240, MATH241 aren't shown
+  - Terrapin Teacher: Agricultural Science & Technology / Required courses: courses that can replace CHEM131, CHEM132 aren't shown
+  - Terrapin Teacher: Agricultural Science & Technology / ANSC340 or AREC Restricted Elective: part of the list isn't a course number
+  - Terrapin Teacher: Agricultural Science & Technology / ANSC Restricted Elective: no course list: "ANSC Restricted Elective"
+  - Terrapin Teacher: Agricultural Science & Technology / ANSC/PLSC/LARC Restricted Elective: no course list: "ANSC/PLSC/LARC Restricted Elective"
+  - Terrapin Teacher: Agricultural Science & Technology / PLSC420 or PLSC Restricted Elective: part of the list isn't a course number
+  - Terrapin Teacher: Biological Sciences Requirements / Biological Science Major: courses that can replace CHEM131, CHEM132, MATH140, MATH141 aren't shown
+  - Terrapin Teacher: Biological Sciences Requirements / Advanced Program Specialization Courses: no course list: "Advanced Program Specialization Courses"
+  - Terrapin Teacher: Biological Sciences Requirements / Pre-Professional Education Course: Reaearch Methods: no course list: "Pre-Professional Education Course: Reaearch Methods"
+  - Pre-Professional Education Courses / Pre-Professional Education Courses: asks for 5 but lists 4
+- [ ] **Social Studies Education** (`0842L`, Spring 2027 catalog, 3 requirements)
+  - Secondary Education: Social Studies Requirements Geography: no rule on the audit, only text
+  - Secondary Education: Social Studies Requirements Government and Politics: no rule on the audit, only text
+  - Secondary Education: Social Studies Requirements History: no rule on the audit, only text
+  - Pre-Professional Education Requirements: needs 2 of 3 parts: check that they really are alternatives
+- [ ] **Science Education** (`0834L`, Spring 2027 catalog, 3 requirements)
+  - Secondary Education: Agricultural Science & Technology: no rule on the audit, only text
+  - Secondary Education: Biological Sciences Requirements: no rule on the audit, only text
+  - Secondary Education: Chemistry Requirements: no rule on the audit, only text
+  - Secondary Education: Geology Requirements: no rule on the audit, only text
+  - Secondary Education: Physics Requirements: no rule on the audit, only text
+  - Secondary Education: Computer Science: no rule on the audit, only text
+- [ ] **World Language Education** (`0841L`, Spring 2027 catalog, 3 requirements)
+  - Secondary Education: World Language Requirements Chinese: no rule on the audit, only text
+  - Secondary Education: World Language Requirements French: no rule on the audit, only text
+  - Secondary Education: World Language Requirements German: no rule on the audit, only text
+  - Secondary Education: World Language Requirements Italian: no rule on the audit, only text
+  - Secondary Education: World Language Requirements Latin: no rule on the audit, only text
+  - Secondary Education: World Language Requirements Russian: no rule on the audit, only text
+  - Secondary Education: World Language Requirements Spanish: no rule on the audit, only text
+- [ ] **English Education** (`0840P`, Spring 2027 catalog, 3 requirements)
+- [ ] **Special Education** (`0808L`, Spring 2027 catalog, 3 requirements)
+  - Pre-Professional Requirements / MATH/STAT Requirement *MATH111 is will NOT satisfy this requirement: courses that can replace STAT100 aren't shown
+  - Pre-Professional Requirements / English Literature: no course list: "English Literature"
+  - Pre-Professional Requirements / Biological Lab Science: has course sets inside a credit total
+## ENGR
+
+- [ ] **Aerospace Engineering** (`09020`, Spring 2027 catalog, 5 requirements)
+  - Basic Sciences (Minimum grade of C-) / Chemistry (Completed with CHEM271 & CHEM131): courses that can replace CHEM132 aren't shown
+  - Technical Requirements (Minimum grade of C-): STAT400 counts, but the usual choices are hidden
+- [ ] **Biocomputational Engineering** (`09050`, Spring 2027 catalog, 5 requirements)
+  - Basic Sciences Prerequisites (Minimum grade of C-) / Additional Chemistry: no course list: "Additional Chemistry"
+  - Basic Sciences Prerequisites (Minimum grade of C-) / Math: no course list: "Math"
+- [ ] **Bioengineering** (`0903Z`, Spring 2027 catalog, 5 requirements)
+  - Basic Sciences (Minimum grade of C-) / Additional Chemistry: courses that can replace CHEM132 aren't shown
+  - Major Technical Electives (Minimum grade of C-) / Choose 2 BIOE Foundational Courses To direct courses towards a specifi: no course list: "Choose 2 BIOE Foundational Courses To direct courses towards a specific content area, see BIOE Tracks and course lists here"
+  - Major Technical Electives (Minimum grade of C-) / BIOE Electives; chosen in consultation with Advisor To direct courses : no course list: "BIOE Electives; chosen in consultation with Advisor To direct courses towards a specific content area, see BIOE Tracks and course lists here"
+  - Major Technical Electives (Minimum grade of C-) / Bioscience Electives: See Approved list To direct courses towards a sp: no course list: "Bioscience Electives: See Approved list To direct courses towards a specific content area, see BIOE Tracks and course lists here"
+  - Major Technical Electives (Minimum grade of C-) / Breadth Elective: See Approved list To direct courses towards a specif: no course list: "Breadth Elective: See Approved list To direct courses towards a specific content area, see BIOE Tracks and course lists here"
+- [ ] **Chemical Engineering** (`09060`, Spring 2027 catalog, 5 requirements)
+  - Basic Sciences (Minimum grade of C-) / Additional Chemistry: courses that can replace CHEM132 aren't shown
+- [ ] **Computer Engineering** (`09991`, Spring 2027 catalog, 5 requirements)
+  - Basic Sciences (Minimum grade of C-) / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
+  - Major Courses (Minimum grade of C-) / Computer Engineering Students must successfully complete CMSC131 or a : courses that can replace CMSC132, CMSC250, CMSC216, CMSC330, CMSC351 aren't shown
+  - Major Courses (Minimum grade of C-) / Electrical Engineering: courses that can replace STAT400 aren't shown
+  - Technical Electives (Minimum grade of C-) A total of 26 credits of CP Technical Electives needed. CLICK HERE for a complete list of approved electives. / Category A: Mathematics and Basic Sciences: no course list: "Category A: Mathematics and Basic Sciences"
+  - Technical Electives (Minimum grade of C-) A total of 26 credits of CP Technical Electives needed. CLICK HERE for a complete list of approved electives. / Category B: Computer Science Theory and Applications: no course list: "Category B: Computer Science Theory and Applications"
+  - Technical Electives (Minimum grade of C-) A total of 26 credits of CP Technical Electives needed. CLICK HERE for a complete list of approved electives. / Category C: Electrical Engineering Theory and Applications: no course list: "Category C: Electrical Engineering Theory and Applications"
+  - Technical Electives (Minimum grade of C-) A total of 26 credits of CP Technical Electives needed. CLICK HERE for a complete list of approved electives. / Category D: Advanced Laboratory: no course list: "Category D: Advanced Laboratory"
+  - Technical Electives (Minimum grade of C-) A total of 26 credits of CP Technical Electives needed. CLICK HERE for a complete list of approved electives. / Category E: Capstone Design: no course list: "Category E: Capstone Design"
+  - Technical Electives (Minimum grade of C-) A total of 26 credits of CP Technical Electives needed. CLICK HERE for a complete list of approved electives. / Category F: General Technical Elective: no course list: "Category F: General Technical Elective"
+  - Technical Electives (Minimum grade of C-) A total of 26 credits of CP Technical Electives needed. CLICK HERE for a complete list of approved electives.: check this total: At least 26 credits in total for this requirement.
+- [ ] **Cyber-Physical Systems Engineering** (`07990`, Spring 2027 catalog, 6 requirements)
+  - Basic Sciences (Minimum grade of C-) / Math (Completed MATH140, MATH141 and MATH240 OR MATH241 OR MATH246 OR : no course list: "Math (Completed MATH140, MATH141 and MATH240 OR MATH241 OR MATH246 OR ENEE290)"
+  - Additional ENEB Gateway Courses / Programming Requirement: only CMSC131 is known to count; the other choices are hidden
+- [ ] **Electrical Engineering** (`09090`, Spring 2027 catalog, 6 requirements)
+  - Major Courses (Minimum grade of C-) / Foundation Courses: courses that can replace CMSC216 aren't shown
+  - Required Electrical Engineering Technical Electives (Minimum grade of C-) A total of 22 credits of EE Technical Electives needed. CLICK HERE for a complete list of approved electives. / Category A: Advanced Theory and Applications: no course list: "Category A: Advanced Theory and Applications"
+  - Required Electrical Engineering Technical Electives (Minimum grade of C-) A total of 22 credits of EE Technical Electives needed. CLICK HERE for a complete list of approved electives. / Category B: Advanced Laboratory: no course list: "Category B: Advanced Laboratory"
+  - Required Electrical Engineering Technical Electives (Minimum grade of C-) A total of 22 credits of EE Technical Electives needed. CLICK HERE for a complete list of approved electives. / Category C: Capstone Design: no course list: "Category C: Capstone Design"
+  - Required Electrical Engineering Technical Electives (Minimum grade of C-) A total of 22 credits of EE Technical Electives needed. CLICK HERE for a complete list of approved electives. / Two additional ENEE4xx courses: no course list: "Two additional ENEE4xx courses"
+  - Required Electrical Engineering Technical Electives (Minimum grade of C-) A total of 22 credits of EE Technical Electives needed. CLICK HERE for a complete list of approved electives. / 7 - 9 credits of either ENEE4xx or approved non-ENEE courses: no course list: "7 - 9 credits of either ENEE4xx or approved non-ENEE courses"
+  - Required Electrical Engineering Technical Electives (Minimum grade of C-) A total of 22 credits of EE Technical Electives needed. CLICK HERE for a complete list of approved electives.: check this total: At least 22 credits in total for this requirement.
+  - General Technical Electives (Minimum grade of C-) For a complete list of approved electives, please see: LINK: Approved Electives / 3 credits of General Technical Electives: no course list: "3 credits of General Technical Electives"
+- [ ] **Fire Protection Engineering** (`0999A`, Spring 2027 catalog, 5 requirements)
+  - Technical Requirements (Minimum grade of C-) / 3 credits from 400 level ENFP electives. Chosen in consultation with t: no course list: "3 credits from 400 level ENFP electives. Chosen in consultation with the academic advisor."
+  - Technical Requirements (Minimum grade of C-) / 3 credits from approved Math and Statistics courses: no course list: "3 credits from approved Math and Statistics courses"
+- [ ] **Materials Science and Engineering** (`09150`, Spring 2027 catalog, 6 requirements)
+  - Basic Sciences (Minimum grade of C-) / Additional Chemistry: no course list: "Additional Chemistry"
+  - Area of Specialization (Minimum grade of C-): needs 1 of 4 parts: check that they really are alternatives
+  - Technical Requirements (Minimum grade of C-) / 1 Upper Level Science course Chosen in consultation with the major adv: no course list: "1 Upper Level Science course Chosen in consultation with the major advisor."
+  - Technical Requirements (Minimum grade of C-) / 2 Technical Electives Chosen in consultation with the major advisor.: no course list: "2 Technical Electives Chosen in consultation with the major advisor."
+- [ ] **Mechanical Engineering** (`09100`, Spring 2027 catalog, 5 requirements)
+  - Technical Electives (Minimum grade of C-) 15 credits from any Mechanical Engineering Technical Electives: check for limits on each list: ENME-TECH in major; ENME-TECH out of major
+- [ ] **Mechatronics Engineering** (`09210`, Spring 2027 catalog, 5 requirements)
+  - Basic Sciences (Minimum grade of C-) / Chemistry (Completed with CHEM271 & CHEM131): courses that can replace CHEM132 aren't shown
+  - Technical Electives (Minimum grade of C-) 9 credits: check for limits on each list: ENMT-TECH in major; ENMT-TECH engineering out of major; ENMT-TECH out of major
+## INFO
+
+- [ ] **Information Science** (`07011`, Spring 2027 catalog, 3 requirements)
+  - Benchmark Requirement I and II / Benchmark I: Must be completed within the first 30 credits after decla: courses that can replace MATH140 aren't shown
+  - Benchmark Requirement I and II / Benchmark II: Must be completed within the first 60 credits after decl: courses that can replace STAT100 aren't shown
+  - Major Electives / Must complete 5 300- or 400-level INST courses or approved non-INST co: no course list: "Must complete 5 300- or 400-level INST courses or approved non-INST courses. Contact your InfoSci Advisor. Click Here"
+- [ ] **Technology and Information Design** (`07022`, Spring 2027 catalog, 3 requirements)
+  - Benchmark Requirement I and II / Benchmark II: The below courses must be completed with C- of higher wi: courses that can replace STAT100 aren't shown
+  - Major Electives / Complte 18 credits of Electives: no course list: "Complte 18 credits of Electives"
+## JOUR
+
+- [ ] **Journalism - Broadcast News** (`0601B`, Spring 2027 catalog, 8 requirements)
+  - [JOUR] Abstract Thinking - Statistics: STAT400 counts, but the usual choices are hidden
+  - [JOUR] Abstract Thinking Math Option: only MATH140 + CMSC131 is known to count; the other choices are hidden
+  - [JOUR] Abstract Thinking Math and Foreign Language Combination Option / Combination Option: CMSC131 + CMSC250 counts, but the usual choices are hidden
+  - [JOUR] Abstract Thinking Math and Foreign Language Combination Option: check this total: At least 6 credits in total for this requirement.
+  - [JOUR] Upper-Level Requirement: no course list
+  - [JOUR] Concentration: Concentration: 12 credits of 300- or 400-level courses in one area outside JOUR and COMM, taken for a letter grade.
+  - [JOUR] Upper Level Electives / 6 credits of UL electives must be 300/400-level courses from departmen: no course list: "6 credits of UL electives must be 300/400-level courses from departments outside of COMM or JOUR, but can be taken for either a regular A-F "
+  - [JOUR] Upper Level Electives: check this total: At least 12 credits in total for this requirement.
+  - [JOUR] Liberal Arts Requirement: At least 65 credits of liberal arts and sciences courses.
+- [ ] **Journalism - Multi-Platform** (`0601G`, Spring 2027 catalog, 7 requirements)
+  - [JOUR] Abstract Thinking - Statistics: STAT400 counts, but the usual choices are hidden
+  - [JOUR] Abstract Thinking Math Option: only MATH140 + CMSC131 is known to count; the other choices are hidden
+  - [JOUR] Abstract Thinking Math and Foreign Language Combination Option / Combination Option: CMSC131 + CMSC250 counts, but the usual choices are hidden
+  - [JOUR] Abstract Thinking Math and Foreign Language Combination Option: check this total: At least 6 credits in total for this requirement.
+  - [JOUR] Upper-Level Requirement: no course list
+  - [JOUR] Concentration: Concentration: 12 credits of 300- or 400-level courses in one area outside JOUR and COMM, taken for a letter grade.
+  - [JOUR] Upper Level Electives: CMSC330 + CMSC351 counts, but the usual choices are hidden
+  - [JOUR] Upper Level Electives: check this total: At least 12 credits in total for this requirement.
+  - [JOUR] Liberal Arts Requirement: At least 65 credits of liberal arts and sciences courses.
+## PLCY
+
+- [ ] **Global and Foreign Policy** (`21990`, Spring 2027 catalog, 7 requirements)
+  - Global and Foreign Policy Core Requirements / Global Historical Foundations Choose from list of approved options, sp: no course list: "Global Historical Foundations Choose from list of approved options, speak to advisor."
+  - GFPL Major Statistical Analysis Requirements / Introductory Statistics: only STAT100 is known to count; the other choices are hidden
+  - GFPL Major World Language Requirement / World Language Intermediate Low proficiency required Transfer credit n: no course list: "World Language Intermediate Low proficiency required Transfer credit not allowed A minimum of 6 credits in one language are required"
+  - GFPL Major Track 1: Security, Conflict, and Diplomacy (choose 1 track to complete) / Security, Conflict, and Diplomacy Elective Courses click here (recomme: no course list: "Security, Conflict, and Diplomacy Elective Courses click here (recommend at least 1 track elective at the 300 level or higher)"
+  - GFPL Major Track 1: Security, Conflict, and Diplomacy (choose 1 track to complete) / Additional required GFPL Major Electives (from SCD track or any other : no course list: "Additional required GFPL Major Electives (from SCD track or any other GFPL Major track)"
+  - GFPL Major Track 2: Human Security and Migration (choose 1 track to complete) / Human Security and Migration Track Electives click here (recommend at : no course list: "Human Security and Migration Track Electives click here (recommend at least 1 track elective at the 300 level or higher)"
+  - GFPL Major Track 2: Human Security and Migration (choose 1 track to complete) / Additional required GFPL Major Electives (from HSM track or any other : no course list: "Additional required GFPL Major Electives (from HSM track or any other GFPL Major track)"
+  - GFPL Major Track 3: Development & Sustainability (choose 1 track to complete) / Development & Sustainability Track Electives click here (recommend at : no course list: "Development & Sustainability Track Electives click here (recommend at least 1 track elective at the 300 level or higher)"
+  - GFPL Major Track 3: Development & Sustainability (choose 1 track to complete) / Additional required GFPL Major Electives (from D&S track or any other : no course list: "Additional required GFPL Major Electives (from D&S track or any other GFPL Major track)"
+  - Global and Foreign Policy Upper Level Credit Check / At least 15 credits must be taken at the 300-level or higher: no course list: "At least 15 credits must be taken at the 300-level or higher"
+- [ ] **Public Policy** (`21020`, Spring 2027 catalog, 3 requirements)
+  - Public Policy Benchmark Requirements / Benchmark Requirement Two: courses that can replace STAT100 aren't shown
+  - Public Policy Focus or PLCY Electives / PLCY Major Electives: no course list: "PLCY Major Electives"
+## SPHL
+
+- [ ] **ENSP - Environmental Justice** (`22999`, Spring 2027 catalog, 4 requirements)
+  - Environmental Justice Core Requirements ENSP, Applied Science and Policy, Calculus, Statistics / Calculus: only MATH140 is known to count; the other choices are hidden
+  - Environmental Justice Core Requirements Biology, Chem, Economics and Earth Science or Geograpraphy / Select at least one course from each of the three groups: courses that can replace CHEM131, CHEM132 aren't shown
+  - Environmental Justice Restricted Electives: check for limits on each list: Upper Level; Lower Level (Optional)
+- [ ] **Family Science** (`1305F`, Spring 2027 catalog, 2 requirements)
+- [ ] **Global Health** (`12145`, Spring 2027 catalog, 4 requirements)
+  - Global Health Experiential Learning / Global Health experiential learning (subject to advisor approval)* 2)G: check this condition: "1)Global Health experiential learning (subject to advisor approval)* 2)GBHL386 Global Health Experiential Learning (Global Health Experiential Learning)* *Stude"
+  - Global Health Option Courses / - Complete 12 credits (usually 4 courses). At least 6 credits must be : no course list: "- Complete 12 credits (usually 4 courses). At least 6 credits must be at the 300-Level or 400-Level. - To see the list of courses by term th"
+  - Global Health Option Courses / Upper Level Check: no course list: "Upper Level Check"
+- [ ] **Kinesiology** (`08351`, Spring 2027 catalog, 5 requirements)
+  - Kinesiology - Supporting Major Courses / Complete an approved statistics course with a grade of C- or higher.: no course list: "Complete an approved statistics course with a grade of C- or higher."
+  - Kinesiology - Physical Activity / Complete 4 KNES Physical Activity courses with grades of C- or higher.: no course list: "Complete 4 KNES Physical Activity courses with grades of C- or higher. A wide variety of activity courses are offered every semester. Visit "
+- [ ] **Public Health Practice** (`08370`, Spring 2027 catalog, 6 requirements)
+  - Public Health Practice - Health Electives / Complete 4 Health Elective courses with grades of C- or higher. To see: no course list: "Complete 4 Health Elective courses with grades of C- or higher. To see the list of courses that can be used to satisfy this requirement CLIC"
+- [ ] **Public Health Science** (`12140`, Spring 2027 catalog, 3 requirements)
+  - Public Health Science - Scientific Foundation / Math Requirement: MATH141 counts, but the usual choices are hidden
+  - Public Health Science - Scientific Foundation / Chemistry Requirement: courses that can replace CHEM131, CHEM132 aren't shown
+  - Public Health Science Foundation / Complete all the courses lited below wit a grade of C- or better.: courses that can replace STAT400 aren't shown
+  - Public Health Science Options / Complete 12 credits of Public Health Science Option courses with grade: no course list: "Complete 12 credits of Public Health Science Option courses with grades of C- or higher. To see the list of courses that can be used to sati"
+- [ ] **Social Data Science - Public Health** (`0791H`, Spring 2027 catalog, 5 requirements)
+  - SDSC Benchmark I Courses / Benchmark I Core Courses: courses that can replace STAT100 aren't shown
+  - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"

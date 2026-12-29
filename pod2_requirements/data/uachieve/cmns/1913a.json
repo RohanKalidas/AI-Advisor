@@ -1,0 +1,326 @@
+[
+ {
+  "requirement_id": "atmospheric-and-oceanic-science-major-courses",
+  "name": "Atmospheric and Oceanic Science: Major Courses",
+  "category": "major",
+  "program": "Atmospheric-and-Oceanic-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AOSC200"
+      },
+      {
+       "kind": "course",
+       "course_id": "AOSC201"
+      }
+     ],
+     "label": "Complete 200 level AOSC courses"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AOSC431"
+      },
+      {
+       "kind": "course",
+       "course_id": "AOSC432"
+      },
+      {
+       "kind": "course",
+       "course_id": "AOSC493"
+      },
+      {
+       "kind": "course",
+       "course_id": "AOSC494"
+      },
+      {
+       "kind": "course",
+       "course_id": "AOSC498"
+      }
+     ],
+     "label": "Complete the 400-level AOSC courses"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "AOSC4**"
+     ],
+     "include": [
+      "AOSC400",
+      "AOSC401",
+      "AOSC420",
+      "AOSC421",
+      "AOSC424",
+      "AOSC433",
+      "AOSC434",
+      "AOSC440",
+      "AOSC447",
+      "AOSC470",
+      "AOSC472",
+      "AOSC475"
+     ],
+     "n": 4,
+     "label": "Select 4 courses from the following"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "AOSC346",
+        "AOSC375",
+        "AOSC400",
+        "AOSC401",
+        "AOSC420",
+        "AOSC424",
+        "AOSC433",
+        "AOSC434",
+        "AOSC470",
+        "AOSC472",
+        "BSCI160",
+        "BSCI161",
+        "BSCI180",
+        "BSCI373",
+        "BSCI375",
+        "CHEM231",
+        "CMSC106",
+        "CMSC460",
+        "CMSC466",
+        "GEOG201",
+        "GEOG415",
+        "GEOG472",
+        "GEOL120",
+        "GEOL437",
+        "GEOL451",
+        "GEOL452",
+        "MATH240",
+        "MATH416",
+        "MATH452",
+        "MATH462",
+        "STAT400",
+        "STAT401"
+       ],
+       "credits": 6.0
+      },
+      {
+       "kind": "text",
+       "text": "Complete 6 credits from the following: *May not be satisified by courses used to fulill other requirements. Other courses may be allowed. Consult AOSC advisor before scheduling."
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "atmospheric-and-oceanic-science-mathematics-requirement",
+  "name": "Atmospheric and Oceanic Science: Mathematics Requirement",
+  "category": "major",
+  "program": "Atmospheric-and-Oceanic-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH241"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH246"
+      }
+     ],
+     "label": "Block I"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH141"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH340"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH341"
+      }
+     ],
+     "label": "Block II"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "atmospheric-and-oceanic-science-physics-requirement",
+  "name": "Atmospheric and Oceanic Science: Physics Requirement",
+  "category": "major",
+  "program": "Atmospheric-and-Oceanic-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS260"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS261"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS270"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS271"
+      }
+     ],
+     "label": "Block I"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS171"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS272"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS275"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS273"
+      }
+     ],
+     "label": "Block II"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "atmospheric-and-oceanic-science-supporting-courses",
+  "name": "Atmospheric and Oceanic Science: Supporting Courses",
+  "category": "major",
+  "program": "Atmospheric-and-Oceanic-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "CHEM132",
+      "CHEM135",
+      "CHEM136"
+     ],
+     "n": 2,
+     "label": "General Chemistry w/ Lab"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CMSC131"
+      },
+      {
+       "kind": "course",
+       "course_id": "CMSC106"
+      },
+      {
+       "kind": "course",
+       "course_id": "AOSC247"
+      },
+      {
+       "kind": "course",
+       "course_id": "AOSC447"
+      },
+      {
+       "kind": "course",
+       "course_id": "AOSC652"
+      }
+     ],
+     "label": "Computer Programming"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

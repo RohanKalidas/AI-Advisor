@@ -1,0 +1,109 @@
+[
+ {
+  "requirement_id": "art-education-pre-professional-education-courses",
+  "name": "Art Education: Pre-Professional Education Courses",
+  "category": "major",
+  "program": "Art-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "TLPL250"
+        },
+        {
+         "kind": "course",
+         "course_id": "TLPL360"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD413"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD426"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDSP470"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL433"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL436"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL437"
+      }
+     ],
+     "label": "Education Courses"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL433",
+     "min_grade": "B-",
+     "label": "Gateway Course Must be completed with B- or higher"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL435",
+     "min_grade": "B-",
+     "label": "Additional Program Requirement Must be completed with a B- or higher"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "art-education-professional-program",
+  "name": "Art Education: Professional Program",
+  "category": "major",
+  "program": "Art-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL447"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL479A"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL489A"
+      }
+     ],
+     "label": "Professional Courses"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL478A"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

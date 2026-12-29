@@ -1,0 +1,356 @@
+[
+ {
+  "requirement_id": "real-estate-and-the-built-environment-core-required-courses",
+  "name": "Real Estate and the Built Environment: Core Required Courses",
+  "category": "major",
+  "program": "Real-Estate-and-the-Built-Environment-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ARCH271"
+      },
+      {
+       "kind": "course",
+       "course_id": "RDEV250"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "RDEV350"
+    },
+    {
+     "kind": "course",
+     "course_id": "RDEV410"
+    },
+    {
+     "kind": "course",
+     "course_id": "RDEV415"
+    },
+    {
+     "kind": "course",
+     "course_id": "RDEV450"
+    }
+   ],
+   "label": "Complete all course listed"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "real-estate-and-the-built-environment-cognate-required-courses",
+  "name": "Real Estate and the Built Environment: Cognate Required Courses",
+  "category": "major",
+  "program": "Real-Estate-and-the-Built-Environment-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "RDEV270"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT210"
+      }
+     ],
+     "label": "Complete one of the Finance Related Courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ARCH270"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "RDEV440"
+        },
+        {
+         "kind": "course",
+         "course_id": "RDEV445"
+        }
+       ]
+      }
+     ],
+     "label": "Complete one of the Architecture/Design courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "HISP200"
+      },
+      {
+       "kind": "course",
+       "course_id": "HISP205"
+      }
+     ],
+     "label": "Complete one of the Historic Preservation courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "URSP250"
+      },
+      {
+       "kind": "course",
+       "course_id": "URSP372"
+      }
+     ],
+     "label": "Complete one of the Urban Planning courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "real-estate-and-the-built-environment-culmination-required-courses",
+  "name": "Real Estate and the Built Environment: Culmination Required Courses",
+  "category": "major",
+  "program": "Real-Estate-and-the-Built-Environment-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "RDEV470",
+    "RDEV471",
+    "RDEV472",
+    "RDEV473",
+    "RDEV478"
+   ],
+   "credits": 3.0,
+   "label": "Three to Four Credits from among the Following Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "real-estate-and-the-built-environment-electives",
+  "name": "Real Estate and the Built Environment: Electives",
+  "category": "major",
+  "program": "Real-Estate-and-the-Built-Environment-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "n_of",
+   "n": 3,
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AASP101"
+      },
+      {
+       "kind": "course",
+       "course_id": "AAAS101"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AGNR301"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY301"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "AMST205"
+    },
+    {
+     "kind": "course",
+     "course_id": "AMST207"
+    },
+    {
+     "kind": "course",
+     "course_id": "AMST262"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARCH170"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARCH201"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARCH225"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARCH226"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARCH272"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARCH420"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARCH435"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARCH289I"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARCH461"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARCH478T"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT313"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT345"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT350"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT382"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT445"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT461"
+    },
+    {
+     "kind": "course",
+     "course_id": "COMM330"
+    },
+    {
+     "kind": "course",
+     "course_id": "COMM385"
+    },
+    {
+     "kind": "course",
+     "course_id": "COMM425"
+    },
+    {
+     "kind": "course",
+     "course_id": "ECON200"
+    },
+    {
+     "kind": "course",
+     "course_id": "ECON490"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE325"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE420"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE421"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE422"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENSP330"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENSP340"
+    },
+    {
+     "kind": "course",
+     "course_id": "GVPT260"
+    },
+    {
+     "kind": "course",
+     "course_id": "GVPT273"
+    },
+    {
+     "kind": "course",
+     "course_id": "HIST135"
+    },
+    {
+     "kind": "course",
+     "course_id": "LARC452"
+    },
+    {
+     "kind": "course",
+     "course_id": "LARC461"
+    },
+    {
+     "kind": "course",
+     "course_id": "MIEH330"
+    },
+    {
+     "kind": "course",
+     "course_id": "MIEH331"
+    },
+    {
+     "kind": "course",
+     "course_id": "PHSC430"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY215"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY312"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY313"
+    }
+   ],
+   "label": "Complete three courses for nine credit from the courses below"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

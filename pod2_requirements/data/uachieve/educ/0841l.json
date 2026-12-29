@@ -1,0 +1,186 @@
+[
+ {
+  "requirement_id": "world-language-education-choose-one-language",
+  "name": "World Language Education: Choose one language",
+  "category": "major",
+  "program": "World-Language-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "label": "Secondary Education: World Language Requirements Chinese",
+     "children": [
+      {
+       "kind": "text",
+       "text": "Secondary Education: World Language Requirements Chinese"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Secondary Education: World Language Requirements French",
+     "children": [
+      {
+       "kind": "text",
+       "text": "Secondary Education: World Language Requirements French"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Secondary Education: World Language Requirements German",
+     "children": [
+      {
+       "kind": "text",
+       "text": "Secondary Education: World Language Requirements German"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Secondary Education: World Language Requirements Italian",
+     "children": [
+      {
+       "kind": "text",
+       "text": "Secondary Education: World Language Requirements Italian"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Secondary Education: World Language Requirements Latin",
+     "children": [
+      {
+       "kind": "text",
+       "text": "Secondary Education: World Language Requirements Latin"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Secondary Education: World Language Requirements Russian",
+     "children": [
+      {
+       "kind": "text",
+       "text": "Secondary Education: World Language Requirements Russian"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Secondary Education: World Language Requirements Spanish",
+     "children": [
+      {
+       "kind": "text",
+       "text": "Secondary Education: World Language Requirements Spanish"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "world-language-education-pre-professional-education-courses",
+  "name": "World Language Education: Pre-Professional Education Courses",
+  "category": "major",
+  "program": "World-Language-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "TLPL250"
+        },
+        {
+         "kind": "course",
+         "course_id": "TLPL360"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD413"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD426"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL442"
+      }
+     ],
+     "label": "Education courses"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL445",
+     "min_grade": "B-",
+     "label": "Gateway Course Must earn B- or higher"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "world-language-education-professional-program-requirements",
+  "name": "World Language Education: Professional Program Requirements",
+  "category": "major",
+  "program": "World-Language-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL450"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL479J"
+      }
+     ],
+     "label": "Professional Courses (Fall Only)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL477"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL478K"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL489K"
+      }
+     ],
+     "label": "Student Teaching Semester (Spring Only)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

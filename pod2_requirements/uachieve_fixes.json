@@ -1,0 +1,1224 @@
+{
+ "_about": "What an audit can't say for itself. Used by from_uachieve.py. 'lists' replaces a sub-requirement whose course list the audit hid (key: its uAchieve name), read from the UMD catalog pages in 'sources'. 'tracks' says which requirements are alternatives.",
+ "sources": [
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/business/",
+  "https://www.rhsmith.umd.edu/programs/undergraduate/academics/degree-requirements",
+  "https://www.rhsmith.umd.edu/programs/undergraduate/admissions/external-transfer-students",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/biological-sciences/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/psychology/neuroscience-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/information/information-science-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/information/social-data-science-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/economics/economics-major/"
+ ],
+ "lists": {
+  "A-BMGT-LLCR-1": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH130"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH136"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-BMGT-LLCR4": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "BMGT230"
+     },
+     {
+      "kind": "course",
+      "course_id": "BMGT231"
+     },
+     {
+      "kind": "course",
+      "course_id": "ECON230"
+     },
+     {
+      "kind": "course",
+      "course_id": "ECON321"
+     },
+     {
+      "kind": "course",
+      "course_id": "BIOM301"
+     },
+     {
+      "kind": "course",
+      "course_id": "CCJS200"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOG306"
+     },
+     {
+      "kind": "course",
+      "course_id": "INST314"
+     },
+     {
+      "kind": "course",
+      "course_id": "PSYC200"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT420"
+     },
+     {
+      "kind": "course",
+      "course_id": "BIOE372"
+     },
+     {
+      "kind": "course",
+      "course_id": "DATA400"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE324"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENME392"
+     }
+    ]
+   }
+  },
+  "A-BMGT-LLCR-6": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "COMM107",
+     "ARCH403",
+     "BSST340",
+     "COMM107A",
+     "COMM107B",
+     "COMM107C",
+     "COMM200",
+     "CPBE225",
+     "HLTH420",
+     "INAG110",
+     "INAG110S",
+     "JOUR130",
+     "LARC330",
+     "THET285"
+    ],
+    "n": 1
+   }
+  },
+  "JOUR-REQ1": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "COMM107",
+     "ARCH403",
+     "BSST340",
+     "COMM107A",
+     "COMM107B",
+     "COMM107C",
+     "COMM200",
+     "CPBE225",
+     "HLTH420",
+     "INAG110",
+     "INAG110S",
+     "JOUR130",
+     "LARC330",
+     "THET285"
+    ],
+    "n": 1
+   }
+  },
+  "A-BSCI-SUPP-1": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH135"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     }
+    ]
+   }
+  },
+  "A-BSCI-SUPP-2": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH136"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-BSCI-SUPP-3": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "CHEM131"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM132"
+     }
+    ]
+   }
+  },
+  "A-NEUR-SUPP-1": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH135"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-NEUR-SUPP-2": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH136"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     }
+    ]
+   }
+  },
+  "A-NEUR-SUPP-3": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "CHEM131"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM132"
+     }
+    ]
+   }
+  },
+  "A-EDEC-GWAY-2": {
+   "rule": {
+    "kind": "text",
+    "text": "A physical science course with its lab (it can also be the Gen Ed natural science lab)."
+   }
+  },
+  "A-EDEL-GWAY-2": {
+   "rule": {
+    "kind": "text",
+    "text": "A physical science course with its lab (it can also be the Gen Ed natural science lab)."
+   }
+  },
+  "A-EDSP-PREP-PS": {
+   "rule": {
+    "kind": "text",
+    "text": "A physical science course with its lab (it can also be the Gen Ed natural science lab)."
+   }
+  },
+  "A-AGST-ENGL101": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "ENGL101"
+     }
+    ]
+   }
+  },
+  "A-ENME-MATH": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH241"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH246"
+     }
+    ]
+   }
+  },
+  "A-ENGL-MAJ5-1": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "ENGL4**"
+    ],
+    "credits": 12
+   }
+  },
+  "A-ENGL-MAJ5-2": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "ENGL3**",
+     "ENGL4**"
+    ],
+    "credits": 30
+   }
+  },
+  "A-ENGL-MAJ5-4": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "ENGL***"
+    ],
+    "credits": 36
+   }
+  },
+  "A-ENGL-MAJ4-1": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "ENGL***"
+    ],
+    "n": 3
+   }
+  },
+  "A-ECON-ECON300": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "ECON300"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH241"
+       },
+       {
+        "kind": "text",
+        "text": "any statistics course"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-CSED-MAJ2-1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH240"
+     }
+    ]
+   }
+  },
+  "A-SDSC-BEN2@0791A": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH115"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-SDSC-BEN2@0791B": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH115"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-SDSC-BEN2@0791E": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH115"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-SDSC-BEN2@0791G": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH115"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-SDSC-BEN2@0791I": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH115"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-SDSC-BEN2@0791C": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-SDSC-BEN2@0791D": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-SDSC-BEN2@0791F": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-SDSC-BEN2@0791H": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH120"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     }
+    ]
+   }
+  },
+  "A-BSCI-BREQ1": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "BSCI180"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "BSCI161"
+       },
+       {
+        "kind": "course",
+        "course_id": "BSCI171"
+       }
+      ]
+     }
+    ]
+   },
+   "label": "Principles of Biology labs"
+  },
+  "A-BASCI-BREQ2": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "BSCI160"
+     },
+     {
+      "kind": "course",
+      "course_id": "BSCI170"
+     }
+    ]
+   },
+   "label": "Principles of Biology lectures"
+  },
+  "A-NEUR-SUPP-9": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "BSCI180"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "BSCI161"
+       },
+       {
+        "kind": "course",
+        "course_id": "BSCI171"
+       }
+      ]
+     }
+    ]
+   },
+   "label": "Principles of Biology labs"
+  },
+  "A-NEUR-SUPP-10": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "BSCI160"
+     },
+     {
+      "kind": "course",
+      "course_id": "BSCI170"
+     }
+    ]
+   },
+   "label": "Principles of Biology lectures"
+  }
+ },
+ "text_only": {
+  "ARHU-FROR": "ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.",
+  "ARHU-45UL": "At least 39 credits of 300-level or higher courses in the whole degree.",
+  "BMGT-SCRQ": "Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.",
+  "AREC-ERSF": "FIELDS: three courses from one field of study outside AREC. The audit didn't list the fields.",
+  "AREC-FLDS": "FIELDS: three courses from one field of study outside AREC. The audit didn't list the fields.",
+  "2299-TEXT": "ENSP areas of concentration: choose a concentration.",
+  "MAPL-SPSQ": "A supporting sequence outside mathematics.",
+  "JOUR-LA": "At least 65 credits of liberal arts and sciences courses.",
+  "JOUR-CONC": "Concentration: 12 credits of 300- or 400-level courses in one area outside JOUR and COMM, taken for a letter grade.",
+  "HIST-MCRX": "No more than 6 credits of the major may come from AP or IB credit.",
+  "GVPT-CHCK": "AP, IB and CLEP credit has limits in this major. Check with an advisor.",
+  "CMSC-MLCL": "Upper level check for the machine learning track."
+ },
+ "skip": [
+  "SISVALS",
+  "UNUSED",
+  "TC-LIST",
+  "TOT HRS L",
+  "TC-LISTAE",
+  "TOTHRSLAE",
+  "BSCI-HEAD",
+  "CHEM-HEAD",
+  "ENGR-TEXT",
+  "NEUR-NOTE",
+  "EDEN-NOTE",
+  "RAME-LANG",
+  "FMSC-TEXT",
+  "KNES-TEXT",
+  "PHPR-TEXT",
+  "PHSC-TEXT",
+  "AGST-PICK",
+  "FILM-PICK",
+  "CLAS-PICK",
+  "COMM-PICK",
+  "ENGL-PICK",
+  "HCAI-PICK",
+  "LING-PICK",
+  "ROML-PICK",
+  "SPAN-PICK",
+  "EDEC-PICK",
+  "EDSS-PICK",
+  "EDSC-PICK",
+  "EDWL-PICK",
+  "EDSP-PICK",
+  "ANTH-TRAK"
+ ],
+ "also": [
+  "AASP-COC2",
+  "FMSC-ADDC"
+ ],
+ "overlap": [
+  "PSYC-CR",
+  "GEOG-CR",
+  "GIS-CR",
+  "CEOS-CR",
+  "SOCY-MAJ8",
+  "PHIL-CR2",
+  "CINE-400",
+  "GFPL-UL",
+  "MATH-7400",
+  "HIST-CO1",
+  "HIST-CO2",
+  "CEBG-2LAB",
+  "ECEV-2LAB",
+  "GENB-2LAB",
+  "MICB-2LAB",
+  "PHNB-2LAB",
+  "NEUR-LABS",
+  "ENGL-GRP1",
+  "ENGL-REQ",
+  "ENGR-PW",
+  "CHEM-BSCI",
+  "ESIOT-ELC"
+ ],
+ "tracks": [
+  {
+   "id": "AGST-TRACK",
+   "title": "Choose one track",
+   "options": [
+    [
+     "AGST-EDUC"
+    ],
+    [
+     "AGST-SERE"
+    ]
+   ]
+  },
+  {
+   "id": "ENSPD-TRACK",
+   "title": "Choose one economics foundation",
+   "options": [
+    [
+     "ENSP-TRK1"
+    ],
+    [
+     "ENSP-TRK2"
+    ]
+   ]
+  },
+  {
+   "id": "ARTT-TRACK",
+   "title": "Choose one track",
+   "options": [
+    [
+     "ARTT-TR1"
+    ],
+    [
+     "ARTT-TR2"
+    ],
+    [
+     "ARTT-TR3"
+    ]
+   ]
+  },
+  {
+   "id": "CERES-TRACK",
+   "title": "Choose one language track",
+   "options": [
+    [
+     "RUSS-TRAK"
+    ],
+    [
+     "GERM-TRAK"
+    ]
+   ]
+  },
+  {
+   "id": "FILM-TRACK",
+   "title": "Choose one track",
+   "options": [
+    [
+     "FILM-TRK1"
+    ],
+    [
+     "FILM-TRK2"
+    ]
+   ]
+  },
+  {
+   "id": "CLAS-TRACK",
+   "title": "Choose one option",
+   "options": [
+    [
+     "LATN-MAJ1"
+    ],
+    [
+     "LNGK-MAJ1"
+    ],
+    [
+     "LNGK-MAJ3"
+    ],
+    [
+     "CLAS-MAJ1"
+    ]
+   ]
+  },
+  {
+   "id": "COMM-TRACK",
+   "title": "Choose one track",
+   "options": [
+    [
+     "COMM-DEF"
+    ],
+    [
+     "COMM-HSC"
+    ],
+    [
+     "COMM-MDC"
+    ],
+    [
+     "COMM-PCPA"
+    ],
+    [
+     "COMM-PUBR"
+    ]
+   ]
+  },
+  {
+   "id": "DANC-TRACK",
+   "title": "Choose one area of emphasis",
+   "options": [
+    [
+     "DANC-PERF"
+    ],
+    [
+     "DANC-PROD"
+    ],
+    [
+     "DANC-EDUC"
+    ]
+   ]
+  },
+  {
+   "id": "ENGL-TRACK",
+   "title": "Choose one track",
+   "options": [
+    [
+     "ENGL-TRK1"
+    ],
+    [
+     "ENGL-TRK2"
+    ],
+    [
+     "ENGL-TRK3"
+    ],
+    [
+     "ENGL-TRK4"
+    ]
+   ]
+  },
+  {
+   "id": "GLBC-TRACK",
+   "title": "Choose one or two languages",
+   "options": [
+    [
+     "GLBC-LS",
+     "GLBC-UDE1"
+    ],
+    [
+     "GLBC-LS2",
+     "GLBC-UDE3"
+    ]
+   ]
+  },
+  {
+   "id": "HCAI-TRACK",
+   "title": "Choose one specialization",
+   "options": [
+    [
+     "HCAI-ES"
+    ],
+    [
+     "HCAI-LCS"
+    ],
+    [
+     "HCAI-LEML"
+    ],
+    [
+     "HCAI-SCTS"
+    ],
+    [
+     "HCAI-DUE"
+    ],
+    [
+     "HCAI-LPG"
+    ],
+    [
+     "HCAI-AS"
+    ]
+   ]
+  },
+  {
+   "id": "JWST-TRACK",
+   "title": "Choose one track",
+   "options": [
+    [
+     "JWST-TRK1"
+    ],
+    [
+     "JWST-TRK2"
+    ]
+   ]
+  },
+  {
+   "id": "LING-TRACK",
+   "title": "Choose one track",
+   "options": [
+    [
+     "LING-GC"
+    ],
+    [
+     "LING-LANG"
+    ]
+   ]
+  },
+  {
+   "id": "ROML-TRACK",
+   "title": "Choose two languages",
+   "options": [
+    [
+     "ROML-FREN"
+    ],
+    [
+     "ROML-SPAN"
+    ],
+    [
+     "ROML-ITAL"
+    ]
+   ],
+   "n": 2
+  },
+  {
+   "id": "SPAN-TRACK",
+   "title": "Choose one track",
+   "options": [
+    [
+     "SPAN-MAJ3"
+    ],
+    [
+     "SPAN-MAJ4"
+    ],
+    [
+     "SPAN-MAJ5"
+    ]
+   ]
+  },
+  {
+   "id": "SDAN-TRACK",
+   "title": "Choose one anthropology track",
+   "options": [
+    [
+     "ANTH-HLTH"
+    ],
+    [
+     "ANTH-HRTG"
+    ],
+    [
+     "ANTH-ENVR"
+    ]
+   ]
+  },
+  {
+   "id": "MSED-BLOCK",
+   "title": "Lower level math: Block 1 or Block 2",
+   "options": [
+    [
+     "MSED-LLB1"
+    ],
+    [
+     "MSED-LLB2"
+    ]
+   ]
+  },
+  {
+   "id": "EDEC-TRACK",
+   "title": "Choose one track",
+   "options": [
+    [
+     "EDEC-TRK1"
+    ],
+    [
+     "EDEC-TRK2"
+    ]
+   ]
+  },
+  {
+   "id": "EDSS-TRACK",
+   "title": "Choose one subject",
+   "options": [
+    [
+     "EDSS-GEPT"
+    ],
+    [
+     "EDSS-GVTP"
+    ],
+    [
+     "EDSS-HIPT"
+    ]
+   ]
+  },
+  {
+   "id": "EDSC-TRACK",
+   "title": "Choose one subject",
+   "options": [
+    [
+     "EDSC-AGPT"
+    ],
+    [
+     "EDSC-BSPT"
+    ],
+    [
+     "EDSC-CHPT"
+    ],
+    [
+     "EDSC-GLPT"
+    ],
+    [
+     "EDSC-PHPT"
+    ],
+    [
+     "EDSC-CSPT"
+    ]
+   ]
+  },
+  {
+   "id": "EDWL-TRACK",
+   "title": "Choose one language",
+   "options": [
+    [
+     "EDWL-CHPT"
+    ],
+    [
+     "EDWL-FRPT"
+    ],
+    [
+     "EDWL-GRPT"
+    ],
+    [
+     "EDWL-ITPT"
+    ],
+    [
+     "EDWL-LTPT"
+    ],
+    [
+     "EDWL-RUPT"
+    ],
+    [
+     "EDWL-SPPT"
+    ]
+   ]
+  },
+  {
+   "id": "EDSP-TRACK",
+   "title": "Choose one track",
+   "options": [
+    [
+     "EDSP-TRK1"
+    ],
+    [
+     "EDSP-TRK2"
+    ]
+   ]
+  },
+  {
+   "id": "TTSC-TRACK",
+   "title": "Choose one science",
+   "options": [
+    [
+     "TTSC-CHEM"
+    ],
+    [
+     "TTSC-PHYS"
+    ],
+    [
+     "TTSC-AGST"
+    ],
+    [
+     "TTSC-BSCI"
+    ]
+   ]
+  },
+  {
+   "id": "ESIOT-TRACK",
+   "title": "Choose one track",
+   "options": [
+    [
+     "ESIOT-HT"
+    ],
+    [
+     "ESIOT-CT"
+    ],
+    [
+     "ESIOT-ST"
+    ]
+   ]
+  },
+  {
+   "id": "JOUR-ATR",
+   "title": "Abstract thinking: choose one option",
+   "options": [
+    [
+     "JOUR-ATR1"
+    ],
+    [
+     "JOUR-ATR2"
+    ],
+    [
+     "JOUR-ATR3"
+    ]
+   ]
+  },
+  {
+   "id": "GFPL-TRACK",
+   "title": "Choose one track",
+   "options": [
+    [
+     "GFPL-TRK1"
+    ],
+    [
+     "GFPL-TRK2"
+    ],
+    [
+     "GFPL-TRK3"
+    ]
+   ]
+  }
+ ],
+ "names": {
+  "22040": "Economics - B.A.",
+  "2204S": "Economics - B.S.",
+  "22070": "Government and Politics - B.A.",
+  "2207S": "Government and Politics - B.S.",
+  "2207I": "International Relations - B.A.",
+  "22100": "International Relations - B.S.",
+  "22091": "Criminology and Criminal Justice",
+  "2209L": "Criminology and Criminal Justice (limited enrollment)",
+  "22020": "Anthropology - B.A.",
+  "2202S": "Anthropology - B.S.",
+  "20010": "Psychology - B.A.",
+  "2001S": "Psychology - B.S.",
+  "0404A": "Biological Sciences - Cell Biology and Genetics",
+  "0503B": "Accounting - Business and Accounting Advisory",
+  "0503A": "Accounting - Public Accounting",
+  "1905A": "Chemistry - B.A.",
+  "19050": "Chemistry - B.S.",
+  "0202A": "Architecture - B.A.",
+  "02022": "Architecture - B.S.",
+  "19010": "Physical Sciences - Individualized Track",
+  "1306H": "Nutritional Science",
+  "15010": "English Language and Literature",
+  "1004P": "Music (Professional) - Piano",
+  "1004W": "Music (Professional) - Winds and Percussion",
+  "1004J": "Music (Professional) - Jazz",
+  "1004S": "Music (Professional) - Strings",
+  "1004V": "Music (Professional) - Voice",
+  "0425B": "Neuroscience - Behavioral and Cognitive Track",
+  "0425M": "Neuroscience - Molecular, Cellular and Physiological Track",
+  "04250": "Neuroscience",
+  "0601B": "Journalism - Broadcast News",
+  "0601G": "Journalism - Multi-Platform",
+  "19020": "Physics",
+  "1902A": "Physics - Applied Physics",
+  "1902B": "Physics - Biophysics",
+  "1902E": "Physics - Education",
+  "49905": "Women, Gender and Sexuality Studies",
+  "0111D": "Environmental Resource Economics",
+  "0111C": "Agribusiness",
+  "2211P": "African American and Africana Studies - Policy",
+  "0831P": "Art Education",
+  "0831L": "Art Education",
+  "0822L": "Early Childhood Education",
+  "0822P": "Early Childhood Education",
+  "0802L": "Elementary Education",
+  "0802P": "Elementary Education",
+  "0833L": "Mathematics Education",
+  "0833P": "Mathematics Education",
+  "0833T": "Mathematics Education - Terrapin Teachers",
+  "0834T": "Science Education - Terrapin Teachers",
+  "0804L": "Middle School Education",
+  "0804P": "Middle School Education",
+  "0842L": "Social Studies Education",
+  "0842P": "Social Studies Education",
+  "0834L": "Science Education",
+  "0834P": "Science Education",
+  "0841L": "World Language Education",
+  "0841P": "World Language Education",
+  "0840P": "English Education",
+  "0840L": "English Education",
+  "0808L": "Special Education",
+  "0808P": "Special Education",
+  "0909P": "Electrical Engineering (Southern Maryland)",
+  "0999V": "Fire Protection Engineering (Online)",
+  "0910F": "Mechanical Engineering (Frostburg)",
+  "0910P": "Mechanical Engineering (Southern Maryland)",
+  "0791I": "Social Data Science - Criminology"
+ },
+ "existing": {
+  "07010": [
+   "CS-major",
+   "CS-general"
+  ],
+  "0701F": [
+   "CS-major",
+   "CS-machine-learning"
+  ],
+  "0701B": [
+   "CS-major",
+   "CS-data-science"
+  ],
+  "0701C": [
+   "CS-major",
+   "CS-cybersecurity"
+  ],
+  "0701G": [
+   "CS-major",
+   "CS-quantum-information"
+  ],
+  "17010": [
+   "MATH-major",
+   "MATH-traditional"
+  ],
+  "1701A": [
+   "MATH-major",
+   "MATH-applied"
+  ],
+  "1701S": [
+   "MATH-major",
+   "MATH-statistics"
+  ],
+  "09080": [
+   "Civil-Engineering-major"
+  ]
+ },
+ "no_rules": {
+  "2299P": "students pick an ENSP concentration, and that has its own audit",
+  "2299S": "students pick an ENSP concentration, and that has its own audit",
+  "49020": "students design this program with an advisor",
+  "4901M": "a Letters and Sciences program with no set course list",
+  "4901S": "a Letters and Sciences program with no set course list"
+ },
+ "courses": {
+  "_about": "Courses that can replace one the audit shows as taken, by program code: MATH115 or higher for Information Science.",
+  "07011": {
+   "MATH140": [
+    "MATH115",
+    "MATH120"
+   ]
+  }
+ },
+ "split": {
+  "_about": "Requirements whose parts are totals that overlap each other (12 of 30 of 36 credits), written as separate records.",
+  "names": [
+   "ENGL-REQ"
+  ]
+ }
+}

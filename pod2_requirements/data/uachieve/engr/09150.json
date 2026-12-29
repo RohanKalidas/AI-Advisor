@@ -1,0 +1,458 @@
+[
+ {
+  "requirement_id": "materials-science-and-engineering-professional-writing-for-engineering-majors",
+  "name": "Materials Science and Engineering: Professional Writing for Engineering Majors",
+  "category": "major",
+  "program": "Materials-Science-and-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ENGL39*"
+   ],
+   "n": 1,
+   "label": "Complete a Fundamental Studies Professional Writing course. (FSPW)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "materials-science-and-engineering-basic-sciences",
+  "name": "Materials Science and Engineering: Basic Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Materials-Science-and-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM135",
+       "min_grade": "C-",
+       "label": "Chemistry"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM134",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Chemistry (Completed with CHEM131 & CHEM134)"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM271",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Chemistry (Completed with CHEM271 & CHEM131)"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Additional Chemistry (1 course)",
+     "label": "Additional Chemistry"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS270",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS271",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Physics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH241",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH246",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Math"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "materials-science-and-engineering-engineering-sciences",
+  "name": "Materials Science and Engineering: Engineering Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Materials-Science-and-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "ENES100",
+   "min_grade": "C-",
+   "label": "Engineering"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "materials-science-and-engineering-major-courses",
+  "name": "Materials Science and Engineering: Major Courses (Minimum grade of C-)",
+  "category": "major",
+  "program": "Materials-Science-and-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENMA180",
+     "min_grade": "C-",
+     "label": "ENMA180"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENMA165",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENES200",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENEE200",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ENMA300",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENMA301",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENMA312",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENMA441",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENMA457",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENMA460",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENMA461",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENMA465",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENMA470",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENMA471",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENMA487",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENMA490",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "ENMA Courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "materials-science-and-engineering-area-of-specialization",
+  "name": "Materials Science and Engineering: Area of Specialization (Minimum grade of C-)",
+  "category": "major",
+  "program": "Materials-Science-and-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ENMA416",
+      "ENMA417",
+      "ENMA420",
+      "ENMA421",
+      "ENMA422",
+      "ENMA423",
+      "ENMA424",
+      "ENMA425",
+      "ENMA426",
+      "ENMA427",
+      "ENMA436",
+      "ENMA437",
+      "ENMA440",
+      "ENMA442",
+      "ENMA443",
+      "ENMA462",
+      "ENMA463",
+      "ENMA464",
+      "ENMA466",
+      "ENMA472",
+      "ENMA475",
+      "ENMA476",
+      "ENMA481",
+      "ENMA495",
+      "ENMA496",
+      "ENMA499"
+     ],
+     "n": 5,
+     "min_grade": "C-",
+     "label": "Materials Science"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENMA422",
+      "ENMA423",
+      "ENMA425",
+      "ENMA426",
+      "ENMA427",
+      "ENMA437",
+      "ENMA445",
+      "ENMA463",
+      "ENMA464",
+      "ENMA466",
+      "ENMA472",
+      "ENMA475",
+      "ENMA495",
+      "ENMA499"
+     ],
+     "n": 5,
+     "min_grade": "C-",
+     "label": "Soft Materials and Biomaterials"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENMA400",
+      "ENMA410",
+      "ENMA411",
+      "ENMA412",
+      "ENMA414",
+      "ENMA416",
+      "ENMA417",
+      "ENMA420",
+      "ENMA421",
+      "ENMA422",
+      "ENMA425",
+      "ENMA426",
+      "ENMA427",
+      "ENMA436",
+      "ENMA437",
+      "ENMA442",
+      "ENMA443",
+      "ENMA445",
+      "ENMA463",
+      "ENMA464",
+      "ENMA466",
+      "ENMA472",
+      "ENMA473",
+      "ENMA476",
+      "ENMA481",
+      "ENMA482",
+      "ENMA484",
+      "ENMA495",
+      "ENMA496",
+      "ENMA499"
+     ],
+     "n": 5,
+     "min_grade": "C-",
+     "label": "Materials for Application"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENMA410",
+      "ENMA411",
+      "ENMA416",
+      "ENMA417",
+      "ENMA422",
+      "ENMA426",
+      "ENMA427",
+      "ENMA430",
+      "ENMA436",
+      "ENMA437",
+      "ENMA442",
+      "ENMA443",
+      "ENMA462",
+      "ENMA463",
+      "ENMA466",
+      "ENMA476",
+      "ENMA499"
+     ],
+     "n": 5,
+     "min_grade": "C-",
+     "label": "Materials for Energy"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "materials-science-and-engineering-technical-requirements",
+  "name": "Materials Science and Engineering: Technical Requirements (Minimum grade of C-)",
+  "category": "major",
+  "program": "Materials-Science-and-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM481",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Chemistry"
+    },
+    {
+     "kind": "text",
+     "text": "1 Upper Level Science course Chosen in consultation with the major advisor. (1 course)",
+     "label": "1 Upper Level Science course Chosen in consultation with the major advisor."
+    },
+    {
+     "kind": "text",
+     "text": "2 Technical Electives Chosen in consultation with the major advisor. (2 courses)",
+     "label": "2 Technical Electives Chosen in consultation with the major advisor."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

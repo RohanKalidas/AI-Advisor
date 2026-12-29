@@ -1,0 +1,172 @@
+[
+ {
+  "requirement_id": "immersive-media-design-bs-computing-foundation-courses",
+  "name": "Immersive Media Design BS: IMDM Computing Foundation courses",
+  "category": "major",
+  "program": "Immersive-Media-Design-BS-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENGL143"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENGL245"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENGL255"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENGL290"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENGL294"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENGL295"
+      }
+     ],
+     "label": "Complete One English Elective"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141"
+      }
+     ],
+     "label": "Complete MATH140 & MATH141"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "CMSC4**"
+     ],
+     "include": [
+      "CMSC131",
+      "CMSC132",
+      "CMSC250",
+      "CMSC216",
+      "CMSC330",
+      "CMSC351"
+     ],
+     "n": 8,
+     "label": "Complete Eight CMSC Courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "immersive-media-design-bs-computing-art-courses",
+  "name": "Immersive Media Design BS: IMDM Computing Art courses",
+  "category": "major",
+  "program": "Immersive-Media-Design-BS-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ARTT100"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARTT200"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARTT255"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "pool",
+       "patterns": [
+        "ARTT37*"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "ARTT47*"
+       ],
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "label": "Complete Four ARTT Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "immersive-media-design-bs-computing-imdm-courses",
+  "name": "Immersive Media Design BS: IMDM Computing IMDM courses",
+  "category": "major",
+  "program": "Immersive-Media-Design-BS-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "IMDM101"
+    },
+    {
+     "kind": "course",
+     "course_id": "IMDM150"
+    },
+    {
+     "kind": "course",
+     "course_id": "IMDM227"
+    },
+    {
+     "kind": "course",
+     "course_id": "IMDM290"
+    },
+    {
+     "kind": "course",
+     "course_id": "IMDM327"
+    },
+    {
+     "kind": "course",
+     "course_id": "IMDM390"
+    },
+    {
+     "kind": "course",
+     "course_id": "IMDM490"
+    },
+    {
+     "kind": "course",
+     "course_id": "IMDM491"
+    }
+   ],
+   "label": "Complete Eight IMDM Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

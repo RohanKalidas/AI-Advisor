@@ -1,0 +1,282 @@
+[
+ {
+  "requirement_id": "enst-natural-resource-management-core",
+  "name": "ENST - Natural Resource Management: ENST - Core",
+  "category": "major",
+  "program": "ENST-Natural-Resource-Management-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "n_of",
+     "n": 5,
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI170"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI171"
+          }
+         ]
+        }
+       ],
+       "label": "Biology"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM231"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM232"
+          }
+         ]
+        }
+       ],
+       "label": "Chemistry"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS121"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS161"
+        }
+       ],
+       "label": "Physics"
+      },
+      {
+       "kind": "text",
+       "text": "Math & Statistics (6 credits). MATH140 and STAT400 would count, but the audit didn't list the other choices.",
+       "label": "Math & Statistics"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENST200"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST233"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST360"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST389"
+        }
+       ],
+       "label": "ENST"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ENST388",
+        "ENST470",
+        "ENST472",
+        "ENST486",
+        "ENST489"
+       ],
+       "credits": 3.0
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST111",
+       "label": "Complete ENST111"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 40 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "enst-natural-resource-management-applied-ecology-and-natural-resources",
+  "name": "ENST - Natural Resource Management: Applied Ecology and Natural Resources - Concentration",
+  "category": "major",
+  "program": "ENST-Natural-Resource-Management-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI222"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST214"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENST456"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG373"
+        },
+        {
+         "kind": "course",
+         "course_id": "INAG237"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST487"
+      }
+     ],
+     "label": "Concentration Core"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENST460"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI361"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC253"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI334"
+      }
+     ],
+     "label": "Wildlife and Habitats"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENST450"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST453"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST430"
+      }
+     ],
+     "label": "Wetlands and Waterways"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENST410"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC240"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC241"
+      }
+     ],
+     "label": "Urban Sustainability"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "enst-natural-resource-management-applied-ecology-and-natural-resources-2",
+  "name": "ENST - Natural Resource Management: Applied Ecology and Natural Resources - Technical Elective",
+  "category": "major",
+  "program": "ENST-Natural-Resource-Management-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ENST460",
+    "ENST461",
+    "ENST462",
+    "GEOG418",
+    "BSCI366",
+    "GVPT273",
+    "PLSC254",
+    "PLSC400",
+    "ENST430",
+    "ENST450",
+    "ENST452",
+    "ENST453",
+    "GEOL452",
+    "ENSP330",
+    "ENST410",
+    "AREC240",
+    "COMM382",
+    "GEOG331",
+    "GEOG333",
+    "GEOG416"
+   ],
+   "credits": 15.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

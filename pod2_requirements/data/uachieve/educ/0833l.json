@@ -1,0 +1,483 @@
+[
+ {
+  "requirement_id": "mathematics-education-pre-professional-content-requirements",
+  "name": "Mathematics Education: Pre-Professional Content Requirements",
+  "category": "major",
+  "program": "Mathematics-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH141"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH240"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH241"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT400"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH310"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH410"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH430"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH402"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH403"
+        }
+       ]
+      }
+     ],
+     "label": "Math Major Requirements"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH406"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH445"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH446"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH450"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH456"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH475"
+      }
+     ],
+     "label": "Theory/Logic"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "MATH246",
+      "MATH341",
+      "MATH401",
+      "MATH452",
+      "MATH462",
+      "AMSC460",
+      "AMSC466"
+     ],
+     "n": 1,
+     "label": "Select one"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "patterns": [
+        "MATH4**"
+       ],
+       "exclude": [
+        "AMSC462",
+        "MATH400",
+        "MATH461",
+        "MATH478",
+        "MATH480",
+        "MATH481",
+        "MATH482",
+        "MATH483",
+        "MATH484",
+        "STAT464"
+       ],
+       "credits": 3.0
+      },
+      {
+       "kind": "text",
+       "text": "400 Level Math Elective May not Include MATH400, 461, 478, 480-484, AMSC462 or STAT464."
+      }
+     ],
+     "label": "400 Level Math Elective May not Include MATH400, 461, 478, 480-484, AMSC462 or STAT464."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mathematics-education-programming-requirement",
+  "name": "Mathematics Education: Programming Requirement",
+  "category": "major",
+  "program": "Mathematics-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "CMSC131"
+    },
+    {
+     "kind": "text",
+     "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+    }
+   ],
+   "label": "Programming Requirement"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mathematics-education-science-sequence",
+  "name": "Mathematics Education: Science Sequence",
+  "category": "major",
+  "program": "Mathematics-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM131"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM132"
+          }
+         ]
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      }
+     ],
+     "label": "Chemistry"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261"
+        }
+       ]
+      }
+     ],
+     "label": "Physics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL100"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL110"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL322"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL340"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL341"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL375"
+        }
+       ]
+      }
+     ],
+     "label": "Geology"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI160"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI170"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI180"
+      }
+     ],
+     "label": "Biology"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ASTR120"
+      },
+      {
+       "kind": "course",
+       "course_id": "ASTR121"
+      }
+     ],
+     "label": "Astronomy"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AOSC200"
+        },
+        {
+         "kind": "course",
+         "course_id": "AOSC201"
+        }
+       ]
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "AOSC4**"
+       ],
+       "n": 1
+      }
+     ],
+     "label": "Astmospheric & Oceanic Science"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mathematics-education-pre-professional-education-requirements",
+  "name": "Mathematics Education: Pre-Professional Education Requirements",
+  "category": "major",
+  "program": "Mathematics-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MATH274"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH470"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL101"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL102"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL414"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDHD426"
+    }
+   ],
+   "label": "Pre-Professional Education Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mathematics-education-professional-program",
+  "name": "Mathematics Education: Professional Program",
+  "category": "major",
+  "program": "Mathematics-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL403"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL479D"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL401"
+      }
+     ],
+     "label": "Professional Courses (Fall Only)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL478D"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL489D"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL477"
+      }
+     ],
+     "label": "Student Teaching Semester (Spring Only)"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL415",
+     "label": "Research Methods"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

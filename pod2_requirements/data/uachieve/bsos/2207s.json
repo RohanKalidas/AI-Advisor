@@ -1,0 +1,410 @@
+[
+ {
+  "requirement_id": "government-and-politics-b-s-government-and-politics-bachelor-of",
+  "name": "Government and Politics - B.S.: Government and Politics - Bachelor of Science Benchmark 1",
+  "category": "major",
+  "program": "Government-and-Politics-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "GVPT170",
+     "min_grade": "C-",
+     "label": "Complete GVPT170 with a grade of C- or higher."
+    },
+    {
+     "kind": "course",
+     "course_id": "GVPT201",
+     "min_grade": "C-",
+     "label": "Complete GVPT201 with C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT100",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH107",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH113",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH115",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH120",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH135",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH136",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete one of STAT100, MATH107, 113, 115, 120, 135, 136, or 140 with C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "government-and-politics-b-s-government-and-politics-bachelor-of-2",
+  "name": "Government and Politics - B.S.: Government and Politics - Bachelor of Science Benchmark 2",
+  "category": "major",
+  "program": "Government-and-Politics-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "GVPT320",
+   "min_grade": "C-",
+   "label": "Benchmark 2 Complete GVPT320 with a C- or higher"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "government-and-politics-b-s-b-s-methods-requirements",
+  "name": "Government and Politics - B.S.: GVPT B.S. Methods Requirements",
+  "category": "major",
+  "program": "Government-and-Politics-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "GVPT309C",
+      "GVPT373",
+      "GVPT390",
+      "GVPT392",
+      "GVPT393",
+      "GVPT399F",
+      "GVPT412",
+      "GVPT419P",
+      "GVPT420",
+      "GVPT421",
+      "GVPT424",
+      "GVPT429A",
+      "GVPT429B",
+      "GVPT429C",
+      "GVPT429D",
+      "GVPT429I",
+      "GVPT429J",
+      "GVPT429W",
+      "GVPT429F",
+      "GVPT429K",
+      "GVPT429T",
+      "GVPT479M",
+      "GVPT601",
+      "GVPT624",
+      "GVPT628"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete 1 GVPT Methods Course 300 or 400 level Must Earn a C- or higher"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GVPT309C",
+      "GVPT373",
+      "GVPT392",
+      "GVPT393",
+      "GVPT399F",
+      "GVPT412",
+      "GVPT419P",
+      "GVPT420",
+      "GVPT421",
+      "GVPT424",
+      "GVPT429A",
+      "GVPT429B",
+      "GVPT429C",
+      "GVPT429I",
+      "GVPT429J",
+      "GVPT429F",
+      "GVPT429W",
+      "GVPT429K",
+      "GVPT429T",
+      "GVPT479M",
+      "GVPT601",
+      "GVPT624",
+      "GVPT628"
+     ],
+     "n": 2,
+     "min_grade": "C-",
+     "label": "Complete 2 GVPT Quantitative Methods Courses 300 or 400 Level Must Earn a C- or higher"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "government-and-politics-b-s-b-s-foundational-course",
+  "name": "Government and Politics - B.S.: GVPT B.S. Foundational Course",
+  "category": "major",
+  "program": "Government-and-Politics-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "GVPT200",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "GVPT280",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "GVPT282",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete 1 of GVPT 200, 280, or 282 Must Earn a C- or higher"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "government-and-politics-b-s-b-s-courses-of-choice",
+  "name": "Government and Politics - B.S.: GVPT B.S. Courses of Choice",
+  "category": "major",
+  "program": "Government-and-Politics-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "GVPT***"
+     ],
+     "exclude": [
+      "GVPT354",
+      "GVPT355",
+      "GVPT356",
+      "GVPT357"
+     ],
+     "n": 2,
+     "min_grade": "C-"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "GVPT3**",
+      "GVPT4**"
+     ],
+     "exclude": [
+      "GVPT354",
+      "GVPT355",
+      "GVPT356",
+      "GVPT357"
+     ],
+     "n": 3,
+     "min_grade": "C-"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "government-and-politics-b-s-b-s-skills-requirement",
+  "name": "Government and Politics - B.S.: GVPT B.S. Skills Requirement (Must earn C- or higher)",
+  "category": "major",
+  "program": "Government-and-Politics-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ECON200",
+     "min_grade": "C-",
+     "label": "Complete ECON200 with a grad of C- or higher."
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ARAB102",
+      "ARAB105",
+      "CHIN122",
+      "ARAB201",
+      "ARAB202",
+      "ARAB301",
+      "CHIN102",
+      "CHIN201",
+      "CHIN202",
+      "CHIN203",
+      "CHIN204",
+      "CHIN205",
+      "CHIN221",
+      "CHIN301",
+      "CHIN302",
+      "CHIN411",
+      "CHIN412",
+      "CHIN413",
+      "CHIN422",
+      "CHIN431",
+      "CHIN432",
+      "FOLA109",
+      "FOLA118",
+      "FOLA119",
+      "FOLA139A",
+      "FOLA139D",
+      "FOLA139E",
+      "FOLA139F",
+      "FOLA139M",
+      "FOLA139P",
+      "FOLA139R",
+      "FOLA139T",
+      "FOLA139V",
+      "FREN102",
+      "FREN103",
+      "FREN201",
+      "FREN303",
+      "FREN401",
+      "FREN402",
+      "GERS102",
+      "GERS103",
+      "GERS201",
+      "GERS202",
+      "GERS203",
+      "GERS248",
+      "GERS249",
+      "GERS301",
+      "GERS302",
+      "GERS401",
+      "GERS403",
+      "GERS410",
+      "GREK102",
+      "GREK112",
+      "GREK201",
+      "GREK211",
+      "GREK212",
+      "HEBR112",
+      "HEBR107",
+      "HEBR211",
+      "HEBR206",
+      "HEBR212",
+      "HEBR207",
+      "HEBR313",
+      "HEBR314",
+      "HEBR381",
+      "ITAL102",
+      "ITAL103",
+      "ITAL203",
+      "ITAL204",
+      "ITAL121",
+      "ITAL211",
+      "ITAL269R",
+      "ITAL301",
+      "ITAL302",
+      "ITAL306",
+      "ITAL311",
+      "ITAL406",
+      "JAPN102",
+      "JAPN106",
+      "JAPN201",
+      "JAPN202",
+      "JAPN301",
+      "JAPN302",
+      "JAPN403",
+      "JAPN404",
+      "JAPN406",
+      "JAPN422",
+      "KORA102",
+      "LATN102",
+      "LATN120",
+      "LATN201",
+      "LATN220",
+      "PERS102",
+      "PORT102",
+      "PORT104",
+      "PORT203",
+      "PORT204",
+      "PORT205",
+      "PORT311",
+      "PORT405",
+      "PORT421",
+      "RUSS102",
+      "RUSS114",
+      "RUSS201",
+      "RUSS202",
+      "RUSS210",
+      "RUSS211",
+      "RUSS301",
+      "RUSS302",
+      "RUSS303",
+      "RUSS403",
+      "RUSS410",
+      "RUSS411",
+      "RUSS412",
+      "SPAN102",
+      "SPAN103",
+      "SPAN201",
+      "SPAN202",
+      "SPAN203",
+      "SPAN204",
+      "SPAN207",
+      "SPAN211",
+      "SPAN301",
+      "SPAN302",
+      "SPAN311",
+      "SPAN312",
+      "SPAN316",
+      "SPAN317",
+      "SPAN318",
+      "SPAN401",
+      "SPAN402"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete 1 Elementary level Foreign Language course Must Earn a C- or higher"
+    },
+    {
+     "kind": "text",
+     "text": "Complete 2 Quantitative Skills course Must Earn a C- or higher (2 courses). STAT100 and STAT400 would count, but the audit didn't list the other choices.",
+     "label": "Complete 2 Quantitative Skills course Must Earn a C- or higher"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,538 @@
+[
+ {
+  "requirement_id": "international-relations-b-a-international-relations-bachelor-of-arts",
+  "name": "International Relations - B.A.: International Relations - Bachelor of Arts Benchmark",
+  "category": "major",
+  "program": "International-Relations-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "GVPT170",
+     "min_grade": "C-",
+     "label": "Complete GVPT170 with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT100",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH107",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH113",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH115",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH120",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH135",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH136",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete one of STAT100, MATH107, 113, 115, 120, 135, 136, or 140 with C- or higher."
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "patterns": [
+        "GVPT2**"
+       ],
+       "n": 1,
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Complete one 200-level GVPT course with C- or higher. (May not be experiential learning)"
+      }
+     ],
+     "label": "Complete one 200-level GVPT course with C- or higher. (May not be experiential learning)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "international-relations-b-a-international-relations-major-courses",
+  "name": "International Relations - B.A.: GVPT International Relations Major Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "International-Relations-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "GVPT241",
+     "min_grade": "C-",
+     "label": "Complete GVPT241."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GVPT201",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GVPT100",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete GVPT201 (formerly GVPT100)"
+    },
+    {
+     "kind": "course",
+     "course_id": "GVPT200",
+     "min_grade": "C-",
+     "label": "Complete GVPT200"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GVPT280",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GVPT282",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete GVPT280 or GVPT282"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "GVPT***"
+     ],
+     "include": [
+      "GVPT280",
+      "GVPT282",
+      "GVPT390",
+      "GVPT422",
+      "GVPT227",
+      "GVPT228A",
+      "GVPT601",
+      "GVPT604",
+      "GVPT605",
+      "GVPT606",
+      "GVPT624",
+      "SURV621"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete 1 GVPT Course of Choice at any level"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "GVPT3**",
+      "GVPT4**"
+     ],
+     "include": [
+      "GVPT390",
+      "GVPT422",
+      "GVPT601",
+      "GVPT604",
+      "GVPT605",
+      "GVPT606",
+      "GVPT624",
+      "SURV621"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete 1 GVPT Course of Choice 300 or 400 level"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GVPT301",
+      "GVPT306",
+      "GVPT309C",
+      "GVPT309T",
+      "GVPT309V",
+      "GVPT360",
+      "GVPT404",
+      "GVPT406",
+      "GVPT407",
+      "GVPT409",
+      "GVPT410",
+      "GVPT411",
+      "GVPT412",
+      "GVPT413",
+      "GVPT414",
+      "GVPT419B",
+      "GVPT453",
+      "GVPT368J",
+      "GVPT429F",
+      "GVPT429K",
+      "GVPT429T",
+      "GVPT439A",
+      "GVPT439T",
+      "GVPT445",
+      "GVPT454",
+      "GVPT456",
+      "GVPT457",
+      "GVPT459",
+      "GVPT482",
+      "GVPT484",
+      "GVPT485",
+      "GVPT487",
+      "GVPT601",
+      "GVPT604",
+      "GVPT605",
+      "GVPT606",
+      "GVPT624",
+      "SURV621"
+     ],
+     "n": 5,
+     "min_grade": "C-",
+     "label": "Complete 5 International Relations or Comparative Courses of Choice 300 or 400 level"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "international-relations-b-a-international-relations-skills-requirement",
+  "name": "International Relations - B.A.: GVPT International Relations Skills Requirement (Must earn C- or higher)",
+  "category": "major",
+  "program": "International-Relations-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ECON200",
+     "min_grade": "C-",
+     "label": "Complete ECON200"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ARAB102",
+      "ARAB105",
+      "CHIN122",
+      "ARAB201",
+      "ARAB202",
+      "ARAB301",
+      "CHIN102",
+      "CHIN201",
+      "CHIN203",
+      "CHIN204",
+      "CHIN205",
+      "CHIN221",
+      "CHIN301",
+      "CHIN302",
+      "CHIN411",
+      "CHIN412",
+      "CHIN413",
+      "CHIN422",
+      "CHIN431",
+      "CHIN432",
+      "FOLA109",
+      "FOLA118",
+      "FOLA119",
+      "FOLA139A",
+      "FOLA139D",
+      "FOLA139E",
+      "FOLA139F",
+      "FOLA139M",
+      "FOLA139P",
+      "FOLA139R",
+      "FOLA139T",
+      "FOLA139V",
+      "FREN102",
+      "FREN103",
+      "FREN201",
+      "FREN303",
+      "FREN401",
+      "FREN402",
+      "GERS102",
+      "GERS103",
+      "GERS201",
+      "GERS202",
+      "GERS203",
+      "GERS248",
+      "GERS249",
+      "GERS301",
+      "GERS302",
+      "GERS401",
+      "GERS403",
+      "GERS410",
+      "GREK102",
+      "GREK112",
+      "GREK201",
+      "GREK211",
+      "GREK212",
+      "HEBR112",
+      "HEBR107",
+      "HEBR211",
+      "HEBR206",
+      "HEBR212",
+      "HEBR207",
+      "HEBR313",
+      "HEBR314",
+      "HEBR381",
+      "ITAL102",
+      "ITAL103",
+      "ITAL203",
+      "ITAL204",
+      "ITAL121",
+      "ITAL211",
+      "ITAL269R",
+      "ITAL301",
+      "ITAL302",
+      "ITAL306",
+      "ITAL311",
+      "ITAL406",
+      "JAPN102",
+      "JAPN106",
+      "JAPN201",
+      "JAPN202",
+      "JAPN301",
+      "JAPN302",
+      "JAPN403",
+      "JAPN404",
+      "JAPN406",
+      "JAPN422",
+      "KORA102",
+      "LATN102",
+      "LATN120",
+      "LATN201",
+      "LATN220",
+      "PERS102",
+      "PORT102",
+      "PORT103",
+      "PORT104",
+      "PORT203",
+      "PORT204",
+      "PORT205",
+      "PORT311",
+      "PORT405",
+      "PORT421",
+      "RUSS102",
+      "RUSS114",
+      "RUSS201",
+      "RUSS202",
+      "RUSS210",
+      "RUSS211",
+      "RUSS301",
+      "RUSS302",
+      "RUSS303",
+      "RUSS403",
+      "RUSS410",
+      "RUSS411",
+      "RUSS412",
+      "SPAN102",
+      "SPAN103",
+      "SPAN201",
+      "SPAN202",
+      "SPAN203",
+      "SPAN204",
+      "SPAN207",
+      "SPAN211",
+      "SPAN301",
+      "SPAN302",
+      "SPAN311",
+      "SPAN312",
+      "SPAN316",
+      "SPAN317",
+      "SPAN318",
+      "SPAN401",
+      "SPAN402"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete the elementary level of a foreign language."
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ARAB201",
+      "ARAB202",
+      "ARAB204",
+      "ARAB205",
+      "ARAB301",
+      "CHIN201",
+      "CHIN202",
+      "CHIN203",
+      "CHIN204",
+      "CHIN205",
+      "CHIN206",
+      "CHIN221",
+      "CHIN301",
+      "CHIN302",
+      "CHIN411",
+      "CHIN412",
+      "CHIN413",
+      "CHIN422",
+      "CHIN431",
+      "CHIN432",
+      "FOLA118",
+      "FOLA119",
+      "FREN201",
+      "FREN202",
+      "FREN203",
+      "FREN204",
+      "FREN205",
+      "FREN301",
+      "FREN302",
+      "FREN303",
+      "FREN401",
+      "FREN402",
+      "GERS201",
+      "GERS202",
+      "GERS203",
+      "GERS248",
+      "GERS249",
+      "GERS301",
+      "GERS302",
+      "GERS401",
+      "GERS403",
+      "GERS410",
+      "GREK201",
+      "GREK211",
+      "GREK212",
+      "HEBR206",
+      "HEBR212",
+      "HEBR207",
+      "HEBR313",
+      "HEBR314",
+      "HEBR381",
+      "ITAL122",
+      "ITAL203",
+      "ITAL204",
+      "ITAL211",
+      "ITAL301",
+      "ITAL302",
+      "ITAL306",
+      "ITAL311",
+      "ITAL406",
+      "JAPN201",
+      "JAPN202",
+      "JAPN301",
+      "JAPN302",
+      "JAPN403",
+      "JAPN404",
+      "JAPN406",
+      "JAPN422",
+      "KORA201",
+      "LATN201",
+      "LATN220",
+      "PERS201",
+      "PERS205",
+      "PERS211",
+      "PORT203",
+      "PORT204",
+      "PORT205",
+      "PORT311",
+      "PORT405",
+      "PORT421",
+      "RUSS201",
+      "RUSS202",
+      "RUSS210",
+      "RUSS211",
+      "RUSS301",
+      "RUSS302",
+      "RUSS303",
+      "RUSS403",
+      "RUSS410",
+      "RUSS411",
+      "RUSS412",
+      "SPAN201",
+      "SPAN202",
+      "SPAN203",
+      "SPAN204",
+      "SPAN207",
+      "SPAN211",
+      "SPAN301",
+      "SPAN302",
+      "SPAN311",
+      "SPAN312",
+      "SPAN316",
+      "SPAN317",
+      "SPAN318",
+      "SPAN401",
+      "SPAN402"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete Intermediate Foreign Language course"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT100",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Complete 1 Quantitative Skills course"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "international-relations-b-a-ap-ib-and-clep",
+  "name": "International Relations - B.A.: AP, IB, and CLEP",
+  "category": "major",
+  "program": "International-Relations-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "AP, IB and CLEP credit has limits in this major. Check with an advisor."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

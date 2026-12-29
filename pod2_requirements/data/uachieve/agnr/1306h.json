@@ -1,0 +1,145 @@
+[
+ {
+  "requirement_id": "nutritional-science-base-curriculum",
+  "name": "Nutritional Science: Base Curriculum",
+  "category": "major",
+  "program": "Nutritional-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "BSCI105",
+    "BSCI170",
+    "BSCI171",
+    "BSCI180",
+    "BSCI223",
+    "CHEM131",
+    "CHEM132",
+    "CHEM231",
+    "CHEM232",
+    "CHEM241",
+    "CHEM242",
+    "CHEM271",
+    "CHEM272",
+    "MATH120",
+    "MATH220",
+    "NFSC100",
+    "NFSC112"
+   ],
+   "credits": 33.0,
+   "label": "Base curriculum for all Nutritional Science majors"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "nutritional-science-nutritional-science-major-courses",
+  "name": "Nutritional Science: Nutritional Science Major Courses",
+  "category": "major",
+  "program": "Nutritional-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "NFSC315"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC421"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC440"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC450"
+    },
+    {
+     "kind": "course",
+     "course_id": "BCHM461"
+    },
+    {
+     "kind": "course",
+     "course_id": "BCHM462"
+    },
+    {
+     "kind": "course",
+     "course_id": "BCHM464"
+    },
+    {
+     "kind": "course",
+     "course_id": "BCHM465"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOM301"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI222"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI331"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI332"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI330"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI450"
+    },
+    {
+     "kind": "course",
+     "course_id": "PHYS121"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "nutritional-science-nutritional-science-restricted-elective",
+  "name": "Nutritional Science: Nutritional Science Restricted Elective",
+  "category": "major",
+  "program": "Nutritional-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "NFSC380",
+    "NFSC460",
+    "NFSC470",
+    "NFSC498L",
+    "BSCI410",
+    "BSCI422",
+    "BSCI430",
+    "BSCI447"
+   ],
+   "credits": 3.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

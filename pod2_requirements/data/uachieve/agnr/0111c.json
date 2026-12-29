@@ -1,0 +1,206 @@
+[
+ {
+  "requirement_id": "agribusiness-foundational-courses",
+  "name": "Agribusiness: AREC Foundational Courses",
+  "category": "major",
+  "program": "Agribusiness-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ECON200"
+        },
+        {
+         "kind": "course",
+         "course_id": "AREC240"
+        },
+        {
+         "kind": "course",
+         "course_id": "AREC250"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON201"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC326"
+      }
+     ],
+     "label": "Economics"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      }
+     ],
+     "label": "Calculus"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT100"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BMGT230"
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON230"
+        }
+       ]
+      }
+     ],
+     "label": "Statistics Requirement"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "agribusiness-major-courses",
+  "name": "Agribusiness: Major Courses",
+  "category": "major",
+  "program": "Agribusiness-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "AREC306",
+    "AREC380",
+    "AREC405",
+    "AREC422",
+    "AREC426",
+    "AREC427",
+    "AREC430",
+    "AREC431",
+    "AREC433",
+    "AREC435",
+    "AREC447",
+    "AREC455",
+    "AREC489"
+   ],
+   "credits": 15.0,
+   "label": "5 courses from the list below"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "agribusiness-fields",
+  "name": "Agribusiness: FIELDS",
+  "category": "major",
+  "program": "Agribusiness-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "BMGT340",
+      "BMGT350",
+      "BMGT364",
+      "BMGT380"
+     ],
+     "n": 3,
+     "label": "Business Management"
+    },
+    {
+     "kind": "n_of",
+     "n": 3,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENES140"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENES461"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENES471"
+      },
+      {
+       "kind": "course",
+       "course_id": "INAG103"
+      },
+      {
+       "kind": "course",
+       "course_id": "INAG201"
+      },
+      {
+       "kind": "course",
+       "course_id": "INAG204"
+      },
+      {
+       "kind": "course",
+       "course_id": "INAG205"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BMGT289E"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENES210"
+        },
+        {
+         "kind": "course",
+         "course_id": "INAG102"
+        }
+       ]
+      }
+     ],
+     "label": "Agricultural Management and Entrepreneurship"
+    },
+    {
+     "kind": "text",
+     "text": "Student Designed Field This field requires a written proposal listing at least 3 courses totaling at least 9 credits. The proposal must be submitted to and approved by the Undergraduate Committee of AREC at least 30 credit hours before graduation. (3 courses)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

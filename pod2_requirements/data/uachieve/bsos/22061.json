@@ -1,0 +1,294 @@
+[
+ {
+  "requirement_id": "geographical-sciences-geospatial-data-science-35-credit-requirement",
+  "name": "Geographical Sciences - Geospatial Data Science: 35 Credit Requirement (Must earn C- or higher)",
+  "category": "major",
+  "program": "Geographical-Sciences-Geospatial-Data-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "GEOG2**",
+    "GEOG3**",
+    "GEOG4**"
+   ],
+   "credits": 35.0,
+   "min_grade": "C-",
+   "label": "Complete 35 credits in GEOG courses numbered 200 and above."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "geographical-sciences-geospatial-data-science-gis-major-courses",
+  "name": "Geographical Sciences - Geospatial Data Science: GIS Major Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "Geographical-Sciences-Geospatial-Data-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG201",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG211",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOG202",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOG212",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete GEOG 201/211, 202, and 212"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geographical-sciences-geospatial-data-science-gis-gateway-requirements",
+  "name": "Geographical Sciences - Geospatial Data Science: GIS Gateway Requirements (Must earn C- or higher)",
+  "category": "major",
+  "program": "Geographical-Sciences-Geospatial-Data-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG330",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG331",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG332",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG333",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 Human GEOG course"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOG301",
+     "min_grade": "C-",
+     "label": "Complete 1 Physical GEOG course"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geographical-sciences-geospatial-data-science-upper-level-geography-course",
+  "name": "Geographical Sciences - Geospatial Data Science: Upper Level Geography Course (Must earn C- or higher)",
+  "category": "major",
+  "program": "Geographical-Sciences-Geospatial-Data-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Complete 1 upper level Geography course chosen in conjunction with your advisor. (1 course)",
+   "label": "Complete 1 upper level Geography course chosen in conjunction with your advisor."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geographical-sciences-geospatial-data-science-gis-quantitative-requirement",
+  "name": "Geographical Sciences - Geospatial Data Science: GIS Quantitative Requirement (Must earn C- or higher)",
+  "category": "major",
+  "program": "Geographical-Sciences-Geospatial-Data-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "GEOG306",
+      "BMGT230",
+      "ECON230",
+      "ECON321",
+      "PSYC200",
+      "SOCY201",
+      "BIOM301",
+      "QMMS251",
+      "QMMS451",
+      "GVPT422",
+      "CCJS200",
+      "GEOL351"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "GIS Quantative Requirement"
+    },
+    {
+     "kind": "text",
+     "text": "At least 3 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geographical-sciences-geospatial-data-science-gis-upper-level-gis-electives",
+  "name": "Geographical Sciences - Geospatial Data Science: GIS Upper Level GIS Electives (Must earn C- or higher)",
+  "category": "major",
+  "program": "Geographical-Sciences-Geospatial-Data-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG272",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG372",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete GEOG272 or 372"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOG373",
+     "min_grade": "C-",
+     "label": "Complete GEOG373"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG276",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG376",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG476",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete GEOG276, 376 or 476"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GEOG416",
+      "GEOG417",
+      "GEOG472",
+      "GEOG473",
+      "GEOG475",
+      "GEOG476",
+      "GEOG477"
+     ],
+     "n": 2,
+     "min_grade": "C-"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geographical-sciences-geospatial-data-science-gis-supporting-courses-students-must-complete",
+  "name": "Geographical Sciences - Geospatial Data Science: GIS Supporting Courses (Must earn C- or higher) Students must complete a minimum of 15 total Supporting Course credits.",
+  "category": "major",
+  "program": "Geographical-Sciences-Geospatial-Data-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH120",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH130",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH140",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ],
+       "label": "Complete MATH120, 130, 140"
+      },
+      {
+       "kind": "text",
+       "text": "Complete the remainder of the 15 credits from either the courses listed below or courses approved by your GIS advisor. (12 credits)"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    },
+    {
+     "kind": "text",
+     "text": "GIS Supporting Courses (Must earn C- or higher) Students must complete a minimum of 15 total Supporting Course credits."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

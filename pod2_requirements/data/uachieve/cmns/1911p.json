@@ -1,0 +1,226 @@
+[
+ {
+  "requirement_id": "astronomy-physical-science-courses-required-for-all-specializations",
+  "name": "Astronomy - Physical Science: Courses Required for All Specializations",
+  "category": "major",
+  "program": "Astronomy-Physical-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ASTR130"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR131"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR232"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR310"
+        }
+       ],
+       "label": "Required Introductory Astronomy Courses"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS171"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS265"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS272"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS273"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS275"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS276"
+        }
+       ],
+       "label": "Required Introductory Physics Courses"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH141"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH241"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH243"
+        }
+       ],
+       "label": "Supporting Mathematics Courses"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 6 courses in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "astronomy-physical-science-physical-science-specialization",
+  "name": "Astronomy - Physical Science: Physical Science Specialization",
+  "category": "major",
+  "program": "Astronomy-Physical-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "n_of",
+   "n": 4,
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ASTR320",
+      "ASTR406",
+      "ASTR410",
+      "ASTR415",
+      "ASTR421",
+      "ASTR422",
+      "ASTR430",
+      "ASTR435",
+      "ASTR450",
+      "ASTR480",
+      "ASTR498"
+     ],
+     "credits": 9.0,
+     "label": "Advanced Astronomy Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "AOSC360",
+      "AOSC375",
+      "AOSC401",
+      "AOSC431",
+      "AOSC432",
+      "AOSC433",
+      "AOSC434",
+      "AOSC475",
+      "BSCI331",
+      "BSCI361",
+      "BSCI464",
+      "ENST333",
+      "ENST360",
+      "ENST405",
+      "ENST415",
+      "ENST416",
+      "ENST485",
+      "GEOG301",
+      "GEOG373",
+      "GEOG415",
+      "GEOG417",
+      "GEOL322",
+      "GEOL340",
+      "GEOL341",
+      "GEOL412",
+      "GEOL446",
+      "GEOL457",
+      "GEOL472"
+     ],
+     "credits": 9.0,
+     "label": "Complementary Science Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "AREC345",
+      "AREC365",
+      "ENSP360",
+      "GVPT273",
+      "GVPT373",
+      "GVPT392",
+      "GVPT393",
+      "LARC461",
+      "PLCY301",
+      "PLCY380"
+     ],
+     "n": 1,
+     "label": "Societal Implications (Group 1)"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "COMM341",
+      "COMM345",
+      "COMM365",
+      "COMM385",
+      "COMM459C",
+      "COMM475",
+      "COMM498R",
+      "ENGL387",
+      "ENGL388C",
+      "ENGL398N",
+      "ENGL398R",
+      "ENGL398V",
+      "ENGL491",
+      "ENGL493"
+     ],
+     "n": 1,
+     "label": "Communication (Group 2)"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "AOSC424",
+      "AOSC447",
+      "BSCI374",
+      "GEOG377",
+      "GEOG440",
+      "GEOG472",
+      "GEOG473",
+      "GEOG475",
+      "GEOL447",
+      "MATH401",
+      "MATH462",
+      "STAT426"
+     ],
+     "n": 1,
+     "label": "Science Applications (Group 3)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,303 @@
+[
+ {
+  "requirement_id": "mechatronics-engineering-professional-writing-for-engineering-majors",
+  "name": "Mechatronics Engineering: Professional Writing for Engineering Majors",
+  "category": "major",
+  "program": "Mechatronics-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ENGL39*"
+   ],
+   "n": 1,
+   "label": "Complete a Fundamental Studies Professional Writing course. (FSPW)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "mechatronics-engineering-basic-sciences",
+  "name": "Mechatronics Engineering: Basic Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Mechatronics-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM135",
+       "min_grade": "C-",
+       "label": "Chemistry"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM134",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Chemistry (Completed with CHEM131 & CHEM134)"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM132",
+           "min_grade": "C-"
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM271",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Chemistry (Completed with CHEM271 & CHEM131)"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS270",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS271",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Physics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH240",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH241",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH246",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Math"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENME202",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE202",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Programming"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mechatronics-engineering-engineering-sciences",
+  "name": "Mechatronics Engineering: Engineering Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Mechatronics-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ENES100",
+    "ENES102",
+    "ENES220",
+    "ENES232"
+   ],
+   "n": 2,
+   "min_grade": "C-",
+   "label": "Engineering"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mechatronics-engineering-required-foundation-courses",
+  "name": "Mechatronics Engineering: Required Foundation Courses (Minimum grade of C-)",
+  "category": "major",
+  "program": "Mechatronics-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENMT301",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENMT313",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENMT322",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENMT332",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENMT361",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENMT362",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENMT372",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENMT380",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENMT450",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENMT471",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENMT473",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENMT477",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENMT483",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENMT484",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Required Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mechatronics-engineering-technical-electives-9-credits",
+  "name": "Mechatronics Engineering: Technical Electives (Minimum grade of C-) 9 credits",
+  "category": "major",
+  "program": "Mechatronics-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ENMT488C",
+    "ENMT488P",
+    "ENMT499"
+   ],
+   "credits": 9.0,
+   "min_grade": "C-"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

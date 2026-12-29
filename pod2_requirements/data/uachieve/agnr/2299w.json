@@ -1,0 +1,333 @@
+[
+ {
+  "requirement_id": "ensp-wildlife-ecology-and-management-wildlife-ecology-and-management-core-requirements",
+  "name": "ENSP - Wildlife Ecology and Management: Wildlife Ecology and Management Core Requirements",
+  "category": "major",
+  "program": "ENSP-Wildlife-Ecology-and-Management-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP101"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP102"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP400"
+      }
+     ],
+     "label": "ENSP Courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP306"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP330"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP340"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP342"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP350"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP370"
+      }
+     ],
+     "label": "Applied Science and Policy"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Calculus"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BIOM301"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG306"
+      }
+     ],
+     "label": "Statistics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENST200"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "all_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "CHEM131"
+            },
+            {
+             "kind": "course",
+             "course_id": "CHEM132"
+            }
+           ]
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "BSCI180"
+            },
+            {
+             "kind": "course",
+             "course_id": "BSCI161"
+            }
+           ]
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI160"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "label": "All 3 courses below"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "AREC240",
+      "AREC241",
+      "ECON200",
+      "GEOG130",
+      "GEOG140",
+      "GEOG170",
+      "GEOG202"
+     ],
+     "n": 1,
+     "label": "Choose 1 course from either of the 2 categories below"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-wildlife-ecology-and-management-wildlife-ecology-and-management-requirements",
+  "name": "ENSP - Wildlife Ecology and Management: Wildlife Ecology and Management Requirements",
+  "category": "major",
+  "program": "ENSP-Wildlife-Ecology-and-Management-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI171"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI170"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP305"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST214"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI222"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS121"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI361"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST460"
+      }
+     ],
+     "label": "Complete the following courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP386"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP499"
+      }
+     ],
+     "label": "Internship/Research *See your advisor for more information"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-wildlife-ecology-and-management-wildlife-ecology-and-management-restricted-electives",
+  "name": "ENSP - Wildlife Ecology and Management: Wildlife Ecology and Management Restricted Electives 18 credits, including at least 3 courses & 9 credits each from Area",
+  "category": "major",
+  "program": "ENSP-Wildlife-Ecology-and-Management-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "BSCI207",
+        "BSCI334",
+        "BSCI335",
+        "BSCI337",
+        "BSCI363",
+        "BSCI338Q",
+        "BSCI370",
+        "BSCI390",
+        "BSCI391",
+        "BSCI394",
+        "BSCI460",
+        "BSCI462",
+        "BSCI473",
+        "BSCI494",
+        "ENST450",
+        "GEOL331",
+        "PLSC253",
+        "PLSC254",
+        "PLSC400",
+        "PLSC471"
+       ],
+       "n": 3,
+       "label": "Area 1 - Ecological and Taxonomic Dimensions"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ANSC252",
+        "ANSC453",
+        "GEOG331",
+        "GEOG373",
+        "GEOG431",
+        "GEOG441",
+        "GEOL437",
+        "ENST314",
+        "ENST461",
+        "ENST462",
+        "ENST479",
+        "PLSC474"
+       ],
+       "n": 3
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 18 credits in total for this requirement."
+    },
+    {
+     "kind": "text",
+     "text": "Wildlife Ecology and Management Restricted Electives 18 credits, including at least 3 courses & 9 credits each from Area 1 and Area 2."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

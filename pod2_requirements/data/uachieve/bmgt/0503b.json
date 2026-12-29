@@ -1,0 +1,316 @@
+[
+ {
+  "requirement_id": "accounting-business-and-accounting-advisory-smith-school-of-business-requirements",
+  "name": "Accounting - Business and Accounting Advisory: Smith School of Business Requirements",
+  "category": "major",
+  "program": "Accounting-Business-and-Accounting-Advisory-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "accounting-business-and-accounting-advisory-lower-level-core",
+  "name": "Accounting - Business and Accounting Advisory: BMGT- Lower Level Core",
+  "category": "major",
+  "program": "Accounting-Business-and-Accounting-Advisory-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH130"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH136"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      }
+     ],
+     "label": "Math Requirement"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT110",
+     "label": "Business Value Chain"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BMGT220"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT221"
+      }
+     ],
+     "label": "Principles of Accounting I & II"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BMGT230"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT231"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON230"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON321"
+      },
+      {
+       "kind": "course",
+       "course_id": "BIOM301"
+      },
+      {
+       "kind": "course",
+       "course_id": "CCJS200"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG306"
+      },
+      {
+       "kind": "course",
+       "course_id": "INST314"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC200"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT400"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT420"
+      },
+      {
+       "kind": "course",
+       "course_id": "BIOE372"
+      },
+      {
+       "kind": "course",
+       "course_id": "DATA400"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE324"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENME392"
+      }
+     ],
+     "label": "Business Statistics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ECON200"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON201"
+      }
+     ],
+     "label": "Priciples of Micro-Economics Priciples of Macro-Economics"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "COMM107",
+      "ARCH403",
+      "BSST340",
+      "COMM107A",
+      "COMM107B",
+      "COMM107C",
+      "COMM200",
+      "CPBE225",
+      "HLTH420",
+      "INAG110",
+      "INAG110S",
+      "JOUR130",
+      "LARC330",
+      "THET285"
+     ],
+     "n": 1,
+     "label": "Public Speaking OR any GenEd Oral Communication"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "accounting-business-and-accounting-advisory-upper-level-core",
+  "name": "Accounting - Business and Accounting Advisory: BMGT- Upper Level Core",
+  "category": "major",
+  "program": "Accounting-Business-and-Accounting-Advisory-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "BMGT301"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT340"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT350"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT364"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT367"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT380"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT495"
+    }
+   ],
+   "label": "Complete the following Upper Level Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "accounting-business-and-accounting-advisory-accounting-major-courses",
+  "name": "Accounting - Business and Accounting Advisory: Accounting Major Courses",
+  "category": "major",
+  "program": "Accounting-Business-and-Accounting-Advisory-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "BMGT310",
+     "label": "Intermediate Accounting I"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT321",
+     "label": "Managerial Accounting"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT326",
+     "label": "Accounting Systems"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "accounting-business-and-accounting-advisory-business-and-accounting-advisory-track",
+  "name": "Accounting - Business and Accounting Advisory: Business and Accounting Advisory Track",
+  "category": "major",
+  "program": "Accounting-Business-and-Accounting-Advisory-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "BMGT311",
+      "BMGT313",
+      "BMGT323",
+      "BMGT410",
+      "BMGT411",
+      "BMGT417",
+      "BMGT422",
+      "BMGT423",
+      "BMGT424",
+      "BMGT428"
+     ],
+     "n": 2,
+     "label": "Select Two"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "BMGT362",
+        "BMGT372",
+        "BMGT385",
+        "BMGT392",
+        "BMGT402",
+        "BMGT440",
+        "BMGT454",
+        "BMGT461"
+       ],
+       "n": 1,
+       "label": "Select One"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "BMGT311",
+        "BMGT313",
+        "BMGT323",
+        "BMGT410",
+        "BMGT411",
+        "BMGT417",
+        "BMGT422",
+        "BMGT423",
+        "BMGT424",
+        "BMGT428"
+       ],
+       "n": 1,
+       "label": "OR one of the following accounting courses not selected from #1"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

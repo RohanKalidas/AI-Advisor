@@ -1,0 +1,194 @@
+[
+ {
+  "requirement_id": "astronomy-courses-required-for-all-specializations",
+  "name": "Astronomy: Courses Required for All Specializations",
+  "category": "major",
+  "program": "Astronomy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ASTR130"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR131"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR232"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR310"
+        }
+       ],
+       "label": "Required Introductory Astronomy Courses"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS171"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS265"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS272"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS273"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS275"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS276"
+        }
+       ],
+       "label": "Required Introductory Physics Courses"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH141"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH241"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH243"
+        }
+       ],
+       "label": "Supporting Mathematics Courses"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 6 courses in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "astronomy-astrophysics-specialization",
+  "name": "Astronomy: Astrophysics Specialization",
+  "category": "major",
+  "program": "Astronomy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ASTR320",
+     "label": "ASTR320"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ASTR406",
+      "ASTR410",
+      "ASTR415",
+      "ASTR421",
+      "ASTR422",
+      "ASTR430",
+      "ASTR435",
+      "ASTR450",
+      "ASTR480"
+     ],
+     "credits": 9.0,
+     "label": "Three of the following"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ASTR288"
+      },
+      {
+       "kind": "course",
+       "course_id": "ASTR498"
+      },
+      {
+       "kind": "course",
+       "course_id": "ASTR399"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ASTR086"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "ASTR4**"
+         ],
+         "n": 1
+        }
+       ]
+      }
+     ],
+     "label": "Three credits of"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS313"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS371"
+      }
+     ],
+     "label": "Advanced Physics Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "PHYS401",
+      "PHYS404",
+      "PHYS410"
+     ],
+     "n": 2,
+     "label": "Two of the following PHYS courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

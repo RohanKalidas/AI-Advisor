@@ -1,0 +1,145 @@
+[
+ {
+  "requirement_id": "environmental-resource-economics-foundational-courses",
+  "name": "Environmental Resource Economics: AREC Foundational Courses",
+  "category": "major",
+  "program": "Environmental-Resource-Economics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ECON200"
+        },
+        {
+         "kind": "course",
+         "course_id": "AREC240"
+        },
+        {
+         "kind": "course",
+         "course_id": "AREC250"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON201"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC326"
+      }
+     ],
+     "label": "Economics"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      }
+     ],
+     "label": "Calculus"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT100"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BMGT230"
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON230"
+        }
+       ]
+      }
+     ],
+     "label": "Statistics Requirement"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "environmental-resource-economics-environmental-resource-economics-upper-level",
+  "name": "Environmental Resource Economics: Environmental Resource Economics - Upper Level",
+  "category": "major",
+  "program": "Environmental-Resource-Economics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "AREC380",
+      "AREC405",
+      "AREC422",
+      "AREC431",
+      "AREC445",
+      "AREC446",
+      "AREC453",
+      "AREC454",
+      "AREC455",
+      "AREC456",
+      "AREC466",
+      "AREC481"
+     ],
+     "n": 5
+    },
+    {
+     "kind": "text",
+     "text": "5 (15 credits) courses from the list below Other upper-level AREC courses with permission of advisor"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "environmental-resource-economics-fields",
+  "name": "Environmental Resource Economics: FIELDS",
+  "category": "major",
+  "program": "Environmental-Resource-Economics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "FIELDS: three courses from one field of study outside AREC. The audit didn't list the fields."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

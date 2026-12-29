@@ -1,0 +1,391 @@
+[
+ {
+  "requirement_id": "ensp-land-use-land-use-core-requirements",
+  "name": "ENSP - Land Use: Land Use Core Requirements",
+  "category": "major",
+  "program": "ENSP-Land-Use-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP101",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP102",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP400",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete the following ENSP courses with a grade of C- or higher."
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENSP305",
+      "ENSP306",
+      "ENSP330",
+      "ENSP340",
+      "ENSP342",
+      "ENSP350",
+      "ENSP370"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete 1 Applied Science & Policy course with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Complete 1 Caculus course with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG306",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "BIOM301",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC200",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 Statistics course with a grade of C- or higher."
+    },
+    {
+     "kind": "n_of",
+     "n": 4,
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180",
+           "min_grade": "C-"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI161",
+           "min_grade": "C-"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI160",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI106",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOG201",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG211",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AREC240",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AREC241",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON200",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG202",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 4 courses from the 5 groups with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-land-use-land-use-requirements",
+  "name": "ENSP - Land Use: Land Use Requirements",
+  "category": "major",
+  "program": "ENSP-Land-Use-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG130",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG156",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG170",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG172",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST200",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Lower Level Focus: Complete 1 course with a grade of C- or higher."
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG272",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG373",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Techniques and Methods: Complete courses with a grade of C- or higher."
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP386",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG431",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Application and Synthesis: Complete courses with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-land-use-land-use-restricted-electives",
+  "name": "ENSP - Land Use: Land Use Restricted Electives Complete 8 courses, including at least 1 course AND 3 credits in each of the 5 areas below",
+  "category": "major",
+  "program": "ENSP-Land-Use-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "ANTH450",
+        "ENST440",
+        "GEOG212",
+        "GEOG332",
+        "GEOG415",
+        "GEOG430",
+        "GEOG434",
+        "GVPT461",
+        "SOCY305",
+        "SOCY405"
+       ],
+       "n": 1,
+       "min_grade": "C-",
+       "label": "Area 1 - Social Dimensions"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "GEOG276",
+        "GEOG371",
+        "GEOG376",
+        "GEOG398B",
+        "GEOG416",
+        "GEOG418",
+        "GEOG461",
+        "GEOG470",
+        "GEOG472",
+        "GEOG473",
+        "GEOG475"
+       ],
+       "n": 1,
+       "min_grade": "C-",
+       "label": "Area 2- Technical Skills"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AREC455",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST373",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG310",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG312",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG313",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG410",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Area 3- Regional Dimensions"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "BSCI361",
+        "BSCI362",
+        "BSCI460",
+        "BSCI462",
+        "GEOG342",
+        "GEOG442",
+        "ENST430",
+        "ENST450",
+        "ENST460",
+        "ENST461",
+        "GEOL453",
+        "PLSC471"
+       ],
+       "n": 1,
+       "min_grade": "C-",
+       "label": "Area 4- Ecological Dimensions"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AREC365",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG331",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST479",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Area 5- International Dimensions"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 8 courses in total for this requirement."
+    },
+    {
+     "kind": "text",
+     "text": "Land Use Restricted Electives Complete 8 courses, including at least 1 course AND 3 credits in each of the 5 areas below: Must complete with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,740 @@
+[
+ {
+  "requirement_id": "science-education-terrapin-teachers-choose-one-science",
+  "name": "Science Education - Terrapin Teachers: Choose one science",
+  "category": "major",
+  "program": "Science-Education-Terrapin-Teachers-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "label": "Terrapin Teacher: Chemistry Requirements",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "n_of",
+         "n": 20,
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH140"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH141"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH241"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM146"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM177"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM237"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM247"
+          },
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "CHEM276"
+            },
+            {
+             "kind": "course",
+             "course_id": "CHEM271"
+            }
+           ]
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM277"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM481"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM482"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM483"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM401"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM395"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM425"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM484"
+          },
+          {
+           "kind": "all_of",
+           "children": [
+            {
+             "kind": "any_of",
+             "children": [
+              {
+               "kind": "course",
+               "course_id": "BSCI180"
+              },
+              {
+               "kind": "course",
+               "course_id": "BSCI171"
+              }
+             ]
+            },
+            {
+             "kind": "course",
+             "course_id": "BSCI170"
+            }
+           ]
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI105"
+          },
+          {
+           "kind": "course",
+           "course_id": "PHYS161"
+          },
+          {
+           "kind": "course",
+           "course_id": "PHYS260"
+          },
+          {
+           "kind": "course",
+           "course_id": "PHYS261"
+          }
+         ],
+         "label": "Chemistry Major"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "CHEM3**",
+          "CHEM4**"
+         ],
+         "credits": 6.0,
+         "label": "Upper Level Electives"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Terrapin Teacher: Physics Requirements",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH140"
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH141"
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH240"
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH241"
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS171"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS174"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS272"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS273"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS275"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS276"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS411"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS374"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS375"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS401"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH246"
+        }
+       ],
+       "label": "Physics Major"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Terrapin Teacher: Agricultural Science & Technology",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "CHEM131"
+            },
+            {
+             "kind": "text",
+             "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+            }
+           ]
+          },
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "CHEM132"
+            },
+            {
+             "kind": "text",
+             "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+            }
+           ]
+          },
+          {
+           "kind": "course",
+           "course_id": "ANSC101"
+          },
+          {
+           "kind": "course",
+           "course_id": "ANSC103"
+          },
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "ANSC220"
+            },
+            {
+             "kind": "course",
+             "course_id": "ANSC240"
+            }
+           ]
+          },
+          {
+           "kind": "course",
+           "course_id": "AREC250"
+          },
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "all_of",
+             "children": [
+              {
+               "kind": "course",
+               "course_id": "BSCI170"
+              },
+              {
+               "kind": "course",
+               "course_id": "BSCI171"
+              }
+             ]
+            },
+            {
+             "kind": "course",
+             "course_id": "BSCI105"
+            }
+           ]
+          },
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "all_of",
+             "children": [
+              {
+               "kind": "course",
+               "course_id": "BSCI160"
+              },
+              {
+               "kind": "course",
+               "course_id": "BSCI161"
+              }
+             ]
+            },
+            {
+             "kind": "course",
+             "course_id": "BSCI106"
+            }
+           ]
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM104"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENBE200"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENST200"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC101"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC460"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC453"
+          }
+         ],
+         "label": "Required courses"
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ANSC340"
+          },
+          {
+           "kind": "text",
+           "text": "Also accepted: AREC Restricted Elective"
+          },
+          {
+           "kind": "text",
+           "text": "ANSC340 or AREC Restricted Elective"
+          }
+         ],
+         "label": "ANSC340 or AREC Restricted Elective"
+        },
+        {
+         "kind": "text",
+         "text": "ANSC Restricted Elective (3 credits)",
+         "label": "ANSC Restricted Elective"
+        },
+        {
+         "kind": "text",
+         "text": "ANSC/PLSC/LARC Restricted Elective (3 credits)",
+         "label": "ANSC/PLSC/LARC Restricted Elective"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI120"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI337"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI497"
+          }
+         ],
+         "label": "Entomology Requirement"
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PLSC420"
+          },
+          {
+           "kind": "text",
+           "text": "Also accepted: Restricted Elective"
+          },
+          {
+           "kind": "text",
+           "text": "PLSC420 or PLSC Restricted Elective"
+          }
+         ],
+         "label": "PLSC420 or PLSC Restricted Elective"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Terrapin Teacher: Biological Sciences Requirements",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "CHEM131"
+            },
+            {
+             "kind": "text",
+             "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+            }
+           ]
+          },
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "CHEM132"
+            },
+            {
+             "kind": "text",
+             "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+            }
+           ]
+          },
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "MATH140"
+            },
+            {
+             "kind": "text",
+             "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+            }
+           ]
+          },
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "MATH141"
+            },
+            {
+             "kind": "text",
+             "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+            }
+           ]
+          },
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "all_of",
+             "children": [
+              {
+               "kind": "course",
+               "course_id": "BSCI170"
+              },
+              {
+               "kind": "course",
+               "course_id": "BSCI171"
+              }
+             ]
+            },
+            {
+             "kind": "course",
+             "course_id": "BSCI105"
+            }
+           ]
+          },
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "all_of",
+             "children": [
+              {
+               "kind": "course",
+               "course_id": "BSCI160"
+              },
+              {
+               "kind": "course",
+               "course_id": "BSCI161"
+              }
+             ]
+            },
+            {
+             "kind": "course",
+             "course_id": "BSCI106"
+            }
+           ]
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI207"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI222"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM231"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEN232"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM241"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM242"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM271"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM272"
+          },
+          {
+           "kind": "course",
+           "course_id": "PHYS131"
+          },
+          {
+           "kind": "course",
+           "course_id": "PHYS132"
+          },
+          {
+           "kind": "course",
+           "course_id": "UNIV100"
+          }
+         ],
+         "label": "Biological Science Major"
+        },
+        {
+         "kind": "text",
+         "text": "Advanced Program Specialization Courses (27 credits)",
+         "label": "Advanced Program Specialization Courses"
+        },
+        {
+         "kind": "text",
+         "text": "Pre-Professional Education Course: Reaearch Methods (3 credits)",
+         "label": "Pre-Professional Education Course: Reaearch Methods"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "science-education-terrapin-teachers-pre-professional-education-courses",
+  "name": "Science Education - Terrapin Teachers: Pre-Professional Education Courses",
+  "category": "major",
+  "program": "Science-Education-Terrapin-Teachers-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL101"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL102"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD426"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCI488M"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Also accepted: TLPL Perspectives in Science"
+    }
+   ],
+   "label": "Pre-Professional Education Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "science-education-terrapin-teachers-professional-program",
+  "name": "Science Education - Terrapin Teachers: Professional Program",
+  "category": "major",
+  "program": "Science-Education-Terrapin-Teachers-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "EDCI488P"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "EDCI470"
+        },
+        {
+         "kind": "course",
+         "course_id": "TLPL425"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCI375"
+      }
+     ],
+     "label": "Professional Courses (Fall Only)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "EDCI480"
+        },
+        {
+         "kind": "course",
+         "course_id": "TLPL421"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCI471"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCI474"
+      }
+     ],
+     "label": "Student Teaching Semester (Spring Only)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

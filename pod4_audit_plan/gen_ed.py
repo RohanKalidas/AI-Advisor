@@ -214,8 +214,8 @@ class GenEdPlanner:
             if sum(max(0, TARGET_CREDITS - total(t)) for t in until_done) >= sum(s.credits for s in slots) + 3:
                 order = until_done
 
-        def put(slot, choices):
-            for cap in (min(TARGET_CREDITS, max_credits), max_credits):
+        def put(slot, choices, caps=(min(TARGET_CREDITS, max_credits), max_credits)):
+            for cap in caps:
                 fits = [t for t in choices if total(t) + slot.credits <= cap]
                 if fits:
                     by_term[min(fits, key=lambda t: (total(t), t)) if slot.codes[0] not in ("FSAW", "FSAR", "FSMA")
@@ -235,7 +235,8 @@ class GenEdPlanner:
                 done += total(t)
             return out
         for s in early + [s for s in slots if s not in early and s not in late]:
-            if not put(s, order):
+            # A full first year is better than Academic Writing in the third.
+            if not (s in early and put(s, order[:2])) and not put(s, order):
                 left.append(s)
         for s in late:
             if not put(s, after_60() or order[-1:]):

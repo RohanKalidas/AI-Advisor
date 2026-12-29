@@ -1,0 +1,391 @@
+[
+ {
+  "requirement_id": "ensp-environmental-justice-environmental-justice-core-requirements-ensp-applied",
+  "name": "ENSP - Environmental Justice: Environmental Justice Core Requirements ENSP, Applied Science and Policy, Calculus, Statistics",
+  "category": "major",
+  "program": "ENSP-Environmental-Justice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP101"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP102"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP400"
+      }
+     ],
+     "label": "ENSP"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP305"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP306"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP340"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP342"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP350"
+      }
+     ],
+     "label": "Applied Science and Policy"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Calculus"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BIOM301"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY201"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC200"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG306"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON321"
+      }
+     ],
+     "label": "Statistics"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-environmental-justice-environmental-justice-core-requirements-biology-chem",
+  "name": "ENSP - Environmental Justice: Environmental Justice Core Requirements Biology, Chem, Economics and Earth Science or Geograpraphy",
+  "category": "major",
+  "program": "ENSP-Environmental-Justice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "all_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "CHEM131"
+            },
+            {
+             "kind": "course",
+             "course_id": "CHEM132"
+            }
+           ]
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "BSCI180"
+            },
+            {
+             "kind": "course",
+             "course_id": "BSCI161"
+            }
+           ]
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI160"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "AREC240"
+          },
+          {
+           "kind": "course",
+           "course_id": "AREC241"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON200"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Select at least one course from each of the three groups:"
+      }
+     ],
+     "label": "Select at least one course from each of the three groups"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AOSC200"
+        },
+        {
+         "kind": "course",
+         "course_id": "AOSC201"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST200"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "GEOL100"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOL110"
+          }
+         ]
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "GEOL120"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOL110"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG130"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG140"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG170"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOG201"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG211"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG202"
+      }
+     ],
+     "label": "Complete an Earth Science lab or Geography course"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-environmental-justice-environmental-justice-requirements",
+  "name": "ENSP - Environmental Justice: Environmental Justice Requirements",
+  "category": "major",
+  "program": "ENSP-Environmental-Justice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "AAAS101"
+    },
+    {
+     "kind": "course",
+     "course_id": "EPIB301"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENSP330"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP386"
+      },
+      {
+       "kind": "course",
+       "course_id": "MIEH309"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "ENSP370"
+    },
+    {
+     "kind": "course",
+     "course_id": "GBHL200"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG373"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP305"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "MIEH300"
+    },
+    {
+     "kind": "course",
+     "course_id": "MIEH330"
+    },
+    {
+     "kind": "course",
+     "course_id": "MIEH331"
+    },
+    {
+     "kind": "course",
+     "course_id": "SPHL100"
+    },
+    {
+     "kind": "course",
+     "course_id": "URSP250"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-environmental-justice-environmental-justice-restricted-electives",
+  "name": "ENSP - Environmental Justice: Environmental Justice Restricted Electives",
+  "category": "major",
+  "program": "ENSP-Environmental-Justice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "AGNR301",
+    "AREC365",
+    "GEOG330",
+    "GEOG415",
+    "HLTH431",
+    "MIEH321",
+    "PHSC405",
+    "PHSC412",
+    "PHSC430",
+    "SOCY335",
+    "SOCY336",
+    "SOCY410",
+    "SOCY415",
+    "ANTH266",
+    "ARCH271",
+    "ECON175",
+    "GVPT282",
+    "LARC162",
+    "SOCY224"
+   ],
+   "credits": 12.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

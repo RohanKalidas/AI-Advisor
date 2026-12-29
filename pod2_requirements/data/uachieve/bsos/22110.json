@@ -1,0 +1,520 @@
+[
+ {
+  "requirement_id": "african-american-and-africana-studies-foundation-courses",
+  "name": "African American and Africana Studies: AASP Foundation Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "African-American-and-Africana-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "AAAS100",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AAAS101",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AAAS202",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "AAAS200",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete AAAS100, AAAS101 or AAAS202 and AAAS200"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "african-american-and-africana-studies-methods",
+  "name": "African American and Africana Studies: AASP Methods (Must earn C- or higher)",
+  "category": "major",
+  "program": "African-American-and-Africana-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT100",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "AAAS210",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete AASA210 and AAAS297 or AAAS395"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "african-american-and-africana-studies-research-labs",
+  "name": "African American and Africana Studies: AASP Research Labs (Must earn C- or higher)",
+  "category": "major",
+  "program": "African-American-and-Africana-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "AASP399",
+   "min_grade": "C-",
+   "label": "Complete 2 credits of AASP399"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "african-american-and-africana-studies-cultural-and-historical-analysis-courses-of",
+  "name": "African American and Africana Studies: AASP Cultural & Historical Analysis Courses of Choice (Must earn C- or higher)",
+  "category": "major",
+  "program": "African-American-and-Africana-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "n_of",
+     "n": 4,
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AASP310",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS310",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AASP313",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS313",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP314",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP398G",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP398P",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP398Q",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP398Z",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AASP400",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS400",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AASP402",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS402",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AASP411",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS411",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498E",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498K",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498M",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498O",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498R",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498W",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498Z",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP499C",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP398C",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP398V",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP478B",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP478K",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP478N",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498I",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498T",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Cultural & Historical Analysis"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "AASP301",
+      "AAAS301",
+      "AASP305",
+      "AASP314",
+      "AASP398G",
+      "AASP398Q",
+      "AASP441",
+      "AAAS441",
+      "AASP443",
+      "AAAS443",
+      "AASP498K",
+      "AASP498O",
+      "AASP498R",
+      "AASP498W",
+      "AASP499",
+      "AAAS499",
+      "AASP498I"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Civic Engagement & Social Justice"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "african-american-and-africana-studies-civic-engagement-and-social-justice-courses",
+  "name": "African American and Africana Studies: AASP Civic Engagement & Social Justice Courses of Choice (Must earn C- or higher)",
+  "category": "major",
+  "program": "African-American-and-Africana-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "n_of",
+     "n": 4,
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AASP301",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS301",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP305",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP314",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP398G",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP398Q",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AASP441",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS441",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AASP443",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS443",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498K",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498O",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498R",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498W",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AASP499",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS499",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP498I",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Civic Engagement & Social Justice"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "AASP310",
+        "AAAS310",
+        "AASP313",
+        "AAAS313",
+        "AASP314",
+        "AASP398G",
+        "AASP398P",
+        "AASP398Q",
+        "AASP398Z",
+        "AASP400",
+        "AAAS400",
+        "AASP402",
+        "AAAS402",
+        "AASP411",
+        "AAAS411",
+        "AASP498E",
+        "AASP498K",
+        "AASP498M",
+        "AASP498O",
+        "AASP498R",
+        "AASP498W",
+        "AASP498Z",
+        "AASP499C",
+        "AASP398C",
+        "AASP478B",
+        "AASP478K",
+        "AASP478N",
+        "AASP498I",
+        "AASP498T"
+       ],
+       "n": 1,
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Also accepted: 98V"
+      }
+     ],
+     "label": "Cultural & Historical Analysis"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "african-american-and-africana-studies-capstone",
+  "name": "African American and Africana Studies: AASP Capstone (Must earn C- or higher)",
+  "category": "major",
+  "program": "African-American-and-Africana-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "AASP397",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "AASP400",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "AASP402",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete AASP397 or AASP400 or AASP402 or Abroad Experience"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

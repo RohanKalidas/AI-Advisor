@@ -1,0 +1,355 @@
+[
+ {
+  "requirement_id": "biochemistry-bchm-lower-level-requirements",
+  "name": "Biochemistry: CHEM/BCHM: Lower Level Requirements",
+  "category": "major",
+  "program": "Biochemistry-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM177"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM237"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      }
+     ],
+     "label": "Organic Chemistry I with Lab"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM247"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM241"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM242"
+        }
+       ]
+      }
+     ],
+     "label": "Organic Chemistry II with Lab"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM276"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM271"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM277"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "biochemistry-bchm-supporting-courses",
+  "name": "Biochemistry: CHEM/BCHM: Supporting Courses",
+  "category": "major",
+  "program": "Biochemistry-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI180"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI171"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI170"
+      }
+     ],
+     "label": "Molecular and Cellular Biology with Lab"
+    },
+    {
+     "kind": "text",
+     "text": "Calculus (3 courses). MATH140 and MATH141 and MATH241 would count, but the audit didn't list the other choices.",
+     "label": "Calculus"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS141"
+      }
+     ],
+     "label": "Physics I"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS142"
+      }
+     ],
+     "label": "Physics II"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "biochemistry-biochemistry-upper-level-required-courses",
+  "name": "Biochemistry: Biochemistry: Upper Level Required Courses",
+  "category": "major",
+  "program": "Biochemistry-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "CHEM395",
+     "label": "Professional Issues in CHEM/BCHM"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM425",
+     "label": "Instrumental Methods"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM481",
+     "label": "Physical Chemistry I"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BCHM485"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM482"
+      }
+     ],
+     "label": "Physical Biochemistry OR Physical Chemistry II"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM483",
+     "label": "Physical Chemistry Lab I"
+    },
+    {
+     "kind": "course",
+     "course_id": "BCHM461",
+     "label": "Biochemistry I"
+    },
+    {
+     "kind": "course",
+     "course_id": "BCHM462",
+     "label": "Biochemistry II"
+    },
+    {
+     "kind": "course",
+     "course_id": "BCHM465",
+     "label": "Biochemistry III"
+    },
+    {
+     "kind": "course",
+     "course_id": "BCHM464",
+     "label": "Biochemistry Lab"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "biochemistry-biochemistry-bsci-courses",
+  "name": "Biochemistry: Biochemistry: BSCI Courses",
+  "category": "major",
+  "program": "Biochemistry-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI207"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI222"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI223"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI283"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI331"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI332"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI330"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI230"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI331"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI332"
+        }
+       ]
+      }
+     ],
+     "label": "Take at least 1 of the following BSCI courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BSCI353",
+      "BSCI410",
+      "BSCI411",
+      "BSCI420",
+      "BSCI421",
+      "BSCI422",
+      "BSCI424",
+      "BSCI430",
+      "BSCI433",
+      "BSCI434",
+      "BSCI437",
+      "BSCI442",
+      "BSCI443",
+      "BSCI447",
+      "BSCI450",
+      "BSCI471"
+     ],
+     "n": 1,
+     "label": "Take at least 1 of the following Upper-Level BSCI courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

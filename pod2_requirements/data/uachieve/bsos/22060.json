@@ -1,0 +1,365 @@
+[
+ {
+  "requirement_id": "geographical-sciences-35-credit-requirement",
+  "name": "Geographical Sciences: GEOG 35 Credit Requirement (Must earn C- or higher)",
+  "category": "major",
+  "program": "Geographical-Sciences-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "GEOG2**",
+      "GEOG3**",
+      "GEOG4**"
+     ],
+     "include": [
+      "GEOG371",
+      "GEOG372"
+     ],
+     "credits": 35.0,
+     "min_grade": "C-"
+    },
+    {
+     "kind": "text",
+     "text": "Complete the 35 credits in GEOG 200 courses numbered 200 and above. (No more than one GEOG Techniques course may be used in the 35 total credits needed.)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "geographical-sciences-major-courses",
+  "name": "Geographical Sciences: GEOG Major Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "Geographical-Sciences-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG201",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG211",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOG202",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOG212",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete GEOG 201/211, 202, and 212"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geographical-sciences-gateway-requirements",
+  "name": "Geographical Sciences: GEOG Gateway Requirements (Must earn C- or higher)",
+  "category": "major",
+  "program": "Geographical-Sciences-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "GEOG310",
+      "GEOG312",
+      "GEOG313",
+      "GEOG328A",
+      "GEOG328B",
+      "GEOG328C",
+      "GEOG330",
+      "GEOG331",
+      "GEOG332",
+      "GEOG333",
+      "GEOG334",
+      "GEOG335",
+      "GEOG362"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete a GEOG Human course"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG301",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG340",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG342",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG345",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG398B",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete a GEOG Physical course"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG272",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG373",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete a GEOG Techniques course"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geographical-sciences-upper-level-electives-technical-courses-may",
+  "name": "Geographical Sciences: GEOG Upper Level Electives (Must earn C- or higher) Technical courses may not be used.",
+  "category": "major",
+  "program": "Geographical-Sciences-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "patterns": [
+        "GEOG3**",
+        "GEOG4**"
+       ],
+       "exclude": [
+        "GEOG306",
+        "GEOG372",
+        "GEOG373",
+        "GEOG376",
+        "GEOG385",
+        "GEOG416",
+        "GEOG417",
+        "GEOG472",
+        "GEOG473",
+        "GEOG475",
+        "GEOG476",
+        "GEOG477",
+        "GEOG498I",
+        "GEOG498K",
+        "GEOG498V"
+       ],
+       "n": 3,
+       "min_grade": "C-"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "GEOG4**"
+       ],
+       "exclude": [
+        "GEOG416",
+        "GEOG417",
+        "GEOG472",
+        "GEOG473",
+        "GEOG475",
+        "GEOG476",
+        "GEOG477",
+        "GEOG498I",
+        "GEOG498K",
+        "GEOG498V"
+       ],
+       "n": 2,
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "GEOG Upper Level Electives (Must earn C- or higher) Technical courses may not be used."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geographical-sciences-quantitative-requirement",
+  "name": "Geographical Sciences: GEOG Quantitative Requirement (Must earn C- or higher)",
+  "category": "major",
+  "program": "Geographical-Sciences-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "GEOG306",
+      "BMGT230",
+      "ECON230",
+      "ECON321",
+      "PSYC200",
+      "SOCY201",
+      "BIOM301",
+      "QMMS251",
+      "QMMS451",
+      "GEOL351",
+      "GVPT422",
+      "CCJS200"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "GEOG Quantative Requirement"
+    },
+    {
+     "kind": "text",
+     "text": "At least 3 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geographical-sciences-supporting-courses-students-must-complete-a",
+  "name": "Geographical Sciences: GEOG Supporting Courses (Must earn C- or higher) Students must complete a minimum of 15 total Supporting Course credits.",
+  "category": "major",
+  "program": "Geographical-Sciences-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH120",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH130",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH140",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Complete MATH120, 130 or 140"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ANTH253",
+        "ANTH266",
+        "ANTH298E",
+        "AOSC446",
+        "ARCH418M",
+        "ARCH461",
+        "AREC240",
+        "AREC345",
+        "AREC365",
+        "AREC445",
+        "BSCI205",
+        "BSCI215",
+        "ENST100",
+        "ENST233",
+        "ENST436",
+        "ECON315",
+        "ECON375",
+        "GVPT306",
+        "GVPT354",
+        "LARC451",
+        "LARC461",
+        "MIEH210",
+        "PUAF300",
+        "SOCY305",
+        "URSP250",
+        "AOSC123",
+        "AOSC200",
+        "AOSC401",
+        "AREC250",
+        "AREC332",
+        "AREC455",
+        "BSCI363",
+        "ENSP101",
+        "ENSP342",
+        "ENCE189I",
+        "GEOL100",
+        "GEOL375",
+        "GEOL453",
+        "GVPT273",
+        "HIST205",
+        "PLSC452"
+       ],
+       "credits": 12.0,
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    },
+    {
+     "kind": "text",
+     "text": "GEOG Supporting Courses (Must earn C- or higher) Students must complete a minimum of 15 total Supporting Course credits."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "requirement_id": "information-science-benchmark-requirement-i-and-ii",
+  "name": "Information Science: Benchmark Requirement I and II",
+  "category": "major",
+  "program": "Information-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH115"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH120"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC100"
+      }
+     ],
+     "label": "Benchmark I: Must be completed within the first 30 credits after declaring the major"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT100"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "INST126"
+      },
+      {
+       "kind": "course",
+       "course_id": "INST201"
+      }
+     ],
+     "label": "Benchmark II: Must be completed within the first 60 credits after declaring the major"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "information-science-major-core-courses",
+  "name": "Information Science: Major Core Courses",
+  "category": "major",
+  "program": "Information-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "INST490"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "INST201"
+      },
+      {
+       "kind": "course",
+       "course_id": "INST311"
+      },
+      {
+       "kind": "course",
+       "course_id": "INST314"
+      },
+      {
+       "kind": "course",
+       "course_id": "INST326"
+      },
+      {
+       "kind": "course",
+       "course_id": "INST327"
+      },
+      {
+       "kind": "course",
+       "course_id": "INST335"
+      },
+      {
+       "kind": "course",
+       "course_id": "INST346"
+      },
+      {
+       "kind": "course",
+       "course_id": "INST352"
+      },
+      {
+       "kind": "course",
+       "course_id": "INST362"
+      }
+     ]
+    }
+   ],
+   "label": "Must complete the 10 courses below *** INST490 is Required ***"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "information-science-major-electives",
+  "name": "Information Science: Major Electives",
+  "category": "major",
+  "program": "Information-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Must complete 5 300- or 400-level INST courses or approved non-INST courses. Contact your InfoSci Advisor. Click Here (5 courses)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

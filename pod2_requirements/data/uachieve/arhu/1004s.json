@@ -1,0 +1,207 @@
+[
+ {
+  "requirement_id": "music-professional-strings-freshman-orientation-requirement",
+  "name": "Music (Professional) - Strings: ARHU Freshman Orientation Requirement",
+  "category": "major",
+  "program": "Music-Professional-Strings-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-strings-major-performance-area-lessons",
+  "name": "Music (Professional) - Strings: Major Performance Area - Lessons",
+  "category": "major",
+  "program": "Music-Professional-Strings-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "patterns": [
+        "MUSP119-119",
+        "MUSP120-120"
+       ],
+       "include": [
+        "MUSP119V",
+        "MUSP120V"
+       ],
+       "n": 2
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "MUSP217-217",
+        "MUSP218-218"
+       ],
+       "include": [
+        "MUSP217V",
+        "MUSP218V"
+       ],
+       "n": 2
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "MUSP315-315",
+        "MUSP316-316"
+       ],
+       "include": [
+        "MUSP315V",
+        "MUSP316V"
+       ],
+       "n": 2
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "MUSP419-419",
+        "MUSP420-420"
+       ],
+       "include": [
+        "MUSP419V",
+        "MUSP420V"
+       ],
+       "n": 2
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 18 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-strings-major-performance-area-ensembles",
+  "name": "Music (Professional) - Strings: Major Performance Area- Ensembles",
+  "category": "major",
+  "program": "Music-Professional-Strings-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MUSC229A"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC229R"
+      }
+     ],
+     "label": "Strings Track: 8 Ensemble credits from the following"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC129A",
+     "label": "2 Ensemble credits from the following"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MUSC129A"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC469F"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC469V"
+      }
+     ],
+     "label": "Bass & Harp Track: 4 Ensemble credits from the following"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-strings-major-academic-area",
+  "name": "Music (Professional) - Strings: Major Academic Area",
+  "category": "major",
+  "program": "Music-Professional-Strings-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "MUSC4**"
+   ],
+   "include": [
+    "MUSC102",
+    "MUSC103",
+    "MUSC150",
+    "MUSC151",
+    "MUSC250",
+    "MUSC251",
+    "MUSC360",
+    "MUSC361",
+    "MUSC450",
+    "MUSC490",
+    "MUSC400S",
+    "MUSC446",
+    "MUSC260"
+   ],
+   "credits": 39.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-strings-music-electives",
+  "name": "Music (Professional) - Strings: Music Electives",
+  "category": "major",
+  "program": "Music-Professional-Strings-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "MUSC***",
+    "MUSP***",
+    "MUED***"
+   ],
+   "credits": 3.0,
+   "label": "3 credits from Music Elective courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-strings-music-performance-attendance",
+  "name": "Music (Professional) - Strings: Music Performance Attendance",
+  "category": "major",
+  "program": "Music-Professional-Strings-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "MUSC099",
+   "label": "Music Performance Attendance"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

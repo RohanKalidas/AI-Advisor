@@ -723,7 +723,7 @@ function majorName(programs) {
   const m = (programs || []).find(x => x.endsWith("-major"));
   if (!m) return "UMD student";
   const key = m.slice(0, -"-major".length);
-  return MAJOR_NAMES[key] || key.replace(/-/g, " ");
+  return MAJOR_NAMES[key] || key.replace(/-B-([AS])$/, " (B.$1.)").replace(/-/g, " ").replace(" (B.", ", B.").replace(".)", ".");
 }
 
 function renderAudit(p) {

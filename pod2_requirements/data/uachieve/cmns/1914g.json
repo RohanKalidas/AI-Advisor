@@ -1,0 +1,269 @@
+[
+ {
+  "requirement_id": "geology-geophysics-track-geophysics-required-introductory-physics-and",
+  "name": "Geology - Geophysics Track: Geophysics - Required Introductory Physics and Geology",
+  "category": "major",
+  "program": "Geology-Geophysics-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH141"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH241"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL100"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL120"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL110"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS161"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS171"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS265"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS272"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS260"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS273"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS270"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS275"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS276"
+      }
+     ],
+     "label": "Required Introductory Physics and Geology"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH243"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL351"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH240"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH246"
+        }
+       ]
+      }
+     ],
+     "label": "Select MATH243 & GEOL351 OR MATH240 & MATH246"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geology-geophysics-track-geophysics-upper-level-requirements",
+  "name": "Geology - Geophysics Track: Geophysics - Upper Level Requirements",
+  "category": "major",
+  "program": "Geology-Geophysics-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "GEOL393"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOL394"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOL446"
+    }
+   ],
+   "label": "Upper Level Requirements"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geology-geophysics-track-geophysics-depth-requirements",
+  "name": "Geology - Geophysics Track: Geophysics - Depth Requirements",
+  "category": "major",
+  "program": "Geology-Geophysics-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "GEOL412",
+    "GEOL447",
+    "GEOL455",
+    "GEOL456",
+    "GEOL457",
+    "GEOL460",
+    "GEOL472"
+   ],
+   "credits": 9.0,
+   "label": "Depth Requirements - Choose three"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geology-geophysics-track-geophysics-context-requirement",
+  "name": "Geology - Geophysics Track: Geophysics - Context Requirement",
+  "category": "major",
+  "program": "Geology-Geophysics-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "AOSC400",
+    "AOSC424",
+    "AOSC431",
+    "AOSC432",
+    "ASTR415",
+    "ASTR430",
+    "ASTR435",
+    "GEOL322",
+    "GEOL340",
+    "GEOL341",
+    "GEOL342",
+    "GEOL412",
+    "GEOL423",
+    "GEOL443",
+    "GEOL451"
+   ],
+   "n": 2,
+   "label": "Context Requirement - Choose two."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geology-geophysics-track-geophysics-breadth-requirement",
+  "name": "Geology - Geophysics Track: Geophysics - Breadth Requirement",
+  "category": "major",
+  "program": "Geology-Geophysics-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "PHYS313",
+    "PHYS371",
+    "PHYS401",
+    "PHYS404",
+    "PHYS410",
+    "PHYS413"
+   ],
+   "n": 2,
+   "label": "Breadth Requirement - Choose two."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

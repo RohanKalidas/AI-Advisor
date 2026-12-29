@@ -1,0 +1,352 @@
+[
+ {
+  "requirement_id": "hearing-and-speech-sciences-major-courses",
+  "name": "Hearing and Speech Sciences: HESP Major Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "Hearing-and-Speech-Sciences-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "HESP120",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESP202",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete HESP 120 & HESP202"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "HESP300",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESP305",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESP311",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESP400",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESP403",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESP407",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESP411",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete HESP 300, 305, 311, 400, 403, 407, & 411"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "HESP402",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESP404",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESP406",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESP410",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESP498",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 HESP Disorder Course"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "HESP402",
+      "HESP404",
+      "HESP406",
+      "HESP410",
+      "HESP413",
+      "HESP415",
+      "HESP416",
+      "HESP417",
+      "HESP422",
+      "HESP498"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete 1 HESP Course of Choice"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "hearing-and-speech-sciences-supporting-courses",
+  "name": "Hearing and Speech Sciences: HESP Supporting Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "Hearing-and-Speech-Sciences-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH107",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH111",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH115",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH120",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH220",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT100",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete MATH107, 111, 115, 120, 220, 140, or STAT100"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BIOM301",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "QMMS251",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "QMMS451",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC200",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 HESP Statistics"
+    },
+    {
+     "kind": "course",
+     "course_id": "PSYC100",
+     "min_grade": "C-",
+     "label": "Complete PSYC100"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS102",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS103",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete PHYS102/103"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI103",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI160",
+           "min_grade": "C-"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI170",
+           "min_grade": "C-"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI180",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Complete a Human Biology course"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ANTH260",
+      "COMM324",
+      "COMM470",
+      "COMM476",
+      "EDCI434",
+      "TLPL441",
+      "EDCI467",
+      "TLPL456",
+      "EDCP220",
+      "EDCP462",
+      "EDHD230",
+      "EDHD306",
+      "EDHD320",
+      "EDHD400",
+      "EDHD411",
+      "EDHD412",
+      "EDHD413",
+      "EDHD420",
+      "EDHD460",
+      "EDPS310",
+      "EDSP376",
+      "EDSP470",
+      "EDSP476",
+      "FMSC330",
+      "FMSC332",
+      "FMSC431",
+      "FMSC460",
+      "FMSC487",
+      "LING240",
+      "LING311",
+      "LING350",
+      "LING410",
+      "PSYC221",
+      "PSYC354",
+      "SLLC305",
+      "SOCY227",
+      "SOCY230",
+      "SOCY241",
+      "SOCY325",
+      "SURV100"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete Area I Supporting Course"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ANTH220",
+      "AOSC123",
+      "AREC365",
+      "BSCI122",
+      "BSCI201",
+      "BSCI202",
+      "BSCI205",
+      "CMSC102",
+      "ENST233",
+      "HLTH130",
+      "HLTH285",
+      "HLTH377",
+      "HLTH471",
+      "HLTH498T",
+      "KNES333",
+      "KNES370",
+      "KNES385",
+      "NFSC315",
+      "PHIL170",
+      "PHIL250",
+      "PHIL280",
+      "PHIL360",
+      "PHYS104",
+      "PHYS111",
+      "PHYS121",
+      "PHYS122",
+      "PSYC301",
+      "PSYC310"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete Area II Supporting Course"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,225 @@
+[
+ {
+  "requirement_id": "enst-ecosystem-health-core",
+  "name": "ENST - Ecosystem Health: ENST - Core",
+  "category": "major",
+  "program": "ENST-Ecosystem-Health-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "n_of",
+     "n": 5,
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI170"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI171"
+          }
+         ]
+        }
+       ],
+       "label": "Biology"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM231"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM232"
+          }
+         ]
+        }
+       ],
+       "label": "Chemistry"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS121"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS161"
+        }
+       ],
+       "label": "Physics"
+      },
+      {
+       "kind": "text",
+       "text": "Math & Statistics (6 credits). MATH140 and STAT400 would count, but the audit didn't list the other choices.",
+       "label": "Math & Statistics"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENST200"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST233"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST360"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST389"
+        }
+       ],
+       "label": "ENST"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ENST388",
+        "ENST470",
+        "ENST472",
+        "ENST486",
+        "ENST489"
+       ],
+       "credits": 3.0
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST111",
+       "label": "Complete ENST111"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 40 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "enst-ecosystem-health-ecosystem-health-concentration",
+  "name": "ENST - Ecosystem Health: Ecosystem Health - Concentration",
+  "category": "major",
+  "program": "ENST-Ecosystem-Health-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI207"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST333"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST334"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST436"
+      }
+     ],
+     "label": "Concentration Core"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BSCI222",
+      "ENST403",
+      "ENST423",
+      "ENST432",
+      "BSCI223"
+     ],
+     "credits": 9.0,
+     "label": "Concentartion Depth Complete 9 credits (3 courses)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "enst-ecosystem-health-ecosystem-health-technical-electives",
+  "name": "ENST - Ecosystem Health: Ecosystem Health - Technical Electives",
+  "category": "major",
+  "program": "ENST-Ecosystem-Health-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ENST403",
+    "ENST423",
+    "ENST434",
+    "ENST405",
+    "GEOG415",
+    "GEOL452",
+    "ENST422",
+    "ENST450",
+    "ENST460",
+    "PLSC400",
+    "BSCI467",
+    "BSCI424",
+    "BSCI425",
+    "BSCI437",
+    "BSCI450",
+    "CHEM241",
+    "CHEM242",
+    "ENST361",
+    "ENST410",
+    "GEOG331",
+    "GEOG431",
+    "PLCY301"
+   ],
+   "credits": 15.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

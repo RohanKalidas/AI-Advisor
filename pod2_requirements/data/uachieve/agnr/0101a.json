@@ -1,0 +1,368 @@
+[
+ {
+  "requirement_id": "agst-agronomy-benchmark-requirements",
+  "name": "AGST - Agronomy: Benchmark Requirements",
+  "category": "major",
+  "program": "AGST-Agronomy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENGL101"
+      }
+     ],
+     "label": "Benchmark 1 - ENGL101"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC110"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC111"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC112"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC113"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC100"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC101"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH113"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Benchmark 1 - Complete MATH113"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM131"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM132"
+          }
+         ]
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST200"
+      }
+     ],
+     "label": "Benchmark 2 Requirements"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "agst-agronomy-major-core-courses",
+  "name": "AGST - Agronomy: AGST Major Core Courses",
+  "category": "major",
+  "program": "AGST-Agronomy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM131"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM132"
+          }
+         ]
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM231"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM232"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC275"
+        },
+        {
+         "kind": "course",
+         "course_id": "AGST275"
+        }
+       ]
+      }
+     ],
+     "label": "Foundational Science Courses"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PLSC201"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC206"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST200"
+      }
+     ],
+     "label": "Foundational Agricultural Courses"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI337"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI487"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI497"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC420"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC453"
+      }
+     ],
+     "label": "Plant Protection Courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "agst-agronomy-agronomy-requirements",
+  "name": "AGST - Agronomy: Agronomy Requirements",
+  "category": "major",
+  "program": "AGST-Agronomy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MATH115",
+     "label": "Mathematics Course"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI161"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC112"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC113"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ANSC101"
+        },
+        {
+         "kind": "course",
+         "course_id": "ANSC103"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "AGST400"
+      },
+      {
+       "kind": "course",
+       "course_id": "AGST401"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC306"
+      }
+     ],
+     "label": "Biology, agronomy and animal science courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ANSC220",
+      "ANSC232",
+      "ANSC242",
+      "ANSC245",
+      "ANSC255",
+      "ANSC262",
+      "ANSC282"
+     ],
+     "n": 1,
+     "label": "Animal Management Courses (Select one)"
+    },
+    {
+     "kind": "text",
+     "text": "AGST, PLSC or ANSC Upper Level (greater or equal to 300) restricted elective course. This course will be chosen in consultation with the academic advisor. 3 credits, course to be added by advisor. (3 credits)"
+    },
+    {
+     "kind": "text",
+     "text": "AREC or BMGT Upper Level (greater or equal to 300) restricted elective course. This course will be chosen in consultation with the academic advisor. 3 credits, course to be added by advisor. (3 credits)"
+    },
+    {
+     "kind": "text",
+     "text": "AGST or PLSC Upper Level (greater or equal to 300) restricted elective course. These courses will be chosen in consultation with the academic advisor. 9 credits, course to be added by advisor. (9 credits)"
+    },
+    {
+     "kind": "text",
+     "text": "ENST Upper Level (greater or equal to 300) restricted elective course. This course will be chosen in consultation with the academic advisor. 3 credits, course to be added by advisor. (3 credits)"
+    },
+    {
+     "kind": "text",
+     "text": "Multidiscipline Upper Level (greater or equal to 300) restricted elective course. Course is restricted to Edcation, Computer Application or Policy. This course will be chosen in consultation with the academic advisor 3 credits, course to be added by advisor. (3 credits)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PLSC389"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC460"
+      }
+     ],
+     "label": "Internship and capstone courses - PLSC389, PLSC460"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,175 @@
+[
+ {
+  "requirement_id": "physical-sciences-individualized-track-physical-science-lower-level-physics-courses",
+  "name": "Physical Sciences - Individualized Track: Physical Science: Lower Level Physics Courses Complete Block I or Block II",
+  "category": "major",
+  "program": "Physical-Sciences-Individualized-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS171"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS174"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS272"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS275"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS273"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS276"
+      }
+     ],
+     "label": "Block I"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS260"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS261"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS270"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS271"
+      }
+     ],
+     "label": "Block II"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "physical-sciences-individualized-track-physical-sciences-basic-requirements",
+  "name": "Physical Sciences - Individualized Track: Physical Sciences: Basic Requirements",
+  "category": "major",
+  "program": "Physical-Sciences-Individualized-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM132"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM135"
+      }
+     ],
+     "label": "Chemistry Requirement"
+    },
+    {
+     "kind": "text",
+     "text": "Mathematics: MATH140, MATH141, and one other math course for which MATH141 is a prerequisite. (3 courses). MATH140 and MATH141 and MATH240 would count, but the audit didn't list the other choices."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CMSC131"
+      },
+      {
+       "kind": "course",
+       "course_id": "CMSC106"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS165"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE114"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Science/Technical Elective: Discuss with PSCI Advisor. (1 course)",
+     "label": "Science/Technical Elective: Discuss with PSCI Advisor."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "physical-sciences-individualized-track-physical-sciences-tee-possible-depts-chem",
+  "name": "Physical Sciences - Individualized Track: Physical Sciences: Distributive Areas 24 credits must be completed from at least 3 different departments, with a minimum",
+  "category": "major",
+  "program": "Physical-Sciences-Individualized-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "text",
+       "text": "Complete 6 hours in Area I (6 credits)",
+       "label": "Complete 6 hours in Area I"
+      },
+      {
+       "kind": "text",
+       "text": "Complete 6 credits in Area II (6 credits)",
+       "label": "Complete 6 credits in Area II"
+      },
+      {
+       "kind": "text",
+       "text": "Complete 6 credits in Area III (6 credits)",
+       "label": "Complete 6 credits in Area III"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 24 credits in total for this requirement."
+    },
+    {
+     "kind": "text",
+     "text": "Physical Sciences: Distributive Areas 24 credits must be completed from at least 3 different departments, with a minimum of 6 credits in each area. The plan and specific coursework must be approved by the Physical Science Committee. Possible depts: CHEM, PHYS, MATH, STAT, ASTR, GEOL,CMSC"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

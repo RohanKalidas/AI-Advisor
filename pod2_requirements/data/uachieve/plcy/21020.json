@@ -1,0 +1,148 @@
+[
+ {
+  "requirement_id": "public-policy-public-policy-benchmark-requirements",
+  "name": "Public Policy: Public Policy Benchmark Requirements",
+  "category": "major",
+  "program": "Public-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PLCY100"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY101"
+      }
+     ],
+     "label": "Benchmark Requirement One"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT100"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY200"
+      }
+     ],
+     "label": "Benchmark Requirement Two"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "public-policy-public-policy-required-courses",
+  "name": "Public Policy: Public Policy Required Courses",
+  "category": "major",
+  "program": "Public-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ECON200"
+    },
+    {
+     "kind": "course",
+     "course_id": "HIST201"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY201"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY203"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY300"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY302"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY303"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY304"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY309"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY400"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY401"
+    }
+   ],
+   "label": "Required major Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "public-policy-public-policy-focus-or-plcy-electives",
+  "name": "Public Policy: Public Policy Focus or PLCY Electives",
+  "category": "major",
+  "program": "Public-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "GFPL100",
+      "GFPL102",
+      "PLCY213",
+      "PLCY240",
+      "PLCY288O",
+      "PLCY288P",
+      "PLCY301"
+     ],
+     "credits": 3.0,
+     "label": "Intro PLCY Focus Elective"
+    },
+    {
+     "kind": "text",
+     "text": "PLCY Major Electives (9 credits)",
+     "label": "PLCY Major Electives"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

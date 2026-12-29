@@ -1,0 +1,380 @@
+[
+ {
+  "requirement_id": "special-education-pre-professional-requirements",
+  "name": "Special Education: Pre-Professional Requirements",
+  "category": "major",
+  "program": "Special-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "EDSP210",
+       "min_grade": "B-"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDSP211",
+       "min_grade": "B-"
+      }
+     ],
+     "label": "EDSP210 or EDSP211 Must earn a B- or higher."
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PSYC100"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "SOCY100"
+        },
+        {
+         "kind": "course",
+         "course_id": "SOCY105"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HESP202"
+        },
+        {
+         "kind": "course",
+         "course_id": "EDSP376"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHSE376"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "EDHD411"
+        },
+        {
+         "kind": "course",
+         "course_id": "PSYC355"
+        }
+       ]
+      }
+     ],
+     "label": "Foundational Courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "HIST200"
+      },
+      {
+       "kind": "course",
+       "course_id": "HIST201"
+      }
+     ],
+     "label": "History"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT100"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH212"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH213"
+      }
+     ],
+     "label": "MATH/STAT Requirement *MATH111 is will NOT satisfy this requirement"
+    },
+    {
+     "kind": "text",
+     "text": "English Literature (1 course)",
+     "label": "English Literature"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL360"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL250"
+      }
+     ],
+     "label": "Education Requirements TLPL360 or TLPL250"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BSCI103",
+      "BSCI124",
+      "BSCI125",
+      "BSCI135",
+      "BSCI160",
+      "BSCI170",
+      "BSCI180",
+      "BSCI201",
+      "BSCI223",
+      "BSCI283",
+      "PLSC100",
+      "PLSC101",
+      "PLSC205"
+     ],
+     "credits": 4.0,
+     "label": "Biological Lab Science"
+    },
+    {
+     "kind": "text",
+     "text": "A physical science course with its lab (it can also be the Gen Ed natural science lab).",
+     "label": "Physical Lab Science"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "special-education-professional-program-special-education-requirements",
+  "name": "Special Education: Professional Program - Special Education Requirements",
+  "category": "major",
+  "program": "Special-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "EDSP400"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDSP411"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDSP413"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDSP443"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDSP451"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDSP425"
+    }
+   ],
+   "label": "Semester I (Fall only)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "special-education-choose-one-track",
+  "name": "Special Education: Choose one track",
+  "category": "major",
+  "program": "Special-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "label": "Professional Program - Special Education - Track 1",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "EDSP403"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP410"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP415"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP416"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP426"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP485"
+          }
+         ],
+         "label": "Track 1 Semester II (Spring only)"
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "EDSP490"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP484"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP404"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP452"
+          }
+         ],
+         "label": "Track 1 Semester III (Fall only)"
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "EDSP487"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP495"
+          }
+         ],
+         "label": "Track 1 Semester IV (Spring only)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Professional Program - Special Education - Track 2",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "EDSP415"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP416"
+          },
+          {
+           "kind": "course",
+           "course_id": "TLPL362"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP485"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP426"
+          }
+         ],
+         "label": "Track 2 Semester II (Spring only)"
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "EDSP484"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP452"
+          },
+          {
+           "kind": "course",
+           "course_id": "TLPL321"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP404"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP490"
+          }
+         ],
+         "label": "Track 2 Semester III (Fall only)"
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "EDSP495"
+          },
+          {
+           "kind": "course",
+           "course_id": "EDSP487"
+          }
+         ],
+         "label": "Track 2 Semester IV (Spring only)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,287 @@
+[
+ {
+  "requirement_id": "geology-professional-track-required-courses",
+  "name": "Geology - Professional Track: GEOL: Required Courses",
+  "category": "major",
+  "program": "Geology-Professional-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL100"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL120"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL110"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL102"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL322"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL341"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL342"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL423"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL443"
+      }
+     ],
+     "label": "Required"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL393"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL394"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL490"
+      }
+     ],
+     "label": "Capstones"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geology-professional-track-core-disciplines",
+  "name": "Geology - Professional Track: GEOL: Core Disciplines",
+  "category": "major",
+  "program": "Geology-Professional-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL351"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL413"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL447"
+      }
+     ],
+     "label": "Quantitative Reasoning"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL340"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL451"
+      }
+     ],
+     "label": "Surface Processes"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL446"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL455"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL457"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL460"
+      }
+     ],
+     "label": "Geophysics"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL444"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL445"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL463"
+      }
+     ],
+     "label": "Geochemistry"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL331"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL435"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL436"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL437"
+      }
+     ],
+     "label": "Geobiology"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geology-professional-track-elective",
+  "name": "Geology - Professional Track: GEOL: Elective",
+  "category": "major",
+  "program": "Geology-Professional-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "GEOL3**",
+    "GEOL4**"
+   ],
+   "n": 1
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geology-professional-track-supporting-courses",
+  "name": "Geology - Professional Track: GEOL: Supporting Courses",
+  "category": "major",
+  "program": "Geology-Professional-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH141"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Complete the following"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS161"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS171"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS174"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261"
+        }
+       ]
+      }
+     ],
+     "label": "Physics Requirement: Take 1 or 2 courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

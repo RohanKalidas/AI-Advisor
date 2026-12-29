@@ -1,0 +1,234 @@
+[
+ {
+  "requirement_id": "sociology-credit-requirement",
+  "name": "Sociology: SOCY Credit Requirement (Must earn C- or higher)",
+  "category": "major",
+  "program": "Sociology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "10 courses, chosen with an advisor"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "sociology-foundation-requirements",
+  "name": "Sociology: SOCY Foundation Requirements (Must earn C- or higher)",
+  "category": "major",
+  "program": "Sociology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH107",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH111",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH120",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH220",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT100",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete MATH107, 111, 140, 120, 220, or STAT100"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT400",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY100",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY202",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY203",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY230",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "SOCY200",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "SOCY241",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "sociology-substantive-courses-300-400-level-socy-course",
+  "name": "Sociology: SOCY Substantive Courses: 300-400 level SOCY course (Must earn C- or higher)",
+  "category": "major",
+  "program": "Sociology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "SOCY3**",
+      "SOCY4**"
+     ],
+     "n": 1,
+     "min_grade": "C-"
+    },
+    {
+     "kind": "text",
+     "text": "Complete 1 300-400 level SOCY substantive course SOCY370 & SOCY441 may not be used to fulfill this requirement"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "sociology-substantive-courses-400-level-socy-course",
+  "name": "Sociology: SOCY Substantive Courses: 400 level SOCY course (Must earn C- or higher)",
+  "category": "major",
+  "program": "Sociology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "SOCY4**"
+     ],
+     "n": 1,
+     "min_grade": "C-"
+    },
+    {
+     "kind": "text",
+     "text": "Complete 1 400 level SOCY substantive course SOCY441 may not be used to fulfill this requirement"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "sociology-substantive-courses-research",
+  "name": "Sociology: SOCY Substantive Courses - Research (Must earn C- or higher)",
+  "category": "major",
+  "program": "Sociology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "SOCY401",
+    "SOCY402",
+    "SOCY404",
+    "SOCY407",
+    "SOCY410",
+    "SOCY411",
+    "SOCY412",
+    "SOCY413",
+    "SOCY418",
+    "SOCY420",
+    "SOCY423",
+    "SOCY427",
+    "SOCY428",
+    "SOCY431",
+    "SOCY435",
+    "SOCY438",
+    "SOCY447",
+    "SOCY448",
+    "SOCY451",
+    "SOCY455",
+    "SOCY456",
+    "SOCY460",
+    "SOCY461",
+    "SOCY462",
+    "SOCY463",
+    "SOCY465",
+    "SOCY467",
+    "SOCY470",
+    "SOCY471",
+    "SOCY480",
+    "SOCY490",
+    "SOCY491",
+    "SOCY493",
+    "SOCY498C",
+    "SOCY498G",
+    "SOCY498I",
+    "SOCY498K",
+    "SOCY498M",
+    "SOCY498V",
+    "SOCY498Y"
+   ],
+   "n": 2,
+   "min_grade": "C-",
+   "label": "Complete 2 400-level SOCY Substantive Research Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

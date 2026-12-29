@@ -1,0 +1,187 @@
+[
+ {
+  "requirement_id": "public-health-practice-public-health-practice-health-core",
+  "name": "Public Health Practice: Public Health Practice - Health Core",
+  "category": "major",
+  "program": "Public-Health-Practice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "SPHL100"
+    },
+    {
+     "kind": "course",
+     "course_id": "HLTH124"
+    },
+    {
+     "kind": "course",
+     "course_id": "EPIB301"
+    },
+    {
+     "kind": "course",
+     "course_id": "EPIB315"
+    },
+    {
+     "kind": "course",
+     "course_id": "HLTH306"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "public-health-practice-public-health-practice-foundational-science",
+  "name": "Public Health Practice: Public Health Practice - Foundational Science",
+  "category": "major",
+  "program": "Public-Health-Practice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "BSCI170"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI180"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI171"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "HLTH212"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI201"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "public-health-practice-public-health-practice-social-andbehavioral",
+  "name": "Public Health Practice: Public Health Practice - Social &Behavioral Pub Health",
+  "category": "major",
+  "program": "Public-Health-Practice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "HLTH200"
+    },
+    {
+     "kind": "course",
+     "course_id": "HLTH230"
+    },
+    {
+     "kind": "course",
+     "course_id": "HLTH364"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "public-health-practice-public-health-practice-community-public",
+  "name": "Public Health Practice: Public Health Practice - Community Public Health",
+  "category": "major",
+  "program": "Public-Health-Practice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "HLTH140"
+    },
+    {
+     "kind": "course",
+     "course_id": "HLTH302"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "HLTH391"
+      },
+      {
+       "kind": "course",
+       "course_id": "HLTH391H"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "public-health-practice-public-health-practice-health-electives",
+  "name": "Public Health Practice: Public Health Practice - Health Electives",
+  "category": "major",
+  "program": "Public-Health-Practice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Complete 4 Health Elective courses with grades of C- or higher. To see the list of courses that can be used to satisfy this requirement CLICK HERE (4 courses)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "public-health-practice-public-health-practice-professional-preparation",
+  "name": "Public Health Practice: Public Health Practice - Professional Preparation",
+  "category": "major",
+  "program": "Public-Health-Practice-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "HLTH420"
+    },
+    {
+     "kind": "course",
+     "course_id": "HLTH490"
+    },
+    {
+     "kind": "course",
+     "course_id": "HLTH491"
+    }
+   ],
+   "label": "Complete HLTH420, 490 and 491"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

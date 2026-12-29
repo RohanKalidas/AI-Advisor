@@ -1,0 +1,425 @@
+[
+ {
+  "requirement_id": "international-business-smith-school-of-business-requirements",
+  "name": "International Business: Smith School of Business Requirements",
+  "category": "major",
+  "program": "International-Business-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "international-business-lower-level-core",
+  "name": "International Business: BMGT- Lower Level Core",
+  "category": "major",
+  "program": "International-Business-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH130"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH136"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      }
+     ],
+     "label": "Math Requirement"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT110",
+     "label": "Business Value Chain"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BMGT220"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT221"
+      }
+     ],
+     "label": "Principles of Accounting I & II"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BMGT230"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT231"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON230"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON321"
+      },
+      {
+       "kind": "course",
+       "course_id": "BIOM301"
+      },
+      {
+       "kind": "course",
+       "course_id": "CCJS200"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG306"
+      },
+      {
+       "kind": "course",
+       "course_id": "INST314"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC200"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT400"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT420"
+      },
+      {
+       "kind": "course",
+       "course_id": "BIOE372"
+      },
+      {
+       "kind": "course",
+       "course_id": "DATA400"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE324"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENME392"
+      }
+     ],
+     "label": "Business Statistics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ECON200"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON201"
+      }
+     ],
+     "label": "Priciples of Micro-Economics Priciples of Macro-Economics"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "COMM107",
+      "ARCH403",
+      "BSST340",
+      "COMM107A",
+      "COMM107B",
+      "COMM107C",
+      "COMM200",
+      "CPBE225",
+      "HLTH420",
+      "INAG110",
+      "INAG110S",
+      "JOUR130",
+      "LARC330",
+      "THET285"
+     ],
+     "n": 1,
+     "label": "Public Speaking OR any GenEd Oral Communication"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "international-business-upper-level-core",
+  "name": "International Business: BMGT- Upper Level Core",
+  "category": "major",
+  "program": "International-Business-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "BMGT301"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT340"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT350"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT364"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT367"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT380"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT495"
+    }
+   ],
+   "label": "Complete the following Upper Level Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "international-business-international-business-major-courses",
+  "name": "International Business: International Business Major Courses",
+  "category": "major",
+  "program": "International-Business-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BMGT392"
+        },
+        {
+         "kind": "course",
+         "course_id": "BMGT463"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Complete four of the following courses - A maximum of one of the language courses may be applied towards this four course requirement"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "n_of",
+       "n": 4,
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BMGT321"
+          },
+          {
+           "kind": "course",
+           "course_id": "BMGT428"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BMGT341"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON330"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BMGT354"
+          },
+          {
+           "kind": "course",
+           "course_id": "BMGT458"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BMGT430"
+          },
+          {
+           "kind": "course",
+           "course_id": "BMGT438"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BMGT446"
+          },
+          {
+           "kind": "course",
+           "course_id": "BMGT448"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON305"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON306"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BMGT454"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BMGT466"
+          },
+          {
+           "kind": "course",
+           "course_id": "BMGT469"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BMGT477"
+          },
+          {
+           "kind": "course",
+           "course_id": "BMGT478"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BMGT485"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ARAB304"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHIN301"
+          },
+          {
+           "kind": "course",
+           "course_id": "FREN301"
+          },
+          {
+           "kind": "course",
+           "course_id": "GERS301"
+          },
+          {
+           "kind": "course",
+           "course_id": "HEBR313"
+          },
+          {
+           "kind": "course",
+           "course_id": "ITAL301"
+          },
+          {
+           "kind": "course",
+           "course_id": "JAPN301"
+          },
+          {
+           "kind": "course",
+           "course_id": "PERS301"
+          },
+          {
+           "kind": "course",
+           "course_id": "PORT405"
+          },
+          {
+           "kind": "course",
+           "course_id": "RUSS301"
+          },
+          {
+           "kind": "course",
+           "course_id": "SPAN301"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Complete four of the following courses - A maximum of one of the language courses may be applied towards this four course requirement"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

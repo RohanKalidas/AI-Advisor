@@ -1,0 +1,235 @@
+[
+ {
+  "requirement_id": "agricultural-science-and-technology-major-courses",
+  "name": "Agricultural Science and Technology: Major Courses",
+  "category": "major",
+  "program": "Agricultural-Science-and-Technology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "AREC250",
+     "label": "Agricultural Resource Economics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ANSC101"
+        },
+        {
+         "kind": "course",
+         "course_id": "ANSC103"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC220"
+      }
+     ],
+     "label": "Animal Sciences: Complete ANSC 101 & 103, (AND) 220"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI161"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI180"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI160"
+      }
+     ],
+     "label": "Biology: Complete BSCI106 or BSCI160 and 161"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Chemistry"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENST200",
+     "label": "Environmental Science and Technology"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Math"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PLSC101"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC112"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC113"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC201"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC204"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC275"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC389"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC420"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC453"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC460"
+      }
+     ],
+     "label": "Plant Sciences: Complete all classes listed for a total of 27 credits."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "agricultural-science-and-technology-major-electives",
+  "name": "Agricultural Science and Technology: Major Electives",
+  "category": "major",
+  "program": "Agricultural-Science-and-Technology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "ANSC***"
+     ],
+     "credits": 3.0,
+     "label": "3 credits ANSC"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "AREC***"
+     ],
+     "credits": 3.0,
+     "label": "3 credits AREC"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "BSCI***"
+     ],
+     "credits": 4.0,
+     "label": "4 credits BSCI"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "ENST***"
+     ],
+     "credits": 3.0,
+     "label": "3 credits ENST"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "PLSC***"
+     ],
+     "credits": 3.0,
+     "label": "3 credits PLSC"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "ANSC***",
+      "LARC***",
+      "PLSC***"
+     ],
+     "credits": 3.0,
+     "label": "3 credits of ANSC or LARC or PLSC"
+    },
+    {
+     "kind": "text",
+     "text": "One accounting, education, computer or policy course. Chosen in consultation with the advisor. (1 course)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

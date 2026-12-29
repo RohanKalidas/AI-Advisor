@@ -1,0 +1,217 @@
+[
+ {
+  "requirement_id": "fermentation-science-base-curriculum",
+  "name": "Fermentation Science: Base Curriculum",
+  "category": "major",
+  "program": "Fermentation-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "CHEM131"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM132"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI180"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI171"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI170"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI223"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM231"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM232"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM241"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM242"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM271"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM272"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "ENGL101"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENGL393"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH120"
+    }
+   ],
+   "label": "Base curriculum for all FERM majors"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "fermentation-science-fermentation-science-major-courses",
+  "name": "Fermentation Science: Fermentation Science Major Courses",
+  "category": "major",
+  "program": "Fermentation-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "BCHM463"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC112"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC341"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC386"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC398"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC412"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC421"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC423"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC430"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC431"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PLSC110"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC112"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PLSC130"
+      },
+      {
+       "kind": "course",
+       "course_id": "AGST130"
+      }
+     ]
+    }
+   ],
+   "label": "Required courses for Fermentation Science majors"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "fermentation-science-fermentation-science-restricted-elective",
+  "name": "Fermentation Science: Fermentation Science Restricted Elective",
+  "category": "major",
+  "program": "Fermentation-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "AREC250",
+    "BMGT110",
+    "BMGT220",
+    "BMGT360",
+    "BMGT364",
+    "COMM200",
+    "INAG103",
+    "INAG204",
+    "INAG206",
+    "NFSC100",
+    "NFSC422",
+    "NFSC434",
+    "ANSC410",
+    "NFSC450",
+    "NFSC498",
+    "AGST333"
+   ],
+   "credits": 3.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

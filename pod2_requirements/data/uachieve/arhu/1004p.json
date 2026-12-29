@@ -1,0 +1,129 @@
+[
+ {
+  "requirement_id": "music-professional-piano-freshman-orientation-requirement",
+  "name": "Music (Professional) - Piano: ARHU Freshman Orientation Requirement",
+  "category": "major",
+  "program": "Music-Professional-Piano-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-piano-major-performance-area",
+  "name": "Music (Professional) - Piano: Major Performance Area",
+  "category": "major",
+  "program": "Music-Professional-Piano-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "MUSP119A",
+      "MUSP120A",
+      "MUSP217A",
+      "MUSP218A",
+      "MUSP315A",
+      "MUSP316A",
+      "MUSP419A",
+      "MUSP420A"
+     ],
+     "credits": 18.0,
+     "label": "18 credits from Piano Performance courses"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "MUSC128+",
+      "MUSC228+",
+      "MUSC328+"
+     ],
+     "credits": 12.0,
+     "label": "4 credits of MUSC128, 4 credits of MUSC228, 4 credits of MUSC328"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC329",
+     "label": "4 credits of MUSC329"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-piano-academic-area",
+  "name": "Music (Professional) - Piano: Academic Area",
+  "category": "major",
+  "program": "Music-Professional-Piano-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "MUSC4**"
+   ],
+   "include": [
+    "MUSC150",
+    "MUSC151",
+    "MUSC250",
+    "MUSC251",
+    "MUSC360",
+    "MUSC361",
+    "MUSC450",
+    "MUSC467",
+    "MUSC490",
+    "MUSC492",
+    "MUSC260"
+   ],
+   "credits": 37.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-piano-music-electives",
+  "name": "Music (Professional) - Piano: Music Electives",
+  "category": "major",
+  "program": "Music-Professional-Piano-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "MUSC***",
+    "MUSP***",
+    "MUED***"
+   ],
+   "credits": 7.0,
+   "label": "7 credits of Music Elective courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-piano-music-performance-attendance",
+  "name": "Music (Professional) - Piano: Music Performance Attendance",
+  "category": "major",
+  "program": "Music-Professional-Piano-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "MUSC099+"
+   ],
+   "n": 6,
+   "label": "Music Performance Attendance"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

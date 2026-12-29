@@ -60,6 +60,15 @@ def _describe_ulc(n: RuleNode) -> str:
     return s
 
 
+def _pattern_words(p: str) -> str:
+    """"PSYC4**" -> "any 400-level PSYC", "ARTT33*" -> "ARTT33X", "ENGL***" -> "any ENGL"."""
+    if p.endswith("***"):
+        return f"any {p[:4]}"
+    if p.endswith("**"):
+        return f"any {p[4]}00-level {p[:4]}"
+    return p.replace("*", "X").removesuffix("+")
+
+
 def _describe_pool(n: RuleNode) -> str:
     """'2 courses from MATH/STAT numbered 400-499 (not STAT464); minimum grade C-'"""
     amount = f"{n.n} course" + ("" if n.n == 1 else "s") if n.n is not None else _credits(n.credits)
@@ -69,6 +78,8 @@ def _describe_pool(n: RuleNode) -> str:
         choices.append(f"{'/'.join(n.depts)} numbered {n.min_level}{top}")
     if n.include:
         choices.append(", ".join(n.include))
+    if n.patterns:
+        choices.append(", ".join(_pattern_words(p) for p in n.patterns))
     s = f"{amount} from {' or '.join(choices)}"
     if n.exclude:
         s += f" (not {', '.join(n.exclude)})"
@@ -78,6 +89,11 @@ def _describe_pool(n: RuleNode) -> str:
 
 
 def describe_rule(n: RuleNode) -> str:
+    """The rule in words, starting with its label if it has one ("Physics: PHYS161")."""
+    return f"{n.label}: {_describe(n)}" if n.label else _describe(n)
+
+
+def _describe(n: RuleNode) -> str:
     """Render ANY RuleNode as text, `text` nodes included (quoted).
     Used when a node can't go in the code-checkable sentence, so the whole
     node is passed on as one unverified fact instead of being half-dropped."""
@@ -117,8 +133,12 @@ def render_rule(node: RuleNode) -> tuple[str, list[str]]:
     texts: list[str] = []
 
     def walk(n: RuleNode, nested: bool) -> str:
+        words = walk_kind(n, nested)
+        return f"{n.label}: {words}" if words and n.label else words
+
+    def walk_kind(n: RuleNode, nested: bool) -> str:
         if n.kind in ("course", "pool"):
-            return describe_rule(n)
+            return _describe(n)
         if n.kind == "text":
             if n.text:
                 texts.append(n.text)

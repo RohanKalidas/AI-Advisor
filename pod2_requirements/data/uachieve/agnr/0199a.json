@@ -1,0 +1,274 @@
+[
+ {
+  "requirement_id": "enst-ecological-technology-design-core",
+  "name": "ENST - Ecological Technology Design: ENST - Core",
+  "category": "major",
+  "program": "ENST-Ecological-Technology-Design-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "n_of",
+     "n": 5,
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI170"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI171"
+          }
+         ]
+        }
+       ],
+       "label": "Biology"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM231"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM232"
+          }
+         ]
+        }
+       ],
+       "label": "Chemistry"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS121"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS161"
+        }
+       ],
+       "label": "Physics"
+      },
+      {
+       "kind": "text",
+       "text": "Math & Statistics (6 credits). MATH140 and STAT400 would count, but the audit didn't list the other choices.",
+       "label": "Math & Statistics"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENST200"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST233"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST360"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST389"
+        }
+       ],
+       "label": "ENST"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ENST388",
+        "ENST470",
+        "ENST472",
+        "ENST486",
+        "ENST489"
+       ],
+       "credits": 3.0
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST111",
+       "label": "Complete ENST111"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 40 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "enst-ecological-technology-design-ecological-technology-design-concentration",
+  "name": "ENST - Ecological Technology Design: Ecological Technology Design - Concentration",
+  "category": "major",
+  "program": "ENST-Ecological-Technology-Design-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "MATH141",
+      "ENST281",
+      "ENST481"
+     ],
+     "credits": 9.0,
+     "label": "Concentration Core"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENST410",
+      "ENST422",
+      "ENST450",
+      "ENST453",
+      "GEOL453"
+     ],
+     "credits": 6.0,
+     "label": "Concentartion Depth - Ecology Complete 6 credits (2 courses)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "n_of",
+       "n": 3,
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ENST282"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENST283"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST405"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST415"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST485"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ENST456"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOG272"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOG373"
+          },
+          {
+           "kind": "course",
+           "course_id": "INAG237"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOG372"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Concentartion Depth - Design Complete at least 9 credits (3 courses)"
+      }
+     ],
+     "label": "Concentartion Depth - Design Complete at least 9 credits (3 courses)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "enst-ecological-technology-design-ecological-technology-design-technical-electives",
+  "name": "ENST - Ecological Technology Design: Ecological Technology Design - Technical Electives",
+  "category": "major",
+  "program": "ENST-Ecological-Technology-Design-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ENST461",
+    "GEOG331",
+    "ENST361",
+    "PLSC480",
+    "ENST432",
+    "ENST441",
+    "GEOL453",
+    "INAG250",
+    "PLSC425",
+    "ENST430",
+    "ENST450",
+    "ENST452",
+    "GEOL452",
+    "BSCI467",
+    "ENST373",
+    "ENST460",
+    "PLSC471"
+   ],
+   "credits": 12.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

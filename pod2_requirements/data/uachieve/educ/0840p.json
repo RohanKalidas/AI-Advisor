@@ -1,0 +1,144 @@
+[
+ {
+  "requirement_id": "english-education-english-education-requirements",
+  "name": "English Education: English Education Requirements",
+  "category": "major",
+  "program": "English-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "COMM107"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "COMM230"
+      },
+      {
+       "kind": "course",
+       "course_id": "COMM330"
+      },
+      {
+       "kind": "course",
+       "course_id": "COMM402"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENGL391"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENGL393"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENGL493"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "english-education-pre-professional-education-requirements",
+  "name": "English Education: Pre-Professional Education Requirements",
+  "category": "major",
+  "program": "English-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL250"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL360"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "EDHD413"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDHD426"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL451"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL457"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL452"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL477"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL300"
+    }
+   ],
+   "label": "Education Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "english-education-professional-program",
+  "name": "English Education: Professional Program",
+  "category": "major",
+  "program": "English-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "TLPL456"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL478C"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL479C"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL489C"
+    }
+   ],
+   "label": "Professional Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]
