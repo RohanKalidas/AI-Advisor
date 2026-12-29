@@ -272,8 +272,11 @@
        "course_id": "CHIN415"
       },
       {
-       "kind": "course",
-       "course_id": "CHIN418"
+       "kind": "pool",
+       "patterns": [
+        "CHIN418+"
+       ],
+       "n": 1
       },
       {
        "kind": "pool",
@@ -384,24 +387,36 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN429"
+       "kind": "pool",
+       "patterns": [
+        "FREN429+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN439"
+       "kind": "pool",
+       "patterns": [
+        "FREN439+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
        "course_id": "FREN449"
       },
       {
-       "kind": "course",
-       "course_id": "FREN459"
+       "kind": "pool",
+       "patterns": [
+        "FREN459+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN469"
+       "kind": "pool",
+       "patterns": [
+        "FREN469+"
+       ],
+       "n": 1
       },
       {
        "kind": "pool",
@@ -427,8 +442,11 @@
        "course_id": "FREN498"
       },
       {
-       "kind": "course",
-       "course_id": "FREN499"
+       "kind": "pool",
+       "patterns": [
+        "FREN499+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -525,12 +543,18 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "GERS439"
+       "kind": "pool",
+       "patterns": [
+        "GERS439+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "GERS449"
+       "kind": "pool",
+       "patterns": [
+        "GERS449+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -956,8 +980,11 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "RUSS439"
+       "kind": "pool",
+       "patterns": [
+        "RUSS439+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -1695,18 +1722,20 @@
       "COMM425",
       "COMM428",
       "COMM436",
-      "COMM448",
-      "COMM449",
       "COMM455",
-      "COMM459",
       "COMM461",
       "COMM462",
-      "COMM469",
       "COMM470",
       "COMM475"
      ],
      "n": 1,
-     "label": "CHOOSE ONE FROM LEADERSHIP AND SOCIAL CHANGE"
+     "label": "CHOOSE ONE FROM LEADERSHIP AND SOCIAL CHANGE",
+     "patterns": [
+      "COMM448+",
+      "COMM449+",
+      "COMM459+",
+      "COMM469+"
+     ]
     },
     {
      "kind": "any_of",
@@ -1944,16 +1973,18 @@
          "kind": "pool",
          "include": [
           "COMM390",
-          "COMM419",
           "COMM422",
           "COMM424",
           "COMM426",
           "COMM427",
-          "COMM435",
-          "COMM459"
+          "COMM435"
          ],
          "n": 4,
-         "label": "ELECTIVES"
+         "label": "ELECTIVES",
+         "patterns": [
+          "COMM419+",
+          "COMM459+"
+         ]
         }
        ]
       }
@@ -2042,12 +2073,14 @@
           "COMM373",
           "COMM374",
           "COMM375",
-          "COMM376",
-          "COMM449",
-          "COMM468"
+          "COMM376"
          ],
          "n": 4,
-         "label": "ELECTIVES"
+         "label": "ELECTIVES",
+         "patterns": [
+          "COMM449+",
+          "COMM468+"
+         ]
         }
        ]
       }
@@ -2135,12 +2168,14 @@
           "COMM450",
           "COMM452",
           "COMM456",
-          "COMM458",
           "COMM460",
           "COMM461"
          ],
          "n": 4,
-         "label": "ELECTIVES"
+         "label": "ELECTIVES",
+         "patterns": [
+          "COMM458+"
+         ]
         }
        ]
       }

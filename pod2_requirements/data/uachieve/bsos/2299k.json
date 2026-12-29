@@ -314,11 +314,13 @@
      "kind": "pool",
      "include": [
       "SOCY415",
-      "SOCY431",
-      "SOCY498"
+      "SOCY431"
      ],
      "n": 2,
-     "label": "Select two"
+     "label": "Select two",
+     "patterns": [
+      "SOCY498+"
+     ]
     },
     {
      "kind": "any_of",

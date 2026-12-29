@@ -15,8 +15,17 @@
        "kind": "all_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "ENST252"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ANSC252"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENST252"
+          }
+         ]
         },
         {
          "kind": "course",

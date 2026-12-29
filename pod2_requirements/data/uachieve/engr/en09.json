@@ -35,8 +35,11 @@
        "course_id": "WEID138"
       },
       {
-       "kind": "course",
-       "course_id": "WEID139"
+       "kind": "pool",
+       "patterns": [
+        "WEID139+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -137,7 +140,6 @@
       "BMGT385",
       "ENME466",
       "ENME489Q",
-      "GEMS208",
       "HESI318A",
       "HESI318J",
       "HESI418V",
@@ -164,7 +166,10 @@
       "PSYC361",
       "SOCY325"
      ],
-     "n": 1
+     "n": 1,
+     "patterns": [
+      "GEMS208+"
+     ]
     }
    ]
   },

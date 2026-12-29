@@ -176,13 +176,19 @@
      "kind": "any_of",
      "children": [
       {
-       "kind": "course",
-       "course_id": "AASP499",
+       "kind": "pool",
+       "patterns": [
+        "AASP499+"
+       ],
+       "n": 1,
        "min_grade": "C-"
       },
       {
-       "kind": "course",
-       "course_id": "AAAS499",
+       "kind": "pool",
+       "patterns": [
+        "AAAS499+"
+       ],
+       "n": 1,
        "min_grade": "C-"
       }
      ]

@@ -83,7 +83,6 @@
         "ECON317",
         "ECON375",
         "ECON416",
-        "ECON418",
         "ENST100",
         "FGSM380",
         "FMSC381",
@@ -104,7 +103,10 @@
         "NFSC425"
        ],
        "credits": 9.0,
-       "label": "Complete 9 credits from the following courses"
+       "label": "Complete 9 credits from the following courses",
+       "patterns": [
+        "ECON418+"
+       ]
       }
      ]
     },

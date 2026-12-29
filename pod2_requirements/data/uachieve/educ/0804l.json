@@ -351,13 +351,15 @@
       "TLPL420",
       "TLPL423",
       "TLPL441",
-      "TLPL478",
       "TLPL479E",
       "TLPL481"
      ],
      "credits": 20.0,
      "min_grade": "B-",
-     "label": "Professional Courses Must complete TLPL413 with a B- or higher."
+     "label": "Professional Courses Must complete TLPL413 with a B- or higher.",
+     "patterns": [
+      "TLPL478+"
+     ]
     },
     {
      "kind": "all_of",

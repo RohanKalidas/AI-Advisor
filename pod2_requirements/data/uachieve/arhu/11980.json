@@ -272,8 +272,11 @@
        "course_id": "CHIN415"
       },
       {
-       "kind": "course",
-       "course_id": "CHIN418"
+       "kind": "pool",
+       "patterns": [
+        "CHIN418+"
+       ],
+       "n": 1
       },
       {
        "kind": "pool",
@@ -384,24 +387,36 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN429"
+       "kind": "pool",
+       "patterns": [
+        "FREN429+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN439"
+       "kind": "pool",
+       "patterns": [
+        "FREN439+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
        "course_id": "FREN449"
       },
       {
-       "kind": "course",
-       "course_id": "FREN459"
+       "kind": "pool",
+       "patterns": [
+        "FREN459+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN469"
+       "kind": "pool",
+       "patterns": [
+        "FREN469+"
+       ],
+       "n": 1
       },
       {
        "kind": "pool",
@@ -427,8 +442,11 @@
        "course_id": "FREN498"
       },
       {
-       "kind": "course",
-       "course_id": "FREN499"
+       "kind": "pool",
+       "patterns": [
+        "FREN499+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -525,12 +543,18 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "GERS439"
+       "kind": "pool",
+       "patterns": [
+        "GERS439+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "GERS449"
+       "kind": "pool",
+       "patterns": [
+        "GERS449+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -956,8 +980,11 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "RUSS439"
+       "kind": "pool",
+       "patterns": [
+        "RUSS439+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -1643,21 +1670,23 @@
          "kind": "pool",
          "include": [
           "FREN404",
-          "FREN429",
-          "FREN439",
           "FREN449",
-          "FREN459",
-          "FREN469",
           "FREN471",
           "FREN472",
           "FREN473",
           "FREN474",
           "FREN489",
-          "FREN498",
-          "FREN499"
+          "FREN498"
          ],
          "n": 2,
-         "label": "2 additional literature or civilization courses at the 400 level"
+         "label": "2 additional literature or civilization courses at the 400 level",
+         "patterns": [
+          "FREN429+",
+          "FREN439+",
+          "FREN459+",
+          "FREN469+",
+          "FREN499+"
+         ]
         }
        ]
       }
@@ -1715,7 +1744,6 @@
         {
          "kind": "pool",
          "include": [
-          "SPAN408",
           "SPAN409",
           "SPAN410",
           "SPAN411",
@@ -1732,7 +1760,6 @@
           "SPAN436",
           "SPAN437",
           "SPAN440",
-          "SPAN448",
           "SPAN449",
           "SPAN452",
           "SPAN454",
@@ -1755,7 +1782,11 @@
           "SPAN498"
          ],
          "n": 2,
-         "label": "2 Spanish literature or civilization courses at the 400 level"
+         "label": "2 Spanish literature or civilization courses at the 400 level",
+         "patterns": [
+          "SPAN408+",
+          "SPAN448+"
+         ]
         }
        ]
       }
@@ -1813,8 +1844,11 @@
          "label": "Three additional literature or civilization courses at the 4xx level"
         },
         {
-         "kind": "course",
-         "course_id": "ITAL478",
+         "kind": "pool",
+         "patterns": [
+          "ITAL478+"
+         ],
+         "n": 1,
          "label": "3 one-credit colloquium courses."
         }
        ]

@@ -443,8 +443,11 @@
              "course_id": "TLPL401"
             },
             {
-             "kind": "course",
-             "course_id": "TLPL488"
+             "kind": "pool",
+             "patterns": [
+              "TLPL488+"
+             ],
+             "n": 1
             }
            ]
           },
@@ -486,12 +489,18 @@
          "kind": "all_of",
          "children": [
           {
-           "kind": "course",
-           "course_id": "TLPL478"
+           "kind": "pool",
+           "patterns": [
+            "TLPL478+"
+           ],
+           "n": 1
           },
           {
-           "kind": "course",
-           "course_id": "TLPL479"
+           "kind": "pool",
+           "patterns": [
+            "TLPL479+"
+           ],
+           "n": 1
           },
           {
            "kind": "course",
@@ -703,8 +712,11 @@
              "course_id": "TLPL401"
             },
             {
-             "kind": "course",
-             "course_id": "TLPL488"
+             "kind": "pool",
+             "patterns": [
+              "TLPL488+"
+             ],
+             "n": 1
             }
            ]
           },

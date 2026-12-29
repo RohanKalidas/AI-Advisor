@@ -48,14 +48,12 @@
    "include": [
     "PHIL310",
     "PHIL320",
-    "PHIL328",
     "PHIL328E",
     "PHIL412",
     "PHIL414",
     "PHIL416",
     "PHIL417",
     "PHIL424",
-    "PHIL428",
     "PHIL428B",
     "PHIL428C",
     "PHIL429N",
@@ -64,7 +62,11 @@
    ],
    "credits": 3.0,
    "min_grade": "C-",
-   "label": "Complete 3 credits from upper level History courses with a grade of C- or higher."
+   "label": "Complete 3 credits from upper level History courses with a grade of C- or higher.",
+   "patterns": [
+    "PHIL328+",
+    "PHIL428+"
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,

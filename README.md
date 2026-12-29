@@ -94,6 +94,9 @@ Each run rewrites `data/uachieve/`, so the folder must hold the majors and the m
   folder of audits from a student with fewer credits and the fuller version of each major is used.
 - **Minors:** students pick up to two in the sidebar (`GET /minors`), and the plan covers them with the major. UMD lets
   a major and a minor share two courses, so the planner warns when a plan shares more.
+- **Courses that aren't on a schedule yet** (new ones, mostly) are in
+  `pod1_data_graph/data/courses_0_from_catalog_parsed.json`, copied from the UMD catalog. Once umd.io lists a course,
+  its own record is used instead.
 - **Never commit an audit.** It lists the courses a student took.
 
 To add a major by hand, copy the shape of `mathematics_major/`, then list its audit code under `existing` in

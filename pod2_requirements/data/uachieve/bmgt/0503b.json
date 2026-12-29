@@ -264,11 +264,13 @@
       "BMGT417",
       "BMGT422",
       "BMGT423",
-      "BMGT424",
-      "BMGT428"
+      "BMGT424"
      ],
      "n": 2,
-     "label": "Select Two"
+     "label": "Select Two",
+     "patterns": [
+      "BMGT428+"
+     ]
     },
     {
      "kind": "any_of",
@@ -299,11 +301,13 @@
         "BMGT417",
         "BMGT422",
         "BMGT423",
-        "BMGT424",
-        "BMGT428"
+        "BMGT424"
        ],
        "n": 1,
-       "label": "OR one of the following accounting courses not selected from #1"
+       "label": "OR one of the following accounting courses not selected from #1",
+       "patterns": [
+        "BMGT428+"
+       ]
       }
      ]
     }

@@ -66,8 +66,11 @@
   "program": "Music-Performance-minor",
   "catalog_year": 2026,
   "rule": {
-   "kind": "course",
-   "course_id": "MUSC329",
+   "kind": "pool",
+   "patterns": [
+    "MUSC329+"
+   ],
+   "n": 1,
    "min_grade": "C-",
    "label": "Complete credits with a grade of C- or higher"
   },

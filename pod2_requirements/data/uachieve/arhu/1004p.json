@@ -48,8 +48,11 @@
      "label": "4 credits of MUSC128, 4 credits of MUSC228, 4 credits of MUSC328"
     },
     {
-     "kind": "course",
-     "course_id": "MUSC329",
+     "kind": "pool",
+     "patterns": [
+      "MUSC329+"
+     ],
+     "n": 1,
      "label": "4 credits of MUSC329"
     }
    ]

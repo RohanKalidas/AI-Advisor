@@ -274,8 +274,11 @@
        "course_id": "BMGT406"
       },
       {
-       "kind": "course",
-       "course_id": "BMGT408"
+       "kind": "pool",
+       "patterns": [
+        "BMGT408+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -292,7 +295,6 @@
       "BMGT401",
       "BMGT404",
       "BMGT406",
-      "BMGT408",
       "BMGT430",
       "BMGT461",
       "BMGT476",
@@ -300,7 +302,10 @@
       "BMGT485"
      ],
      "n": 1,
-     "label": "Select 1 additional course from the following"
+     "label": "Select 1 additional course from the following",
+     "patterns": [
+      "BMGT408+"
+     ]
     }
    ]
   },

@@ -39,7 +39,6 @@
         {
          "kind": "pool",
          "include": [
-          "BSCI439",
           "BSCI338C",
           "BSCI348B",
           "BSCI348I",
@@ -47,7 +46,10 @@
           "BSCI433",
           "BSCI452"
          ],
-         "credits": 9.0
+         "credits": 9.0,
+         "patterns": [
+          "BSCI439+"
+         ]
         },
         {
          "kind": "text",

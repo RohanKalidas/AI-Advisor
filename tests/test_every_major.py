@@ -327,3 +327,41 @@ def test_a_minor_gets_nine_upper_level_credits_or_a_warning():
         assert not _issues(_plan(["Psychology-B-A-major", minor]), "Upper level"), minor
     assert _issues(_plan(["Psychology-B-A-major", "Sustainability-Studies-minor"]), "Upper level")
     assert not _issues(_plan(["Psychology-B-A-major"]), "Upper level")
+
+
+# ---------------------------------------------------------------- topics numbers, catalog-only courses, replacements
+
+def test_a_topics_number_accepts_any_letter():
+    from pod2_requirements.from_uachieve import any_letter, only_lettered
+    lettered = only_lettered({"HIST208A": 3, "HIST208B": 3, "HIST200": 3, "ENGL393": 3, "ENGL393X": 3, "MATH140H": 4})
+    assert lettered == {"HIST208"}
+    assert any_letter({"kind": "course", "course_id": "HIST208", "min_grade": "C-"}, lettered) == \
+        {"kind": "pool", "patterns": ["HIST208+"], "n": 1, "min_grade": "C-"}
+    assert any_letter({"kind": "pool", "include": ["HIST200", "HIST208"], "n": 1}, lettered) == \
+        {"kind": "pool", "include": ["HIST200"], "patterns": ["HIST208+"], "n": 1}
+    assert [x for x in _ids(_plan(["History-major"])) if x.startswith("HIST208")]
+
+
+def test_400_plus_in_a_title_is_not_a_course():
+    assert named_in("engineering coursework 300+, CHEM400+, CMSC400+ or PHYS400+") == []
+
+
+def test_majors_changing_their_curriculum_fit_in_four_years():
+    for major in ("Aerospace-Engineering-major", "Civil-Engineering-major", "Astronomy-major"):
+        plan = _plan([major])
+        assert not [i.message for i in plan.issues if i.severity == "error"], major
+    aero = _plan(["Aerospace-Engineering-major"])
+    assert not {"MATH246", "MATH461", "ENAE324", "ENAE311"} & set(_ids(aero))
+    assert any("MATH243 stands in for MATH246" in i.message for i in aero.issues)
+
+
+def test_courses_with_unpublished_prerequisites_wait_until_junior_year():
+    where = {pc.course_id: s.term for s in _plan(["Civil-Engineering-major"]).semesters for pc in s.courses}
+    assert min(where[x] for x in ("ENCE336", "ENCE342", "ENCE436", "ENCE483")) >= 202908
+
+
+def test_the_schedule_wins_over_the_catalog_copy():
+    copies = json.loads((ROOT / "pod1_data_graph" / "data" / "courses_0_from_catalog_parsed.json").read_text(encoding="utf-8"))
+    loaded = {x.course_id: x for x in COURSES}
+    for copy in copies:
+        assert loaded[copy["course_id"]].semesters_offered or not copy["semesters_offered"]

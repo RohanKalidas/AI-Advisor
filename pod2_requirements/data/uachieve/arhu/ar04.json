@@ -34,13 +34,15 @@
       "GERS433",
       "GERS434",
       "GERS435",
-      "GERS436",
-      "GERS439",
-      "GERS449",
-      "GERS489"
+      "GERS436"
      ],
      "credits": 3.0,
-     "label": "Culture"
+     "label": "Culture",
+     "patterns": [
+      "GERS439+",
+      "GERS449+",
+      "GERS489+"
+     ]
     },
     {
      "kind": "pool",
@@ -66,13 +68,15 @@
       "GERS434",
       "GERS435",
       "GERS436",
-      "GERS439",
-      "GERS449",
       "GERS473",
-      "GERS479",
-      "GERS489"
+      "GERS479"
      ],
-     "credits": 6.0
+     "credits": 6.0,
+     "patterns": [
+      "GERS439+",
+      "GERS449+",
+      "GERS489+"
+     ]
     }
    ]
   },

@@ -272,8 +272,11 @@
        "course_id": "CHIN415"
       },
       {
-       "kind": "course",
-       "course_id": "CHIN418"
+       "kind": "pool",
+       "patterns": [
+        "CHIN418+"
+       ],
+       "n": 1
       },
       {
        "kind": "pool",
@@ -384,24 +387,36 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN429"
+       "kind": "pool",
+       "patterns": [
+        "FREN429+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN439"
+       "kind": "pool",
+       "patterns": [
+        "FREN439+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
        "course_id": "FREN449"
       },
       {
-       "kind": "course",
-       "course_id": "FREN459"
+       "kind": "pool",
+       "patterns": [
+        "FREN459+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "FREN469"
+       "kind": "pool",
+       "patterns": [
+        "FREN469+"
+       ],
+       "n": 1
       },
       {
        "kind": "pool",
@@ -427,8 +442,11 @@
        "course_id": "FREN498"
       },
       {
-       "kind": "course",
-       "course_id": "FREN499"
+       "kind": "pool",
+       "patterns": [
+        "FREN499+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -525,12 +543,18 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "GERS439"
+       "kind": "pool",
+       "patterns": [
+        "GERS439+"
+       ],
+       "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "GERS449"
+       "kind": "pool",
+       "patterns": [
+        "GERS449+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -956,8 +980,11 @@
        "n": 1
       },
       {
-       "kind": "course",
-       "course_id": "RUSS439"
+       "kind": "pool",
+       "patterns": [
+        "RUSS439+"
+       ],
+       "n": 1
       },
       {
        "kind": "course",
@@ -1657,30 +1684,30 @@
      "kind": "pool",
      "patterns": [
       "PHPE3**",
-      "PHPE4**"
+      "PHPE4**",
+      "AASP499+",
+      "AAAS499+",
+      "COMM458+",
+      "COMM469+",
+      "HIST319+",
+      "HIST329+",
+      "HIST339+",
+      "HIST419+",
+      "HIST428+"
      ],
      "include": [
       "AASP301",
       "AAAS301",
       "AASP314",
-      "AASP499",
-      "AAAS499",
       "BMGT468Y",
       "COMM330",
-      "COMM458",
-      "COMM469",
       "ECON311",
       "ECON312",
       "GVPT409I",
       "GVPT439A",
-      "HIST319",
       "HIST326",
       "HIST328L",
-      "HIST329",
-      "HIST339",
       "HIST415",
-      "HIST419",
-      "HIST428",
       "HIST450",
       "HIST451",
       "PHIL338D",

@@ -39,6 +39,11 @@ def _assumed(courses):
 # only name MATH115. Only the planner assumes this; eligibility answers use the catalog's exact wording.
 _CALCULUS = ("MATH120", "MATH130", "MATH136", "MATH140")
 _COVERED = {**dict.fromkeys(("MATH107", "MATH113", "MATH115"), _CALCULUS), "MATH120": ("MATH130", "MATH136", "MATH140")}
+# Newer courses that took over from older ones still named in prerequisites. UMD gives credit for only one of each
+# pair ("Credit only granted for: ENAE324 or ENAE325"). A plan that relies on this says so.
+_REPLACED = {"MATH246": ("MATH243", "ENEE290"), "MATH240": ("MATH243", "ENEE290"), "MATH461": ("MATH243", "ENEE290"),
+             "ENAE324": ("ENAE325",), "ENAE311": ("ENAE410",), "ENAE414": ("ENAE310",), "ASTR121": ("ASTR232",)}
+_COVERED.update(_REPLACED)
 
 
 def _covered(course_id, have):
@@ -393,6 +398,29 @@ def _prereq_courses(node, have, courses, prefer=lambda cid: True):
         if o and all(cid in courses for cid in o):         # known branch so validate reports the failure
             return o
     return []
+
+
+def _evaluates(evaluator, cid, planned):
+    """Would the catalog's exact wording let someone with these courses in?"""
+    courses = [TakenCourse(course_id=x, grade=g) for x, g in planned.items()]
+    return evaluator.check(cid, StudentProfile(courses=courses)).status == "eligible"
+
+
+def _dead_end(cid, courses, have, seen=frozenset()):
+    """True if a course can't be reached because something it needs isn't in the catalog data."""
+    if cid in have or _covered(cid, have):
+        return False
+    if cid not in courses:
+        return True
+    if cid in seen or courses[cid].prereq_tree is None:
+        return False
+
+    def blocked(node):
+        if node.kind == "course":
+            return _dead_end(node.course_id, courses, have, seen | {cid})
+        parts = [blocked(ch) for ch in node.children if ch.kind != "other"]     # "ARAB304 or permission" waits on ARAB304
+        return bool(parts) and (any(parts) if node.kind == "all_of" else all(parts))
+    return blocked(courses[cid].prereq_tree)
 
 
 def _same_credit(course, other_id):
@@ -756,6 +784,13 @@ class Planner:
             if best is None:
                 break                                      # more courses a term wouldn't help
             _, caps, semesters, left = best
+        if left:                                           # still doesn't fit: start the longest chains first
+            full = dict.fromkeys(terms, MAX_MAJOR_COURSES_PER_TERM + 1)
+            for hold in (early, lambda cid, term: False):
+                sems, rest = self._schedule(profile, assumed, remaining, self._chains(remaining), terms, req, full, spread,
+                                            hold, strict=True)
+                if len(rest) < len(left):
+                    semesters, left = sems, rest
         semesters, gen_ed_issues = self._add_gen_eds(req, semesters, terms, dept, applies)
         short += gen_ed_issues
         plan = self.validate(profile, Plan(semesters=semesters), max_credits=req.max_credits_per_term)
@@ -767,11 +802,28 @@ class Planner:
         dropped += [Issue(severity="warning", code="RULE_UNVERIFIED", course_id=cid,
                           message=f"{cid} is needed but isn't in the catalog data, so it isn't in this plan")
                     for cid in wanted if cid not in self.courses]
+        dropped += self._stand_ins(plan, have)
         dropped += [Issue(severity="warning", code="RULE_UNVERIFIED", requirement_id=r.requirement_id,
                           message=f"This plan uses the option \"{p}\" for {r.name}. Other options are allowed too")
                     for r, p in choices]
         dropped += short
         return plan.model_copy(update={"issues": plan.issues + dropped})
+
+    def _stand_ins(self, plan, have):
+        """Notes for prerequisites this plan meets with a course's newer replacement."""
+        placed = [pc.course_id for s in plan.semesters for pc in s.courses]
+        done, used = {*have, *placed}, {}
+        for cid in placed:
+            course = self.courses.get(cid)
+            for old in sorted(_tree_courses(course.prereq_tree) if course and course.prereq_tree else ()):
+                new = next((n for n in _REPLACED.get(old, ()) if n in done), None)
+                planned = {x: "A+" for x in done if x != cid}
+                if new and old not in done and not _evaluates(self.evaluator, cid, planned):
+                    used.setdefault((new, old), []).append(cid)
+        return [Issue(severity="warning", code="RULE_UNVERIFIED",
+                      message=f"{new} stands in for {old} as a prerequisite of {', '.join(cids)}, because UMD gives credit for only one "
+                              "of them. Check with the department before registering")
+                for (new, old), cids in sorted(used.items())]
 
     def _why_not(self, cid, wanted):
         """" because ..." when a prerequisite is a course the catalog data doesn't have (often a new one)."""
@@ -872,13 +924,16 @@ class Planner:
                 while len(mine) > 1 and size(mine[:-1]) >= target:
                     mine.pop()
                 if size(mine) < target:
+                    base = {**grades, **dict.fromkeys(self._added(list(grades), grades, plannable), "A+")}
                     needs_upper = _needs_upper(_side(r)) and upper(_side(r)) < MINOR_UPPER_CREDITS
                     options = sorted((cid for cid, c in self.courses.items()
                                       if pool_matches(pool, cid) and cid not in grades and plannable(cid)
                                       and (cid in (pool.include or [])
+                                           or any(p.endswith("+") and pattern_matches(p, cid) for p in pool.patterns or [])
                                            or (c.credits_min >= 3 and not _IRREGULAR_RE.match(cid)))),
-                                     key=lambda cid: (cid[4] > "4", needs_upper and cid[4] < "3", _pool_order(pool, cid)[0],
-                                                      bool(_IRREGULAR_RE.match(cid)), extra(cid), -len(self.courses[cid].semesters_offered), cid))
+                                     key=lambda cid: (_dead_end(cid, self.courses, grades), cid[4] > "4",
+                                                      needs_upper and cid[4] < "3", _pool_order(pool, cid)[0],
+                                                      bool(_IRREGULAR_RE.match(cid)), len(self._added([cid], base, plannable)), len(cid) > 7, -len(self.courses[cid].semesters_offered), cid))
                     for cid in options:
                         if size(mine) >= target:
                             break
@@ -913,6 +968,40 @@ class Planner:
                                             "but UMD allows two. Ask the minor's advisor what can take the place of the others"))
         return issues
 
+    def _added(self, courses, have, plannable):
+        """Every prerequisite these courses would add to a plan that has `have`, and the prerequisites of those."""
+        out, queue = {}, list(courses)
+        while queue:
+            course = self.courses.get(queue.pop())
+            if course is None:
+                continue
+            planned = {**have, **dict.fromkeys(out, "A+")}
+            for pre in _prereq_courses(course.prereq_tree, planned, self.courses, plannable):
+                if pre in self.courses and pre not in out:
+                    out[pre] = "A+"
+                    queue.append(pre)
+        return list(out)
+
+    def _chains(self, courses):
+        """For each course, how many terms of later courses wait on it, one after another."""
+        after = {cid: [] for cid in courses}
+        for cid in courses:
+            tree = self.courses[cid].prereq_tree
+            for pre in _tree_courses(tree) if tree else ():
+                for x in {pre, *_REPLACED.get(pre, ())} & after.keys() - {cid}:
+                    after[x].append((cid, pre in _concurrent(tree)))
+        length = {}
+
+        def walk(cid, seen=()):
+            if cid in seen:
+                return 0
+            if cid not in length:
+                length[cid] = max((walk(n, (*seen, cid)) + (not together) for n, together in after[cid]), default=0)
+            return length[cid]
+        for cid in courses:
+            walk(cid)
+        return length
+
     def _too_early(self, profile, terms):
         """A test for courses to hold back: 400-level courses before junior year, and Professional Writing before
         there has been room for Academic Writing. Based on credits earned, at about 15 a term."""
@@ -921,15 +1010,20 @@ class Planner:
 
         def early(cid, term):
             tree = self.courses[cid].prereq_tree
+            if tree is None and cid[4] in "34":           # prerequisites unknown: not in the first two years
+                return standing[term] < 60
             wording = " ".join(_texts(tree)).lower() if tree else ""
             if "academic writing" in wording or "professional writing" in wording:
                 return standing[term] < 45
             return cid[4] == "4" and standing[term] < 45
         return early
 
-    def _schedule(self, profile, assumed, remaining, unlocks, terms, req, caps, dept, early=lambda cid, term: False):
+    def _schedule(self, profile, assumed, remaining, unlocks, terms, req, caps, dept, early=lambda cid, term: False,
+                  strict=False):
         """Place courses term by term, at most caps[term] courses in the major's department and
-        max_credits_per_term credits a term. Returns the semesters and the courses that didn't fit before graduation."""
+        max_credits_per_term credits a term. Returns the semesters and the courses that didn't fit before graduation.
+        strict goes back to the top of the ranking after every pick, so a course that only waited on a corequisite
+        gets its place before less urgent ones."""
         semesters, assumed, remaining = [], list(assumed), list(remaining)
         for term in terms:
             done = {cid: t.grade for cid, t in _best_attempts(assumed).items()}
@@ -941,7 +1035,10 @@ class Planner:
             if term == terms[0] and self.gen_ed and "FSAW" in self._gen_ed_needs(profile, []).missing_codes():
                 limit = max(limit - 3, 12)                # room for Academic Writing in the first term
             # Two passes: the second adds courses that may be taken alongside one just chosen.
-            for rank, _, cid in ranked + ranked:
+            order, at = ranked if strict else ranked + ranked, 0
+            while at < len(order):
+                rank, _, cid = order[at]
+                at += 1
                 if any(pc.course_id == cid for pc in chosen):
                     continue
                 snapshot = StudentProfile(courses=assumed + _together(pc.course_id for pc in chosen),
@@ -955,7 +1052,8 @@ class Planner:
                         res = self._check(cid, self._with(assumed, profile, chosen, [partner]))
                 # Permission, a condition about the student, or a catalog note code can't read. The course
                 # is still planned once its prerequisite courses are done, and validate warns about it.
-                only_permission = (res.status == "unknown"
+                # So is a course whose prerequisites aren't published yet, which `early` keeps out of the first years.
+                only_permission = course.prereq_tree is None or (res.status == "unknown"
                                    and all(b.kind in ("permission_required", "restriction") for b in res.blockers))
                 if res.status != "eligible" and not only_permission:
                     continue                    # an unparsed prerequisite is never planned
@@ -973,6 +1071,8 @@ class Planner:
                     chosen.append(PlannedCourse(course_id=partner, credits=other.credits_min,
                                                 offering_confirmed=term in other.semesters_offered))
                     total += other.credits_min
+                if strict:
+                    at = 0
             if chosen:
                 semesters.append(PlannedSemester(term=term, label=_label(term), courses=chosen))
                 placed = {pc.course_id for pc in chosen}

@@ -39,7 +39,6 @@
        "kind": "pool",
        "include": [
         "CCJS310",
-        "CCJS318",
         "CCJS321",
         "CCJS325",
         "CCJS330",
@@ -50,16 +49,19 @@
         "CCJS360",
         "CCJS370",
         "CCJS405",
-        "CCJS418",
-        "CCJS428",
         "CCJS432",
         "CCJS440",
         "CCJS453",
-        "CCJS461",
-        "CCJS498"
+        "CCJS461"
        ],
        "credits": 9.0,
-       "label": "Electives. Complete 9 credits."
+       "label": "Electives. Complete 9 credits.",
+       "patterns": [
+        "CCJS318+",
+        "CCJS418+",
+        "CCJS428+",
+        "CCJS498+"
+       ]
       }
      ]
     },

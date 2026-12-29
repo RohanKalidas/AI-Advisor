@@ -2621,6 +2621,31 @@
      }
     ]
    }
+  },
+  "A-WIHE-REQ": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "ANSC252"
+       },
+       {
+        "kind": "course",
+        "course_id": "ENST252"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "ANSC201"
+     }
+    ]
+   },
+   "gap": "the audit says ENST252, which isn't in the catalog; ANSC252 (Diseases of Wildlife) is, so it's probably a typo"
   }
  },
  "text_only": {
@@ -3003,7 +3028,8 @@
     [
      "EDEC-TRK2"
     ]
-   ]
+   ],
+   "overlap": true
   },
   {
    "id": "EDSS-TRACK",

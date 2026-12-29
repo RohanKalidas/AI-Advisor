@@ -18,7 +18,6 @@
      "include": [
       "ENGL461",
       "ENGL487",
-      "ENGL488",
       "ENGL489T",
       "ENGL491",
       "ENGL492",
@@ -26,7 +25,10 @@
       "ENGL494"
      ],
      "credits": 3.0,
-     "label": "Complete one 400-level Course"
+     "label": "Complete one 400-level Course",
+     "patterns": [
+      "ENGL488+"
+     ]
     },
     {
      "kind": "all_of",
@@ -102,8 +104,11 @@
          "course_id": "ENGL487"
         },
         {
-         "kind": "course",
-         "course_id": "ENGL488"
+         "kind": "pool",
+         "patterns": [
+          "ENGL488+"
+         ],
+         "n": 1
         },
         {
          "kind": "course",

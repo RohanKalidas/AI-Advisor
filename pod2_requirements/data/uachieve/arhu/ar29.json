@@ -19,8 +19,11 @@
      "label": "Complete three credits from ISRL342 or HIST376 with a grade of C- or higher."
     },
     {
-     "kind": "course",
-     "course_id": "ISRL448",
+     "kind": "pool",
+     "patterns": [
+      "ISRL448+"
+     ],
+     "n": 1,
      "min_grade": "C-",
      "label": "Complete ISRL 448* with a grade of C- or higher."
     }
