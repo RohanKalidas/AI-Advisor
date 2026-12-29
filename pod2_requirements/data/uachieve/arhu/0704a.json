@@ -1636,8 +1636,29 @@
      "label": "Complete One English Elective"
     },
     {
-     "kind": "text",
-     "text": "MATH115 or higher (1 course). MATH141 would count, but the audit didn't list the other choices.",
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH115"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141"
+      },
+      {
+       "kind": "text",
+       "text": "a higher math course"
+      }
+     ],
      "label": "MATH115 or higher"
     },
     {

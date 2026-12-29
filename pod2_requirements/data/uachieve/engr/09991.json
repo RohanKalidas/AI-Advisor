@@ -318,28 +318,138 @@
      "kind": "all_of",
      "children": [
       {
-       "kind": "text",
-       "text": "Category A: Mathematics and Basic Sciences (6 credits)",
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "include": [
+          "MATH241",
+          "MATH401",
+          "MATH402",
+          "MATH403",
+          "MATH405",
+          "MATH406",
+          "MATH410",
+          "MATH411",
+          "MATH423",
+          "MATH461",
+          "MATH462",
+          "MATH463",
+          "MATH464",
+          "CMSC456",
+          "CMSC460",
+          "CMSC466",
+          "CMSC475",
+          "PHYS270",
+          "PHYS271",
+          "PHYS420"
+         ],
+         "credits": 6,
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "At least 3 of the Category A credits must be at the 400 level."
+        }
+       ],
        "label": "Category A: Mathematics and Basic Sciences"
       },
       {
-       "kind": "text",
-       "text": "Category B: Computer Science Theory and Applications (3 credits)",
+       "kind": "pool",
+       "include": [
+        "CMSC414",
+        "CMSC416",
+        "CMSC417",
+        "CMSC420",
+        "CMSC421",
+        "CMSC422",
+        "CMSC423",
+        "CMSC424",
+        "CMSC425",
+        "CMSC426",
+        "CMSC427",
+        "CMSC430",
+        "CMSC433",
+        "CMSC434",
+        "CMSC436",
+        "CMSC451",
+        "CMSC452",
+        "CMSC457",
+        "CMSC460",
+        "CMSC466",
+        "CMSC474",
+        "CMSC475"
+       ],
+       "credits": 3,
+       "min_grade": "C-",
        "label": "Category B: Computer Science Theory and Applications"
       },
       {
-       "kind": "text",
-       "text": "Category C: Electrical Engineering Theory and Applications (6 credits)",
+       "kind": "pool",
+       "include": [
+        "ENEE322",
+        "ENEE323",
+        "ENEE382",
+        "ENEE411",
+        "ENEE413",
+        "ENEE420",
+        "ENEE425",
+        "ENEE426",
+        "ENEE429Z",
+        "ENEE435",
+        "ENEE436",
+        "ENEE439G",
+        "ENEE440",
+        "ENEE452",
+        "ENEE457",
+        "ENEE459C",
+        "ENEE459P",
+        "ENEE460",
+        "ENEE464",
+        "ENEE474",
+        "ENEE475",
+        "ENEE476",
+        "ENEE484",
+        "ENEE491",
+        "ENEE492"
+       ],
+       "credits": 6,
+       "min_grade": "C-",
        "label": "Category C: Electrical Engineering Theory and Applications"
       },
       {
-       "kind": "text",
-       "text": "Category D: Advanced Laboratory (2 credits)",
+       "kind": "pool",
+       "include": [
+        "ENEE415",
+        "ENEE416",
+        "ENEE427",
+        "ENEE445",
+        "ENEE459B",
+        "ENEE459L",
+        "ENEE461",
+        "ENEE473",
+        "ENEE493"
+       ],
+       "credits": 2,
+       "min_grade": "C-",
        "label": "Category D: Advanced Laboratory"
       },
       {
-       "kind": "text",
-       "text": "Category E: Capstone Design (3 credits)",
+       "kind": "pool",
+       "include": [
+        "ENEE408A",
+        "ENEE408C",
+        "ENEE408D",
+        "ENEE408I",
+        "ENEE408J",
+        "ENEE408M",
+        "ENEE408N",
+        "ENEE408V",
+        "ENEE408W",
+        "CMSC435"
+       ],
+       "credits": 3,
+       "min_grade": "C-",
        "label": "Category E: Capstone Design"
       },
       {

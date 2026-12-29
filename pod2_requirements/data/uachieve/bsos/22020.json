@@ -155,8 +155,53 @@
   "program": "Anthropology-B-A-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "text",
-   "text": "Complete 1 Quantitative Skills course (1 course). MATH141 would count, but the audit didn't list the other choices.",
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MATH107",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "STAT100",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOM301",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ECON201",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ECON321",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOG306",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "PSYC200",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "QMMS251",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "text",
+     "text": "a math course above MATH107"
+    }
+   ],
    "label": "Complete 1 Quantitative Skills course"
   },
   "source_url": "https://uachieve.umd.edu/",

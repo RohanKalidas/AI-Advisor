@@ -49,12 +49,18 @@
      "children": [
       {
        "kind": "course",
-       "course_id": "MATH140",
+       "course_id": "MATH120",
        "min_grade": "C-"
       },
       {
-       "kind": "text",
-       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+       "kind": "course",
+       "course_id": "MATH136",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
       }
      ],
      "label": "Complete 1 Calculus course with a grade of C- or higher"

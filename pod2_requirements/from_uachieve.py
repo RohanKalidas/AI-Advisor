@@ -31,6 +31,7 @@ FIXES = json.loads((ROOT / "pod2_requirements" / "uachieve_fixes.json").read_tex
 SOURCE = "https://uachieve.umd.edu/"
 
 COURSE = re.compile(r"^[A-Z]{4}\d{3}[A-Z]{0,2}$")
+MINOR = re.compile(r"(?:Minor|Cert)", re.I)
 HIDDEN = "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
 # Introductory courses worth planning when an audit only shows that they count.
 EVERYDAY = {"MATH140", "MATH141", "CHEM131", "CHEM132", "CMSC131", "STAT100"}
@@ -295,6 +296,7 @@ def _ids(node):
 def named_in(title):
     """Courses a title names: "MATH120, 136 or 140 with a C-" -> MATH120, MATH136, MATH140."""
     out, dept = [], None
+    title = re.sub(r"\b([A-Z]{4})?\s?\d{3}\s?-\s?\d{3}\b", lambda m: m[1] or "", title)     # "JOUR321-389" is a range
     for m in re.finditer(r"\b([A-Z]{4})\s?(\d{3}[A-Z]?)\b|(?<![\d.-])(\d{3}[A-Z]?)\b(?![\s-]*(?:level|credit))", re.sub(r"\d{3}(?=[\s-]*[Ll]evel)", "level", title)):
         if m[1]:
             dept = m[1]
@@ -369,6 +371,7 @@ class Audit:
         if fix:
             info["rule"] = _with_grade(fix["rule"], grade)
             info["label"] = fix.get("label", label)
+            info["gap"] = fix.get("gap")
             return info
         cell = el.select_one(".selectcourses .fromcourselist")
         tokens = _tokens(cell, self.term // 100) if cell else []
@@ -392,7 +395,7 @@ class Audit:
             swaps = FIXES["courses"].get(self.code, {})
             sets = [have] if used == 1 and len(have) > 1 else [[c] for c in have]   # CHEM131 with its lab is one set
             known = [_group("all_of", [_course(c, grade) for c in s]) for s in sets] if used > 0 else []
-            certain = n == 1 or SEQUENCE.match(pseudo) or set(have) <= set(named_in(title))
+            certain = n == 1 or pseudo in FIXES["certain"] or SEQUENCE.match(pseudo) or set(have) <= set(named_in(title))
             if not certain and n >= len(known) + len(atoms):       # they'd read as required, and they're only one choice
                 known = [_group("any_of", [k, {"kind": "text", "text": HIDDEN}]) for k in known]
             known = [_group("any_of", [_course(c, grade) for c in swaps[s[0]] + s]) if s[0] in swaps else k
@@ -470,6 +473,9 @@ class Audit:
         gpa = re.search(r"GPA", name)
         if gpa:
             return None
+        if name in FIXES["requirements"]:
+            fix = FIXES["requirements"][name]
+            return self.record(name, title, fix["rule"], gap=fix.get("gap"))
         if name in FIXES["text_only"]:
             self.gaps.append((title, FIXES["text_only"][name]))
             return self.record(name, title, {"kind": "text", "text": FIXES["text_only"][name]})
@@ -565,7 +571,7 @@ class Audit:
         for el in self.page.select(".requirement"):
             cats = [c for c in el["class"] if c.startswith("category")]
             name = el.get("rname", "")
-            if (cats and cats[0] != "category_Major") or name in FIXES["skip"]:
+            if (cats and cats[0] not in ("category_Major", "category_Minor", "category_Certificate")) or name in FIXES["skip"]:
                 if name not in FIXES["also"]:
                     continue
             rec = self.requirement(el)
@@ -589,6 +595,7 @@ class Audit:
                 label = re.sub(r"\s*\((?:minimum|must|choose).*?\)", "", by_name[opt[0]]["title"], flags=re.I)
                 label = re.sub(r"\s*Complete \d+ .*", "", label).strip(" :-")
                 nodes.append({"kind": "all_of", "label": label[:90], "children": parts})
+            nodes += [{"kind": "text", **x} for x in t.get("extra", [])]
             used = {m for opt in t["options"] for m in opt}
             pick = t.get("n", 1)
             rule = {"kind": "any_of", "children": nodes} if pick == 1 else {"kind": "n_of", "n": pick, "children": nodes}
@@ -677,16 +684,24 @@ def main(folders):
             programs[code] = {**entry, "programs": programs[seen[body]]["programs"]}
             continue
         seen[body] = code
-        program = _slug(name) + "-major"
+        kind = "minor" if MINOR.match(a.meta.get("program", "")) or re.fullmatch(r"[A-Z]{2}\d\d", code) else "major"
+        name = re.sub(r"^Minor - |^Cert(?:ificate)? - |\s+Minor$", "", name)
+        cert = " Certificate" if a.meta.get("program", "").lower().startswith("cert") else ""
+        name += cert
+        program = f"{_slug(name)}-{kind}"
+        if any(program in e["programs"] for e in programs.values()):    # two colleges have a Middle East Studies minor
+            name, program = f"{name} ({a.college})", f"{_slug(name)}-{a.college}-{kind}"
+        entry["name"] = name
         year = a.term // 100 - (1 if a.term % 100 < 8 else 0)
         recs, used = [], set()
         for r in sorted(a.recs, key=lambda r: not r["overlap"]):   # shared ones first: see test_requirements_data
-            rid = f"{_slug(name)}-{_slug(_short(r['title'], r['rname']))}".lower()    # students see this on the source
+            rid = f"{_slug(name)}{'-minor' if kind == 'minor' and not cert else ''}-{_slug(_short(r['title'], r['rname']))}".lower()    # students see this on the source
             while rid in used:
                 rid += "-2"
             used.add(rid)
             recs.append({"requirement_id": rid,
-                         "name": f"{name}: {r['title'][:120] or r['rname']}", "category": "major", "program": program,
+                         "name": f"{name}{' minor' if kind == 'minor' and not cert else ''}: {r['title'][:120] or r['rname']}",
+                         "category": kind, "program": program,
                          "catalog_year": year, "rule": r["rule"], "source_url": SOURCE, "verified": False,
                          "allow_overlap": r["overlap"]})
         folder = OUT / a.college.lower()

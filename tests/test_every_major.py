@@ -151,6 +151,28 @@ def test_first_year_looks_like_a_first_year():
         assert not ({"MATH113", "MATH115"} & set(ids) and "MATH140" in ids), ids
 
 
+def test_journalism_needs_statistics_and_an_option():
+    ids = set(_ids(_plan(["Journalism-Broadcast-News-major"])))
+    statistics = {"BIOM301", "BMGT230", "CCJS200", "ECON230", "ECON321", "EDMS451", "GEOG306", "INST314", "JOUR405",
+                  "PLCY304", "PSYC200", "QMMS251", "SOCY201", "STAT400"}
+    assert ids & statistics and any(x.startswith("CMSC1") for x in ids), ids
+
+
+def test_no_graduate_courses():
+    for programs in MAJORS:
+        assert not [x for x in _ids(_plan(programs)) if x[4] > "4" and programs[0] != "MATH-major"], programs
+
+
+def test_a_shared_course_goes_where_it_is_needed():
+    """ENSP306 or ENSP330 meets the first requirement; only ENSP306 meets the second."""
+    pool = lambda *x: c.RuleNode(kind="pool", include=list(x), n=1)
+    reqs = [_req(pool("ENSP306", "ENSP330"), id="either", verified=True, verified_on="2026-12-28"),
+            _req(pool("ENSP306"), id="only", verified=True, verified_on="2026-12-28")]
+    done = c.StudentProfile(programs=["X-major"], courses=[c.TakenCourse(course_id=x, grade="A", credits=3) for x in ("ENSP306", "ENSP330")])
+    plan = Planner([_course("ENSP306"), _course("ENSP330")], reqs).validate(done, c.Plan())
+    assert set(plan.requirement_status.values()) == {"satisfied"}
+
+
 def test_two_labs_means_two_labs():
     labs = [c.RuleNode(kind="any_of", children=[c.RuleNode(kind="course", course_id=x) for x in ("BSCI330", "BSCI333", "BSCI337")])
             for _ in range(2)]
@@ -196,6 +218,7 @@ def test_choosing():
 def test_titles():
     assert named_in("MATH120, 136 or 140 with a grade of C- or higher") == ["MATH120", "MATH136", "MATH140"]
     assert named_in("Complete 3 ECON 400 Level Approved Courses") == []
+    assert named_in("6 credits from JOUR321-389, JOUR410-469, 470-479") == []     # ranges, not three courses
 
 
 AUDIT = """<!-- {"college": "TEST", "program": "Testing - 9999Z", "value": "9999Z"} -->
@@ -217,6 +240,11 @@ AUDIT = """<!-- {"college": "TEST", "program": "Testing - 9999Z", "value": "9999
  </div>
  <div class="requirement category_Gen_Education" rname="GENED"><div class="reqTitle">Gen Ed</div></div>
 </div>"""
+
+
+def test_a_minor():
+    page = AUDIT.replace("Testing - 9999Z", "Minor: Testing - TT01").replace("9999Z", "TT01").replace("category_Major", "category_Minor")
+    assert len(Audit(page, {}).requirements()) == 1
 
 
 def test_a_whole_audit():

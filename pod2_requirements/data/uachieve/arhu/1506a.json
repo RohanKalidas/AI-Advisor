@@ -1631,8 +1631,41 @@
      "label": "INTRO TO COMM INQUIRY REQUIREMENT"
     },
     {
-     "kind": "text",
-     "text": "STATISTICAL ANALYSIS REQUIREMENT (1 course). STAT400 would count, but the audit didn't list the other choices.",
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT100"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT230"
+      },
+      {
+       "kind": "course",
+       "course_id": "CCJS200"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDMS451"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC200"
+      },
+      {
+       "kind": "course",
+       "course_id": "QMMS251"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY201"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT400"
+      }
+     ],
      "label": "STATISTICAL ANALYSIS REQUIREMENT"
     }
    ]

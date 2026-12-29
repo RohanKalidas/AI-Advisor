@@ -13,8 +13,50 @@
      "label": "Secondary Education: World Language Requirements Chinese",
      "children": [
       {
-       "kind": "text",
-       "text": "Secondary Education: World Language Requirements Chinese"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "patterns": [
+          "CHIN2**"
+         ],
+         "credits": 6,
+         "label": "Intermediate courses"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "CHIN3**",
+          "CHIN4**"
+         ],
+         "credits": 15,
+         "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "CHIN4**"
+         ],
+         "credits": 6,
+         "label": "Literature at the 400 level"
+        },
+        {
+         "kind": "text",
+         "text": "Reading strategies (3 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Culture and civilization (6 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+        },
+        {
+         "kind": "text",
+         "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+        }
+       ]
       }
      ]
     },
@@ -23,8 +65,50 @@
      "label": "Secondary Education: World Language Requirements French",
      "children": [
       {
-       "kind": "text",
-       "text": "Secondary Education: World Language Requirements French"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "patterns": [
+          "FREN2**"
+         ],
+         "credits": 6,
+         "label": "Intermediate courses"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "FREN3**",
+          "FREN4**"
+         ],
+         "credits": 15,
+         "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "FREN4**"
+         ],
+         "credits": 6,
+         "label": "Literature at the 400 level"
+        },
+        {
+         "kind": "text",
+         "text": "Reading strategies (3 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Culture and civilization (6 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+        },
+        {
+         "kind": "text",
+         "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+        }
+       ]
       }
      ]
     },
@@ -33,8 +117,50 @@
      "label": "Secondary Education: World Language Requirements German",
      "children": [
       {
-       "kind": "text",
-       "text": "Secondary Education: World Language Requirements German"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "patterns": [
+          "GERS2**"
+         ],
+         "credits": 6,
+         "label": "Intermediate courses"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "GERS3**",
+          "GERS4**"
+         ],
+         "credits": 15,
+         "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "GERS4**"
+         ],
+         "credits": 6,
+         "label": "Literature at the 400 level"
+        },
+        {
+         "kind": "text",
+         "text": "Reading strategies (3 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Culture and civilization (6 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+        },
+        {
+         "kind": "text",
+         "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+        }
+       ]
       }
      ]
     },
@@ -43,8 +169,50 @@
      "label": "Secondary Education: World Language Requirements Italian",
      "children": [
       {
-       "kind": "text",
-       "text": "Secondary Education: World Language Requirements Italian"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "patterns": [
+          "ITAL2**"
+         ],
+         "credits": 6,
+         "label": "Intermediate courses"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "ITAL3**",
+          "ITAL4**"
+         ],
+         "credits": 15,
+         "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "ITAL4**"
+         ],
+         "credits": 6,
+         "label": "Literature at the 400 level"
+        },
+        {
+         "kind": "text",
+         "text": "Reading strategies (3 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Culture and civilization (6 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+        },
+        {
+         "kind": "text",
+         "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+        }
+       ]
       }
      ]
     },
@@ -53,8 +221,50 @@
      "label": "Secondary Education: World Language Requirements Latin",
      "children": [
       {
-       "kind": "text",
-       "text": "Secondary Education: World Language Requirements Latin"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "patterns": [
+          "LATN2**"
+         ],
+         "credits": 6,
+         "label": "Intermediate courses"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "LATN3**",
+          "LATN4**"
+         ],
+         "credits": 15,
+         "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "LATN4**"
+         ],
+         "credits": 6,
+         "label": "Literature at the 400 level"
+        },
+        {
+         "kind": "text",
+         "text": "Reading strategies (3 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Culture and civilization (6 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+        },
+        {
+         "kind": "text",
+         "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+        }
+       ]
       }
      ]
     },
@@ -63,8 +273,50 @@
      "label": "Secondary Education: World Language Requirements Russian",
      "children": [
       {
-       "kind": "text",
-       "text": "Secondary Education: World Language Requirements Russian"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "patterns": [
+          "RUSS2**"
+         ],
+         "credits": 6,
+         "label": "Intermediate courses"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "RUSS3**",
+          "RUSS4**"
+         ],
+         "credits": 15,
+         "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "RUSS4**"
+         ],
+         "credits": 6,
+         "label": "Literature at the 400 level"
+        },
+        {
+         "kind": "text",
+         "text": "Reading strategies (3 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Culture and civilization (6 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+        },
+        {
+         "kind": "text",
+         "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+        }
+       ]
       }
      ]
     },
@@ -73,8 +325,50 @@
      "label": "Secondary Education: World Language Requirements Spanish",
      "children": [
       {
-       "kind": "text",
-       "text": "Secondary Education: World Language Requirements Spanish"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "patterns": [
+          "SPAN2**"
+         ],
+         "credits": 6,
+         "label": "Intermediate courses"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "SPAN3**",
+          "SPAN4**"
+         ],
+         "credits": 15,
+         "label": "Grammar and composition (6 credits), literature survey (6) and conversation (3)"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "SPAN4**"
+         ],
+         "credits": 6,
+         "label": "Literature at the 400 level"
+        },
+        {
+         "kind": "text",
+         "text": "Reading strategies (3 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Culture and civilization (6 credits)."
+        },
+        {
+         "kind": "text",
+         "text": "Applied or introductory linguistics (3 credits); LING200 may count."
+        },
+        {
+         "kind": "text",
+         "text": "At least 9 credits in a supporting area, approved by a World Language advisor."
+        }
+       ]
       }
      ]
     }

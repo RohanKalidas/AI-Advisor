@@ -81,8 +81,39 @@
        "label": "Physics"
       },
       {
-       "kind": "text",
-       "text": "Math & Statistics (6 credits). MATH140 and STAT400 would count, but the audit didn't list the other choices.",
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH120"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH140"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ENST321"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOG306"
+          },
+          {
+           "kind": "course",
+           "course_id": "STAT400"
+          }
+         ]
+        }
+       ],
        "label": "Math & Statistics"
       },
       {

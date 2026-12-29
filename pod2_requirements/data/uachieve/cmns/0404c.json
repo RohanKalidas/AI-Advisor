@@ -874,8 +874,29 @@
      "label": "Biochemistry OR Biochemistry of Physiology"
     },
     {
-     "kind": "text",
-     "text": "2) Quantitative Course (1 course). MATH240 would count, but the audit didn't list the other choices.",
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BIOM301"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI374"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT400"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT464"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH240"
+      }
+     ],
      "label": "Quantitative Course"
     },
     {
