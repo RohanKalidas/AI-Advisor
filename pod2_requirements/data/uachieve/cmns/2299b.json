@@ -6,16 +6,46 @@
   "program": "ENSP-Biodiversity-and-Conservation-Biology-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "n_of",
-   "n": 5,
+   "kind": "all_of",
    "children": [
     {
-     "kind": "course",
-     "course_id": "CHEM131"
-    },
-    {
-     "kind": "course",
-     "course_id": "CHEM132"
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM135"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM146"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM136"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM177"
+        }
+       ]
+      }
+     ]
     },
     {
      "kind": "course",
@@ -37,30 +67,17 @@
        "children": [
         {
          "kind": "course",
-         "course_id": "BSCI180"
+         "course_id": "BSCI161"
         },
         {
          "kind": "course",
-         "course_id": "BSCI161"
+         "course_id": "BSCI180"
         }
        ]
       },
       {
        "kind": "course",
        "course_id": "BSCI160"
-      }
-     ]
-    },
-    {
-     "kind": "any_of",
-     "children": [
-      {
-       "kind": "course",
-       "course_id": "BSCI160"
-      },
-      {
-       "kind": "course",
-       "course_id": "BSCI106"
       }
      ]
     }
@@ -344,8 +361,21 @@
      "label": "Complete the following courses"
     },
     {
-     "kind": "course",
-     "course_id": "MATH141",
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH141"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH121"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH135"
+      }
+     ],
      "label": "Calculus II"
     }
    ]

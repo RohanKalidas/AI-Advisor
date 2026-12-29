@@ -94,6 +94,8 @@ Each run rewrites `data/uachieve/`, so the folder must hold the majors and the m
   files in `data/uachieve/` are overwritten.
 - **Hidden lists:** an audit doesn't show the other choices for a requirement its student already met. Pass a second
   folder of audits from a student with fewer credits and the fuller version of each major is used.
+- **Halfway students:** tests also build a student two years into each major and check that the plan covers only what's
+  left. "What do I still need for my major?" is answered by code (`Planner.progress`), not the LLM.
 - **Minors:** students pick up to two in the sidebar (`GET /minors`), and the plan covers them with the major. UMD lets
   a major and a minor share two courses, so the planner warns when a plan shares more.
 - **Courses that aren't on a schedule yet** (new ones, mostly) are in

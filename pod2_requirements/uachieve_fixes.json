@@ -51,7 +51,19 @@
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/hearing-speech-sciences/hearing-speech-sciences-major/",
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/philosophy/philosophy-major/",
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/linguistics/linguistics-major/",
-  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/english-language-literature/english-major/"
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/english-language-literature/english-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/animal-sciences/animal-sciences-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/plant-sciences-landscape-architecture/agricultural-science-technology-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/agricultural-resource-economics/agricultural-resource-economics-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/nutrition-food-science/nutrition-food-science-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/environmental-science-technology/environmental-science-technology-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/theatre-dance-performance-studies/dance-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/theatre-dance-performance-studies/theatre-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/art/art-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/music/music-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/elementary-education-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/human-development-quantitative-methodology/early-childhood-special-education-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/counseling-higher-special-education/elementary-middle-special-education-major/"
  ],
  "lists": {
   "A-BMGT-LLCR-1": {
@@ -3836,15 +3848,6 @@
     "credits": 12
    }
   },
-  "A-LNGK-MAJ1-2": {
-   "rule": {
-    "kind": "pool",
-    "patterns": [
-     "LATN***"
-    ],
-    "credits": 12
-   }
-  },
   "A-JAPN-ELEC-3": {
    "rule": {
     "kind": "pool",
@@ -4343,14 +4346,1035 @@
     "credits": 9
    },
    "gap": "the list is from the catalog; BSCI160 and BSCI170 go with BSCI180, and GEOL100 with GEOL110"
+  },
+  "A-EQUI-MAJ1-1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "ANSC220"
+     },
+     {
+      "kind": "course",
+      "course_id": "ANSC232"
+     },
+     {
+      "kind": "course",
+      "course_id": "ANSC315"
+     },
+     {
+      "kind": "course",
+      "course_id": "ANSC330"
+     },
+     {
+      "kind": "course",
+      "course_id": "ANSC446"
+     },
+     {
+      "kind": "course",
+      "course_id": "ANSC447"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "AREC306"
+       },
+       {
+        "kind": "course",
+        "course_id": "ANSC270"
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "BSCI161"
+         },
+         {
+          "kind": "course",
+          "course_id": "BSCI180"
+         }
+        ]
+       },
+       {
+        "kind": "course",
+        "course_id": "BSCI160"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM231"
+       },
+       {
+        "kind": "course",
+        "course_id": "PLSC275"
+       },
+       {
+        "kind": "course",
+        "course_id": "AGST275"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-LABA-MAJ1-1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "ANSC260"
+     },
+     {
+      "kind": "course",
+      "course_id": "ANSC340"
+     },
+     {
+      "kind": "course",
+      "course_id": "ANSC437"
+     },
+     {
+      "kind": "course",
+      "course_id": "ANSC446"
+     },
+     {
+      "kind": "course",
+      "course_id": "ANSC447"
+     },
+     {
+      "kind": "course",
+      "course_id": "ANSC453"
+     },
+     {
+      "kind": "course",
+      "course_id": "ANSC455"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "BSCI161"
+         },
+         {
+          "kind": "course",
+          "course_id": "BSCI180"
+         }
+        ]
+       },
+       {
+        "kind": "course",
+        "course_id": "BSCI160"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM231"
+       },
+       {
+        "kind": "course",
+        "course_id": "PLSC275"
+       },
+       {
+        "kind": "course",
+        "course_id": "AGST275"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-ENST-CONA-C": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH121"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH141"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "ENST281"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENST481"
+     }
+    ]
+   }
+  },
+  "A-NFSC-MAJ1-1@1306H": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "NFSC100"
+     },
+     {
+      "kind": "course",
+      "course_id": "NFSC112"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "BSCI171"
+         },
+         {
+          "kind": "course",
+          "course_id": "BSCI180"
+         }
+        ]
+       },
+       {
+        "kind": "course",
+        "course_id": "BSCI170"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "BSCI223"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "CHEM131"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM135"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM146"
+         }
+        ]
+       },
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "CHEM132"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM136"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM177"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM231"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM232"
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM241"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM242"
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHEM271"
+       },
+       {
+        "kind": "course",
+        "course_id": "CHEM272"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH120"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH140"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-PHYS-BIO-1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "BSCI171"
+         },
+         {
+          "kind": "course",
+          "course_id": "BSCI180"
+         }
+        ]
+       },
+       {
+        "kind": "course",
+        "course_id": "BSCI170"
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "CHEM131"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM135"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM146"
+         }
+        ]
+       },
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "CHEM132"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM136"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM177"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM231"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM232"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM241"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM242"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM271"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM272"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "BSCI331"
+         },
+         {
+          "kind": "course",
+          "course_id": "BSCI332"
+         }
+        ]
+       },
+       {
+        "kind": "course",
+        "course_id": "BSCI330"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "BCHM461"
+     },
+     {
+      "kind": "course",
+      "course_id": "PHYS313"
+     },
+     {
+      "kind": "course",
+      "course_id": "PHYS371"
+     },
+     {
+      "kind": "course",
+      "course_id": "PHYS404"
+     },
+     {
+      "kind": "course",
+      "course_id": "PHYS483"
+     }
+    ]
+   }
+  },
+  "A-ENSP-CORL-4": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "CHEM131"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM135"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM146"
+         }
+        ]
+       },
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "CHEM132"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM136"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM177"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "BSCI161"
+         },
+         {
+          "kind": "course",
+          "course_id": "BSCI180"
+         }
+        ]
+       },
+       {
+        "kind": "course",
+        "course_id": "BSCI160"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "ENST200"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "GEOG201"
+         },
+         {
+          "kind": "course",
+          "course_id": "GEOG211"
+         }
+        ]
+       },
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "GEOL100"
+         },
+         {
+          "kind": "course",
+          "course_id": "GEOL110"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-ENSP-PREQ-1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "CHEM131"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM135"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM146"
+         }
+        ]
+       },
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "CHEM132"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM136"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM177"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENSP101"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENSP102"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "BSCI161"
+         },
+         {
+          "kind": "course",
+          "course_id": "BSCI180"
+         }
+        ]
+       },
+       {
+        "kind": "course",
+        "course_id": "BSCI160"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-AREC-FOUND2": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "STAT100"
+       },
+       {
+        "kind": "course",
+        "course_id": "DATA100"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH107"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "BMGT230"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON230"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-AREC-FOUND3": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "STAT400"
+     },
+     {
+      "kind": "course",
+      "course_id": "DATA400"
+     }
+    ]
+   }
+  },
+  "A-PIAN-MAJ2-1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MUSC150"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC151"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC250"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC251"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC260"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC360"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC361"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC450"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC467"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC490"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC492"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "MUSC4**"
+      ],
+      "n": 1,
+      "label": "400-level music history elective"
+     }
+    ]
+   }
+  },
+  "A-STRG-MAJ2-1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MUSC102"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC103"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC150"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC151"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC250"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC251"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC260"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC360"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC361"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC446"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC450"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC490"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC400S"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "MUSC4**"
+      ],
+      "n": 1,
+      "label": "400-level music history elective"
+     }
+    ]
+   }
+  },
+  "A-WNPR-MAJ2-1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MUSC102"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC103"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC150"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC151"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC250"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC251"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC260"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC360"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC361"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC444"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC450"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC490"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC448W"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "MUSC4**"
+      ],
+      "n": 1,
+      "label": "400-level music history elective"
+     }
+    ]
+   }
+  },
+  "A-VOIC-MAJ2-1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MUSC102"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC103"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC150"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC151"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC202"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC250"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC251"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC260"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC360"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC361"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC443"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC450"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC490"
+     },
+     {
+      "kind": "course",
+      "course_id": "MUSC400V"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "MUSC4**"
+      ],
+      "n": 1,
+      "label": "400-level music history elective"
+     }
+    ]
+   }
+  },
+  "A-EDMI-PROF-1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "EDSP401"
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL413",
+      "min_grade": "B-"
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL420"
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL423"
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL441"
+     },
+     {
+      "kind": "pool",
+      "patterns": [
+       "TLPL478+"
+      ],
+      "n": 1
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL479E"
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL481"
+     }
+    ]
+   }
+  },
+  "A-DANC-EDUC": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "patterns": [
+       "DANC338+"
+      ],
+      "n": 1
+     },
+     {
+      "kind": "course",
+      "course_id": "DANC371"
+     },
+     {
+      "kind": "course",
+      "course_id": "DANC405"
+     },
+     {
+      "kind": "course",
+      "course_id": "DANC466"
+     },
+     {
+      "kind": "course",
+      "course_id": "TDPS479"
+     }
+    ]
+   }
   }
  },
  "text_only": {
   "ARHU-FROR": "ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.",
   "ARHU-45UL": "At least 39 credits of 300-level or higher courses in the whole degree.",
   "BMGT-SCRQ": "Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.",
-  "AREC-ERSF": "FIELDS: three courses from one field of study outside AREC. The audit didn't list the fields.",
-  "AREC-FLDS": "FIELDS: three courses from one field of study outside AREC. The audit didn't list the fields.",
   "2299-TEXT": "ENSP areas of concentration: choose a concentration.",
   "MAPL-SPSQ": "A supporting sequence outside mathematics.",
   "JOUR-LA": "At least 65 credits of liberal arts and sciences courses.",
@@ -6542,6 +7566,316 @@
      }
     ]
    }
+  },
+  "ENST-COR2": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "BSCI160"
+       },
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "any_of",
+          "children": [
+           {
+            "kind": "course",
+            "course_id": "BSCI171"
+           },
+           {
+            "kind": "course",
+            "course_id": "BSCI180"
+           }
+          ]
+         },
+         {
+          "kind": "course",
+          "course_id": "BSCI170"
+         }
+        ]
+       }
+      ],
+      "label": "Biology"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "any_of",
+          "children": [
+           {
+            "kind": "course",
+            "course_id": "CHEM131"
+           },
+           {
+            "kind": "course",
+            "course_id": "CHEM135"
+           },
+           {
+            "kind": "course",
+            "course_id": "CHEM146"
+           }
+          ]
+         },
+         {
+          "kind": "any_of",
+          "children": [
+           {
+            "kind": "course",
+            "course_id": "CHEM132"
+           },
+           {
+            "kind": "course",
+            "course_id": "CHEM136"
+           },
+           {
+            "kind": "course",
+            "course_id": "CHEM177"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "CHEM231"
+         },
+         {
+          "kind": "course",
+          "course_id": "CHEM232"
+         }
+        ]
+       }
+      ],
+      "label": "Chemistry"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "PHYS121"
+       },
+       {
+        "kind": "course",
+        "course_id": "PHYS161"
+       }
+      ],
+      "label": "Physics"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "MATH120"
+         },
+         {
+          "kind": "course",
+          "course_id": "MATH140"
+         }
+        ]
+       },
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "GEOG306"
+         },
+         {
+          "kind": "course",
+          "course_id": "BIOM301"
+         },
+         {
+          "kind": "course",
+          "course_id": "ENST321"
+         },
+         {
+          "kind": "course",
+          "course_id": "STAT400"
+         }
+        ]
+       }
+      ],
+      "label": "Math and statistics"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "ENST200"
+       },
+       {
+        "kind": "course",
+        "course_id": "ENST233"
+       },
+       {
+        "kind": "course",
+        "course_id": "ENST360"
+       },
+       {
+        "kind": "course",
+        "course_id": "ENST389"
+       }
+      ],
+      "label": "ENST courses"
+     },
+     {
+      "kind": "pool",
+      "include": [
+       "ENST388",
+       "ENST470",
+       "ENST472",
+       "ENST486",
+       "ENST489"
+      ],
+      "credits": 3,
+      "label": "Senior integrative experience"
+     }
+    ]
+   },
+   "gap": "the audit also lists ENST111, which the catalog does not require"
+  },
+  "AREC-FLDS": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "pool",
+      "include": [
+       "ANSC101",
+       "ANSC227",
+       "ENST441",
+       "GEOG431",
+       "GVPT206",
+       "NFSC100",
+       "PLSC112"
+      ],
+      "n": 3,
+      "label": "Agricultural, Food and Natural Resource System"
+     },
+     {
+      "kind": "pool",
+      "include": [
+       "AREC260",
+       "AREC345",
+       "AREC365",
+       "AREC445",
+       "AAAS320",
+       "AASP320",
+       "SOCY320",
+       "AGNR301",
+       "PLCY301",
+       "GFPL373",
+       "SOCY340"
+      ],
+      "n": 3,
+      "label": "Global Hunger, Poverty and Sustainable Development"
+     },
+     {
+      "kind": "pool",
+      "include": [
+       "ECON406",
+       "ECON414",
+       "ECON415",
+       "ECON422",
+       "ECON423",
+       "MATH141",
+       "MATH240",
+       "MATH241",
+       "STAT401",
+       "STAT420",
+       "STAT430"
+      ],
+      "n": 3,
+      "label": "Advanced Degree Preparation"
+     },
+     {
+      "kind": "text",
+      "text": "Student-designed field: a written proposal for at least 3 courses (9 credits), approved by the AREC Undergraduate Committee."
+     }
+    ]
+   },
+   "gap": "the fields are from the catalog, which gives titles; a few courses had no match in the course data"
+  },
+  "AREC-ERSF": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "pool",
+      "include": [
+       "AREC280",
+       "AREC380",
+       "AREC422",
+       "FIRE298",
+       "AOSC247",
+       "GEOG276",
+       "GEOG272",
+       "GEOG373",
+       "AOSC447"
+      ],
+      "n": 3,
+      "label": "Environmental Data Science"
+     },
+     {
+      "kind": "pool",
+      "include": [
+       "AREC200",
+       "AGNR301",
+       "PLCY301",
+       "GFPL373",
+       "ANTH266",
+       "AOSC375",
+       "GEOL375",
+       "ENST403",
+       "ENST485"
+      ],
+      "n": 3,
+      "label": "Environmental and Resource Management and Policy"
+     },
+     {
+      "kind": "pool",
+      "include": [
+       "ECON406",
+       "ECON414",
+       "ECON415",
+       "ECON422",
+       "ECON423",
+       "MATH141",
+       "MATH240",
+       "MATH241",
+       "STAT401",
+       "STAT420",
+       "STAT430"
+      ],
+      "n": 3,
+      "label": "Advanced Degree Preparation"
+     },
+     {
+      "kind": "text",
+      "text": "Student-designed field: a written proposal for at least 3 courses (9 credits), approved by the AREC Undergraduate Committee."
+     }
+    ]
+   },
+   "gap": "the fields are from the catalog, which gives titles; a few courses had no match in the course data"
   }
  },
  "typos": {
@@ -6558,7 +7892,10 @@
   },
   "always": {
    "EDUC-MNR5": 1,
-   "KNES-SCC": 3
+   "KNES-SCC": 3,
+   "EQUI-MAJ1": 3,
+   "EDSS-PREP": 3,
+   "MUED-MAJ3": 1
   }
  },
  "notes": {
@@ -6705,6 +8042,66 @@
    "BSCI283": [
     [
      "BSCI223"
+    ]
+   ]
+  },
+  "0104E": {
+   "PHYS121": [
+    [
+     "PHYS131"
+    ]
+   ],
+   "PHYS122": [
+    [
+     "PHYS132"
+    ]
+   ]
+  },
+  "1299D": {
+   "PHYS121": [
+    [
+     "PHYS131"
+    ]
+   ],
+   "PHYS122": [
+    [
+     "PHYS132"
+    ]
+   ]
+  },
+  "01130": {
+   "MATH120": [
+    [
+     "MATH140"
+    ]
+   ],
+   "MATH121": [
+    [
+     "MATH141"
+    ]
+   ]
+  },
+  "01131": {
+   "MATH120": [
+    [
+     "MATH140"
+    ]
+   ]
+  },
+  "2299V": {
+   "MATH141": [
+    [
+     "MATH121"
+    ]
+   ]
+  },
+  "2299B": {
+   "MATH141": [
+    [
+     "MATH121"
+    ],
+    [
+     "MATH135"
     ]
    ]
   }

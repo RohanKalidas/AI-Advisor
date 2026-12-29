@@ -364,22 +364,53 @@
    "kind": "all_of",
    "children": [
     {
-     "kind": "pool",
-     "include": [
-      "EDSP401",
-      "TLPL413",
-      "TLPL420",
-      "TLPL423",
-      "TLPL441",
-      "TLPL479E",
-      "TLPL481"
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "EDSP401",
+       "min_grade": "B-"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL413",
+       "min_grade": "B-"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL420",
+       "min_grade": "B-"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL423",
+       "min_grade": "B-"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL441",
+       "min_grade": "B-"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "TLPL478+"
+       ],
+       "n": 1,
+       "min_grade": "B-"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL479E",
+       "min_grade": "B-"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL481",
+       "min_grade": "B-"
+      }
      ],
-     "credits": 20.0,
-     "min_grade": "B-",
-     "label": "Professional Courses Must complete TLPL413 with a B- or higher.",
-     "patterns": [
-      "TLPL478+"
-     ]
+     "label": "Professional Courses Must complete TLPL413 with a B- or higher."
     },
     {
      "kind": "all_of",

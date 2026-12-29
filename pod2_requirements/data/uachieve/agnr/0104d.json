@@ -1,5 +1,119 @@
 [
  {
+  "requirement_id": "laboratory-animal-management-laboratory-animal-management",
+  "name": "Laboratory Animal Management: Laboratory Animal Management",
+  "category": "major",
+  "program": "Laboratory-Animal-Management-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ANSC260"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC340"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC437"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC446"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC447"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC453"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC455"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI161"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC275"
+        },
+        {
+         "kind": "course",
+         "course_id": "AGST275"
+        }
+       ]
+      }
+     ],
+     "label": "Fundamental Courses Student must complete ALL courses listed"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ANSC220",
+      "ANSC255",
+      "ANSC262"
+     ],
+     "credits": 3.0,
+     "label": "Management Courses Students must take 3 credits from the courses listed"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ANSC330",
+      "ANSC420",
+      "ANSC435",
+      "ANSC443",
+      "ANSC444",
+      "ANSC450",
+      "ANSC452",
+      "ANSC460",
+      "ANSC497"
+     ],
+     "credits": 6.0,
+     "label": "Advanced Animal Science Electives Students must take 6 credits from the courses listed"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
   "requirement_id": "laboratory-animal-management-animal-sciences-common-requirements",
   "name": "Laboratory Animal Management: Animal Sciences Common Requirements",
   "category": "major",
@@ -116,70 +230,6 @@
        "course_id": "ECON200"
       }
      ]
-    }
-   ]
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": false
- },
- {
-  "requirement_id": "laboratory-animal-management-laboratory-animal-management",
-  "name": "Laboratory Animal Management: Laboratory Animal Management",
-  "category": "major",
-  "program": "Laboratory-Animal-Management-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "all_of",
-   "children": [
-    {
-     "kind": "pool",
-     "include": [
-      "ANSC260",
-      "ANSC340",
-      "ANSC437",
-      "ANSC446",
-      "ANSC447",
-      "ANSC453",
-      "ANSC455",
-      "BSCI106",
-      "BSCI160",
-      "BSCI161",
-      "BSCI180",
-      "CHEM104",
-      "CHEM105",
-      "CHEM231",
-      "PLSC275",
-      "AGST275"
-     ],
-     "credits": 26.0,
-     "label": "Fundamental Courses Student must complete ALL courses listed"
-    },
-    {
-     "kind": "pool",
-     "include": [
-      "ANSC220",
-      "ANSC255",
-      "ANSC262"
-     ],
-     "credits": 3.0,
-     "label": "Management Courses Students must take 3 credits from the courses listed"
-    },
-    {
-     "kind": "pool",
-     "include": [
-      "ANSC330",
-      "ANSC420",
-      "ANSC435",
-      "ANSC443",
-      "ANSC444",
-      "ANSC450",
-      "ANSC452",
-      "ANSC460",
-      "ANSC497"
-     ],
-     "credits": 6.0,
-     "label": "Advanced Animal Science Electives Students must take 6 credits from the courses listed"
     }
    ]
   },

@@ -45,7 +45,8 @@ _REPLACED = {"MATH246": ("MATH243", "ENEE290"), "MATH240": ("MATH243", "ENEE290"
              "ENAE324": ("ENAE325",), "ENAE311": ("ENAE410",), "ENAE414": ("ENAE310",), "ASTR121": ("ASTR232",),
              "BSOS233": ("SDSB233",), "SLLC200": ("GLBC200",), "BMGT461": ("BMGT461M", "BMGT461N", "BMGT461S"),
              "PERS101": ("PERS103",), "PERS102": ("PERS104",), "BCHM461": ("BCHM463",), "HLTH212": ("BSCI201",),
-             "CHEM131": ("CHEM135", "CHEM146"), "CHEM132": ("CHEM136", "CHEM177")}
+             "CHEM131": ("CHEM135", "CHEM146"), "CHEM132": ("CHEM136", "CHEM177"), "CHEM121": ("CHEM131",),
+             "PHYS131": ("PHYS121",)}
 _COVERED.update(_REPLACED)
 # MATH340: "permission will be granted only to incoming freshmen". Not something to plan for everyone.
 _INVITED_RE = re.compile(r"only to (?:current|incoming) freshmen", re.I)
@@ -207,7 +208,7 @@ def _unmet(rule, have, depth=0):
     return sum(known[:1 if k == "any_of" else rule.n])
 
 
-def _settle(rule, have, picked):
+def _settle(rule, have, picked, want=None):
     """The rule with one option chosen wherever the options include "any course that fits", so the plan can
     fill it: the one needing the fewest more courses. Options that only list courses are left for _pick_courses.
     The names of the options chosen are added to `picked`, for the student to see."""
@@ -216,18 +217,19 @@ def _settle(rule, have, picked):
     if rule.kind in ("any_of", "n_of") and _has_pool(rule):
         n = 1 if rule.kind == "any_of" else rule.n
         costs = [(_unmet(ch, have), i) for i, ch in enumerate(rule.children)]
-        best = sorted((c, i) for c, i in costs if c is not None)[:n]
+        best = sorted((rule.children[i].label != want if want else False, c, i) for c, i in costs if c is not None)[:n]
+        best = [(c, i) for _, c, i in best]
         chosen = [rule.children[i] for _, i in sorted(best, key=lambda b: b[1])]
         # Worth telling the student about when there was a real choice between named parts.
         # "3 of these 4 periods" isn't a choice of path, so it isn't worth a message.
         if (len(best) < len(rule.children) and all(ch.label for ch in rule.children)
                 and all(ch.kind in ("all_of", "text") for ch in rule.children)):
             picked += [ch.label for ch in chosen]
-        chosen = [_settle(ch, have, picked) for ch in chosen]
+        chosen = [_settle(ch, have, picked, want) for ch in chosen]
         if not chosen:
             return rule
         return chosen[0] if len(chosen) == 1 else RuleNode(kind="all_of", children=chosen)
-    return rule.model_copy(update={"children": [_settle(ch, have, picked) for ch in rule.children]})
+    return rule.model_copy(update={"children": [_settle(ch, have, picked, want) for ch in rule.children]})
 
 
 def _always(rule):
@@ -425,7 +427,7 @@ def _dead_end(cid, courses, have, seen=frozenset()):
     if cid in have or _covered(cid, have):
         return False
     if cid not in courses:
-        return True
+        return not any(new in courses for new in _REPLACED.get(cid, ()))
     if cid in seen or courses[cid].prereq_tree is None:
         return False
 
@@ -456,6 +458,11 @@ def _rule_met(rule, have):
     return False
 
 
+def _started(rule, have):
+    """True if the courses on record already count for some part of this rule."""
+    return (rule.course_id in have if rule.kind == "course" else any(_started(ch, have) for ch in rule.children))
+
+
 def _pick_courses(rule, have, prefer=lambda cid: True, extra=lambda cid: 0, dept="CMSC"):
     """Courses to add so this rule can be met. Handles course lists, including groups inside
     groups (for example "two of these four areas"). Text, dynamic_ulc and credits_of rules add
@@ -470,7 +477,7 @@ def _pick_courses(rule, have, prefer=lambda cid: True, extra=lambda cid: 0, dept
             if ch.kind == "course":
                 picks = _pick_courses(ch, have, prefer, extra, dept)
             else:                                # two parts with the same choices ("lab 1", "lab 2") need two courses
-                picks = _pick_courses(ch, left, lambda cid: prefer(cid) and cid not in out, extra, dept)
+                picks = _pick_courses(ch, left, lambda cid: prefer(cid) and cid not in out and cid not in have, extra, dept)
                 if ch.kind in ("any_of", "n_of"):
                     _, used = _rule_state(ch, set(left) | set(picks), {}, {**left, **{p: "A+" for p in picks}})
                     left = {cid: g for cid, g in left.items() if cid not in used}
@@ -487,6 +494,8 @@ def _pick_courses(rule, have, prefer=lambda cid: True, extra=lambda cid: 0, dept
         if _rule_met(ch, have):
             continue
         picks = _pick_courses(ch, have, prefer, extra, dept)
+        if not picks and k == "any_of" and ch.kind == "all_of" and _started(ch, have):
+            return []                                # this track only has parts an advisor picks left: don't switch tracks
         if picks:
             options.append((not all(prefer(c) and c[4] < "5" for c in picks), len(picks) + sum(extra(c) for c in picks),
                             not all(c.startswith(dept) for c in picks), i, picks))
@@ -709,6 +718,49 @@ class Planner:
         return Plan(semesters=out, requirement_status=status, issues=issues, checks_run=checks_run)
 
     def generate(self, req: PlanRequest) -> Plan:
+        """The plan. For a student partway through, it tries each track of the major and keeps the shortest plan:
+        courses already taken say more about their track than a guess does."""
+        plan, choices = self._generate(req)
+        if not req.profile.courses:
+            return plan
+
+        def cost(p):
+            late = sum(i.severity == "error" for i in p.issues)
+            return late, sum(len(s.courses) for s in p.semesters), sum(len(s.gen_eds) for s in p.semesters)
+
+        for r, used in choices[:2]:                          # a double major has two at most
+            others = [ch.label for ch in r.rule.children if ch.label and ch.label != used]
+            for label in others if len(others) <= 7 else ():
+                other, _ = self._generate(req, label)
+                if cost(other) < cost(plan):
+                    plan = other
+        return plan
+
+    def knows(self, profile: StudentProfile) -> bool:
+        """True if there are requirements for at least one of the student's programs."""
+        return any(r.program in profile.programs for r in self.requirements)
+
+    def progress(self, profile: StudentProfile, plan: Plan) -> list[tuple[Requirement, str, list[str], list[str]]]:
+        """How far along each requirement is: (requirement, state, courses already counting, planned courses left).
+        Courses in progress count as passed. "unverified" means part of the rule has to be checked by a person."""
+        taken = {cid: t.grade for cid, t in _best_attempts(_assumed(profile.courses)).items()}
+        planned = {pc.course_id: "A+" for s in plan.semesters for pc in s.courses if pc.course_id not in taken}
+        grades = {**planned, **taken}
+        credit = {c: self.courses[c].credits_min for c in grades if c in self.courses}
+        credit.update({t.course_id: t.credits for t in profile.courses if t.credits is not None and t.course_id in taken})
+        applies = [r for r in self.requirements if r.program in profile.programs]
+        free, out = {}, {}
+        for r in _specific_first(applies):
+            left = free.setdefault(_side(r), set(grades))
+            pool = set(grades) if r.allow_overlap else left
+            state, _ = _rule_state(r.rule, pool & set(taken), credit, grades)
+            _, used = _rule_state(r.rule, pool, credit, grades)
+            if not r.allow_overlap:
+                left -= used
+            out[r.requirement_id] = (r, state, sorted(used & set(taken)), sorted(used - set(taken)))
+        return [out[r.requirement_id] for r in applies]
+
+    def _generate(self, req: PlanRequest, want=None):
         profile = req.profile
         assumed = _assumed(profile.courses)
         have = {cid: t.grade for cid, t in _best_attempts(assumed).items()}
@@ -731,7 +783,7 @@ class Planner:
             return Plan(semesters=gen_eds, issues=[Issue(
                 severity="error", code="REQUIREMENT_UNMET",
                 message=f"TerpAdvisr doesn't have the degree requirements for {names} yet, so this isn't a full plan. "
-                        "Course and prerequisite questions still work")] + extra_issues)
+                        "Course and prerequisite questions still work")] + extra_issues), []
         dept = _major_dept(applies)
         choices, settled = [], []             # tracks and options this plan picked, and the rules with them filled in
         # A shared requirement with options waits until the rest is chosen: a French major's own courses meet the
@@ -744,7 +796,7 @@ class Planner:
             if waits(r):
                 settled.append(r)
                 continue
-            settled.append(r.model_copy(update={"rule": _settle(r.rule, have, picked)}))
+            settled.append(r.model_copy(update={"rule": _settle(r.rule, have, picked, want)}))
             choices += [(r, p) for p in picked]
         applies = settled
         must = {cid for r in applies if r.rule.kind in ("course", "all_of")
@@ -779,7 +831,7 @@ class Planner:
                 picked = []
                 so_far = {**have, **dict.fromkeys(wanted, "A+")}
                 so_far.update(dict.fromkeys(self._added(wanted, so_far, plannable), "A+"))
-                applies[i] = r = r.model_copy(update={"rule": _settle(r.rule, so_far, picked)})
+                applies[i] = r = r.model_copy(update={"rule": _settle(r.rule, so_far, picked, want)})
                 choices += [(r, p) for p in picked]
                 picks = _pick_courses(r.rule, so_far, fresh, extra, dept or "")
                 # If a prerequisite is what meets it, keep that one: another could be chosen for it later.
@@ -798,7 +850,8 @@ class Planner:
                     queue.append(pre)
         self._drop_repeats(applies, have, wanted, plannable)
         self._add_electives(profile, have, wanted, plannable)
-        remaining = [cid for cid in wanted if cid in self.courses]   # can't plan unknown courses
+        stuck = [cid for cid in wanted if cid in self.courses and _dead_end(cid, self.courses, have)]
+        remaining = [cid for cid in wanted if cid in self.courses and cid not in stuck]   # can't plan unknown courses
         unlocks = {cid: sum(_mentions(self.courses[o].prereq_tree, cid) for o in remaining if o != cid)
                    for cid in remaining}
                    
@@ -848,12 +901,15 @@ class Planner:
         dropped += [Issue(severity="warning", code="RULE_UNVERIFIED", course_id=cid,
                           message=f"{cid} is needed but isn't in the catalog data, so it isn't in this plan")
                     for cid in wanted if cid not in self.courses]
+        dropped += [Issue(severity="warning", code="RULE_UNVERIFIED", course_id=cid,
+                          message=f"{cid} is needed but isn't in this plan{self._why_not(cid, wanted)}, so ask your advisor when to take it")
+                    for cid in stuck]
         dropped += self._stand_ins(plan, have)
         dropped += [Issue(severity="warning", code="RULE_UNVERIFIED", requirement_id=r.requirement_id,
                           message=f"This plan uses the option \"{p}\" for {r.name}. Other options are allowed too")
                     for r, p in choices]
         dropped += short
-        return plan.model_copy(update={"issues": plan.issues + dropped})
+        return plan.model_copy(update={"issues": plan.issues + dropped}), choices
 
     def _stand_ins(self, plan, have):
         """Notes for prerequisites this plan meets with a course's newer replacement."""

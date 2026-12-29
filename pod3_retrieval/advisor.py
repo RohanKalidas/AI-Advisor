@@ -32,7 +32,7 @@ from contract import Answer, Message, PrereqEvaluator, Retriever, StudentProfile
 from pod3_retrieval.answer import generate_answer
 from pod3_retrieval.evidence import Evidence, merge_evidence
 from pod3_retrieval.fetchers import RecordStore, fetch_check, fetch_lookup, fetch_search
-from pod3_retrieval.ids import RequirementMatcher, extract_ids, guessed_numbers, normalize_course_ids
+from pod3_retrieval.ids import RequirementMatcher, extract_ids, guessed_numbers, normalize_course_ids, programs_named
 from pod3_retrieval.llm import LLMClient, LLMUnavailable
 from pod3_retrieval.router import RouteResult, rewrite_and_route
 
@@ -63,6 +63,18 @@ def which_department(numbers: list[str]) -> Answer:
     return Answer(status="insufficient_evidence",
                   text=f"Which department {verb} {which} in? Different departments use the same course numbers, "
                        f"so please add the department code for {noun}, like CMSC or MATH.")
+
+
+MAX_PROGRAMS = 3      # "economics major" is two (B.A. and B.S.); "engineering major" is over ten
+
+
+def which_program(programs: list[str]) -> Answer:
+    """Ask which major is meant when the words fit more than a few."""
+    names = [p.removesuffix("-major").replace("-", " ") for p in programs]
+    listed = "\n".join(f"- {n}" for n in names[:15])
+    more = f"\n...and {len(names) - 15} more" if len(names) > 15 else ""
+    return Answer(status="insufficient_evidence",
+                  text=f"That could mean {len(names)} different programs. Which one do you mean?\n{listed}{more}")
 
 
 Router = Callable[[str, Optional[list[dict]]], RouteResult]
@@ -174,6 +186,13 @@ class PodThreeAdvisor:
             guessed = guessed_numbers(normalized, query, [m.text for m in history or []])
             if guessed:
                 return which_department(guessed)
+
+        if "lookup" in routes:
+            course_ids, requirement_ids = extract_ids(query, self.matcher, profile.programs if profile else ())
+            named = programs_named(requirement_ids, self.matcher)
+            # Never for the student's own programs: a major, its track, a minor and Gen Eds add up quickly.
+            if len(named) > MAX_PROGRAMS and not course_ids and not (profile and set(named) & set(profile.programs)):
+                return which_program(named)
 
         try:
             evidence = self._fetch_all(routes, query, profile)

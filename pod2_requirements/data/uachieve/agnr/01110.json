@@ -54,36 +54,58 @@
      "label": "Calculus"
     },
     {
-     "kind": "all_of",
+     "kind": "any_of",
      "children": [
       {
-       "kind": "any_of",
+       "kind": "all_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "STAT100"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "STAT100"
+          },
+          {
+           "kind": "course",
+           "course_id": "DATA100"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH107"
+          }
+         ]
         },
         {
-         "kind": "course",
-         "course_id": "DATA100"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BMGT230"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON230"
+          }
+         ]
         }
-       ]
+       ],
+       "label": "Statistics Requirement"
       },
       {
        "kind": "any_of",
        "children": [
         {
          "kind": "course",
-         "course_id": "BMGT230"
+         "course_id": "STAT400"
         },
         {
          "kind": "course",
-         "course_id": "ECON230"
+         "course_id": "DATA400"
         }
        ]
       }
-     ],
-     "label": "Statistics Requirement"
+     ]
     }
    ]
   },
@@ -137,8 +159,63 @@
   "program": "Agriculture-and-Resource-Economics-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "text",
-   "text": "FIELDS: three courses from one field of study outside AREC. The audit didn't list the fields."
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ANSC101",
+      "ANSC227",
+      "ENST441",
+      "GEOG431",
+      "GVPT206",
+      "NFSC100",
+      "PLSC112"
+     ],
+     "n": 3,
+     "label": "Agricultural, Food and Natural Resource System"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "AREC260",
+      "AREC345",
+      "AREC365",
+      "AREC445",
+      "AAAS320",
+      "AASP320",
+      "SOCY320",
+      "AGNR301",
+      "PLCY301",
+      "GFPL373",
+      "SOCY340"
+     ],
+     "n": 3,
+     "label": "Global Hunger, Poverty and Sustainable Development"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ECON406",
+      "ECON414",
+      "ECON415",
+      "ECON422",
+      "ECON423",
+      "MATH141",
+      "MATH240",
+      "MATH241",
+      "STAT401",
+      "STAT420",
+      "STAT430"
+     ],
+     "n": 3,
+     "label": "Advanced Degree Preparation"
+    },
+    {
+     "kind": "text",
+     "text": "Student-designed field: a written proposal for at least 3 courses (9 credits), approved by the AREC Undergraduate Committee."
+    }
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,

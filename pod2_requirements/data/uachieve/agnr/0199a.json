@@ -9,156 +9,182 @@
    "kind": "all_of",
    "children": [
     {
-     "kind": "n_of",
-     "n": 5,
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI160"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI171"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI170"
+        }
+       ]
+      }
+     ],
+     "label": "Biology"
+    },
+    {
+     "kind": "all_of",
      "children": [
       {
        "kind": "all_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "BSCI160"
-        },
-        {
-         "kind": "course",
-         "course_id": "BSCI170"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM131"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM135"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM146"
+          }
+         ]
         },
         {
          "kind": "any_of",
          "children": [
           {
            "kind": "course",
-           "course_id": "BSCI180"
+           "course_id": "CHEM132"
           },
           {
            "kind": "course",
-           "course_id": "BSCI171"
+           "course_id": "CHEM136"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM177"
           }
          ]
         }
-       ],
-       "label": "Biology"
+       ]
       },
       {
        "kind": "all_of",
        "children": [
         {
          "kind": "course",
-         "course_id": "CHEM131"
+         "course_id": "CHEM231"
         },
         {
          "kind": "course",
-         "course_id": "CHEM132"
+         "course_id": "CHEM232"
+        }
+       ]
+      }
+     ],
+     "label": "Chemistry"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS121"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS161"
+      }
+     ],
+     "label": "Physics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH120"
         },
         {
-         "kind": "all_of",
-         "children": [
-          {
-           "kind": "course",
-           "course_id": "CHEM231"
-          },
-          {
-           "kind": "course",
-           "course_id": "CHEM232"
-          }
-         ]
+         "kind": "course",
+         "course_id": "MATH140"
         }
-       ],
-       "label": "Chemistry"
+       ]
       },
       {
        "kind": "any_of",
        "children": [
         {
          "kind": "course",
-         "course_id": "PHYS121"
+         "course_id": "GEOG306"
         },
         {
          "kind": "course",
-         "course_id": "PHYS161"
+         "course_id": "BIOM301"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST321"
+        },
+        {
+         "kind": "course",
+         "course_id": "STAT400"
         }
-       ],
-       "label": "Physics"
-      },
+       ]
+      }
+     ],
+     "label": "Math and statistics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
       {
-       "kind": "all_of",
-       "children": [
-        {
-         "kind": "any_of",
-         "children": [
-          {
-           "kind": "course",
-           "course_id": "MATH120"
-          },
-          {
-           "kind": "course",
-           "course_id": "MATH140"
-          }
-         ]
-        },
-        {
-         "kind": "any_of",
-         "children": [
-          {
-           "kind": "course",
-           "course_id": "ENST321"
-          },
-          {
-           "kind": "course",
-           "course_id": "GEOG306"
-          },
-          {
-           "kind": "course",
-           "course_id": "STAT400"
-          }
-         ]
-        }
-       ],
-       "label": "Math & Statistics"
-      },
-      {
-       "kind": "all_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "ENST200"
-        },
-        {
-         "kind": "course",
-         "course_id": "ENST233"
-        },
-        {
-         "kind": "course",
-         "course_id": "ENST360"
-        },
-        {
-         "kind": "course",
-         "course_id": "ENST389"
-        }
-       ],
-       "label": "ENST"
-      },
-      {
-       "kind": "pool",
-       "include": [
-        "ENST388",
-        "ENST470",
-        "ENST472",
-        "ENST486",
-        "ENST489"
-       ],
-       "credits": 3.0
+       "kind": "course",
+       "course_id": "ENST200"
       },
       {
        "kind": "course",
-       "course_id": "ENST111",
-       "label": "Complete ENST111"
+       "course_id": "ENST233"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST360"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST389"
       }
-     ]
+     ],
+     "label": "ENST courses"
     },
     {
-     "kind": "text",
-     "text": "At least 40 credits in total for this requirement."
+     "kind": "pool",
+     "include": [
+      "ENST388",
+      "ENST470",
+      "ENST472",
+      "ENST486",
+      "ENST489"
+     ],
+     "credits": 3,
+     "label": "Senior integrative experience"
     }
    ]
   },
@@ -176,13 +202,30 @@
    "kind": "all_of",
    "children": [
     {
-     "kind": "pool",
-     "include": [
-      "MATH141",
-      "ENST281",
-      "ENST481"
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH121"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH141"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST281"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST481"
+      }
      ],
-     "credits": 9.0,
      "label": "Concentration Core"
     },
     {

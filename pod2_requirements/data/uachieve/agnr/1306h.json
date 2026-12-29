@@ -6,27 +6,134 @@
   "program": "Nutritional-Science-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "pool",
-   "include": [
-    "BSCI105",
-    "BSCI170",
-    "BSCI171",
-    "BSCI180",
-    "BSCI223",
-    "CHEM131",
-    "CHEM132",
-    "CHEM231",
-    "CHEM232",
-    "CHEM241",
-    "CHEM242",
-    "CHEM271",
-    "CHEM272",
-    "MATH120",
-    "MATH220",
-    "NFSC100",
-    "NFSC112"
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "NFSC100"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC112"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI171"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI180"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI170"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI223"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM135"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM146"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM136"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM177"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM231"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM232"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM241"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM242"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM271"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM272"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      }
+     ]
+    }
    ],
-   "credits": 33.0,
    "label": "Base curriculum for all Nutritional Science majors"
   },
   "source_url": "https://uachieve.umd.edu/",

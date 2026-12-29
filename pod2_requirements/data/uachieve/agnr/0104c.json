@@ -1,5 +1,152 @@
 [
  {
+  "requirement_id": "equine-studies-equine-studies",
+  "name": "Equine Studies: Equine Studies",
+  "category": "major",
+  "program": "Equine-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ANSC220"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC232"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC315"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC330"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC446"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC447"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AREC306"
+        },
+        {
+         "kind": "course",
+         "course_id": "ANSC270"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI161"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC275"
+        },
+        {
+         "kind": "course",
+         "course_id": "AGST275"
+        }
+       ]
+      }
+     ],
+     "label": "Fundamental Courses Students must complete ALL courses listed"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ANSC340",
+      "ANSC420",
+      "ANSC435",
+      "ANSC437",
+      "ANSC443",
+      "ANSC444",
+      "ANSC450",
+      "ANSC452",
+      "ANSC453",
+      "ANSC455",
+      "ANSC460",
+      "ANSC497"
+     ],
+     "credits": 9.0,
+     "label": "Advanced Animal Science Electives Student must take 9 credits from the courses listed"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ANSC282"
+        },
+        {
+         "kind": "course",
+         "course_id": "ANSC110"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC233"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC236"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC237"
+      }
+     ],
+     "label": "Equine Electives Students must take 1 course from the courses listed"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
   "requirement_id": "equine-studies-animal-sciences-common-requirements",
   "name": "Equine Studies: Animal Sciences Common Requirements",
   "category": "major",
@@ -116,94 +263,6 @@
        "course_id": "ECON200"
       }
      ]
-    }
-   ]
-  },
-  "source_url": "https://uachieve.umd.edu/",
-  "verified": false,
-  "allow_overlap": false
- },
- {
-  "requirement_id": "equine-studies-equine-studies",
-  "name": "Equine Studies: Equine Studies",
-  "category": "major",
-  "program": "Equine-Studies-major",
-  "catalog_year": 2026,
-  "rule": {
-   "kind": "n_of",
-   "n": 2,
-   "children": [
-    {
-     "kind": "pool",
-     "include": [
-      "ANSC220",
-      "ANSC232",
-      "ANSC270",
-      "ANSC315",
-      "ANSC330",
-      "ANSC446",
-      "ANSC447",
-      "AREC306",
-      "BSCI106",
-      "BSCI160",
-      "BSCI161",
-      "BSCI180",
-      "CHEM231",
-      "PLSC275",
-      "AGST275"
-     ],
-     "credits": 27.0,
-     "label": "Fundamental Courses Students must complete ALL courses listed"
-    },
-    {
-     "kind": "pool",
-     "include": [
-      "ANSC340",
-      "ANSC420",
-      "ANSC435",
-      "ANSC437",
-      "ANSC443",
-      "ANSC444",
-      "ANSC450",
-      "ANSC452",
-      "ANSC453",
-      "ANSC455",
-      "ANSC460",
-      "ANSC497"
-     ],
-     "credits": 9.0,
-     "label": "Advanced Animal Science Electives Student must take 9 credits from the courses listed"
-    },
-    {
-     "kind": "any_of",
-     "children": [
-      {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "ANSC282"
-        },
-        {
-         "kind": "course",
-         "course_id": "ANSC110"
-        }
-       ]
-      },
-      {
-       "kind": "course",
-       "course_id": "ANSC233"
-      },
-      {
-       "kind": "course",
-       "course_id": "ANSC236"
-      },
-      {
-       "kind": "course",
-       "course_id": "ANSC237"
-      }
-     ],
-     "label": "Equine Electives Students must take 1 course from the courses listed"
     }
    ]
   },

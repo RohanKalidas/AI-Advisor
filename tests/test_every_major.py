@@ -444,3 +444,82 @@ def test_physical_science_astronomy_needs_both_nine_credit_groups():
     rule = next(r.rule for r in REQS if r.program == "Astronomy-Physical-Science-major" and "Physical Science Spec" in r.name)
     assert rule.kind == "all_of" and [ch.credits for ch in rule.children[:2]] == [9, 9]
     assert (rule.children[2].kind, rule.children[2].n, len(rule.children[2].children)) == ("n_of", 2, 3)
+
+
+# ---- rules where every part is required --------------------------------------
+
+def _rule(program, words):
+    return next(r.rule for r in REQS if r.program == program and words in r.name)
+
+
+def test_lists_that_say_complete_all_need_every_course():
+    """The audit gives some "complete all of these" lists as a credit total. They aren't a free choice."""
+    for program, words, needed in (
+            ("Nutritional-Science-major", "Base Curriculum", {"CHEM271", "CHEM272", "BSCI223", "NFSC100"}),
+            ("Physics-Biophysics-major", "Biophysics Major", {"PHYS483", "BCHM461", "CHEM241"}),
+            ("Music-Professional-Voice-major", "Academic Area", {"MUSC150", "MUSC251", "MUSC361", "MUSC450"}),
+            ("ENST-Ecosystem-Health-major", "ENST - Core", {"ENST200", "ENST233", "ENST360", "ENST389", "BSCI160"})):
+        def always(rule):
+            return {rule.course_id} if rule.kind == "course" else set().union(*map(always, rule.children)) if rule.kind == "all_of" else set()
+        assert needed <= always(_rule(program, words)), (program, needed - always(_rule(program, words)))
+
+
+def test_equine_studies_needs_all_three_parts():
+    rule = _rule("Equine-Studies-major", "Equine Studies: Equine")
+    assert rule.kind == "all_of" and len(rule.children) == 3
+
+
+# ---- students partway through ------------------------------------------------
+
+def _halfway(programs):
+    full = PLANNER.generate(c.PlanRequest(profile=c.StudentProfile(programs=list(programs)), start_term=202508, graduation_term=202905))
+    taken = [c.TakenCourse(course_id=x.course_id, status="completed", grade="B+", credits=x.credits, term=s.term)
+             for s in full.semesters[:4] for x in s.courses]
+    return full, c.StudentProfile(programs=list(programs), courses=taken)
+
+
+def test_students_halfway_through_any_major_get_the_rest_of_their_plan():
+    for programs in MAJORS[::4]:
+        full, profile = _halfway(programs)
+        plan = PLANNER.generate(c.PlanRequest(profile=profile, start_term=202708, graduation_term=203001))
+        taken = {t.course_id for t in profile.courses}
+        assert not taken & set(_ids(plan)), (programs, taken & set(_ids(plan)))
+        assert not [i for i in plan.issues if i.severity == "error"], (programs, [i.message for i in plan.issues])
+        assert len(_ids(plan)) <= len(_ids(full)) - len(taken) + 2, (programs, _ids(plan))
+
+
+def test_progress_never_asks_for_a_finished_course():
+    for programs in MAJORS[::9]:
+        _, profile = _halfway(programs)
+        plan = PLANNER.generate(c.PlanRequest(profile=profile, start_term=202708, graduation_term=203001))
+        taken = {t.course_id for t in profile.courses}
+        rows = PLANNER.progress(profile, plan)
+        assert rows and all(r.program in programs for r, *_ in rows)
+        assert not any(set(left) & taken for *_, left in rows)
+        assert {x for *_, left in rows for x in left} <= set(_ids(plan))
+
+
+# ---- asking about a major, the ways students do -------------------------------
+
+def test_every_major_can_be_asked_for_in_everyday_words():
+    m = RequirementMatcher.from_dir()
+    owner = {r.requirement_id: r.program for r in REQS}
+    for entry in PROGRAMS.values():
+        if len(entry["programs"]) != 1 or entry["name"].startswith("Computer Science"):
+            continue
+        program, base = entry["programs"][0], re.sub(r"\s*\(.*?\)", "", entry["name"].partition(" - ")[0])
+        kind = "minor" if program.endswith("-minor") else "major"
+        base = entry["name"] if kind == "minor" else base
+        if entry["name"].endswith("Certificate"):
+            continue
+        for q in (f"what do i need to {kind} in {base}?" if kind == "major" else f"requirements for a minor in {base}",
+                  f"what are the {base} {kind} requirements?"):
+            assert program in {owner.get(r) for r in extract_ids(q, m)[1]}, (q, program)
+
+
+def test_your_own_degree_wins_when_a_name_fits_two():
+    m = RequirementMatcher.from_dir()
+    owner = {r.requirement_id: r.program for r in REQS}
+    who = lambda programs: {owner[r] for r in extract_ids("requirements to major in econ", m, programs)[1]}
+    assert who([]) == {"Economics-B-A-major", "Economics-B-S-major"}
+    assert who(["Economics-B-S-major"]) == {"Economics-B-S-major"}

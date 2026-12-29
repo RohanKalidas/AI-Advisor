@@ -203,3 +203,10 @@ def test_department_given_in_the_follow_up_is_answered():
     first = adv.answer("what is 351?")
     history = [Message(role="user", text="what is 351?"), Message(role="assistant", text=first.text)]
     assert adv.answer("CMSC", history=history).status == "answered"
+
+
+def test_a_name_that_fits_many_programs_asks_which_one():
+    from pod3_retrieval.advisor import MAX_PROGRAMS, which_program
+    answer = which_program([f"Example-{i}-major" for i in range(20)])
+    assert answer.status == "insufficient_evidence" and "Which one do you mean?" in answer.text
+    assert "20 different programs" in answer.text and "and 5 more" in answer.text and MAX_PROGRAMS >= 2

@@ -285,8 +285,7 @@
   "program": "Music-Education-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "n_of",
-   "n": 2,
+   "kind": "all_of",
    "children": [
     {
      "kind": "all_of",
@@ -327,64 +326,13 @@
      "label": "Major Professional Area"
     },
     {
-     "kind": "all_of",
+     "kind": "any_of",
      "children": [
       {
        "kind": "all_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "MUED213"
-        },
-        {
-         "kind": "course",
-         "course_id": "MUED215"
-        },
-        {
-         "kind": "course",
-         "course_id": "MUED216"
-        },
-        {
-         "kind": "course",
-         "course_id": "MUED217"
-        },
-        {
-         "kind": "course",
-         "course_id": "MUED311"
-        },
-        {
-         "kind": "course",
-         "course_id": "MUED320"
-        },
-        {
-         "kind": "course",
-         "course_id": "MUED322"
-        },
-        {
-         "kind": "course",
-         "course_id": "MUED411"
-        },
-        {
-         "kind": "course",
-         "course_id": "MUED420"
-        }
-       ]
-      },
-      {
-       "kind": "text",
-       "text": "10 courses in all. Some of these are taken more than once, or others are chosen with an advisor."
-      }
-     ],
-     "label": "Additional Courses - Instrumental Music Education including a 2-credit MUED elective"
-    },
-    {
-     "kind": "all_of",
-     "children": [
-      {
-       "kind": "all_of",
-       "children": [
-        {
-         "kind": "any_of",
+         "kind": "all_of",
          "children": [
           {
            "kind": "course",
@@ -401,33 +349,89 @@
           {
            "kind": "course",
            "course_id": "MUED217"
+          },
+          {
+           "kind": "course",
+           "course_id": "MUED311"
+          },
+          {
+           "kind": "course",
+           "course_id": "MUED320"
+          },
+          {
+           "kind": "course",
+           "course_id": "MUED322"
+          },
+          {
+           "kind": "course",
+           "course_id": "MUED411"
+          },
+          {
+           "kind": "course",
+           "course_id": "MUED420"
           }
          ]
         },
         {
-         "kind": "course",
-         "course_id": "MUED322"
-        },
-        {
-         "kind": "course",
-         "course_id": "MUED333"
-        },
-        {
-         "kind": "course",
-         "course_id": "MUED422"
-        },
-        {
-         "kind": "course",
-         "course_id": "MUED433"
+         "kind": "text",
+         "text": "10 courses in all. Some of these are taken more than once, or others are chosen with an advisor."
         }
-       ]
+       ],
+       "label": "Additional Courses - Instrumental Music Education including a 2-credit MUED elective"
       },
       {
-       "kind": "text",
-       "text": "6 courses in all. Some of these are taken more than once, or others are chosen with an advisor."
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "MUED213"
+            },
+            {
+             "kind": "course",
+             "course_id": "MUED215"
+            },
+            {
+             "kind": "course",
+             "course_id": "MUED216"
+            },
+            {
+             "kind": "course",
+             "course_id": "MUED217"
+            }
+           ]
+          },
+          {
+           "kind": "course",
+           "course_id": "MUED322"
+          },
+          {
+           "kind": "course",
+           "course_id": "MUED333"
+          },
+          {
+           "kind": "course",
+           "course_id": "MUED422"
+          },
+          {
+           "kind": "course",
+           "course_id": "MUED433"
+          }
+         ]
+        },
+        {
+         "kind": "text",
+         "text": "6 courses in all. Some of these are taken more than once, or others are chosen with an advisor."
+        }
+       ],
+       "label": "Additional Courses - Choral/Gen Music Education including a 2-credit MUED elective"
       }
-     ],
-     "label": "Additional Courses - Choral/Gen Music Education including a 2-credit MUED elective"
+     ]
     }
    ]
   },

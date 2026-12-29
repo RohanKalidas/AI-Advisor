@@ -488,8 +488,8 @@ class Audit:
         plain = _no_grade(title)                     # wording and grade use the full title
         names = named_in(re.sub(r"\b(?:excluding|except)\b.*", "", plain))
         joined_by_or = bool(re.search(r"\bor\b|one of|/", re.sub(r"or (?:higher|higer|better)", "", plain), re.I))
-        depts = re.fullmatch(r"\d+ credits?(?: of)? ([A-Z]{4}(?: or [A-Z]{4})*)", title)
-        if depts and credits:                        # "3 credits of ANSC or LARC or PLSC"
+        depts = re.fullmatch(r"(?:Select |Complete )?\d+ credits?(?: of| in)? ([A-Z]{4}(?: or [A-Z]{4})*)(?: courses)?", title)
+        if depts and credits:                        # "3 credits of ANSC or LARC or PLSC", "Select 18 credits in LATN courses"
             return _pool([d + "***" for d in depts[1].split(" or ")], grade, credits=credits), None
         if names and (n == 1 or 0 < credits <= 4) and joined_by_or and not re.search(r"\bplus\b|&|\bhigher\b", plain):
             if len(names) > 1:
