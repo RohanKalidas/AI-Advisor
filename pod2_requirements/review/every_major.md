@@ -1,9 +1,9 @@
-# Every major: what to check
+# Every major and minor: what to check
 
-Written by `pod2_requirements/from_uachieve.py`. Don't edit it by hand; tick majors off in your own copy.
+Written by `pod2_requirements/from_uachieve.py`. Don't edit it by hand; tick programs off in your own copy.
 
-Compare each major with its page in the UMD catalog. When every requirement matches, set `verified` to true
-and `verified_on` to the date. The lines under a major are the places the audit was unclear, so start there.
+Compare each one with its page in the UMD catalog. When every requirement matches, set `verified` to true
+and `verified_on` to the date. The lines under it are the places the audit was unclear, so start there.
 
 ## AGNR
 
@@ -44,6 +44,11 @@ and `verified_on` to the date. The lines under a major are the places the audit 
   - Animal Biotechnology Electives / Electives: PHYS121, PHYS122 if PreVet/Grad School BIOM301 and ANSC447 : no course list: "Electives: PHYS121, PHYS122 if PreVet/Grad School BIOM301 and ANSC447 are Recommended"
 - [ ] **Animal Care and Management** (`0104A`, Spring 2027 catalog, 2 requirements)
   - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
+- [ ] **International Agriculture and Natural Resources Certificate** (`9Z006`, Spring 2027 catalog, 1 requirements)
+  - Requirements for Certificate / Foreign Language: 6 - 8 credits: no course list: "Foreign Language: 6 - 8 credits"
+  - Requirements for Certificate / International Courses: at least 9 credits from the list below.: check this condition: "International Courses: at least 9 credits from the list below."
+  - Requirements for Certificate / Study Abroad: 3 - 4 credits: no course list: "Study Abroad: 3 - 4 credits"
+  - Requirements for Certificate / Travel Study Seminar: no course list: "Travel Study Seminar"
 - [ ] **Combined Agriculture & Veterinary Science** (`1299D`, Spring 2027 catalog, 2 requirements)
   - Animal Sciences Common Requirements: courses that can replace CHEM131, CHEM132 aren't shown
 - [ ] **Dietetics** (`1307D`, Spring 2027 catalog, 3 requirements)
@@ -100,6 +105,18 @@ and `verified_on` to the date. The lines under a major are the places the audit 
 - [ ] **Landscape Management** (`0107C`, Spring 2027 catalog, 2 requirements)
   - Common Requirements / Chemistry: only CHEM131 + CHEM132 is known to count; the other choices are hidden
   - Landscape Management Requirements / Plant Sciences: asks for 15 but lists 13
+- [ ] **Agricultural Science and Technology** (`AG08`, Spring 2027 catalog, 1 requirements)
+  - Agricultural Science and Technology Requirements / Supporting Courses (Courses equaling a minimum of 6 credits): check this condition: "Supporting Courses (Courses equaling a minimum of 6 credits)"
+- [ ] **Chesapeake Bay - Watersheds and Water Resources** (`AG09`, Spring 2027 catalog, 2 requirements)
+- [ ] **Global Poverty** (`AG06`, Spring 2027 catalog, 1 requirements)
+  - Global Poverty Requirements: check this total: At least 15 credits in total for this requirement.
+- [ ] **Landscape Management** (`AG05`, Spring 2027 catalog, 1 requirements)
+  - Landscape Management Requirements: check this total: At least 20 credits in total for this requirement.
+- [ ] **Sustainability Studies** (`AG07`, Spring 2027 catalog, 1 requirements)
+  - Sustainability Studies Requirements / Complete 1 course in Science and Technology: no course list: "Complete 1 course in Science and Technology"
+  - Sustainability Studies Requirements / Complete 1 course from Policy and Institutions: no course list: "Complete 1 course from Policy and Institutions"
+  - Sustainability Studies Requirements / Complete 1 course from Social and Human Dimensions: no course list: "Complete 1 course from Social and Human Dimensions"
+  - Sustainability Studies Requirements / Complete 1 additional course from Science & Technology, Policy & Insti: no course list: "Complete 1 additional course from Science & Technology, Policy & Institutions, OR Social & Human Dimensions"
 - [ ] **Nutritional Science** (`1306H`, Spring 2027 catalog, 3 requirements)
   - Base Curriculum / Base curriculum for all Nutritional Science majors: has course sets inside a credit total
 - [ ] **Plant Biology** (`0107D`, Spring 2027 catalog, 3 requirements)
@@ -117,6 +134,15 @@ and `verified_on` to the date. The lines under a major are the places the audit 
   - ARCH Major Courses / Math & Physics: courses that can replace MATH140 aren't shown
 - [ ] **Architecture - B.S.** (`02022`, Spring 2027 catalog, 1 requirements)
   - ARCH Major Courses / Math & Physics: courses that can replace MATH140 aren't shown
+- [ ] **History and Theory of Architecture** (`AC03`, Spring 2027 catalog, 1 requirements)
+  - History and Theory of Architecture - Requirements / Capstone Paper: no course list: "Capstone Paper"
+- [ ] **Artificial Intelligence in Architecture** (`AC05`, Spring 2027 catalog, 1 requirements)
+  - Artificial Intelligence in Architecture Requirments / Program Requirements. A minor should have no fewer than 15 and no more: check this condition: "Program Requirements. A minor should have no fewer than 15 and no more than 24."
+- [ ] **Construction Project Management** (`AC01`, Spring 2027 catalog, 1 requirements)
+  - Construction Project Management Requirements / Summer Internship: no course list: "Summer Internship"
+- [ ] **Creative Placemaking** (`AC04`, Spring 2027 catalog, 1 requirements)
+  - Creative Placemaking - Requirements / Electives May take no more than 3 elective credits from the same witho: check this condition: "Electives May take no more than 3 elective credits from the same without special approval by CRPM director"
+- [ ] **Real Estate Development** (`AC02`, Spring 2027 catalog, 1 requirements)
 - [ ] **Real Estate and the Built Environment** (`05110`, Spring 2027 catalog, 4 requirements)
 ## ARHU
 
@@ -160,6 +186,20 @@ and `verified_on` to the date. The lines under a major are the places the audit 
   - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
   - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
+- [ ] **East Asian Studies Certificate** (`9Z002`, Spring 2027 catalog, 2 requirements)
+  - EAST Certificate Required Courses / Complete 6 credits of introduction to one of the following East Asian : has course sets inside a credit total
+  - EAST Certificate Required Courses: check this total: At least 12 credits in total for this requirement.
+  - East Asian Studies Certificate Electives / Elective 1xx - 4xx: has course sets inside a credit total
+- [ ] **LGBT Studies Certificate** (`9Z009`, Spring 2027 catalog, 2 requirements)
+  - LGBT Studies Certificate: check this total: At least 6 credits in total for this requirement.
+  - LGBT Studies Certificate: needs 3 of 6 parts: check that they really are alternatives
+  - LGBT Studies Certificate: check this total: Five electives in all, at least two of them 300-level or higher.
+- [ ] **Latin American Studies Certificate** (`9Z005`, Spring 2027 catalog, 3 requirements)
+  - Additional Courses: no course list: "9 credits"
+  - Foreign Language Competency / Complete 1 intermediate-level or higher language course with a grade o: no course list: "Complete 1 intermediate-level or higher language course with a grade of C- or higher. Chosen in consultation with the Latin American Studies"
+- [ ] **Women's Studies Certificate** (`9Z004`, Spring 2027 catalog, 3 requirements)
+  - WMST Thematic Concentrations / Student Designed Will need advisor approval to design their own concen: no course list: "Student Designed Will need advisor approval to design their own concent"
+  - WMST Thematic Concentrations / 6 credits of Upper-Level Thematic Courses: no course list: "6 credits of Upper-Level Thematic Courses"
 - [ ] **Chinese** (`11070`, Spring 2027 catalog, 6 requirements)
   - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
   - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
@@ -338,6 +378,79 @@ and `verified_on` to the date. The lines under a major are the places the audit 
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
   - Grammars and Cognition Track / Complete 2 courses in LING, PSYC, HESP, PHIL or CMSC with a grade of C: no course list: "Complete 2 courses in LING, PSYC, HESP, PHIL or CMSC with a grade of C- or higher to satisfy the Electives Requirement. Courses must be appr"
   - Language Track Complete 12 credits in a single language with a grade of C- or higer. At least 3 credits must be 200-level or above.: needs 1 of 15 parts: check that they really are alternatives
+- [ ] **Arabic** (`AR27`, Spring 2027 catalog, 2 requirements)
+- [ ] **Archaeology** (`AR31`, Spring 2027 catalog, 4 requirements)
+  - Supporting Courses / 6 credits in supporting courses, chosen in consultation with the minor: has course sets inside a credit total
+- [ ] **Art History** (`AR23`, Spring 2027 catalog, 2 requirements)
+- [ ] **Arts Leadership** (`AR38`, Spring 2027 catalog, 1 requirements)
+- [ ] **Black Women's Studies** (`AR01`, Spring 2027 catalog, 3 requirements)
+  - Electives Please see your minor advisor for a list of approved elective courses. / Upper Level Electives: no course list: "Upper Level Electives"
+  - Electives Please see your minor advisor for a list of approved elective courses. / One course must be Comparative or Non-U.S.: no course list: "One course must be Comparative or Non-U.S."
+  - Electives Please see your minor advisor for a list of approved elective courses.: check this total: At least 9 credits in total for this requirement.
+- [ ] **Chinese Language** (`AR15`, Spring 2027 catalog, 2 requirements)
+  - Chinese Studies Minor: check this total: At least 17 credits in total for this requirement.
+- [ ] **Classical Mythology** (`AR09`, Spring 2027 catalog, 2 requirements)
+- [ ] **Creative Writing** (`AR30`, Spring 2027 catalog, 1 requirements)
+  - Creative Writing Options Students must select a track in either poetry or fiction in order to declare the minor. / One Literature course chosen in consultation with the minor advisor.: no course list: "One Literature course chosen in consultation with the minor advisor."
+- [ ] **Digital Storytelling and Poetics** (`AR41`, Spring 2027 catalog, 6 requirements)
+  - DS&P Digital Portfolio Requirement / Submission of writing portfolio in student's final semester.: no course list: "Submission of writing portfolio in student's final semester."
+- [ ] **French** (`AR03`, Spring 2027 catalog, 2 requirements)
+  - Other Required Courses / Complete 6 credits from FREN302 or 303, 311 or 312, 351, 352, and at l: check this condition: "Complete 6 credits from FREN302 or 303, 311 or 312, 351, 352, and at least one course at 400 level with a grade of C- or higher."
+- [ ] **German Language, Literature and Culture** (`AR04`, Spring 2027 catalog, 1 requirements)
+  - Required Courses / Language: no course list: "Language:"
+  - Required Courses / Literature: no course list: "Literature:"
+- [ ] **Greek Language and Culture** (`AR17`, Spring 2027 catalog, 1 requirements)
+  - Ancient Greek Language and Culture / Language Courses: 9-15 credits, at least 1 course at the 300-400 level: check this condition: "Language Courses: 9-15 credits, at least 1 course at the 300-400 level."
+  - Modern Greek Language and Culture / Language Courses: 9-15 credits, at least 1 course at the 300-400 level: check this condition: "Language Courses: 9-15 credits, at least 1 course at the 300-400 level"
+  - Modern Greek Language and Culture: check this total: At least 15 credits in total for this requirement.
+- [ ] **Hebrew Studies** (`AR35`, Spring 2027 catalog, 1 requirements)
+  - Hebrew Studies Minor Requirements: check this total: At least 16 credits in total for this requirement.
+- [ ] **History** (`AR33`, Spring 2027 catalog, 4 requirements)
+  - Geographic Fields: needs 2 of 7 parts: check that they really are alternatives
+  - Geographic Fields: check this total: At least 6 credits in total for this requirement.
+  - Credit Requirements / At minimum of 9 credits (3 courses) must be taken at the 300 or 400 le: check this condition: "At minimum of 9 credits (3 courses) must be taken at the 300 or 400 level."
+- [ ] **Humanities, Health, and Medicine** (`AR39`, Spring 2027 catalog, 3 requirements)
+  - Humanities, Health, and Medicine Core Areas: needs 3 of 5 parts: check that they really are alternatives
+  - Humanities, Health, and Medicine Core Areas: check this total: At least 12 credits in total for this requirement.
+  - Humanities, Health, and Medicine Co-requirement: At least one of the minor's courses must have the Gen Ed Understanding Plural Societies or Cultural Competency credit.
+- [ ] **Israel Studies** (`AR29`, Spring 2027 catalog, 3 requirements)
+  - Electives / Complete 6 credits from Elective courses with a grade of C- or higher.: check this condition: "Complete 6 credits from Elective courses with a grade of C- or higher. Note: No more than 3 credits of language instruction below the 300 level may be credited "
+- [ ] **Italian Language and Culture** (`AR20`, Spring 2027 catalog, 3 requirements)
+- [ ] **Japanese** (`AR05`, Spring 2027 catalog, 4 requirements)
+- [ ] **Jewish Studies** (`AR10`, Spring 2027 catalog, 1 requirements)
+  - Jewish Studies Minor Requirements / History Requirement Complete 3 credits from JWST History courses with : no course list: "History Requirement Complete 3 credits from JWST History courses with a grade of C- or higher."
+  - Jewish Studies Minor Requirements / Literature Requirement Complete 3 credits from JWST Literature courses: no course list: "Literature Requirement Complete 3 credits from JWST Literature courses with a grade of C- or higher."
+  - Jewish Studies Minor Requirements / Thought, Religion, or Cultural Studies: no course list: "Thought, Religion, or Cultural Studies"
+  - Jewish Studies Minor Requirements / JWST Electives Complete 6 credits from JWST Electives with a grade of : no course list: "JWST Electives Complete 6 credits from JWST Electives with a grade of C- or higher."
+  - Jewish Studies Minor Requirements: check this total: At least 15 credits in total for this requirement.
+- [ ] **Korean Studies** (`AR22`, Spring 2027 catalog, 1 requirements)
+  - Korean Language-related Courses / Complete 6 credits from Korean Language-related courses with a grade o: no course list: "Complete 6 credits from Korean Language-related courses with a grade of C- or higher."
+  - Korean Language-related Courses / Complete 3 credits from courses with East Asian content with a grade o: no course list: "Complete 3 credits from courses with East Asian content with a grade of C- or higher."
+  - Korean Language-related Courses / Complete 6 credits from Korea-related courses, or courses with East As: no course list: "Complete 6 credits from Korea-related courses, or courses with East Asian content with a grade of C- or higher. Other courses may be applica"
+- [ ] **Latin American and Caribbean Studies** (`AR37`, Spring 2027 catalog, 2 requirements)
+  - Latin American Studies Minor Requirements / Two 300 or 400 level elective courses: no course list: "Two 300 or 400 level elective courses"
+  - Foreign Language Competency / Complete 1 intermediate-level or higher language course with a grade o: no course list: "Complete 1 intermediate-level or higher language course with a grade of C- or higher. Chosen in consultation with the Latin American Studies"
+- [ ] **Latin Language & Literature** (`AR18`, Spring 2027 catalog, 3 requirements)
+- [ ] **Lesbian, Gay, Bisexual and Transgender Studies** (`US02`, Spring 2027 catalog, 3 requirements)
+- [ ] **Linguistics** (`AR06`, Spring 2027 catalog, 1 requirements)
+- [ ] **Music Performance** (`AR02`, Spring 2027 catalog, 3 requirements)
+- [ ] **Music and Culture** (`AR34`, Spring 2027 catalog, 2 requirements)
+  - Music and Culture Requirements 400 Level / Three 400-level courses including at least two MUSC438 area studies co: check this condition: "Three 400-level courses including at least two MUSC438 area studies courses (MUSC435, 436 and MUSC448F may also be used to satisfy this requirement)"
+  - Music and Culture Requirements 400 Level: check this total: At least 13 credits in total for this requirement.
+- [ ] **Persian Studies** (`AR28`, Spring 2027 catalog, 1 requirements)
+- [ ] **Philosophy** (`AR07`, Spring 2027 catalog, 5 requirements)
+- [ ] **Portuguese and Brazilian Studies** (`AR08`, Spring 2027 catalog, 1 requirements)
+- [ ] **Professional Writing** (`AR32`, Spring 2027 catalog, 1 requirements)
+  - Professional Writing Requirements / Complete at least 9 additional credits (minimum of 3 courses) Notes: O: check this condition: "Complete at least 9 additional credits (minimum of 3 courses) Notes: Only one course may be at the 200-level. Only one internship course may apply. Either ENGL "
+  - Professional Writing Requirements / Submission of writing portfolio in student's final semester.: no course list: "Submission of writing portfolio in student's final semester."
+- [ ] **Religious Studies** (`AR11`, Spring 2027 catalog, 2 requirements)
+- [ ] **Rhetoric** (`AR14`, Spring 2027 catalog, 4 requirements)
+- [ ] **Russian Studies** (`AR19`, Spring 2027 catalog, 2 requirements)
+- [ ] **Spanish - Language, Business, and Cultures** (`AR13`, Spring 2027 catalog, 3 requirements)
+- [ ] **Spanish - Literature, Linguistics, and Culture** (`AR12`, Spring 2027 catalog, 3 requirements)
+- [ ] **U.S. Latina/o Studies** (`AR26`, Spring 2027 catalog, 3 requirements)
+  - Upper Level Electives: needs 2 of 4 parts: check that they really are alternatives
+- [ ] **Women, Gender, and Sexuality Studies** (`AR42`, Spring 2027 catalog, 2 requirements)
 - [ ] **Music (Professional) - Piano** (`1004P`, Spring 2027 catalog, 5 requirements)
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
 - [ ] **Music (Professional) - Winds and Percussion** (`1004W`, Spring 2027 catalog, 6 requirements)
@@ -502,6 +615,11 @@ and `verified_on` to the date. The lines under a major are the places the audit 
 - [ ] **Marketing** (`0503M`, Spring 2027 catalog, 4 requirements)
   - Marketing Major Courses: check any limits on each list: Complete 3 courses from the list below: Maximum of three credits in BMGT357 Maximum of six credits in BMGT458
   - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
+- [ ] **Business Analytics** (`BU01`, Spring 2027 catalog, 3 requirements)
+- [ ] **Computational Finance** (`BU04`, Spring 2027 catalog, 1 requirements)
+- [ ] **General Business** (`BU02`, Spring 2027 catalog, 1 requirements)
+  - General Business Requirements / Elective Courses Select 1 course, for a maximum of 3 credits: check this condition: "Elective Courses Select 1 course, for a maximum of 3 credits"
+- [ ] **Innovation and Entrepreneurship** (`BU03`, Spring 2027 catalog, 1 requirements)
 - [ ] **Operations Management** (`0503R`, Spring 2027 catalog, 4 requirements)
   - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
 - [ ] **Supply Chain Management** (`0503T`, Spring 2027 catalog, 4 requirements)
@@ -520,6 +638,8 @@ and `verified_on` to the date. The lines under a major are the places the audit 
 - [ ] **Anthropology - B.S.** (`2202S`, Spring 2027 catalog, 6 requirements)
   - ANTH Methods & Theory Courses (Must earn C- or higher) Choose 2 of the following options, 1 of which must be in your area of focus: needs 2 of 4 parts: check that they really are alternatives
   - ANTH Specialization Science Courses of Choice (Must earn C- or higher) / Complete 9 credits of Science Courses of Choice: no course list: "Complete 9 credits of Science Courses of Choice"
+- [ ] **African American Studies Certificate** (`9Z001`, Spring 2027 catalog, 1 requirements)
+  - African American Studies Certificate Requirements: check this total: At least 21 credits in total for this requirement.
 - [ ] **Criminology and Criminal Justice** (`22091`, Spring 2027 catalog, 2 requirements)
 - [ ] **Criminology and Criminal Justice (limited enrollment)** (`2209L`, Spring 2027 catalog, 2 requirements)
 - [ ] **ENSP - Culture and Environment** (`2299Z`, Spring 2027 catalog, 6 requirements)
@@ -571,6 +691,35 @@ and `verified_on` to the date. The lines under a major are the places the audit 
 - [ ] **International Relations - B.S.** (`22100`, Spring 2027 catalog, 6 requirements)
   - International Relations - B.S. Skills Requirement [Grade of C- or higher] / Complete 1 Quantitative Skills course: only STAT100 is known to count; the other choices are hidden
   - International Relations - B.S. Skills Requirement [Grade of C- or higher] / Additional Skills Complete Intermediate Foreign Language course OR an : no course list: "Additional Skills Complete Intermediate Foreign Language course OR an additional Quantitative Skills"
+- [ ] **African Studies** (`BS12`, Spring 2027 catalog, 4 requirements)
+- [ ] **Anti-Black Racism** (`BS15`, Spring 2027 catalog, 4 requirements)
+  - Anti-Black Racism Tracks Choose one: needs 1 of 5 parts: check that they really are alternatives
+- [ ] **Criminal Justice** (`BS14`, Spring 2027 catalog, 1 requirements)
+  - Crmininal Justice Minor Requirements: check this total: At least 18 credits in total for this requirement.
+- [ ] **Demography** (`BS11`, Spring 2027 catalog, 2 requirements)
+  - Demography Requirements / Required: which statistics courses count, besides STAT400
+- [ ] **Economics** (`BS16`, Spring 2027 catalog, 1 requirements)
+  - Economics Minor Requirements / ECON Courses of Choice - Complete one 300 or 400 level ECON course fro: which ECON courses are on the approved list
+  - Economics Minor Requirements / - Complete two 400 level ECON courses from the approved course list wi: which ECON courses are on the approved list
+  - Economics Minor Requirements: check this total: At least 18 credits in total for this requirement.
+- [ ] **Geographic Information Science** (`BS03`, Spring 2027 catalog, 3 requirements)
+- [ ] **Global Terrorism Studies** (`BS07`, Spring 2027 catalog, 1 requirements)
+- [ ] **Hearing and Speech Sciences** (`BS04`, Spring 2027 catalog, 1 requirements)
+  - Hearing and Speech Sciences Minor Requirements / Speech Language Pathology Focus: * requires permission from the dept.: check this condition: "Speech Language Pathology Focus: * requires permission from the dept."
+  - Hearing and Speech Sciences Minor Requirements: check this total: At least 21 credits in total for this requirement.
+- [ ] **International Development and Conflict Management** (`BS02`, Spring 2027 catalog, 1 requirements)
+  - IDCM Requirements Complete requirements with a grade of C- or higher / IDCM Research Methods: STAT400 counts, but the usual choices are hidden
+  - IDCM Requirements Complete requirements with a grade of C- or higher: check this total: At least 16 credits in total for this requirement.
+- [ ] **Law and Society** (`BS09`, Spring 2027 catalog, 1 requirements)
+- [ ] **Middle East Studies** (`BS05`, Spring 2027 catalog, 3 requirements)
+  - Area Distribution / Diaspora Studies: no course list: "Diaspora Studies"
+  - Area Distribution: needs 2 of 5 parts: check that they really are alternatives
+  - Pre-Modern Courses / Complete 2 courses (6 credits) that focus on the pre-modern period. Ch: no course list: "Complete 2 courses (6 credits) that focus on the pre-modern period. Chosen in consultation with the Minor Advisor."
+  - Electives / Complete 3 credits from approved Middle East Studies courses. Chosen i: no course list: "Complete 3 credits from approved Middle East Studies courses. Chosen in consultation with the Minor Advisor."
+- [ ] **Neuroscience** (`BS06`, Spring 2027 catalog, 1 requirements)
+- [ ] **Remote Sensing of Environmental Change** (`BS10`, Spring 2027 catalog, 1 requirements)
+- [ ] **Sociology** (`BS13`, Spring 2027 catalog, 1 requirements)
+- [ ] **Survey Methodology** (`BS08`, Summer 2020 catalog, 2 requirements)
 - [ ] **Neuroscience - Behavioral and Cognitive Track** (`0425B`, Spring 2027 catalog, 4 requirements)
   - NEUR Advanced Program Required Courses (15 cr.) / Statistics course: STAT400 counts, but the usual choices are hidden
   - Behavioral and Cognitive Track (15 cr.): check any limits on each list: Molecular, Cellular, and Physiological Track [OPTIONAL]; Research credit [OPTIONAL]
@@ -643,6 +792,9 @@ and `verified_on` to the date. The lines under a major are the places the audit 
   - MICB Advanced Program (27 cr.): check this total: At least 27 credits in total for this requirement.
 - [ ] **Biological Sciences - Physiology & Neurobiology** (`0404E`, Spring 2027 catalog, 4 requirements)
   - PHNB Advanced Program (27 cr.): check this total: At least 27 credits in total for this requirement.
+- [ ] **Scientific Foundations of Health and Disease Certificate** (`9Z012`, Spring 2027 catalog, 1 requirements)
+  - Certificate: Scientific Foundations of Health and Disease / Complete 9 credits of elective. No more than 3 Special or Selected Top: check this condition: "Complete 9 credits of elective. No more than 3 Special or Selected Topics credits."
+  - Certificate: Scientific Foundations of Health and Disease: check this total: At least 22 credits in total for this requirement.
 - [ ] **Chemistry - B.A.** (`1905A`, Spring 2027 catalog, 4 requirements)
   - Chemistry BA - Lower Level Requirements / General Chemistry I and Intro to Lab Practices: only CHEM131 is known to count; the other choices are hidden
   - Chemistry BA - Lower Level Requirements / Level IV: no course list: "Level IV"
@@ -680,6 +832,37 @@ and `verified_on` to the date. The lines under a major are the places the audit 
   - Mathematics - Seven 400 level courses / Students must complete a minimum of seven 400 Level courses. MATH/AMSC: check this condition: "Students must complete a minimum of seven 400 Level courses. MATH/AMSC/STAT courses at 400 level or higher (but cannot include MATH400, 461, 478, 480-484, STAT4"
   - MATH: Secondary Educ Supporting Sequence Requirement / CHEM: courses that can replace CHEM131, CHEM132 aren't shown
   - MATH: Secondary Educ Supporting Sequence Requirement: needs 1 of 6 parts: check that they really are alternatives
+- [ ] **Actuarial Mathematics** (`CM01`, Spring 2027 catalog, 1 requirements)
+- [ ] **Astronomy** (`CM10`, Spring 2027 catalog, 1 requirements)
+- [ ] **Atmospheric Sciences** (`CM09`, Spring 2027 catalog, 1 requirements)
+  - Minor Requirements: check this total: At least 15 credits in total for this requirement.
+- [ ] **Atmospheric Chemistry** (`CM08`, Spring 2027 catalog, 1 requirements)
+  - Minor Requirements / At least two of the following with grades of C- or higher.: check this condition: "At least two of the following with grades of C- or higher."
+  - Minor Requirements: check this total: At least 15 credits in total for this requirement.
+- [ ] **Climate Change Fluency** (`CM20`, Spring 2027 catalog, 1 requirements)
+  - Climate Change Fluency Requirements / Electives Choose at least 3; 2 of which need to be at the upper level: check this condition: "Electives Choose at least 3; 2 of which need to be at the upper level"
+- [ ] **Computer Science** (`CM12`, Spring 2027 catalog, 1 requirements)
+  - Minor: Computer Science Requirements / Complete 2 courses from the following: -Some of these classes variably: check this condition: "Complete 2 courses from the following: -Some of these classes variably have MATH141, 240, 241 or PYSC100 as a prerequisite. - With prior permission of the Under"
+- [ ] **Data Science** (`CM19`, Spring 2027 catalog, 2 requirements)
+- [ ] **Earth History** (`CM02`, Spring 2027 catalog, 1 requirements)
+- [ ] **Earth Material Properties** (`CM03`, Spring 2027 catalog, 1 requirements)
+- [ ] **Entomology** (`CM18`, Spring 2027 catalog, 2 requirements)
+  - Entomology Options Choose a total of 2-3 courses from two of the following areas. For BSCI majors, one course must be from III-IV: needs 2 of 4 parts: check that they really are alternatives
+  - Entomology Options Choose a total of 2-3 courses from two of the following areas. For BSCI majors, one course must be from III-IV: check this total: At least 8 credits in total for this requirement.
+- [ ] **Geochemistry** (`CM16`, Spring 2027 catalog, 1 requirements)
+- [ ] **Geophysics** (`CM14`, Spring 2027 catalog, 1 requirements)
+  - Geophysics Minor Requirements: check this total: At least 16 credits in total for this requirement.
+- [ ] **Hydrology** (`CM04`, Spring 2027 catalog, 1 requirements)
+- [ ] **Mathematics** (`CM13`, Spring 2027 catalog, 6 requirements)
+  - Required Courses: check this total: At least 10 credits in total for this requirement.
+- [ ] **Meteorology** (`CM05`, Spring 2027 catalog, 1 requirements)
+  - Minor Requirements: check this total: At least 15 credits in total for this requirement.
+- [ ] **Paleobiology** (`CM17`, Spring 2027 catalog, 1 requirements)
+- [ ] **Physics** (`CM11`, Spring 2027 catalog, 1 requirements)
+- [ ] **Planetary Sciences** (`CM15`, Spring 2027 catalog, 1 requirements)
+  - Required Courses At least 3 credits must be at the 300-400 level.: check this total: Required Courses At least 3 credits must be at the 300-400 level.
+- [ ] **Statistics** (`CM06`, Spring 2027 catalog, 1 requirements)
+- [ ] **Surficial Geology** (`CM07`, Spring 2027 catalog, 1 requirements)
 - [ ] **Neuroscience** (`04250`, Spring 2027 catalog, 2 requirements)
   - NEUR Advanced Program Required Courses (15 cr.) / Statistics course: STAT400 counts, but the usual choices are hidden
 - [ ] **Neuroscience - Molecular, Cellular and Physiological Track** (`0425M`, Spring 2027 catalog, 4 requirements)
@@ -706,6 +889,7 @@ and `verified_on` to the date. The lines under a major are the places the audit 
 
 - [ ] **Art Education** (`0831P`, Spring 2027 catalog, 2 requirements)
   - Professional Program / Professional Seminar in Education - Fall Senior Year: 1 credit of TLPL: asks for 2 but lists 1
+- [ ] **Leadership Studies Certificate** (`9Z011`, Spring 2027 catalog, 1 requirements)
 - [ ] **Early Childhood Education** (`0822L`, Spring 2027 catalog, 4 requirements)
   - Gateway Courses / Biological Science and Lab ***CHECK ON PULLING IN FROM GEN ED***: has course sets inside a credit total
   - Pre-Professional Content Requirements / Statistics: only STAT100 is known to count; the other choices are hidden
@@ -726,6 +910,18 @@ and `verified_on` to the date. The lines under a major are the places the audit 
   - Science Sequence: needs 1 of 6 parts: check that they really are alternatives
 - [ ] **Middle School Education** (`0804L`, Spring 2027 catalog, 2 requirements)
   - Pre-Professional Content Requirements / Mathematics Courses need to be completed with a grade of C- or higher.: courses that can replace MATH140 aren't shown
+- [ ] **American Sign Language** (`ED08`, Spring 2027 catalog, 1 requirements)
+- [ ] **Disability Studies** (`ED06`, Spring 2027 catalog, 1 requirements)
+- [ ] **Education Policy, Equity, and Justice** (`ED07`, Spring 2027 catalog, 1 requirements)
+  - Education Policy, Equity, and Justice Requirements / Electives Complete two courses for six credits: courses that can replace CHSE205 aren't shown
+- [ ] **Human Development** (`ED05`, Spring 2027 catalog, 1 requirements)
+  - Human Development Minor Requirements / EDHD200 & EDHD306 (Required) EDHD306 is a required course for the EDHD: check this condition: "EDHD200 & EDHD306 (Required) EDHD306 is a required course for the EDHD Minor; students may not substitute any other research course with the exception of studen"
+  - Human Development Minor Requirements: check this total: At least 15 credits in total for this requirement. One research-related independent study course (EDHD228, EDHD319, EDHD386, EDHD489 or EDHD498) can also count, for up to 3 credits.
+- [ ] **Leadership Studies** (`ED03`, Spring 2027 catalog, 1 requirements)
+  - Leadership Studies Minor Requirements / 3 Elective Credits Note: EDHI338 is usually a 1-credit course. If you : has course sets inside a credit total
+- [ ] **Secondary Education** (`ED01`, Spring 2027 catalog, 1 requirements)
+  - Secondary Education Minor Requirements: check this total: At least 15 credits in total for this requirement.
+- [ ] **TESOL and Dual Language Education** (`ED04`, Spring 2027 catalog, 1 requirements)
 - [ ] **Science Education - Terrapin Teachers** (`0834T`, Spring 2027 catalog, 3 requirements)
   - Terrapin Teacher: Chemistry Requirements / Chemistry Major: courses that can replace MATH140, MATH141, MATH241 aren't shown
   - Terrapin Teacher: Physics Requirements / Physics Major: courses that can replace MATH140, MATH141, MATH240, MATH241 aren't shown
@@ -777,6 +973,10 @@ and `verified_on` to the date. The lines under a major are the places the audit 
   - Major Technical Electives (Minimum grade of C-) / BIOE Electives; chosen in consultation with Advisor To direct courses : no course list: "BIOE Electives; chosen in consultation with Advisor To direct courses towards a specific content area, see BIOE Tracks and course lists here"
   - Major Technical Electives (Minimum grade of C-) / Bioscience Electives: See Approved list To direct courses towards a sp: no course list: "Bioscience Electives: See Approved list To direct courses towards a specific content area, see BIOE Tracks and course lists here"
   - Major Technical Electives (Minimum grade of C-) / Breadth Elective: See Approved list To direct courses towards a specif: no course list: "Breadth Elective: See Approved list To direct courses towards a specific content area, see BIOE Tracks and course lists here"
+- [ ] **Science, Technology, and Society Certificate** (`9Z003`, Spring 2027 catalog, 1 requirements)
+  - Science, Techology, and Society Requirements / Complete 9 credits of Lower Level courses. Course selection will be ma: no course list: "Complete 9 credits of Lower Level courses. Course selection will be made in conjuction with student's advisor."
+  - Science, Techology, and Society Requirements / Complete 9 credits of Upper Level courses. Course selection will made : no course list: "Complete 9 credits of Upper Level courses. Course selection will made in conjunction with student's advisor."
+  - Science, Techology, and Society Requirements: check this total: At least 21 credits in total for this requirement.
 - [ ] **Chemical Engineering** (`09060`, Spring 2027 catalog, 5 requirements)
   - Basic Sciences (Minimum grade of C-) / Additional Chemistry: courses that can replace CHEM132 aren't shown
 - [ ] **Computer Engineering** (`09991`, Spring 2027 catalog, 5 requirements)
@@ -805,12 +1005,29 @@ and `verified_on` to the date. The lines under a major are the places the audit 
 - [ ] **Mechatronics Engineering** (`09210`, Spring 2027 catalog, 5 requirements)
   - Basic Sciences (Minimum grade of C-) / Chemistry (Completed with CHEM271 & CHEM131): courses that can replace CHEM132 aren't shown
   - Technical Electives (Minimum grade of C-) 9 credits: check for limits on each list: ENMT-TECH in major; ENMT-TECH engineering out of major; ENMT-TECH out of major
+- [ ] **Computer Engineering** (`EN07`, Spring 2027 catalog, 1 requirements)
+- [ ] **Engineering Leadership Development** (`EN04`, Spring 2027 catalog, 1 requirements)
+  - Engineering Leadership Requirements: check this total: At least 16 credits in total for this requirement.
+- [ ] **Global Engineering Leadership** (`EN09`, Spring 2027 catalog, 1 requirements)
+- [ ] **Nanoscale Science & Technology** (`EN03`, Spring 2027 catalog, 1 requirements)
+  - NanoFabrication/Synthesis NanoCharacterization / NanoFabrication/Synthesis and/or Nano Characterization: part of the list isn't a course number
+  - NanoFabrication/Synthesis NanoCharacterization / Fundamental Science and/or NanoApplication/Specialization: part of the list isn't a course number
+  - NanoFabrication/Synthesis NanoCharacterization / Complete an additional 3 credits from either list above: part of the list isn't a course number
+- [ ] **Project Management** (`EN02`, Spring 2027 catalog, 1 requirements)
+  - Required Courses: check this total: At least 15 credits in total for this requirement.
+- [ ] **Quantum Science and Engineering** (`EN11`, Spring 2027 catalog, 1 requirements)
+  - Quantum Science and Engineering Requirements / Mathematics Course (choose one of the following): also Mathematical Methods for Physics I, whose number the catalog page didn't show
+- [ ] **Robotics and Autonomous Systems** (`EN10`, Spring 2027 catalog, 1 requirements)
+- [ ] **Technology Entrepreneurship and Corporate Innovation** (`EN06`, Spring 2027 catalog, 1 requirements)
+  - Technology Entrepreneurship Requirements / Technology Entrepreneurship Requirements: has course sets inside a credit total
 ## INFO
 
 - [ ] **Information Science** (`07011`, Spring 2027 catalog, 3 requirements)
   - Benchmark Requirement I and II / Benchmark I: Must be completed within the first 30 credits after decla: courses that can replace MATH140 aren't shown
   - Benchmark Requirement I and II / Benchmark II: Must be completed within the first 60 credits after decl: courses that can replace STAT100 aren't shown
   - Major Electives / Must complete 5 300- or 400-level INST courses or approved non-INST co: no course list: "Must complete 5 300- or 400-level INST courses or approved non-INST courses. Contact your InfoSci Advisor. Click Here"
+- [ ] **Information Risk Management, Ethics, and Privacy** (`IN01`, Spring 2027 catalog, 1 requirements)
+- [ ] **Technology Innovation Leadership** (`IN02`, Spring 2027 catalog, 1 requirements)
 - [ ] **Technology and Information Design** (`07022`, Spring 2027 catalog, 3 requirements)
   - Benchmark Requirement I and II / Benchmark II: The below courses must be completed with C- of higher wi: courses that can replace STAT100 aren't shown
   - Major Electives / Complte 18 credits of Electives: no course list: "Complte 18 credits of Electives"
@@ -828,6 +1045,8 @@ and `verified_on` to the date. The lines under a major are the places the audit 
   - [JOUR] Upper Level Electives: CMSC330 + CMSC351 counts, but the usual choices are hidden
   - [JOUR] Upper Level Electives: check this total: At least 12 credits in total for this requirement.
   - [JOUR] Liberal Arts Requirement: At least 65 credits of liberal arts and sciences courses.
+- [ ] **Media, Technology and Democracy** (`JR01`, Spring 2027 catalog, 1 requirements)
+- [ ] **Video Production and Documentary Filmmaking** (`JR02`, Spring 2027 catalog, 1 requirements)
 ## PLCY
 
 - [ ] **Global and Foreign Policy** (`21990`, Spring 2027 catalog, 7 requirements)
@@ -840,6 +1059,11 @@ and `verified_on` to the date. The lines under a major are the places the audit 
   - GFPL Major Track 3: Development & Sustainability (choose 1 track to complete) / Development & Sustainability Track Electives click here (recommend at : no course list: "Development & Sustainability Track Electives click here (recommend at least 1 track elective at the 300 level or higher)"
   - GFPL Major Track 3: Development & Sustainability (choose 1 track to complete) / Additional required GFPL Major Electives (from D&S track or any other : no course list: "Additional required GFPL Major Electives (from D&S track or any other GFPL Major track)"
   - Global and Foreign Policy Upper Level Credit Check / At least 15 credits must be taken at the 300-level or higher: no course list: "At least 15 credits must be taken at the 300-level or higher"
+- [ ] **Nonprofit Leadership and Social Innovation** (`PP03`, Spring 2027 catalog, 1 requirements)
+- [ ] **Public Leadership** (`PP01`, Spring 2027 catalog, 1 requirements)
+  - Public Leadership Requirements: check this total: At least 15 credits in total for this requirement.
+- [ ] **Science, Technology, Ethics & Policy** (`PP04`, Spring 2027 catalog, 1 requirements)
+  - Science, Technology, Ethics & Policy Requirements: the course lists of the three concentration areas are on the program's website
 - [ ] **Public Policy** (`21020`, Spring 2027 catalog, 3 requirements)
   - Public Policy Benchmark Requirements / Benchmark Requirement Two: courses that can replace STAT100 aren't shown
   - Public Policy Focus or PLCY Electives / PLCY Major Electives: no course list: "PLCY Major Electives"
@@ -856,6 +1080,9 @@ and `verified_on` to the date. The lines under a major are the places the audit 
 - [ ] **Kinesiology** (`08351`, Spring 2027 catalog, 5 requirements)
   - Kinesiology - Supporting Major Courses / Complete an approved statistics course with a grade of C- or higher.: no course list: "Complete an approved statistics course with a grade of C- or higher."
   - Kinesiology - Physical Activity / Complete 4 KNES Physical Activity courses with grades of C- or higher.: no course list: "Complete 4 KNES Physical Activity courses with grades of C- or higher. A wide variety of activity courses are offered every semester. Visit "
+- [ ] **Kinesiology - Biomechanics and Motor Control** (`HL03`, Spring 2027 catalog, 1 requirements)
+- [ ] **Kinesiology - Exercise Physiology** (`HL04`, Spring 2027 catalog, 1 requirements)
+- [ ] **Kinesiology - Sport, Commerce, and Culture** (`HL05`, Spring 2027 catalog, 1 requirements)
 - [ ] **Public Health Practice** (`08370`, Spring 2027 catalog, 6 requirements)
   - Public Health Practice - Health Electives / Complete 4 Health Elective courses with grades of C- or higher. To see: no course list: "Complete 4 Health Elective courses with grades of C- or higher. To see the list of courses that can be used to satisfy this requirement CLIC"
 - [ ] **Public Health Science** (`12140`, Spring 2027 catalog, 3 requirements)
@@ -865,3 +1092,11 @@ and `verified_on` to the date. The lines under a major are the places the audit 
   - Public Health Science Options / Complete 12 credits of Public Health Science Option courses with grade: no course list: "Complete 12 credits of Public Health Science Option courses with grades of C- or higher. To see the list of courses that can be used to sati"
 - [ ] **Social Data Science - Public Health** (`0791H`, Spring 2027 catalog, 5 requirements)
   - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
+## UGST
+
+- [ ] **Asian American Studies Certificate** (`9Z007`, Spring 2027 catalog, 1 requirements)
+- [ ] **Army Leadership Studies** (`US05`, Spring 2027 catalog, 1 requirements)
+- [ ] **Asian American Studies** (`US01`, Spring 2027 catalog, 2 requirements)
+  - Asian American Studies Minor Requirements: check this total: At least 6 credits in total for this requirement.
+  - Asian American Studies Minor Electives Select 9 credits of additional AAST or other approved courses Of these three (3) elective courses, at least two (2) must be upper-division (300- or 400-level).: check this total: Asian American Studies Minor Electives Select 9 credits of additional AAST or other approved courses Of these three (3) elective courses, at least two (2) must be upper-division (300- or 400-level).
+- [ ] **Military Studies** (`US03`, Spring 2027 catalog, 1 requirements)

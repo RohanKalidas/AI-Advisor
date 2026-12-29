@@ -1,0 +1,118 @@
+[
+ {
+  "requirement_id": "spanish-language-business-and-cultures-minor-core-courses",
+  "name": "Spanish - Language, Business, and Cultures minor: Core Courses",
+  "category": "minor",
+  "program": "Spanish-Language-Business-and-Cultures-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "SPAN207",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "SPAN301",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "SPAN303",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "SPAN311",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN316",
+       "min_grade": "C-"
+      }
+     ]
+    }
+   ],
+   "label": "Complete SPAN207, 301, 303 and SPAN311 or SPAN316 with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "spanish-language-business-and-cultures-minor-spanish-culture-civilization-and-literature-or",
+  "name": "Spanish - Language, Business, and Cultures minor: Spanish Culture, Civilization and Literature OR Latin American Literatures and Cultures",
+  "category": "minor",
+  "program": "Spanish-Language-Business-and-Cultures-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "SPAN331",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "SPAN332",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "SPAN333",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "SPAN361",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "SPAN362",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "SPAN363",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete 1 course from the list of SPAN courses below with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "spanish-language-business-and-cultures-minor-language-culture-and-professional-contexts",
+  "name": "Spanish - Language, Business, and Cultures minor: Language, Culture and Professional Contexts",
+  "category": "minor",
+  "program": "Spanish-Language-Business-and-Cultures-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "SPAN318",
+    "SPAN370",
+    "SPAN371",
+    "SPAN373",
+    "SPAN374",
+    "SPAN375",
+    "SPAN422",
+    "SPAN480"
+   ],
+   "n": 1
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

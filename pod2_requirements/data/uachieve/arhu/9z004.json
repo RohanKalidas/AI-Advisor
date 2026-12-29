@@ -1,0 +1,304 @@
+[
+ {
+  "requirement_id": "womens-studies-certificate-foundation-courses",
+  "name": "Women's Studies Certificate: Foundation Courses",
+  "category": "minor",
+  "program": "Womens-Studies-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "WGSS200",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "WGSS250",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "WGSS263",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "WGSS290",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "LGBT200",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "WGSS302",
+     "min_grade": "C-"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "womens-studies-certificate-capstone-course",
+  "name": "Women's Studies Certificate: Capstone Course",
+  "category": "minor",
+  "program": "Womens-Studies-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "WGSS488",
+    "LGBT488",
+    "HIST408W",
+    "SPAN408K",
+    "AASP499C",
+    "FREN498G",
+    "HIST429A",
+    "JWST492",
+    "WMST468L",
+    "ENGL439A",
+    "ENGL439D",
+    "THET408I"
+   ],
+   "credits": 3.0,
+   "min_grade": "C-"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "womens-studies-certificate-thematic-concentrations",
+  "name": "Women's Studies Certificate: WMST Thematic Concentrations",
+  "category": "minor",
+  "program": "Womens-Studies-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "WGSS250",
+        "LGBT285",
+        "WGSS290",
+        "LGBT350",
+        "HIST360",
+        "WMST498M",
+        "LGBT448B",
+        "JOUR452",
+        "WGSS452",
+        "HIST467",
+        "WMST468C",
+        "LGBT488D",
+        "WMST488D",
+        "WMST488T",
+        "WMST498N",
+        "WMST498X"
+       ],
+       "credits": 12.0,
+       "label": "Social Justice"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "HIST212",
+        "HIST215",
+        "ITAL241",
+        "CMLT275",
+        "WGSS275",
+        "GERS281",
+        "WMST281",
+        "LGBT291",
+        "WGSS290",
+        "JAPN316",
+        "GERS360",
+        "WGSS360",
+        "WMST410",
+        "HIST412",
+        "SPAN412",
+        "JAPN416",
+        "SPAN433",
+        "LGBT448B",
+        "SPAN459",
+        "WMST468B",
+        "SPAN471",
+        "LGBT488D",
+        "WMST488D",
+        "WMST488T",
+        "HIST492",
+        "WMST456",
+        "HIST493",
+        "WMST453",
+        "LGBT494",
+        "WGSS494",
+        "HIST495",
+        "WMST455",
+        "WMST498N"
+       ],
+       "credits": 12.0,
+       "label": "Transitional Politics and Prespectives"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "HIST211",
+        "WGSS211",
+        "WGSS263",
+        "WGSS265",
+        "WMST267",
+        "WGSS290",
+        "WGSS314",
+        "HIST360",
+        "WMST498M",
+        "WGSS360",
+        "WMST410",
+        "AAST420",
+        "WMST420",
+        "LGBT448B",
+        "WMST468B",
+        "WMST470",
+        "AASP483",
+        "LGBT488D",
+        "WMST488D",
+        "WMST488T",
+        "AASP493",
+        "WGSS496",
+        "WMST498N"
+       ],
+       "credits": 12.0,
+       "label": "Race Ethnicity, Class"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "HIST213",
+        "WGSS263",
+        "WGSS265",
+        "WMST267",
+        "WGSS290",
+        "BSCI342",
+        "WGSS326",
+        "PSYC336",
+        "WGSS336",
+        "WGSS360",
+        "WMST410",
+        "LGBT448B",
+        "HLTH471",
+        "WGSS471",
+        "WMST471",
+        "LGBT488D",
+        "WMST488D",
+        "WMST488T",
+        "JWST492",
+        "WMST498W",
+        "LGBT448W",
+        "LGBT494",
+        "WGSS494",
+        "WMST498N"
+       ],
+       "credits": 12.0,
+       "label": "Bodies, Genders, Sexualities"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "FREN241",
+        "WGSS250",
+        "ENGL250",
+        "WGSS255",
+        "LGBT265",
+        "WMST267",
+        "CMLT275",
+        "WGSS275",
+        "GERS281",
+        "WMST281",
+        "LGBT291",
+        "LGBT327",
+        "LGBT359",
+        "GERS360",
+        "ENGL408",
+        "FILM423",
+        "ENGL444",
+        "WGSS444",
+        "ENGL448",
+        "WMST448",
+        "LGBT448B",
+        "ENGL458",
+        "SPAN459",
+        "ENGL465",
+        "LGBT465",
+        "WMST468B",
+        "WMST468C",
+        "WMST470",
+        "SPAN471",
+        "WMST488P",
+        "WMST488T",
+        "WGSS496",
+        "WMST498N",
+        "WMST498O",
+        "LGBT494",
+        "WGSS494"
+       ],
+       "credits": 12.0,
+       "label": "Arts, Technologies, Cultural Production"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "LGBT200",
+        "LGBT265",
+        "LGBT285",
+        "LGBT291",
+        "WGSS290",
+        "LGBT327",
+        "LGBT350",
+        "LGBT359",
+        "WMST410",
+        "LGBT448B",
+        "LGBT465",
+        "WMST468B",
+        "WMST488D",
+        "LGBT488D",
+        "JWST492",
+        "WMST498W",
+        "LGBT448W",
+        "LGBT494",
+        "WGSS494"
+       ],
+       "credits": 12.0,
+       "label": "Lesbian, Gay, Bisexual, Transgender and Queer Studies"
+      },
+      {
+       "kind": "text",
+       "text": "Student Designed Will need advisor approval to design their own concent (12 credits)",
+       "label": "Student Designed Will need advisor approval to design their own concent"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "6 credits of Upper-Level Thematic Courses (6 credits)",
+     "label": "6 credits of Upper-Level Thematic Courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

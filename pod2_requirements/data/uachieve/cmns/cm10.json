@@ -1,0 +1,59 @@
+[
+ {
+  "requirement_id": "astronomy-minor-astronomy-minor-requirements",
+  "name": "Astronomy minor: Astronomy Minor Requirements",
+  "category": "minor",
+  "program": "Astronomy-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ASTR100"
+      },
+      {
+       "kind": "course",
+       "course_id": "ASTR101"
+      }
+     ],
+     "label": "ASTR100 or ASTR101"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ASTR220"
+      },
+      {
+       "kind": "course",
+       "course_id": "ASTR230"
+      }
+     ],
+     "label": "ASTR220 or 230"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ASTR300",
+      "ASTR305",
+      "ASTR315",
+      "ASTR330",
+      "ASTR340",
+      "ASTR350",
+      "ASTR380"
+     ],
+     "n": 3,
+     "label": "Upper Level Requirement - Additional courses may apply. Check with your minor advisor."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

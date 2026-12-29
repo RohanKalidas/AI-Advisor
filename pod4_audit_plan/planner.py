@@ -245,7 +245,7 @@ def _fair_order(requirements, programs, have, credits_map, grades):
     if ENSP306 or ENSP330 could meet one requirement and only ENSP306 another, the second should go first.
     Tries the usual order, then the pickiest requirements first, and keeps whichever leaves fewer unmet."""
     usual = _specific_first(requirements)
-    mine = [r for r in usual if r.verified and not r.allow_overlap and (r.program is None or r.program in programs)]
+    mine = [r for r in usual if r.verified and not r.allow_overlap and r.category != "minor" and (r.program is None or r.program in programs)]
 
     def unmet(order):
         left, count = set(have), 0
@@ -487,6 +487,11 @@ def _pool_depts(rule):
     return [d for ch in rule.children for d in _pool_depts(ch)]
 
 
+def _side(requirement):
+    """Which set of courses a requirement draws from: its minor, or "" for the major and everything else."""
+    return requirement.program or "minor" if requirement.category == "minor" else ""
+
+
 def _major_dept(requirements):
     """The department most of a student's major requirements name ("CMSC", "MATH"), or None."""
     counts = Counter()
@@ -502,6 +507,7 @@ _IRREGULAR_RE = re.compile(r"[A-Z]{4}\d(?:86|88|89|98|99)")
 PLACE_WITHOUT_SAME_SEASON_HISTORY = True
 
 MAJOR_COURSES_PER_TERM = 2       # courses a term in the major's department. A term gets more only if the
+MAX_SHARED_COURSES = 2           # courses a major and a minor may both count (UMD policy on minors)
 MAX_MAJOR_COURSES_PER_TERM = 4   # plan can't finish by graduation otherwise, and never more than this
 
 def _base_rank(course, term):
@@ -615,6 +621,7 @@ class Planner:
         status = {}
         gen_ed_missing = self._gen_ed_needs(profile, out).missing_codes() if self.gen_ed else set()
 
+        left_for, minors_used = {"": have}, set()
         for req in _fair_order(self.requirements, profile.programs, have, credit_map, grades):
             if req.program is not None and req.program not in profile.programs:
                 continue
@@ -623,9 +630,14 @@ class Planner:
                 st = "unverified"
             else:
                 # A requirement that shares courses ("35 credits of PSYC in all") sees every course.
-                st, consumed = _rule_state(req.rule, set(grades) if req.allow_overlap else have, credit_map, grades)
+                # A minor starts from every course too: it may share some with the major, never with another minor.
+                side = _side(req)
+                pool_of = set(grades) - minors_used if side and side not in left_for else left_for.get(side, have)
+                left_for.setdefault(side, pool_of)
+                st, consumed = _rule_state(req.rule, set(grades) if req.allow_overlap else pool_of, credit_map, grades)
                 if st == "satisfied" and not getattr(req, "allow_overlap", False):
-                    have -= consumed
+                    pool_of -= consumed
+                    minors_used |= consumed if side else set()
                     
             if req.requirement_id in REQUIREMENT_NEEDS and req.verified and self.gen_ed:
                 # Met only by courses the student has or named; a slot still waits for them to choose.
@@ -788,29 +800,58 @@ class Planner:
     def _fill_pools(self, applies, have, wanted, plannable, extra):
         """Add courses to `wanted` for rules like "two more 400-level STAT courses", after every
         requirement that names its courses has claimed them. Returns issues for pools it can't fill."""
-        issues, used = [], set()
+        issues = []
+        claimed = {}                          # "" (the major and everything else) or a minor -> courses it uses
         grades = {**have, **{cid: "A+" for cid in wanted}}
+
+        def claim(r, ids):
+            claimed.setdefault(_side(r), set()).update(ids)
+
+        def free(everything):
+            """Courses no requirement uses yet."""
+            return everything.difference(*claimed.values())
+
+        def unclaimed(r, everything):
+            """Like free(), but a course the major and a minor both name counts for both, and is reported below."""
+            side = _side(r)
+            return everything.difference(*(ids for k, ids in claimed.items() if k == side or (k and side)))
+
+        def shareable(r, pool):
+            """Courses of the other side this pool may count too: a major and a minor can share two."""
+            side = _side(r)
+            out = []
+            for other in ([""] if side else [k for k in claimed if k]):
+                minor = side or other
+                both = claimed.get("", set()) & claimed.get(minor, set())
+                extra_ = [cid for cid in sorted(claimed.get(other, set()) - claimed.get(side, set()))
+                          if pool_matches(pool, cid) and _met(cid, pool.min_grade, grades)
+                          and not any(cid in ids for k, ids in claimed.items() if k not in (side, other))]
+                out += extra_[:max(0, MAX_SHARED_COURSES - len(both))]
+            return out
         credit = lambda cid: self.courses[cid].credits_min if cid in self.courses else 3
-        for r in sorted(applies, key=lambda r: (bool(_pools(r.rule)), r.allow_overlap)):
+        for r in sorted(applies, key=lambda r: (bool(_pools(r.rule)), r.category == "minor", r.allow_overlap)):
             everything = set(grades)          # "35 credits of PSYC in all" goes last: it counts what the others chose
-            available = everything if r.allow_overlap else everything - used
+            available = everything if r.allow_overlap else free(everything)
             if not _pools(r.rule):
                 if not r.allow_overlap:
                     # The state is per course list, so a partly met rule still claims what it names.
-                    st, consumed = _rule_state(r.rule, available, {c: credit(c) for c in everything}, grades)
-                    used |= consumed
+                    st, consumed = _rule_state(r.rule, unclaimed(r, everything), {c: credit(c) for c in everything}, grades)
+                    claim(r, consumed or {cid for cid in _always(r.rule) if cid in unclaimed(r, everything)})
                 continue
             for part in _named_parts(r.rule):         # "BSCI330, and two more BSCI": BSCI330 isn't one of the two
-                _, mine = _rule_state(part, available, {c: credit(c) for c in everything}, grades)
+                _, mine = _rule_state(part, available if r.allow_overlap else unclaimed(r, everything),
+                                      {c: credit(c) for c in everything}, grades)
                 available = available - mine
                 if not r.allow_overlap:
-                    used |= mine
+                    claim(r, mine)
             for pool in _pools(r.rule):
                 target = pool.n if pool.n is not None else pool.credits
                 size = (lambda ids: len(ids)) if pool.n is not None else (lambda ids: sum(map(credit, ids)))
                 mine = [cid for cid in sorted(available, key=lambda x: _pool_order(pool, x))
                         if pool_matches(pool, cid) and _met(cid, pool.min_grade, grades)
                         and not (cid.endswith("H") and cid[:-1] in available)]
+                if size(mine) < target and not r.allow_overlap:
+                    mine += [cid for cid in shareable(r, pool) if cid not in mine]
                 while len(mine) > 1 and size(mine[:-1]) >= target:
                     mine.pop()
                 if size(mine) < target:
@@ -837,8 +878,15 @@ class Planner:
                     issues.append(Issue(severity="warning", code="RULE_UNVERIFIED", requirement_id=r.requirement_id,
                                         message=f"{r.name}: there aren't enough matching courses in the catalog data"))
                 if not r.allow_overlap:
-                    used |= set(mine)
+                    claim(r, mine)
                 available = available - set(mine)
+        for minor in sorted(k for k in claimed if k):
+            both = sorted(claimed[minor] & claimed.get("", set()))
+            if len(both) > MAX_SHARED_COURSES:
+                name = next(r.name.split(":")[0] for r in applies if r.program == minor)
+                issues.append(Issue(severity="warning", code="RULE_UNVERIFIED",
+                                    message=f"Shared courses: this plan counts {', '.join(both)} for both your major and the {name}, "
+                                            "but UMD allows two. Ask the minor's advisor what can take the place of the others"))
         return issues
 
     def _too_early(self, profile, terms):

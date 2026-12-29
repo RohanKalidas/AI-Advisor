@@ -1,0 +1,62 @@
+[
+ {
+  "requirement_id": "landscape-management-minor-landscape-management-requirements",
+  "name": "Landscape Management minor: Landscape Management Requirements",
+  "category": "minor",
+  "program": "Landscape-Management-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC253"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC254"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC205"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC251"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC452"
+        }
+       ]
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "PLSC401",
+        "PLSC402",
+        "PLSC410",
+        "PLSC453"
+       ],
+       "credits": 6.0,
+       "label": "Select two of the following courses"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 20 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

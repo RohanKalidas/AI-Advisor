@@ -1,0 +1,105 @@
+[
+ {
+  "requirement_id": "actuarial-mathematics-minor-actuarial-mathematics-requirement",
+  "name": "Actuarial Mathematics minor: Actuarial Mathematics Requirement",
+  "category": "minor",
+  "program": "Actuarial-Mathematics-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH241",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH340",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Calculus III"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT400",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "STAT401",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT410",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "STAT420",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT410",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "STAT401",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Probability and statistics"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH461",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH240",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Linear algebra"
+    },
+    {
+     "kind": "course",
+     "course_id": "STAT470",
+     "min_grade": "C-"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

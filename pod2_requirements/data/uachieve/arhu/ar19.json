@@ -1,0 +1,68 @@
+[
+ {
+  "requirement_id": "russian-studies-minor-upper-level-russian-courses",
+  "name": "Russian Studies minor: Upper Level Russian Courses",
+  "category": "minor",
+  "program": "Russian-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "RUSS3**",
+    "RUSS4**"
+   ],
+   "credits": 9.0,
+   "min_grade": "C-",
+   "label": "Complete 9 credits from upper level Russian courses with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "russian-studies-minor-russian-minor-requirements",
+  "name": "Russian Studies minor: Russian Minor Requirements",
+  "category": "minor",
+  "program": "Russian-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "RUSS201",
+    "RUSS202",
+    "RUSS211",
+    "RUSS301",
+    "RUSS302",
+    "RUSS303",
+    "RUSS321",
+    "RUSS322",
+    "RUSS381",
+    "RUSS382",
+    "RUSS401",
+    "RUSS402",
+    "RUSS403",
+    "RUSS404",
+    "RUSS405",
+    "RUSS406",
+    "RUSS409",
+    "RUSS411",
+    "RUSS412",
+    "RUSS433",
+    "RUSS221",
+    "RUSS222",
+    "RUSS281",
+    "RUSS282",
+    "RUSS298",
+    "RUSS328",
+    "RUSS398",
+    "RUSS439"
+   ],
+   "credits": 15.0,
+   "min_grade": "C-",
+   "label": "Complete 15 credits with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

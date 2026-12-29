@@ -1,0 +1,121 @@
+[
+ {
+  "requirement_id": "global-poverty-minor-global-poverty-requirements",
+  "name": "Global Poverty minor: Global Poverty Requirements",
+  "category": "minor",
+  "program": "Global-Poverty-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AREC345"
+        },
+        {
+         "kind": "course",
+         "course_id": "AREC365"
+        }
+       ],
+       "label": "Complete AREC345 OR AREC365"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ANTH265",
+        "BSST242",
+        "BSST330",
+        "BSST331",
+        "BSST334",
+        "BSST335",
+        "BSST340",
+        "BSST360",
+        "BSST370",
+        "BSST372",
+        "ENES269",
+        "ENES316",
+        "ENES464",
+        "ENES472",
+        "ENES474",
+        "FMSC110",
+        "FMSC310",
+        "GEOG330",
+        "GVPT200",
+        "GVPT280",
+        "GVPT282",
+        "GVPT289",
+        "GVPT289A",
+        "GVPT289J",
+        "GVPT289L",
+        "GVPT306",
+        "GVPT309",
+        "GVPT354",
+        "GVPT359",
+        "GVPT409J",
+        "GVPT409K"
+       ],
+       "n": 1,
+       "label": "Choose 1 Global Perspective Elective course from the following"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ANTH210",
+        "ANTH310",
+        "ANTH265",
+        "AREC260",
+        "AREC345",
+        "AREC360",
+        "AREC365",
+        "AREC386",
+        "AREC445",
+        "CCJS325",
+        "CCJS370",
+        "ECON175",
+        "ECON314",
+        "ECON315",
+        "ECON317",
+        "ECON375",
+        "ECON416",
+        "ECON418",
+        "ENST100",
+        "FGSM380",
+        "FMSC381",
+        "GEOG130",
+        "GEOG330",
+        "GEOG423",
+        "GVPT200",
+        "GVPT282",
+        "GVPT289A",
+        "GVPT306",
+        "GVPT350",
+        "GVPT354",
+        "HIST496",
+        "HLTH325",
+        "HONR228R",
+        "HONR228N",
+        "MIEH400",
+        "NFSC425"
+       ],
+       "credits": 9.0,
+       "label": "Complete 9 credits from the following courses"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

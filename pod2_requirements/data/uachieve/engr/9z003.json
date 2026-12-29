@@ -1,0 +1,39 @@
+[
+ {
+  "requirement_id": "science-technology-and-society-certificate-science-techology-and-society-requirements",
+  "name": "Science, Technology, and Society Certificate: Science, Techology, and Society Requirements",
+  "category": "minor",
+  "program": "Science-Technology-and-Society-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "text",
+       "text": "Complete 9 credits of Lower Level courses. Course selection will be made in conjuction with student's advisor. (9 credits)"
+      },
+      {
+       "kind": "text",
+       "text": "Complete 9 credits of Upper Level courses. Course selection will made in conjunction with student's advisor. (9 credits)"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENES440",
+       "label": "Science, Technology, and Society Capstone"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 21 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

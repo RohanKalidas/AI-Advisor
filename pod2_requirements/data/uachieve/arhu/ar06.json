@@ -1,0 +1,58 @@
+[
+ {
+  "requirement_id": "linguistics-minor-required-courses",
+  "name": "Linguistics minor: Required Courses",
+  "category": "minor",
+  "program": "Linguistics-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "LING200"
+        },
+        {
+         "kind": "course",
+         "course_id": "HESP120"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "LING240"
+      },
+      {
+       "kind": "course",
+       "course_id": "LING311"
+      },
+      {
+       "kind": "course",
+       "course_id": "LING321"
+      }
+     ],
+     "label": "LING200 (or HESP120), 240 (or HONR218L), 311, 321"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "LING3**",
+      "LING4**"
+     ],
+     "credits": 3.0,
+     "min_grade": "C-",
+     "label": "Complete 3 credits from upper level LING courses with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

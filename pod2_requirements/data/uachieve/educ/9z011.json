@@ -1,0 +1,246 @@
+[
+ {
+  "requirement_id": "leadership-studies-certificate-leadership-studies-requirements",
+  "name": "Leadership Studies Certificate: Leadership Studies Requirements",
+  "category": "minor",
+  "program": "Leadership-Studies-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "LEAD217"
+      },
+      {
+       "kind": "course",
+       "course_id": "LEAD315"
+      },
+      {
+       "kind": "course",
+       "course_id": "LEAD417"
+      },
+      {
+       "kind": "course",
+       "course_id": "LEAD320"
+      },
+      {
+       "kind": "course",
+       "course_id": "LEAD321"
+      }
+     ],
+     "label": "Core Course Requirements - Must complete all five"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "LEAD318",
+      "LEAD418",
+      "HESI220",
+      "HESI221",
+      "HESI421",
+      "HESI422",
+      "HESI418G",
+      "HESI423",
+      "HESI424"
+     ],
+     "n": 1,
+     "label": "HESI Leadership Elective - Must complete one"
+    },
+    {
+     "kind": "n_of",
+     "n": 2,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AGNR323"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT361"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT364"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCV301"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSOS301"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "COMM324"
+      },
+      {
+       "kind": "course",
+       "course_id": "COMM330"
+      },
+      {
+       "kind": "course",
+       "course_id": "COMM420"
+      },
+      {
+       "kind": "course",
+       "course_id": "COMM424"
+      },
+      {
+       "kind": "course",
+       "course_id": "COMM461"
+      },
+      {
+       "kind": "course",
+       "course_id": "COMM469"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCP220"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCP310"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCP312"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCP386"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD230"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD402"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD421"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHI338"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEMS208"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HESI220"
+        },
+        {
+         "kind": "course",
+         "course_id": "HESI318L"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI221"
+      },
+      {
+       "kind": "course",
+       "course_id": "LEAD318"
+      },
+      {
+       "kind": "course",
+       "course_id": "LEAD418"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI420"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI470"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HESI422"
+        },
+        {
+         "kind": "course",
+         "course_id": "HESI418G"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI489"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI498"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "JOUR300"
+        },
+        {
+         "kind": "course",
+         "course_id": "JOUR402"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY201"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY313"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY311"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC221"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC334"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC361"
+      },
+      {
+       "kind": "course",
+       "course_id": "WGSS250"
+      }
+     ],
+     "label": "Complete two electives/six credits from the list below"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

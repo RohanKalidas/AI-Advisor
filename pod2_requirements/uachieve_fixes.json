@@ -20,7 +20,16 @@
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/communication/communication-major/",
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/anthropology/anthropology-major/",
   "https://merrill.umd.edu/degrees-programs/bachelors-degree",
-  "https://merrill.umd.edu/degrees-programs/bachelors-degree/undergraduate-advising"
+  "https://merrill.umd.edu/degrees-programs/bachelors-degree/undergraduate-advising",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/computer-science/computer-science-minor/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/statistics-minor/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/computer-mathematical-natural-sciences/mathematics/actuarial-mathematics-minor/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/survey-methodology-minor/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/robotics-autonomous-systems-minor/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/electrical-and-computer/quantum-science-engineering-minor/",
+  "https://data.umd.edu/prospective/",
+  "https://www.rhsmith.umd.edu/programs/undergraduate/academics/academic-minors",
+  "https://provost.umd.edu/leadership/minors"
  ],
  "lists": {
   "A-BMGT-LLCR-1": {
@@ -2010,6 +2019,552 @@
     ],
     "credits": 6
    }
+  },
+  "A-CMNS-MNCS-1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "CMSC131",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "CMSC132",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "CMSC216",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "CMSC250",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "CMSC330",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "CMSC351",
+      "min_grade": "C-"
+     }
+    ]
+   }
+  },
+  "A-BMGT-MN1-1": {
+   "label": "Introduction to business, statistics and calculus",
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "BMGT110",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "BMGT230"
+       },
+       {
+        "kind": "course",
+        "course_id": "BMGT231"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON230"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON321"
+       },
+       {
+        "kind": "course",
+        "course_id": "BIOM301"
+       },
+       {
+        "kind": "course",
+        "course_id": "CCJS200"
+       },
+       {
+        "kind": "course",
+        "course_id": "GEOG306"
+       },
+       {
+        "kind": "course",
+        "course_id": "INST314"
+       },
+       {
+        "kind": "course",
+        "course_id": "PSYC200"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT400"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT420"
+       },
+       {
+        "kind": "course",
+        "course_id": "BIOE372"
+       },
+       {
+        "kind": "course",
+        "course_id": "DATA400"
+       },
+       {
+        "kind": "course",
+        "course_id": "ENEE324"
+       },
+       {
+        "kind": "course",
+        "course_id": "ENME392"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH120",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH220",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH130",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH136",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH140",
+        "min_grade": "C-"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-DEMOG-REQ": {
+   "gap": "which statistics courses count, besides STAT400",
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "SOCY410",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "SOCY411",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "text",
+      "text": "A statistics course. STAT400 counts; ask the minor's advisor about others."
+     }
+    ]
+   }
+  },
+  "A-ENGR-ROB2": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH240",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH340",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH461",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE290",
+      "min_grade": "C-"
+     }
+    ]
+   }
+  },
+  "A-QSE-MATH": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH240",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH461",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENEE290",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH243",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH341",
+      "min_grade": "C-"
+     }
+    ]
+   },
+   "gap": "also Mathematical Methods for Physics I, whose number the catalog page didn't show"
+  },
+  "A-EDUC-DS-RLDFC": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CHSE205",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "EDSP289I",
+        "min_grade": "C-"
+       }
+      ]
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "EDSP220",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "HESP202",
+        "min_grade": "C-"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-KNE-100": {
+   "label": "A 100-level KNES activity course",
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "KNES1**"
+    ],
+    "include": [
+     "KNES156"
+    ],
+    "n": 1,
+    "min_grade": "C-"
+   }
+  },
+  "A-AR14-ENGL": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "ENGL***"
+    ],
+    "n": 1,
+    "min_grade": "C-"
+   }
+  },
+  "A-AR14-COMM": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "COMM***"
+    ],
+    "n": 1,
+    "min_grade": "C-"
+   }
+  },
+  "A-PHIL-18CR1": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "PHIL***"
+    ],
+    "credits": 18,
+    "min_grade": "C-"
+   }
+  },
+  "A-MCR18": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "HIST***"
+    ],
+    "credits": 18,
+    "min_grade": "C-"
+   }
+  },
+  "A-AGNR-MN4-1": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "AGNR301",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "PLCY301",
+      "min_grade": "C-"
+     }
+    ]
+   }
+  },
+  "A-ANCI-REQ1-1": {
+   "rule": {
+    "kind": "text",
+    "text": "At least 9 of these credits at the 300 or 400 level."
+   }
+  },
+  "A-ECON-MINR-COC": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "patterns": [
+       "ECON3**",
+       "ECON4**"
+      ],
+      "n": 1,
+      "min_grade": "C-"
+     },
+     {
+      "kind": "text",
+      "text": "From the Economics department's approved list."
+     }
+    ]
+   },
+   "gap": "which ECON courses are on the approved list"
+  },
+  "A-ECON-MINR-CO2": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "patterns": [
+       "ECON4**"
+      ],
+      "n": 2,
+      "min_grade": "C-"
+     },
+     {
+      "kind": "text",
+      "text": "From the Economics department's approved list."
+     }
+    ]
+   },
+   "gap": "which ECON courses are on the approved list"
+  },
+  "A-EGLD-MNR-2": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "ENES316",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "text",
+      "text": "Another approved elective."
+     }
+    ]
+   }
+  },
+  "A-EDUC-MNR4C": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "TLPL445",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "text",
+      "text": "One SLLC language course, chosen with the advisor."
+     }
+    ]
+   }
+  },
+  "A-MODERN-1": {
+   "rule": {
+    "kind": "text",
+    "text": "At least 9 of these credits at the 300 or 400 level."
+   }
+  },
+  "A-CM13-400": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "MATH4**",
+     "STAT4**",
+     "AMSC4**"
+    ],
+    "credits": 12,
+    "exclude": [
+     "MATH400",
+     "MATH461",
+     "MATH470",
+     "MATH471",
+     "MATH472",
+     "MATH473",
+     "MATH474",
+     "MATH475",
+     "MATH476",
+     "MATH477",
+     "MATH478",
+     "MATH479",
+     "MATH480",
+     "MATH481",
+     "MATH482",
+     "MATH483",
+     "MATH484",
+     "MATH485",
+     "MATH486",
+     "MATH487",
+     "MATH488",
+     "MATH489",
+     "MATH498",
+     "STAT464"
+    ]
+   }
+  },
+  "A-KNE-101": {
+   "label": "A 100-level KNES activity course",
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "KNES1**"
+    ],
+    "include": [
+     "KNES156"
+    ],
+    "n": 1,
+    "min_grade": "C-"
+   }
+  },
+  "A-KNE-102": {
+   "label": "A 100-level KNES activity course",
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "KNES1**"
+    ],
+    "include": [
+     "KNES156"
+    ],
+    "n": 1,
+    "min_grade": "C-"
+   }
+  },
+  "A-KNE-103": {
+   "label": "A 100-level KNES activity course",
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "KNES1**"
+    ],
+    "include": [
+     "KNES156"
+    ],
+    "n": 1,
+    "min_grade": "C-"
+   }
+  },
+  "A-EGLD-MNR-1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "ENES317",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENES424",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENES472",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "ENCE320",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "ENCE312",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "ENCE325",
+        "min_grade": "C-"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "EDHI338",
+      "min_grade": "C-"
+     }
+    ]
+   }
   }
  },
  "text_only": {
@@ -2024,7 +2579,8 @@
   "JOUR-CONC": "Concentration: 12 credits of 300- or 400-level courses in one area outside JOUR and COMM, taken for a letter grade.",
   "HIST-MCRX": "No more than 6 credits of the major may come from AP or IB credit.",
   "GVPT-CHCK": "AP, IB and CLEP credit has limits in this major. Check with an advisor.",
-  "CMSC-MLCL": "Upper level check for the machine learning track."
+  "CMSC-MLCL": "Upper level check for the machine learning track.",
+  "ARHU-HMDV": "At least one of the minor's courses must have the Gen Ed Understanding Plural Societies or Cultural Competency credit."
  },
  "skip": [
   "SISVALS",
@@ -2057,7 +2613,25 @@
   "EDSC-PICK",
   "EDWL-PICK",
   "EDSP-PICK",
-  "ANTH-TRAK"
+  "ANTH-TRAK",
+  "CUMGPA",
+  "TOTALHRS",
+  "MINORGPA",
+  "MINORCRED",
+  "MINORUL",
+  "MINOR6UL",
+  "MINTCLIM",
+  "MINTCED05",
+  "H-ELECT",
+  "WGSS-PICK",
+  "CM13-TEXT",
+  "AS-OCC",
+  "JWST-MNR2",
+  "AAST-UPLV",
+  "LGBT-CRT4",
+  "BS08-REQ2",
+  "BS08-REQ3",
+  "CM19-TEXT"
  ],
  "also": [
   "AASP-COC2",
@@ -2085,7 +2659,24 @@
   "ENGL-REQ",
   "ENGR-PW",
   "CHEM-BSCI",
-  "ESIOT-ELC"
+  "ESIOT-ELC",
+  "HIST-MCP",
+  "HIST-MCR3",
+  "GIS-MINCC",
+  "PHIL-18CR",
+  "PHIL-REQ",
+  "RUSS-REQ2",
+  "RELSTBREA",
+  "AR14-E&C",
+  "ARHU-HMDV",
+  "DSAP-400",
+  "CM13-400",
+  "CHIN-STUD",
+  "AS-COC",
+  "CM13-THRY",
+  "CM13-ALG",
+  "CM13-ANAL",
+  "CM13-PROB"
  ],
  "tracks": [
   {
@@ -2501,6 +3092,18 @@
      "GFPL-TRK3"
     ]
    ]
+  },
+  {
+   "id": "GREEK-TRACK",
+   "title": "Choose ancient or modern Greek",
+   "options": [
+    [
+     "ANCI-REQ1"
+    ],
+    [
+     "MODERN"
+    ]
+   ]
   }
  ],
  "names": {
@@ -2570,7 +3173,36 @@
   "0999V": "Fire Protection Engineering (Online)",
   "0910F": "Mechanical Engineering (Frostburg)",
   "0910P": "Mechanical Engineering (Southern Maryland)",
-  "0791I": "Social Data Science - Criminology"
+  "0791I": "Social Data Science - Criminology",
+  "9Z006": "International Agriculture and Natural Resources",
+  "AC03": "History and Theory of Architecture",
+  "AC01": "Construction Project Management",
+  "EN08": "Construction Project Management",
+  "AR40": "Creative Placemaking",
+  "BS01": "Black Women's Studies",
+  "PP02": "Sustainability Studies",
+  "AR04": "German Language, Literature and Culture",
+  "AR37": "Latin American and Caribbean Studies",
+  "US02": "Lesbian, Gay, Bisexual and Transgender Studies",
+  "AR26": "U.S. Latina/o Studies",
+  "BS03": "Geographic Information Science",
+  "BS02": "International Development and Conflict Management",
+  "BS05": "Middle East Studies",
+  "AR25": "Middle East Studies",
+  "BS07": "Global Terrorism Studies",
+  "BS09": "Law and Society",
+  "BS10": "Remote Sensing of Environmental Change",
+  "CM01": "Actuarial Mathematics",
+  "CM08": "Atmospheric Chemistry",
+  "CM09": "Atmospheric Sciences",
+  "CM19": "Data Science",
+  "ED04": "TESOL and Dual Language Education",
+  "EN06": "Technology Entrepreneurship and Corporate Innovation",
+  "IN01": "Information Risk Management, Ethics, and Privacy",
+  "AR12": "Spanish - Literature, Linguistics, and Culture",
+  "AR13": "Spanish - Language, Business, and Cultures",
+  "ED08": "American Sign Language",
+  "AG09": "Chesapeake Bay - Watersheds and Water Resources"
  },
  "existing": {
   "07010": [
@@ -2614,7 +3246,11 @@
   "2299S": "students pick an ENSP concentration, and that has its own audit",
   "49020": "students design this program with an advisor",
   "4901M": "a Letters and Sciences program with no set course list",
-  "4901S": "a Letters and Sciences program with no set course list"
+  "4901S": "a Letters and Sciences program with no set course list",
+  "AG01": "no longer in the UMD catalog",
+  "AG02": "no longer in the UMD catalog",
+  "AG03": "no longer in the UMD catalog",
+  "EN01": "no longer in the UMD catalog"
  },
  "courses": {
   "_about": "Courses that can replace one the audit shows as taken, by program code: MATH115 or higher for Information Science.",
@@ -2628,7 +3264,11 @@
  "split": {
   "_about": "Requirements whose parts are totals that overlap each other (12 of 30 of 36 credits), written as separate records.",
   "names": [
-   "ENGL-REQ"
+   "ENGL-REQ",
+   "CHIN-STUD",
+   "AS-COC",
+   "HIST-MCR3",
+   "GIS-MINCC"
   ]
  },
  "certain": [
@@ -3365,6 +4005,653 @@
     ]
    },
    "gap": "written from the catalog, because the audit only says to ask an advisor"
+  },
+  "CM01-REQ": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH241",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH340",
+        "min_grade": "C-"
+       }
+      ],
+      "label": "Calculus III"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "STAT400",
+          "min_grade": "C-"
+         },
+         {
+          "kind": "course",
+          "course_id": "STAT401",
+          "min_grade": "C-"
+         }
+        ]
+       },
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "STAT410",
+          "min_grade": "C-"
+         },
+         {
+          "kind": "course",
+          "course_id": "STAT420",
+          "min_grade": "C-"
+         }
+        ]
+       },
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "STAT410",
+          "min_grade": "C-"
+         },
+         {
+          "kind": "course",
+          "course_id": "STAT401",
+          "min_grade": "C-"
+         }
+        ]
+       }
+      ],
+      "label": "Probability and statistics"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH461",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH240",
+        "min_grade": "C-"
+       }
+      ],
+      "label": "Linear algebra"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT470",
+      "min_grade": "C-"
+     }
+    ]
+   }
+  },
+  "CM06-REQ": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH241",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH340",
+        "min_grade": "C-"
+       }
+      ],
+      "label": "Calculus III"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "STAT400",
+          "min_grade": "C-"
+         },
+         {
+          "kind": "course",
+          "course_id": "STAT401",
+          "min_grade": "C-"
+         }
+        ]
+       },
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "STAT410",
+          "min_grade": "C-"
+         },
+         {
+          "kind": "course",
+          "course_id": "STAT420",
+          "min_grade": "C-"
+         }
+        ]
+       },
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "STAT410",
+          "min_grade": "C-"
+         },
+         {
+          "kind": "course",
+          "course_id": "STAT401",
+          "min_grade": "C-"
+         }
+        ]
+       }
+      ],
+      "label": "Probability and statistics"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT430",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "pool",
+      "include": [
+       "STAT422",
+       "STAT426",
+       "STAT440",
+       "STAT470",
+       "STAT400",
+       "DATA400",
+       "STAT401",
+       "STAT410",
+       "STAT420",
+       "MATH424"
+      ],
+      "n": 1,
+      "min_grade": "C-",
+      "label": "One more course"
+     }
+    ]
+   }
+  },
+  "DTSC-REQ1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "DATA110",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT110",
+        "min_grade": "C-"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "DATA120",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "DATA200",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "DATA320",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "CMSC320",
+        "min_grade": "C-"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "DATA350",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "STAT400",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "DATA400",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT410",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "SURV410",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "ENEE324",
+        "min_grade": "C-"
+       }
+      ],
+      "label": "Probability and statistics"
+     }
+    ]
+   }
+  },
+  "DTSC-REQ2": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "DATA250",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "CMSC250",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "any_of",
+        "children": [
+         {
+          "kind": "course",
+          "course_id": "MATH240",
+          "min_grade": "C-"
+         },
+         {
+          "kind": "course",
+          "course_id": "MATH341",
+          "min_grade": "C-"
+         },
+         {
+          "kind": "course",
+          "course_id": "MATH461",
+          "min_grade": "C-"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "label": "Discrete mathematics"
+   }
+  },
+  "BMGT-MN3": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "include": [
+       "BMGT332",
+       "BMGT385",
+       "BMGT404",
+       "CMSC320",
+       "ENCE402",
+       "BMGT400",
+       "BMGT401"
+      ],
+      "credits": 6,
+      "min_grade": "C-",
+      "label": "Electives"
+     },
+     {
+      "kind": "text",
+      "text": "Up to 3 of these 6 credits can come from a second list instead: BMGT347, BMGT447, BMGT484, STAT430, or one course from your own major."
+     }
+    ]
+   }
+  },
+  "DEMOG-ELC": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "include": [
+       "SOCY335",
+       "SOCY386",
+       "SOCY412",
+       "SOCY413",
+       "SOCY418",
+       "SOCY428",
+       "SOCY441",
+       "SOCY443",
+       "SOCY445"
+      ],
+      "n": 3,
+      "min_grade": "C-",
+      "label": "Sociology electives"
+     },
+     {
+      "kind": "text",
+      "text": "Up to 2 of the 3 can be approved courses outside Sociology."
+     }
+    ]
+   }
+  },
+  "BS08-REQ1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "BIOM301",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "CCJS200",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON230",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON321",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "PSYC200",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "EDMS451",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "SOCY201",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT400",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT410",
+        "min_grade": "C-"
+       }
+      ],
+      "label": "Statistics and research methods 1"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "PSYC300",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "AREC422",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON422",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "ECON424",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT401",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "STAT420",
+        "min_grade": "C-"
+       }
+      ],
+      "label": "Statistics and research methods 2"
+     },
+     {
+      "kind": "course",
+      "course_id": "SURV400",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "SURV630",
+      "min_grade": "C-"
+     }
+    ]
+   }
+  },
+  "BS08-REQ4": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "SURV621",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "SURV632",
+        "min_grade": "C-"
+       },
+       {
+        "kind": "course",
+        "course_id": "SURV625",
+        "min_grade": "C-"
+       }
+      ],
+      "label": "One more survey methodology course"
+     },
+     {
+      "kind": "text",
+      "text": "A 1 or 2 credit introductory SURV course at the 600 level."
+     }
+    ]
+   }
+  },
+  "EWWR-MINR": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "include": [
+       "ENST373",
+       "ENST417",
+       "ENST423",
+       "ENST430",
+       "ENST450",
+       "ENST453",
+       "ENST485",
+       "GEOG441",
+       "GEOL340",
+       "GEOL435",
+       "GEOL451",
+       "GEOL453",
+       "GEOL460"
+      ],
+      "n": 1,
+      "min_grade": "C-",
+      "label": "At least one GEOL or ENST course"
+     },
+     {
+      "kind": "pool",
+      "include": [
+       "ENST373",
+       "ENST417",
+       "ENST423",
+       "ENST430",
+       "ENST450",
+       "ENST453",
+       "ENST485",
+       "GEOG441",
+       "GEOL340",
+       "GEOL435",
+       "GEOL451",
+       "GEOL453",
+       "GEOL460",
+       "AOSC421",
+       "AREC200",
+       "BSCI467"
+      ],
+      "n": 2,
+      "min_grade": "C-",
+      "label": "Two more electives"
+     }
+    ]
+   }
+  },
+  "CM13-PROB": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "STAT400",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "STAT410",
+      "min_grade": "C-"
+     }
+    ]
+   }
+  },
+  "STEP-REQ": {
+   "gap": "the course lists of the three concentration areas are on the program's website",
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "ENES240",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENES440",
+      "min_grade": "C-"
+     },
+     {
+      "kind": "text",
+      "text": "9 credits from the three concentration areas: political implications of science and technology; sustainability, social responsibility and design; information economy."
+     },
+     {
+      "kind": "text",
+      "text": "6 more approved credits at the 300 or 400 level. ENES240 needs a B- or better to go on to ENES440."
+     }
+    ]
+   }
+  }
+ },
+ "typos": {
+  "_about": "Departments misspelled on the audits, or written another way.",
+  "AASS": "AAAS",
+  "BCSI": "BSCI",
+  "HSIT": "HIST"
+ },
+ "first_parts": {
+  "_about": "How the parts of a requirement combine when the audit only gives a count. pick: any one of the first N parts, plus the rest. always: the first N parts, plus enough of the rest to reach the count.",
+  "pick": {
+   "WMST-THCC": 7
+  },
+  "always": {
+   "EDUC-MNR5": 1,
+   "KNES-SCC": 3
+  }
+ },
+ "notes": {
+  "_about": "Conditions to add to a requirement as text.",
+  "LGBT-CRT3": "Five electives in all, at least two of them 300-level or higher.",
+  "EDUC-MNR5": "One research-related independent study course (EDHD228, EDHD319, EDHD386, EDHD489 or EDHD498) can also count, for up to 3 credits."
+ },
+ "same_as": {
+  "_about": "Audit codes for the same minor in two colleges, when one audit is older or differs only in wording.",
+  "AR25": "BS05"
+ },
+ "from_catalog": {
+  "_about": "Minors with no audit, written by hand from the catalog in data/catalog_minors/.",
+  "AG04": {
+   "name": "Soil Science",
+   "college": "AGNR",
+   "catalog": "2026-2027",
+   "programs": [
+    "Soil-Science-minor"
+   ]
+  },
+  "EN05": {
+   "name": "Nuclear Engineering",
+   "college": "ENGR",
+   "catalog": "2026-2027",
+   "programs": [
+    "Nuclear-Engineering-minor"
+   ]
   }
  }
 }

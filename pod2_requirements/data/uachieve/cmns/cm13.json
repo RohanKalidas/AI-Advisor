@@ -1,0 +1,251 @@
+[
+ {
+  "requirement_id": "mathematics-minor-theoretical-requirement",
+  "name": "Mathematics minor: Theoretical Requirement",
+  "category": "minor",
+  "program": "Mathematics-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MATH403",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH405",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH410",
+     "min_grade": "C-"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "mathematics-minor-algebraic-requirement",
+  "name": "Mathematics minor: Algebraic Requirement",
+  "category": "minor",
+  "program": "Mathematics-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MATH401",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH402",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH403",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH405",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH406",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH423",
+     "min_grade": "C-"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "mathematics-minor-analysis-requirement",
+  "name": "Mathematics minor: Analysis Requirement",
+  "category": "minor",
+  "program": "Mathematics-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MATH410",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH416",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH462",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH463",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH464",
+     "min_grade": "C-"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "mathematics-minor-probability-requirement",
+  "name": "Mathematics minor: Probability Requirement",
+  "category": "minor",
+  "program": "Mathematics-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "STAT400",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "STAT410",
+     "min_grade": "C-"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "mathematics-minor-400-level-requirement",
+  "name": "Mathematics minor: 400 Level Requirement",
+  "category": "minor",
+  "program": "Mathematics-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "MATH4**",
+    "STAT4**",
+    "AMSC4**"
+   ],
+   "credits": 12,
+   "exclude": [
+    "MATH400",
+    "MATH461",
+    "MATH470",
+    "MATH471",
+    "MATH472",
+    "MATH473",
+    "MATH474",
+    "MATH475",
+    "MATH476",
+    "MATH477",
+    "MATH478",
+    "MATH479",
+    "MATH480",
+    "MATH481",
+    "MATH482",
+    "MATH483",
+    "MATH484",
+    "MATH485",
+    "MATH486",
+    "MATH487",
+    "MATH488",
+    "MATH489",
+    "MATH498",
+    "STAT464"
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "mathematics-minor-required-courses",
+  "name": "Mathematics minor: Required Courses",
+  "category": "minor",
+  "program": "Mathematics-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH241",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH340",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH240",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH461",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH341",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH310",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 10 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

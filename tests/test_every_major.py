@@ -12,7 +12,7 @@ import contract as c
 from pod2_requirements.from_uachieve import Audit, choose, named_in, parse_list
 from pod3_retrieval.courses import load_catalog_courses
 from pod3_retrieval.evidence import render_rule
-from pod3_retrieval.ids import RequirementMatcher
+from pod3_retrieval.ids import RequirementMatcher, extract_ids
 from pod4_audit_plan.planner import Planner
 from pod4_audit_plan.uachieve_parser import PROGRAMS, parse_uachieve
 
@@ -20,7 +20,9 @@ COURSES = load_catalog_courses()
 DATA = ROOT / "pod2_requirements" / "data"
 REQS = [c.Requirement.model_validate(r) for f in sorted(DATA.rglob("*.json")) for r in json.loads(f.read_text(encoding="utf-8"))]
 PLANNER = Planner(COURSES, REQS)
-MAJORS = sorted({tuple(e["programs"]) for e in PROGRAMS.values() if e["programs"]})
+EVERYTHING = sorted({tuple(e["programs"]) for e in PROGRAMS.values() if e["programs"]})
+MINORS = [p for p in EVERYTHING if p[0].endswith("-minor")]
+MAJORS = [p for p in EVERYTHING if p not in MINORS]
 
 
 def _plan(programs, planner=PLANNER):
@@ -256,3 +258,65 @@ def test_a_whole_audit():
     assert any("MATH140" in gap for _, gap in a.gaps)
     assert {ch.course_id for ch in econ.children} == {"ECON200", "AREC250"}  # OR) belongs to the part before it
     assert electives.patterns == ["ECON4**"] and electives.n == 2 and electives.min_grade == "C-"
+
+
+# ---------------------------------------------------------------- minors
+
+def _issues(plan, start):
+    return [i.message for i in plan.issues if i.message.startswith(start)]
+
+
+def test_every_minor_plans_alongside_a_major():
+    assert len(MINORS) >= 125
+    major = ("CS-major", "CS-machine-learning")
+    alone = set(_ids(_plan(major)))
+    few = []
+    for minor in MINORS:
+        plan = PLANNER.generate(c.PlanRequest(profile=c.StudentProfile(programs=[*major, *minor]), start_term=202708,
+                                              graduation_term=203101, max_credits_per_term=17))
+        assert {r.requirement_id for r in REQS if r.program == minor[0]} <= set(plan.requirement_status), minor
+        if len(set(_ids(plan)) - alone) < 2:
+            few.append(minor[0])
+    # Their course lists are on a web page or with an advisor, not on the audit.
+    assert set(few) <= {"Jewish-Studies-minor", "Korean-Studies-minor", "Sustainability-Studies-minor",
+                        "Science-Technology-and-Society-Certificate-minor"}, few
+
+
+def test_a_major_and_a_minor_share_at_most_two_courses():
+    over = _plan(["CS-major", "CS-general", "Computer-Science-minor"])
+    assert any("CMSC330" in m and "UMD allows two" in m for m in _issues(over, "Shared courses"))
+    fine = _plan(["Psychology-B-A-major", "Computer-Science-minor"])
+    assert not _issues(fine, "Shared courses")
+    assert {"CMSC131", "CMSC132", "CMSC216", "CMSC250", "CMSC330", "CMSC351"} <= set(_ids(fine))
+
+
+def _checked(rid, program, category, rule):
+    return c.Requirement(requirement_id=rid, name=f"{program}: {rid}", category=category, program=program, catalog_year=2026,
+                         rule=rule, source_url="https://example.com", verified=True, verified_on="2026-12-29")
+
+
+def test_a_verified_minor_can_share_courses_with_the_major_but_not_with_another_minor():
+    course = {"kind": "course", "course_id": "STAT400"}
+    planner = Planner(COURSES, [_checked("a", "X-major", "major", course), _checked("b", "Y-minor", "minor", course),
+                                _checked("d", "Z-minor", "minor", course)])
+    done = c.StudentProfile(programs=["X-major", "Y-minor", "Z-minor"],
+                            courses=[c.TakenCourse(course_id="STAT400", grade="A", credits=3)])
+    status = planner.validate(done, c.Plan(semesters=[])).requirement_status
+    assert (status["a"], status["b"], status["d"]) == ("satisfied", "satisfied", "unsatisfied")
+
+
+def test_questions_about_a_minor_find_its_rules():
+    m = RequirementMatcher.from_dir()
+    programs = {r.requirement_id: r.program for r in REQS}
+    for question, want in (("what do I need for the statistics minor?", "Statistics-minor"),
+                           ("requirements for a minor in economics", "Economics-minor"),
+                           ("cs minor requirements", "Computer-Science-minor"),
+                           ("Leadership Studies certificate", "Leadership-Studies-Certificate-minor")):
+        assert {programs[r] for r in m.match(question)} == {want}, question
+    _, mine = extract_ids("what do I still need for my minor?", m, ["CS-major", "Statistics-minor"])
+    assert {programs[r] for r in mine} == {"Statistics-minor"}
+
+
+def test_minors_no_longer_offered_have_no_rules():
+    for code in ("AG01", "AG02", "AG03", "EN01"):
+        assert not PROGRAMS[code]["programs"] and "catalog" in PROGRAMS[code]["note"]

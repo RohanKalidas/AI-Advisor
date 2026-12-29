@@ -24,6 +24,7 @@ from app.uachieve import looks_like_uachieve, parse_uachieve, pdf_to_text
 from contract import (Answer, AskRequest, AuditParseRequest, Citation, Course, Plan, PlanRequest,
                       StudentProfile, ValidatePlanRequest)
 from pod3_retrieval.config import load_env
+from pod4_audit_plan.uachieve_parser import PROGRAMS
 
 ROOT = Path(__file__).resolve().parents[1]
 load_env()   # LLM_API_KEY, PINECONE_API_KEY
@@ -258,6 +259,14 @@ def validate_plan(req: ValidatePlanRequest) -> Plan:
 @app.post("/plan/generate", response_model=Plan)
 def generate_plan(req: PlanRequest) -> Plan:
     return app.state.planner.generate(req)
+
+
+@app.get("/minors")
+def list_minors() -> list[dict]:
+    """Minors and certificates a student can plan alongside a major: [{"program": ..., "name": ...}]."""
+    names = {e["programs"][0]: e["name"] for e in PROGRAMS.values()
+             if e["programs"] and e["programs"][0].endswith("-minor")}
+    return [{"program": p, "name": n} for p, n in sorted(names.items(), key=lambda x: x[1].lower())]
 
 
 @app.get("/courses/{course_id}", response_model=Course)

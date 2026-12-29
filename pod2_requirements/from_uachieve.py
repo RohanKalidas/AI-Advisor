@@ -1,4 +1,4 @@
-"""Turn uAchieve what-if audits (saved as HTML) into Requirement records for every major.
+"""Turn uAchieve what-if audits (saved as HTML) into Requirement records for every major and minor.
 
     python -m pod2_requirements.from_uachieve <folder of audits> [<folder from another student> ...]
 
@@ -95,6 +95,7 @@ def _tokens(cell, year):
                         words(part)
             elif "course" in (ch.get("class") or []):
                 dept, num, label = ch.get("department", ""), ch.get("number", ""), _text(ch)
+                dept = FIXES["typos"].get(dept, dept)
                 if not re.fullmatch(r"[A-Z]{4}", dept) or not re.fullmatch(r"[\d*]{3}[A-Z*]{0,2}", num):
                     out.append(("unknown", label))
                     continue
@@ -540,6 +541,17 @@ class Audit:
             nodes.append(rest)
             rule = {"kind": "all_of", "children": nodes}
             self.gaps.append((title, "check any limits on each list: " + "; ".join(i["label"][:120] for i in optional if i["label"])))
+        elif name in FIXES["first_parts"]["pick"]:
+            k = FIXES["first_parts"]["pick"][name]
+            rule = _group("all_of", [{"kind": "any_of", "children": nodes[:k]}] + nodes[k:])
+        elif name in FIXES["first_parts"]["always"]:
+            k = FIXES["first_parts"]["always"][name]
+            if not nodes[k:]:
+                others = nodes[k - 1]                # all of them are required
+            else:
+                others = {"kind": "n_of", "n": int(count) - k, "children": nodes[k:]} if count - k > 1 \
+                    else {"kind": "any_of", "children": nodes[k:]}
+            rule = _group("all_of", nodes[:k] + [others])
         elif count and count < len(nodes) and count != len(names):   # two parts can share one uAchieve name
             rule = {"kind": "any_of", "children": nodes} if count == 1 else {"kind": "n_of", "n": int(count), "children": nodes}
             self.gaps.append((title, f"needs {count:g} of {len(nodes)} parts: check that they really are alternatives"))
@@ -553,6 +565,8 @@ class Audit:
             extra.append(f"At least {hours:g} credits in total for this requirement.")
         elif total and total > sum(max(i["n"], 1) for g in groups for i in g[:1]):
             extra.append(f"At least {total:g} courses in total for this requirement.")
+        if name in FIXES["notes"]:
+            extra.append(FIXES["notes"][name])
         cond = re.search(r"at least|minimum of|may not|no more than", re.sub(r"C- or.*?(?:\)|$)", "", title), re.I)
         if cond:
             extra.append(title)
@@ -668,6 +682,7 @@ def main(folders):
     for old in OUT.rglob("*.json"):
         old.unlink()
     programs, review, seen = {}, [], {}
+    merged = {k: v for k, v in FIXES["same_as"].items() if v in audits}
     for code, versions in sorted(audits.items(), key=lambda kv: (kv[1][0].college, kv[1][0].meta.get("program", ""))):
         a = min(versions, key=_hidden_count)
         name = _name(a.meta.get("program", code), code)
@@ -678,6 +693,8 @@ def main(folders):
             continue
         if code in FIXES["no_rules"]:
             programs[code] = {**entry, "programs": [], "note": FIXES["no_rules"][code]}
+            continue
+        if code in merged:
             continue
         body = json.dumps(a.recs, sort_keys=True)
         if body in seen:                             # the same degree under a second code (a branch campus)
@@ -709,6 +726,9 @@ def main(folders):
         (folder / f"{code.lower()}.json").write_text(json.dumps(recs, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
         programs[code] = {**entry, "programs": [program]}
         review.append((a.college, name, code, entry["catalog"], len(recs), list(dict.fromkeys(a.gaps))))
+    for code, other in merged.items():
+        programs[code] = programs[other]
+    programs.update({k: v for k, v in FIXES["from_catalog"].items() if not k.startswith("_") and k not in programs})
     PROGRAMS.write_text(json.dumps(programs, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     write_review(review)
     print(f"{len(programs)} program codes, {len(review)} rule files, "
@@ -716,10 +736,10 @@ def main(folders):
 
 
 def write_review(review):
-    lines = ["# Every major: what to check", "",
-             "Written by `pod2_requirements/from_uachieve.py`. Don't edit it by hand; tick majors off in your own copy.", "",
-             "Compare each major with its page in the UMD catalog. When every requirement matches, set `verified` to true",
-             "and `verified_on` to the date. The lines under a major are the places the audit was unclear, so start there.", ""]
+    lines = ["# Every major and minor: what to check", "",
+             "Written by `pod2_requirements/from_uachieve.py`. Don't edit it by hand; tick programs off in your own copy.", "",
+             "Compare each one with its page in the UMD catalog. When every requirement matches, set `verified` to true",
+             "and `verified_on` to the date. The lines under it are the places the audit was unclear, so start there.", ""]
     college = None
     for coll, name, code, term, count, gaps in review:
         if coll != college:

@@ -1,0 +1,101 @@
+[
+ {
+  "requirement_id": "israel-studies-minor-required-courses-i",
+  "name": "Israel Studies minor: Required Courses I",
+  "category": "minor",
+  "program": "Israel-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ISRL342",
+      "HIST376"
+     ],
+     "credits": 3.0,
+     "min_grade": "C-",
+     "label": "Complete three credits from ISRL342 or HIST376 with a grade of C- or higher."
+    },
+    {
+     "kind": "course",
+     "course_id": "ISRL448",
+     "min_grade": "C-",
+     "label": "Complete ISRL 448* with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "israel-studies-minor-middle-east-studies-requirement",
+  "name": "Israel Studies minor: Middle East Studies Requirement",
+  "category": "minor",
+  "program": "Israel-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "HIST120",
+    "HIST491"
+   ],
+   "credits": 3.0,
+   "min_grade": "C-"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "israel-studies-minor-electives",
+  "name": "Israel Studies minor: Electives",
+  "category": "minor",
+  "program": "Israel-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ARAB104",
+      "ARAB105",
+      "ARAB204",
+      "ARAB205",
+      "ARAB207",
+      "ARAB304",
+      "ARAB305",
+      "GVPT368E",
+      "GVPT368K",
+      "HEBR106",
+      "HEBR107",
+      "HEBR212",
+      "HEBR313",
+      "HEBR314",
+      "HEBR381",
+      "ISRL289I",
+      "ISRL329Y",
+      "ISRL448A",
+      "ISRL448B",
+      "ISRL449",
+      "JWST304",
+      "JWST471",
+      "JWST478"
+     ],
+     "credits": 6.0,
+     "min_grade": "C-"
+    },
+    {
+     "kind": "text",
+     "text": "Complete 6 credits from Elective courses with a grade of C- or higher. Note: No more than 3 credits of language instruction below the 300 level may be credited toward the minor."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "requirement_id": "jewish-studies-minor-jewish-studies-minor-requirements",
+  "name": "Jewish Studies minor: Jewish Studies Minor Requirements",
+  "category": "minor",
+  "program": "Jewish-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "text",
+       "text": "History Requirement Complete 3 credits from JWST History courses with a grade of C- or higher. (3 credits)"
+      },
+      {
+       "kind": "text",
+       "text": "Literature Requirement Complete 3 credits from JWST Literature courses with a grade of C- or higher. (3 credits)"
+      },
+      {
+       "kind": "text",
+       "text": "Thought, Religion, or Cultural Studies (3 credits)",
+       "label": "Thought, Religion, or Cultural Studies"
+      },
+      {
+       "kind": "text",
+       "text": "JWST Electives Complete 6 credits from JWST Electives with a grade of C- or higher. (6 credits)",
+       "label": "JWST Electives Complete 6 credits from JWST Electives with a grade of C- or higher."
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

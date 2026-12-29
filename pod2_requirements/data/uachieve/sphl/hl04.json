@@ -1,0 +1,47 @@
+[
+ {
+  "requirement_id": "kinesiology-exercise-physiology-minor-exercise-physiology-minor-requirements",
+  "name": "Kinesiology - Exercise Physiology minor: Exercise Physiology Minor Requirements",
+  "category": "minor",
+  "program": "Kinesiology-Exercise-Physiology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "KNES1**"
+     ],
+     "include": [
+      "KNES156"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "A 100-level KNES activity course"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "KNES260",
+      "KNES282",
+      "KNES289F",
+      "KNES320",
+      "KNES332",
+      "KNES350",
+      "KNES360",
+      "KNES445",
+      "KNES460",
+      "KNES464",
+      "KNES465"
+     ],
+     "n": 5,
+     "label": "Choose five of the following"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

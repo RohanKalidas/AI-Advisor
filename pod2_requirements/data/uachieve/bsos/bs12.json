@@ -1,0 +1,96 @@
+[
+ {
+  "requirement_id": "african-studies-minor-history-culture-and-language",
+  "name": "African Studies minor: History, Culture & Language",
+  "category": "minor",
+  "program": "African-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "AAAS310",
+    "AAAS398",
+    "AAAS468",
+    "CMLT235",
+    "ENGL360",
+    "HIST254",
+    "HIST310",
+    "HIST319",
+    "HIST428B"
+   ],
+   "credits": 6.0,
+   "label": "History, Culture & Language"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "african-studies-minor-politics-society-and-development",
+  "name": "African Studies minor: Politics, Society & Development",
+  "category": "minor",
+  "program": "African-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "AAAS190",
+    "AAAS410",
+    "AAAS398",
+    "AAAS468",
+    "AREC365",
+    "ECON315",
+    "GEOG130",
+    "GEOG422",
+    "GVPT282"
+   ],
+   "credits": 6.0,
+   "label": "Politics, Society & Development"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "african-studies-minor-african-studies-courses-of-choice",
+  "name": "African Studies minor: African Studies - Courses of Choice",
+  "category": "minor",
+  "program": "African-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "AAAS310",
+    "AAAS398",
+    "AAAS410",
+    "AAAS468",
+    "AREC365",
+    "ECON315",
+    "ENGL360",
+    "GVPT422",
+    "HIST310",
+    "HIST319",
+    "HIST428B"
+   ],
+   "credits": 9.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "african-studies-minor-african-studies-foundational-course",
+  "name": "African Studies minor: African Studies - Foundational Course",
+  "category": "minor",
+  "program": "African-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "AAAS200",
+   "label": "African Civilization"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

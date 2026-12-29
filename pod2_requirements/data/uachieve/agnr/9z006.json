@@ -1,0 +1,58 @@
+[
+ {
+  "requirement_id": "international-agriculture-and-natural-resources-certificate-requirements-for-certificate",
+  "name": "International Agriculture and Natural Resources Certificate: Requirements for Certificate",
+  "category": "minor",
+  "program": "International-Agriculture-and-Natural-Resources-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "text",
+     "text": "Foreign Language: 6 - 8 credits (6 credits)",
+     "label": "Foreign Language: 6 - 8 credits"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "ENST100",
+        "ENST440",
+        "AREC365",
+        "AREC433",
+        "BMGT392",
+        "NFSC425",
+        "AREC445",
+        "ECON315",
+        "GVPT306",
+        "GEOG330"
+       ],
+       "credits": 9.0
+      },
+      {
+       "kind": "text",
+       "text": "International Courses: at least 9 credits from the list below."
+      }
+     ],
+     "label": "International Courses: at least 9 credits from the list below."
+    },
+    {
+     "kind": "text",
+     "text": "Study Abroad: 3 - 4 credits (3 credits)",
+     "label": "Study Abroad: 3 - 4 credits"
+    },
+    {
+     "kind": "text",
+     "text": "Travel Study Seminar (1 credits)",
+     "label": "Travel Study Seminar"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,180 @@
+[
+ {
+  "requirement_id": "lgbt-studies-certificate-studies-certificate",
+  "name": "LGBT Studies Certificate: LGBT Studies Certificate",
+  "category": "minor",
+  "program": "LGBT-Studies-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "LGBT200",
+       "label": "Introduction to Lesbian, Gay, Bisexual and Transgender Studies"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "LGBT488"
+        },
+        {
+         "kind": "course",
+         "course_id": "LGBT386"
+        }
+       ],
+       "label": "Capstone Course"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 6 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "lgbt-studies-certificate-studies-certificate-2",
+  "name": "LGBT Studies Certificate: LGBT Studies Certificate",
+  "category": "minor",
+  "program": "LGBT-Studies-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "n_of",
+     "n": 3,
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "LGBT265",
+        "ENGL265",
+        "LGBT327",
+        "LGBT448B",
+        "LGBT459B",
+        "ENGL439A",
+        "LGBT389Q",
+        "LGBT359M",
+        "ENGL359C",
+        "LGBT359B",
+        "ENGL359B",
+        "LGBT298T",
+        "ISRL249K",
+        "FILM298K",
+        "WMST298T",
+        "ENGL329C",
+        "CMLT398L"
+       ],
+       "n": 1,
+       "label": "Arts, Technology and Cultural Production"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "LGBT291",
+        "CMLT291",
+        "LGBT298T",
+        "ISRL249K",
+        "FILM298K",
+        "WMST298T",
+        "WMST498D",
+        "HIST419C",
+        "PERS498M",
+        "ANTH263",
+        "JWST319L",
+        "WMST379E",
+        "AAST398W"
+       ],
+       "n": 1,
+       "label": "Transitional Politics and Perpectives"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "LGBT350",
+        "LGBT494",
+        "WGSS494",
+        "LGBT386",
+        "HLTH424",
+        "HONR258W",
+        "LGBT448C",
+        "LGBT448L"
+       ],
+       "n": 1,
+       "label": "Institutions, Politics, And/Or Social Movements"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "LGBT488R",
+        "LGBT448O",
+        "LGBT359B",
+        "ENGL359B",
+        "LGBT448L",
+        "LGBT265",
+        "ENGL265",
+        "JWST319L",
+        "AAST398W",
+        "WMST264",
+        "LGBT264",
+        "AASP264"
+       ],
+       "n": 1,
+       "label": "Race, Ethnicity, and Class"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "LGBT265",
+        "ENGL265",
+        "LGBT448P",
+        "LGBT398A",
+        "LGBT459A",
+        "LGBT398C",
+        "LGBT310",
+        "WGSS310"
+       ],
+       "n": 1,
+       "label": "Transgender Studies"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "LGBT465",
+        "ENGL465",
+        "WGSS302",
+        "HIST429E",
+        "LASC448E",
+        "LGBT488R",
+        "LGBT448O",
+        "LGBT448L",
+        "WMST379E",
+        "LGBT488C"
+       ],
+       "n": 1,
+       "label": "Queer and/or Feminist Theory"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Five electives in all, at least two of them 300-level or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

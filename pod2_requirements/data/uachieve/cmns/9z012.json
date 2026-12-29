@@ -1,0 +1,71 @@
+[
+ {
+  "requirement_id": "scientific-foundations-of-health-and-disease-certificate-certificate-scientific-foundations-of-health-and",
+  "name": "Scientific Foundations of Health and Disease Certificate: Certificate: Scientific Foundations of Health and Disease",
+  "category": "minor",
+  "program": "Scientific-Foundations-of-Health-and-Disease-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI222"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI331"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI450"
+        },
+        {
+         "kind": "course",
+         "course_id": "BCHM463"
+        }
+       ],
+       "label": "Complete 13 credits of Required courses"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "include": [
+          "BSCI439",
+          "BSCI338C",
+          "BSCI348B",
+          "BSCI348I",
+          "BSCI422",
+          "BSCI433",
+          "BSCI452"
+         ],
+         "credits": 9.0
+        },
+        {
+         "kind": "text",
+         "text": "Complete 9 credits of elective. No more than 3 Special or Selected Topics credits."
+        }
+       ],
+       "label": "Complete 9 credits of elective. No more than 3 Special or Selected Topics credits."
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 22 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

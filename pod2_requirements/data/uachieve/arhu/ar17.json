@@ -1,0 +1,136 @@
+[
+ {
+  "requirement_id": "greek-language-and-culture-minor-choose-ancient-or-modern-greek",
+  "name": "Greek Language and Culture minor: Choose ancient or modern Greek",
+  "category": "minor",
+  "program": "Greek-Language-and-Culture-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "label": "Ancient Greek Language and Culture",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "pool",
+           "include": [
+            "GREK101",
+            "GREK102",
+            "GREK201",
+            "GREK301",
+            "GREK388"
+           ],
+           "credits": 9.0
+          },
+          {
+           "kind": "text",
+           "text": "Language Courses: 9-15 credits, at least 1 course at the 300-400 level."
+          }
+         ],
+         "label": "Language Courses: 9-15 credits, at least 1 course at the 300-400 level."
+        },
+        {
+         "kind": "pool",
+         "include": [
+          "GREK399",
+          "GREK411",
+          "CLAS309A",
+          "CLAS309C",
+          "CLAS320",
+          "CLAS330",
+          "CLAS374",
+          "CLAS375",
+          "CLAS380",
+          "CLAS470",
+          "CLAS419"
+         ],
+         "credits": 3.0,
+         "label": "Literature, History, Culture: 3-6 credits"
+        },
+        {
+         "kind": "text",
+         "text": "At least 9 of these credits at the 300 or 400 level.",
+         "label": "9 credits overall at 300-400 level"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "Modern Greek Language and Culture",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "all_of",
+           "children": [
+            {
+             "kind": "pool",
+             "include": [
+              "GREK111",
+              "GREK112",
+              "GREK211",
+              "GREK212",
+              "GREK398"
+             ],
+             "credits": 9.0
+            },
+            {
+             "kind": "text",
+             "text": "Language Courses: 9-15 credits, at least 1 course at the 300-400 level"
+            }
+           ],
+           "label": "Language Courses: 9-15 credits, at least 1 course at the 300-400 level"
+          },
+          {
+           "kind": "pool",
+           "include": [
+            "GREK399",
+            "GREK411",
+            "CLAS309A",
+            "CLAS309C",
+            "CLAS320",
+            "CLAS330",
+            "CLAS374",
+            "CLAS375",
+            "CLAS380",
+            "CLAS470",
+            "CLAS419"
+           ],
+           "credits": 3.0,
+           "label": "Literature, History, Culture: 3-6 credits"
+          },
+          {
+           "kind": "text",
+           "text": "At least 9 of these credits at the 300 or 400 level.",
+           "label": "9 credits overall at 300-400 level"
+          }
+         ]
+        },
+        {
+         "kind": "text",
+         "text": "At least 15 credits in total for this requirement."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

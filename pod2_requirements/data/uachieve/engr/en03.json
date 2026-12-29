@@ -1,0 +1,153 @@
+[
+ {
+  "requirement_id": "nanoscale-science-and-technology-minor-nanofabrication-synthesis-nanocharacterization",
+  "name": "Nanoscale Science & Technology minor: NanoFabrication/Synthesis NanoCharacterization",
+  "category": "minor",
+  "program": "Nanoscale-Science-and-Technology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "ENMA441",
+        "ENMA475",
+        "CHEM425",
+        "BCHM464",
+        "PHYS499M",
+        "ENMA440",
+        "ENMA430",
+        "ENEE416",
+        "ENMA465",
+        "BSCI414",
+        "ENCH471",
+        "ENME476",
+        "ENMA466",
+        "CHBE486"
+       ],
+       "credits": 6.0
+      },
+      {
+       "kind": "text",
+       "text": "Also accepted: **** 499"
+      }
+     ],
+     "label": "NanoFabrication/Synthesis and/or Nano Characterization"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "ENMA489X",
+        "ENCH471",
+        "ENME476",
+        "ENME481",
+        "ENEE489M",
+        "ENEE313",
+        "ENMA425",
+        "BIOE453",
+        "ENMA443",
+        "ENCH490",
+        "ENMA495",
+        "BCHM461",
+        "ENMA481",
+        "BSCI426",
+        "ENMA460",
+        "PHYS431",
+        "CHBE470",
+        "ENCH468N",
+        "CHBE477",
+        "ENEE480",
+        "ENEE489Q",
+        "PHYS401",
+        "PHYS404",
+        "PHYS420",
+        "CHEM482",
+        "BCHM485",
+        "BSCI410",
+        "BSCI412",
+        "BSCI421",
+        "CHBE486",
+        "CHBE476"
+       ],
+       "credits": 6.0
+      },
+      {
+       "kind": "text",
+       "text": "Also accepted: **** 499"
+      }
+     ],
+     "label": "Fundamental Science and/or NanoApplication/Specialization"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "ENMA441",
+        "ENMA475",
+        "CHEM425",
+        "BCHM464",
+        "PHYS499M",
+        "ENMA489X",
+        "ENMA440",
+        "ENMA430",
+        "ENEE416",
+        "ENMA465",
+        "BSCI414",
+        "ENCH471",
+        "ENME476",
+        "ENME481",
+        "ENEE313",
+        "ENEE489M",
+        "ENMA425",
+        "BIOE453",
+        "ENMA443",
+        "ENCH490",
+        "ENMA495",
+        "BCHM461",
+        "ENMA481",
+        "ENMA442",
+        "BSCI426",
+        "ENMA460",
+        "PHYS431",
+        "CHBE470",
+        "ENCH468N",
+        "CHBE477",
+        "ENEE480",
+        "ENEE489Q",
+        "PHYS401",
+        "PHYS404",
+        "PHYS420",
+        "CHEM482",
+        "BCHM485",
+        "BSCI410",
+        "BSCI412",
+        "BSCI421",
+        "ENMA466",
+        "CHBE486",
+        "CHBE476"
+       ],
+       "credits": 3.0
+      },
+      {
+       "kind": "text",
+       "text": "Also accepted: **** 499"
+      }
+     ],
+     "label": "Complete an additional 3 credits from either list above"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,91 @@
+[
+ {
+  "requirement_id": "hearing-and-speech-sciences-minor-hearing-and-speech-sciences-minor-requirements",
+  "name": "Hearing and Speech Sciences minor: Hearing and Speech Sciences Minor Requirements",
+  "category": "minor",
+  "program": "Hearing-and-Speech-Sciences-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HESP202"
+        },
+        {
+         "kind": "course",
+         "course_id": "HESP300"
+        },
+        {
+         "kind": "course",
+         "course_id": "HESP400"
+        },
+        {
+         "kind": "course",
+         "course_id": "HESP403"
+        },
+        {
+         "kind": "course",
+         "course_id": "HESP407"
+        }
+       ],
+       "label": "Complete all of the following courses"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "HESP311"
+          },
+          {
+           "kind": "course",
+           "course_id": "HESP411"
+          }
+         ],
+         "label": "Electives - 2 courses from 1 of the following sets: Audiology Focus"
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "pool",
+           "include": [
+            "HESP305",
+            "HESP402",
+            "HESP404",
+            "HESP406"
+           ],
+           "n": 2
+          },
+          {
+           "kind": "text",
+           "text": "Speech Language Pathology Focus: * requires permission from the dept."
+          }
+         ],
+         "label": "Speech Language Pathology Focus: * requires permission from the dept."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 21 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

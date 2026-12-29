@@ -1,0 +1,143 @@
+[
+ {
+  "requirement_id": "quantum-science-and-engineering-minor-quantum-science-and-engineering-requirements",
+  "name": "Quantum Science and Engineering minor: Quantum Science and Engineering Requirements",
+  "category": "minor",
+  "program": "Quantum-Science-and-Engineering-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH240",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH461",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE290",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH243",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH341",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Mathematics Course (choose one of the following)"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENEE491"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENMA434"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS360"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS401"
+      }
+     ],
+     "label": "Introduction to Quantum Course (choose one of the following)"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENMA436"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENME434"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS457"
+        },
+        {
+         "kind": "course",
+         "course_id": "CMSC457"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS467"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENEE492"
+        }
+       ]
+      }
+     ],
+     "label": "Core Course (choose one of the following)"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CMSC437"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE493"
+      }
+     ],
+     "label": "Laboratory Course (choose one of the following)"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENEE435",
+      "ENEE439G",
+      "ENEE469Q",
+      "ENEE489W",
+      "ENMA481",
+      "ENMA436",
+      "ENME434",
+      "PHYS457",
+      "CMSC457",
+      "PHYS467",
+      "ENEE492",
+      "CMSC437",
+      "ENEE493"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

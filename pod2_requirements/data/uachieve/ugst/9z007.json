@@ -1,0 +1,48 @@
+[
+ {
+  "requirement_id": "asian-american-studies-certificate-asian-american-studies-certificate",
+  "name": "Asian American Studies Certificate: Asian American Studies Certificate",
+  "category": "minor",
+  "program": "Asian-American-Studies-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AAST200"
+      },
+      {
+       "kind": "course",
+       "course_id": "AAST201"
+      }
+     ],
+     "label": "Core Courses"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "AAST***"
+     ],
+     "credits": 12.0,
+     "label": "AAST Electives"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "AAST378",
+      "AAST388"
+     ],
+     "credits": 3.0,
+     "label": "Capstone Course"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

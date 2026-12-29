@@ -1,0 +1,58 @@
+[
+ {
+  "requirement_id": "arabic-minor-minor-requirements",
+  "name": "Arabic minor: Minor Requirements",
+  "category": "minor",
+  "program": "Arabic-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ARAB101",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARAB102",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARAB201",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARAB202",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Must earn grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "arabic-minor-upper-level-arabic-requirements",
+  "name": "Arabic minor: Upper Level Arabic Requirements",
+  "category": "minor",
+  "program": "Arabic-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ARAB3**",
+    "ARAB4**"
+   ],
+   "credits": 9.0,
+   "min_grade": "C-",
+   "label": "Complete 9 upper-level Arabic credits with a C- or higher. One must be taught in Arabic."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

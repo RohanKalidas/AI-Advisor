@@ -1,0 +1,73 @@
+[
+ {
+  "requirement_id": "atmospheric-chemistry-minor-minor-requirements",
+  "name": "Atmospheric Chemistry minor: Minor Requirements",
+  "category": "minor",
+  "program": "Atmospheric-Chemistry-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "patterns": [
+        "AOSC4**"
+       ],
+       "include": [
+        "AOSC123",
+        "AOSC200"
+       ],
+       "n": 2,
+       "min_grade": "C-",
+       "label": "Select two electives from with grades of C- or higher."
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "include": [
+          "AOSC431",
+          "AOSC433",
+          "AOSC434"
+         ],
+         "n": 2,
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "At least two of the following with grades of C- or higher."
+        }
+       ],
+       "label": "At least two of the following with grades of C- or higher."
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "AOSC4**"
+       ],
+       "include": [
+        "GEOL471",
+        "GEOL437",
+        "GEOL452",
+        "GEOG472"
+       ],
+       "n": 1,
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

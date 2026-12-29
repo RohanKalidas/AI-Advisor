@@ -1,0 +1,147 @@
+[
+ {
+  "requirement_id": "professional-writing-minor-professional-writing-requirements",
+  "name": "Professional Writing minor: Professional Writing Requirements",
+  "category": "minor",
+  "program": "Professional-Writing-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENGL297",
+     "label": "Research and Writing in the Workplace"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENGL461",
+      "ENGL487",
+      "ENGL488",
+      "ENGL489T",
+      "ENGL491",
+      "ENGL492",
+      "ENGL493",
+      "ENGL494"
+     ],
+     "credits": 3.0,
+     "label": "Complete one 400-level Course"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "n_of",
+       "n": 3,
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ENGL254"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENGL282"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENGL291"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENGL293"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENGL294"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENGL292"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ENGL388B"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENGL388M"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENGL388P"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENGL388V"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENGL388W"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "ENGL378C"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENGL461"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENGL487"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENGL488"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENGL489T"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENGL491"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENGL492"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENGL493"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENGL494"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Complete at least 9 additional credits (minimum of 3 courses) Notes: Only one course may be at the 200-level. Only one internship course may apply. Either ENGL 281 or ENGL 384 may count toward the minor; both courses will not apply."
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Submission of writing portfolio in student's final semester. (1 course)",
+     "label": "Submission of writing portfolio in student's final semester."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

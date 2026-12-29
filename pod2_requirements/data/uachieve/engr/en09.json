@@ -1,0 +1,175 @@
+[
+ {
+  "requirement_id": "global-engineering-leadership-minor-global-engineering-leadership-requirements",
+  "name": "Global Engineering Leadership minor: Global Engineering Leadership Requirements",
+  "category": "minor",
+  "program": "Global-Engineering-Leadership-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENES317",
+     "label": "Introduction to Leadership"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES472",
+     "label": "International Business Cultures for Engineering & Technology"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES424",
+     "label": "Leadership Capstone"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENES138"
+      },
+      {
+       "kind": "course",
+       "course_id": "WEID138"
+      },
+      {
+       "kind": "course",
+       "course_id": "WEID139"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHSE328"
+      }
+     ],
+     "label": "Teaching & Learning about Cultural Diversity through Intergroup Dialogue"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ANTH265",
+      "ANTH266",
+      "ANTH298B",
+      "ANTH310",
+      "AREC345",
+      "AREC365",
+      "BSST240",
+      "BSST331",
+      "BSST334",
+      "BSST335",
+      "BSST340",
+      "ECON317",
+      "ENES269Z",
+      "FMSC110",
+      "GBHL200",
+      "GBHL310",
+      "GBHL449A",
+      "GEOG330",
+      "GEOG331",
+      "GEOG333",
+      "GVPT200",
+      "GVPT203",
+      "GVPT204",
+      "GVPT273",
+      "GVPT280",
+      "GVPT282",
+      "GVPT306",
+      "GVPT354",
+      "GVPT368A",
+      "GVPT368C",
+      "GVPT368E",
+      "ISRL381",
+      "GVPT368L",
+      "GVPT406",
+      "GVPT409H",
+      "GVPT409W",
+      "GVPT411",
+      "GVPT457",
+      "GVPT459G",
+      "GVPT459H",
+      "HGLO397",
+      "HIST142",
+      "PLCY288O",
+      "PLCY288P",
+      "PLCY288W",
+      "SOCY340",
+      "SOCY407",
+      "SOCY443",
+      "SOCY451"
+     ],
+     "n": 1,
+     "label": "Complete 1 Global Perspective Elective Course"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BMGT360",
+      "BMGT363",
+      "BMGT364",
+      "BMGT390H",
+      "ENED390",
+      "BMGT392",
+      "BMGT395",
+      "BMGT397",
+      "ENES397",
+      "CPSP279T",
+      "LASC269T",
+      "COMM324",
+      "ECON414",
+      "ENCE312",
+      "ENCE320",
+      "ENCE325",
+      "ENCE421",
+      "ENCE422",
+      "ENCE424",
+      "ENEE200",
+      "ENES200",
+      "ENES140",
+      "ENES210",
+      "ENES275",
+      "ENES475",
+      "ENES401",
+      "ENME401",
+      "ENES461",
+      "ENES466",
+      "ENME426",
+      "BMGT385",
+      "ENME466",
+      "ENME489Q",
+      "GEMS208",
+      "HESI318A",
+      "HESI318J",
+      "HESI418V",
+      "IDEA201",
+      "IDEA258U",
+      "IDEA311",
+      "IDEA360",
+      "IDEA398C",
+      "IDEA459",
+      "IDEA498",
+      "LEAD305",
+      "LEAD315",
+      "LEAD321",
+      "PLCY201",
+      "PLCY203",
+      "PLCY213",
+      "PLCY214",
+      "PLCY215",
+      "PLCY310",
+      "PLCY311",
+      "PLCY380",
+      "PLCY388N",
+      "PSYC334",
+      "PSYC361",
+      "SOCY325"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

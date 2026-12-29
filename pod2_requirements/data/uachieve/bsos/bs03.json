@@ -1,0 +1,101 @@
+[
+ {
+  "requirement_id": "geographic-information-science-minor-15-credits-of-geog-courses",
+  "name": "Geographic Information Science minor: 15 credits of GEOG courses",
+  "category": "minor",
+  "program": "Geographic-Information-Science-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "GEOG***"
+   ],
+   "credits": 15.0,
+   "label": "15 credits of GEOG courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "geographic-information-science-minor-9-credits-of-geog-courses-300",
+  "name": "Geographic Information Science minor: 9 credits of GEOG courses 300 level or above",
+  "category": "minor",
+  "program": "Geographic-Information-Science-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "GEOG3**",
+    "GEOG4**"
+   ],
+   "credits": 9.0,
+   "label": "9 credits of GEOG courses 300 level or above"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "geographic-information-science-minor-gis-upper-level-requirements",
+  "name": "Geographic Information Science minor: GIS: Upper Level Requirements",
+  "category": "minor",
+  "program": "Geographic-Information-Science-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG272",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG373",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete GEOG272 and GEOG373 with a grade of C- or higher"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GEOG416",
+      "GEOG473",
+      "GEOG475",
+      "GEOG476",
+      "GEOG498I"
+     ],
+     "n": 2,
+     "min_grade": "C-"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GEOG306",
+      "BIOM301",
+      "BMGT230",
+      "CCJS200",
+      "ECON321",
+      "QMMS251",
+      "QMMS451",
+      "GVPT422",
+      "INST314",
+      "JOUR405",
+      "PSYC200",
+      "SOCY201"
+     ],
+     "n": 1,
+     "min_grade": "C-"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

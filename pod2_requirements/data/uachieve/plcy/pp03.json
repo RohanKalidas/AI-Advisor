@@ -1,0 +1,330 @@
+[
+ {
+  "requirement_id": "nonprofit-leadership-and-social-innovation-minor-nonprofit-leadership-and-social-innovation-requirements",
+  "name": "Nonprofit Leadership and Social Innovation minor: Nonprofit Leadership & Social Innovation Requirements",
+  "category": "minor",
+  "program": "Nonprofit-Leadership-and-Social-Innovation-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PLCY213"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY310"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLCY215"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLCY380"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLCY388D"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSOS388B"
+        },
+        {
+         "kind": "course",
+         "course_id": "HONR348D"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENME467"
+        }
+       ]
+      }
+     ],
+     "label": "Required Courses"
+    },
+    {
+     "kind": "n_of",
+     "n": 2,
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AASP101"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS101"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP187"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AASP301"
+        },
+        {
+         "kind": "course",
+         "course_id": "AAAS301"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP468A"
+      },
+      {
+       "kind": "course",
+       "course_id": "AGNR301"
+      },
+      {
+       "kind": "course",
+       "course_id": "AMST418G"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH264"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH265"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH266"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARCH289I"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC200"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC365"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT350"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT355"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT468U"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT468W"
+      },
+      {
+       "kind": "course",
+       "course_id": "CPPL200"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCV191"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSOS388F"
+        },
+        {
+         "kind": "course",
+         "course_id": "GVPT388B"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CCJS325"
+      },
+      {
+       "kind": "course",
+       "course_id": "CMLT270"
+      },
+      {
+       "kind": "course",
+       "course_id": "COMM498F"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCP220"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD230"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENCE215"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENGL292"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENGL395"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENGL398B"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENGL398N"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP340"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP342"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP360"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST282"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG110"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG130"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG202"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG330"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG331"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG332"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG333"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG413"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG421"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG423"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG430"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG431"
+      },
+      {
+       "kind": "course",
+       "course_id": "GVPT388B"
+      },
+      {
+       "kind": "course",
+       "course_id": "HEIP144"
+      },
+      {
+       "kind": "course",
+       "course_id": "HLSA484"
+      },
+      {
+       "kind": "course",
+       "course_id": "HONR349"
+      },
+      {
+       "kind": "course",
+       "course_id": "LARC151"
+      },
+      {
+       "kind": "course",
+       "course_id": "MIEH330"
+      },
+      {
+       "kind": "course",
+       "course_id": "MIEH331"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHSC430"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY201"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY214"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY302"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY359I"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY388G"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC125"
+      }
+     ],
+     "label": "Electives"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

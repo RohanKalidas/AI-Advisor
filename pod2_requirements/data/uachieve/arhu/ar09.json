@@ -1,0 +1,73 @@
+[
+ {
+  "requirement_id": "classical-mythology-minor-required-courses",
+  "name": "Classical Mythology minor: Required Courses",
+  "category": "minor",
+  "program": "Classical-Mythology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "CLAS170",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "CLAS470",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete CLAS170 and CLAS470 with a grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "classical-mythology-minor-additional-courses",
+  "name": "Classical Mythology minor: Additional Courses",
+  "category": "minor",
+  "program": "Classical-Mythology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ARTH200",
+    "ARTH301",
+    "ARTH303",
+    "CLAS180",
+    "CLAS190",
+    "CLAS270",
+    "CLAS274",
+    "CLAS277",
+    "CLAS308G",
+    "CLAS309C",
+    "CLAS311",
+    "CLAS312",
+    "CLAS315",
+    "CLAS316",
+    "CLAS320",
+    "CLAS330",
+    "CLAS331",
+    "CLAS333",
+    "CLAS370",
+    "CLAS374",
+    "CLAS419",
+    "CLAX102",
+    "ENGL256",
+    "ENGL262",
+    "ENGL375",
+    "HIST110",
+    "HIST147"
+   ],
+   "credits": 9.0,
+   "min_grade": "C-",
+   "label": "Complete 9 credits of CLAS courses with a Grade of C- or higher"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

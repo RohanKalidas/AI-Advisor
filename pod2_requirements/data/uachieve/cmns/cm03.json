@@ -1,0 +1,84 @@
+[
+ {
+  "requirement_id": "earth-material-properties-minor-required-courses",
+  "name": "Earth Material Properties minor: Required Courses",
+  "category": "minor",
+  "program": "Earth-Material-Properties-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL100"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL120"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL110"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL322"
+      }
+     ],
+     "label": "Minor Requirements"
+    },
+    {
+     "kind": "n_of",
+     "n": 3,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL341"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL423"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL443"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL445"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL456"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL457"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL499"
+      }
+     ],
+     "label": "Minor Electives"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

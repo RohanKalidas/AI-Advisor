@@ -1,0 +1,210 @@
+[
+ {
+  "requirement_id": "east-asian-studies-certificate-certificate-required-courses",
+  "name": "East Asian Studies Certificate: EAST Certificate Required Courses",
+  "category": "minor",
+  "program": "East-Asian-Studies-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HIST284",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "HIST285",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "CHIN101",
+        "JAPN101",
+        "KORA101",
+        "KORA102",
+        "KORA211",
+        "KORA212"
+       ],
+       "credits": 6.0,
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 12 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "east-asian-studies-certificate-east-asian-studies-certificate-electives",
+  "name": "East Asian Studies Certificate: East Asian Studies Certificate Electives",
+  "category": "minor",
+  "program": "East-Asian-Studies-Certificate-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "ANTH481",
+      "AREC447",
+      "ARTH359G",
+      "ARTH389U",
+      "ARTH391",
+      "ARTH392",
+      "ARTH428X",
+      "ARTH484",
+      "ARTH488C",
+      "CHIN100",
+      "CHIN101",
+      "CHIN102",
+      "CHIN103",
+      "CHIN201",
+      "CHIN202",
+      "CHIN203",
+      "CHIN204",
+      "CHIN205",
+      "CHIN301",
+      "CHIN302",
+      "CHIN306",
+      "CHIN307",
+      "CHIN315",
+      "CHIN331",
+      "CHIN332",
+      "CHIN401",
+      "CHIN402",
+      "CHIN403",
+      "CHIN411",
+      "CHIN418D",
+      "CHIN418N",
+      "CHIN425",
+      "CHIN441",
+      "EALL284",
+      "ECON418C",
+      "GEOG421",
+      "GVPT203",
+      "GVPT204",
+      "GVPT409M",
+      "GVPT414",
+      "GVPT454",
+      "GVPT487",
+      "HIST319Z",
+      "HIST382",
+      "HIST419N",
+      "HIST428I",
+      "HIST482",
+      "HIST483",
+      "JAPN101",
+      "JAPN102",
+      "JAPN201",
+      "JAPN202",
+      "JAPN301",
+      "JAPN302",
+      "JAPN311",
+      "JAPN398L",
+      "JAPN401",
+      "JAPN402",
+      "JAPN424",
+      "JAPN425",
+      "JAPN438P",
+      "JAPN445",
+      "JAPN447",
+      "JAPN498B",
+      "JAPN498N",
+      "KORA398I",
+      "KORA398M",
+      "KORA398N",
+      "KORA398P",
+      "MUSC129K",
+      "MUSC129L",
+      "MUSC129Q",
+      "MUSC438X",
+      "SLLC286"
+     ],
+     "credits": 3.0,
+     "label": "Elective 1xx - 4xx"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ANTH447",
+      "ARTH359G",
+      "ARTH389U",
+      "ARTH391",
+      "ARTH392",
+      "ARTH428X",
+      "ARTH484",
+      "ARTH488C",
+      "CHIN301",
+      "CHIN302",
+      "CHIN306",
+      "CHIN307",
+      "CHIN315",
+      "CHIN331",
+      "CHIN332",
+      "CHIN401",
+      "CHIN402",
+      "CHIN403",
+      "CHIN411",
+      "CHIN418D",
+      "CHIN418N",
+      "CHIN425",
+      "CHIN441",
+      "GEOG421",
+      "GVPT409M",
+      "GVPT414",
+      "GVPT454",
+      "GVPT487",
+      "HIST319Z",
+      "HIST382",
+      "HIST419N",
+      "HIST428I",
+      "HIST482",
+      "HIST483",
+      "JAPN301",
+      "JAPN302",
+      "JAPN311",
+      "JAPN398L",
+      "JAPN401",
+      "JAPN402",
+      "JAPN407",
+      "JAPN424",
+      "JAPN425",
+      "JAPN438P",
+      "JAPN445",
+      "JAPN447",
+      "JAPN498B",
+      "JAPN498N",
+      "KORA398I",
+      "KORA398M",
+      "KORA398N",
+      "KORA398P",
+      "MUSC438O"
+     ],
+     "credits": 9.0,
+     "label": "Elective 3xx - 4xx"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,187 @@
+[
+ {
+  "requirement_id": "education-policy-equity-and-justice-minor-education-policy-equity-and-justice-requirements",
+  "name": "Education Policy, Equity, and Justice minor: Education Policy, Equity, and Justice Requirements",
+  "category": "minor",
+  "program": "Education-Policy-Equity-and-Justice-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL254"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL360"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY388A"
+      }
+     ],
+     "label": "Core Requirements"
+    },
+    {
+     "kind": "n_of",
+     "n": 2,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHSE205"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCP230"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD201"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD241"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD460"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "QMMS251"
+        },
+        {
+         "kind": "course",
+         "course_id": "QMMS451"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "EDSP211"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDSP220"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDSP420"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDSP470"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDSP443"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI423"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI421"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI422"
+      },
+      {
+       "kind": "course",
+       "course_id": "HESI424"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY100"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY288F"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY288L"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY310"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY313"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLCY380"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL206"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL250"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL252"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL253"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL287"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL288"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL210"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL288R"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL414"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL440"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL475"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL476"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL481"
+      }
+     ],
+     "label": "Electives Complete two courses for six credits"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

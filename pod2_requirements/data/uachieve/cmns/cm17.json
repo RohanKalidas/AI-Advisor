@@ -1,0 +1,192 @@
+[
+ {
+  "requirement_id": "paleobiology-minor-paleobiology-requirements",
+  "name": "Paleobiology minor: Paleobiology Requirements",
+  "category": "minor",
+  "program": "Paleobiology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "n_of",
+     "n": 5,
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI161"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL100"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL120"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL110"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL102"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL104"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL204"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI207"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI222"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI333"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL331"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI392"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI393"
+        }
+       ]
+      }
+     ],
+     "label": "Required"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI331"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI334"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI361"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI363"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI392"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI393"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI370"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI399"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI399L"
+        }
+       ]
+      }
+     ],
+     "label": "Choose one Biology option"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL342"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL431"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL436"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL437"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL499"
+      }
+     ],
+     "label": "Choose one Geology option"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

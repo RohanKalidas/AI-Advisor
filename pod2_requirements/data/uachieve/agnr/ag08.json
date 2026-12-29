@@ -1,0 +1,114 @@
+[
+ {
+  "requirement_id": "agricultural-science-and-technology-minor-agricultural-science-and-technology-requirements",
+  "name": "Agricultural Science and Technology minor: Agricultural Science and Technology Requirements",
+  "category": "minor",
+  "program": "Agricultural-Science-and-Technology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PLSC110"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC111"
+          }
+         ]
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PLSC112"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC113"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST200"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC201"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC206"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC389"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC460"
+        }
+       ]
+      }
+     ],
+     "label": "Core Requirements"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "AGST333",
+        "AGST399",
+        "AGST400",
+        "AGST401",
+        "AGST426",
+        "PLSC253",
+        "PLSC254",
+        "PLSC400",
+        "PLSC420",
+        "PLSC433",
+        "PLSC452",
+        "PLSC453",
+        "BSCI497",
+        "BSCI337"
+       ],
+       "credits": 6.0
+      },
+      {
+       "kind": "text",
+       "text": "Supporting Courses (Courses equaling a minimum of 6 credits)"
+      }
+     ],
+     "label": "Supporting Courses (Courses equaling a minimum of 6 credits)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

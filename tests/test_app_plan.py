@@ -212,3 +212,12 @@ def test_gen_ed_question_with_an_audit_lists_only_what_is_left():
     for done in ("Academic Writing", "Oral Communication", "Analytic Reasoning"):
         assert done not in a["text"]
     assert "Going by the courses in your audit" not in no_audit["text"]      # goes to the advisor
+
+
+def test_minors_endpoint_lists_minors_with_rules():
+    with TestClient(m.app) as client:
+        minors = client.get("/minors").json()
+        have = {r.program for r in m.app.state.planner.requirements}
+    assert len(minors) >= 125 and {x["program"] for x in minors} <= have
+    names = [x["name"] for x in minors]
+    assert len(set(names)) == len(names) and "Statistics" in names and not [n for n in names if n.startswith("Minor")]

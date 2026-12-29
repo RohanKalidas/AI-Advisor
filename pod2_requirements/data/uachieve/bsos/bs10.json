@@ -1,0 +1,47 @@
+[
+ {
+  "requirement_id": "remote-sensing-of-environmental-change-minor-remote-sensing-of-environmental-change",
+  "name": "Remote Sensing of Environmental Change minor: Remote Sensing of Environmental Change",
+  "category": "minor",
+  "program": "Remote-Sensing-of-Environmental-Change-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "GEOG170",
+      "GEOG172",
+      "GEOG156",
+      "GEOG201"
+     ],
+     "credits": 3.0,
+     "label": "Foundational Course"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOG272",
+     "label": "Core Course"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GEOG371",
+      "GEOG472",
+      "GEOG417",
+      "GEOG418",
+      "GEOG440",
+      "GEOG461",
+      "GEOG471"
+     ],
+     "credits": 9.0,
+     "label": "Advanced Technical Courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "requirement_id": "surficial-geology-minor-minor-surficial-geology-requirements",
+  "name": "Surficial Geology minor: Minor: Surficial Geology Requirements",
+  "category": "minor",
+  "program": "Surficial-Geology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL100"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL120"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL110"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL123"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL340"
+      }
+     ],
+     "label": "Minor Requirements"
+    },
+    {
+     "kind": "n_of",
+     "n": 2,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL331"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL342"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL435"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL437"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL444"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL451"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL452"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL499"
+      }
+     ],
+     "label": "Minor Electives"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

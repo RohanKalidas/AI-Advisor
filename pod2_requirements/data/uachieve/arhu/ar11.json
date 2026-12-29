@@ -1,0 +1,161 @@
+[
+ {
+  "requirement_id": "religious-studies-minor-religious-studies-breadth-requirement",
+  "name": "Religious Studies minor: Religious Studies Breadth Requirement",
+  "category": "minor",
+  "program": "Religious-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ARTH200",
+    "ARTH201",
+    "ARTH290",
+    "CLAS170",
+    "CLAS330",
+    "CLAS470",
+    "ENGL262",
+    "ENGL302",
+    "ENGL310",
+    "HIST111",
+    "HIST120",
+    "HIST284",
+    "HIST287",
+    "HIST306",
+    "HIST330",
+    "HIST331",
+    "HIST332",
+    "HIST333",
+    "JWST141",
+    "JWST171",
+    "JWST225",
+    "JWST274",
+    "JWST324",
+    "JWST331",
+    "JWST430",
+    "JWST492",
+    "PHIL236"
+   ],
+   "n": 1,
+   "label": "Breadth Requirement"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "religious-studies-minor-religious-studies",
+  "name": "Religious Studies minor: Religious Studies",
+  "category": "minor",
+  "program": "Religious-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "RELS216",
+      "RELS289I",
+      "RELS271"
+     ],
+     "credits": 3.0,
+     "label": "Religious Studies Fundamentals Complete RELS216 or RELS298I"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "RELS3**",
+      "RELS4**"
+     ],
+     "include": [
+      "ARTH389D",
+      "ARTH489C",
+      "ENGL310",
+      "ENGL402",
+      "ENGL414",
+      "HIST428N",
+      "HIST430",
+      "HIST492",
+      "WMST456",
+      "JWST325",
+      "HIST370",
+      "JWST370",
+      "JWST452",
+      "PHIL417",
+      "JWST478M",
+      "HIST418D",
+      "PHIL308W",
+      "HIST330",
+      "HIST332",
+      "HIST306",
+      "HIST429X",
+      "JWST347",
+      "JWST419V",
+      "JWST430"
+     ],
+     "credits": 9.0,
+     "label": "Upper-Level Religious Studies Courses Complete 9 credits."
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "RELS***"
+     ],
+     "include": [
+      "ARTH389D",
+      "ARTH489C",
+      "ENGL310",
+      "ENGL402",
+      "ENGL414",
+      "HIST428N",
+      "HIST430",
+      "HIST492",
+      "WMST456",
+      "JWST325",
+      "HIST370",
+      "JWST370",
+      "JWST452",
+      "PHIL417",
+      "JWST478M",
+      "HIST418D",
+      "PHIL308W",
+      "HIST330",
+      "HIST332",
+      "HIST306",
+      "HIST429X",
+      "JWST347",
+      "JWST419V",
+      "JWST430",
+      "ARTH200",
+      "ARTH201",
+      "CLAS170",
+      "ENGL201",
+      "GERS282",
+      "HIST111",
+      "HIST113",
+      "HIST219Z",
+      "HIST284",
+      "JWST141",
+      "HIST106",
+      "JWST233",
+      "HIST287",
+      "JWST262",
+      "ENGL262",
+      "HIST120",
+      "PHIL236",
+      "JWST250",
+      "PHIL234",
+      "HIST133",
+      "JWST289J"
+     ],
+     "credits": 6.0,
+     "label": "Additional Religious Studies Course Complete 6 credits."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

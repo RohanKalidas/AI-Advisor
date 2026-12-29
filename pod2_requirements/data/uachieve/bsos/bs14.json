@@ -1,0 +1,76 @@
+[
+ {
+  "requirement_id": "criminal-justice-minor-crmininal-justice-minor-requirements",
+  "name": "Criminal Justice minor: Crmininal Justice Minor Requirements",
+  "category": "minor",
+  "program": "Criminal-Justice-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CCJS100"
+        },
+        {
+         "kind": "course",
+         "course_id": "CCJS301"
+        }
+       ],
+       "label": "Introductory Course"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "CCJS340",
+        "CCJS342",
+        "CCJS345"
+       ],
+       "n": 2,
+       "label": "Criminal Justice Requirements (Select 2)"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "CCJS310",
+        "CCJS318",
+        "CCJS321",
+        "CCJS325",
+        "CCJS330",
+        "CCJS331",
+        "CCJS346",
+        "CCJS352",
+        "CCJS358",
+        "CCJS360",
+        "CCJS370",
+        "CCJS405",
+        "CCJS418",
+        "CCJS428",
+        "CCJS432",
+        "CCJS440",
+        "CCJS453",
+        "CCJS461",
+        "CCJS498"
+       ],
+       "credits": 9.0,
+       "label": "Electives. Complete 9 credits."
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 18 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,39 @@
+[
+ {
+  "requirement_id": "art-history-minor-lower-level-courses",
+  "name": "Art History minor: Lower Level Courses",
+  "category": "minor",
+  "program": "Art-History-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ARTH2**"
+   ],
+   "n": 3,
+   "label": "Complete 9 credits"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "art-history-minor-upper-level-courses",
+  "name": "Art History minor: Upper Level Courses",
+  "category": "minor",
+  "program": "Art-History-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ARTH3**",
+    "ARTH4**"
+   ],
+   "n": 3,
+   "label": "Complete 9 credits from upper level Art History and Archaeology courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

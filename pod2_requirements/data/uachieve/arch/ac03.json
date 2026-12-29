@@ -1,0 +1,72 @@
+[
+ {
+  "requirement_id": "history-and-theory-of-architecture-minor-history-and-theory-of-architecture",
+  "name": "History and Theory of Architecture minor: History and Theory of Architecture - Requirements",
+  "category": "minor",
+  "program": "History-and-Theory-of-Architecture-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ARCH225"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARCH226"
+      }
+     ],
+     "label": "Prerequisite Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ARCH420",
+      "ARCH423",
+      "ARCH427",
+      "ARCH428E",
+      "ARCH428I",
+      "ARCH428J",
+      "ARCH428K",
+      "ARCH428P",
+      "ARCH428T",
+      "ARCH428U",
+      "ARCH428V",
+      "ARCH429",
+      "ARCH433",
+      "ARCH435",
+      "ARCH478B"
+     ],
+     "credits": 9.0,
+     "label": "Topical History of Architecture Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ARCH428C",
+      "ARCH428F",
+      "ARCH428L",
+      "ARCH428N",
+      "ARCH428W",
+      "ARCH478J",
+      "ARCH654"
+     ],
+     "credits": 6.0,
+     "label": "Architectural History/Theory Seminar"
+    },
+    {
+     "kind": "text",
+     "text": "Capstone Paper (3 credits)",
+     "label": "Capstone Paper"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

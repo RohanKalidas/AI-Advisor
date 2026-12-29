@@ -1,0 +1,55 @@
+[
+ {
+  "requirement_id": "persian-studies-minor-required-courses",
+  "name": "Persian Studies minor: Required Courses",
+  "category": "minor",
+  "program": "Persian-Studies-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PERS103",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS104",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS201",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS202",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Core Language Sequence Complete 12 credits with a grade of C- or higher"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "PERS353",
+      "PERS371",
+      "PERS385",
+      "PERS498"
+     ],
+     "credits": 9.0,
+     "min_grade": "C-",
+     "label": "Electives Complete 9 credits with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

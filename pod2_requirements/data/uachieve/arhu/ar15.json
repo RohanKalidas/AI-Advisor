@@ -1,0 +1,72 @@
+[
+ {
+  "requirement_id": "chinese-language-minor-chinese-studies-minor",
+  "name": "Chinese Language minor: Chinese Studies Minor",
+  "category": "minor",
+  "program": "Chinese-Language-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHIN206"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN207"
+      }
+     ],
+     "label": "Language Sequence Courses"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHIN307"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN315"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN441"
+      }
+     ],
+     "label": "Foundation Topics Courses"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "CHIN3**",
+      "CHIN4**"
+     ],
+     "credits": 6.0,
+     "label": "6 out of 12 language credits must be upper level courses (CHIN 3xx or CHIN4xx)."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "chinese-language-minor-at-least-17-credits-in-total",
+  "name": "Chinese Language minor: At least 17 credits in total for this requirement.",
+  "category": "minor",
+  "program": "Chinese-Language-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "At least 17 credits in total for this requirement."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "requirement_id": "construction-project-management-minor-construction-project-management-requirements",
+  "name": "Construction Project Management minor: Construction Project Management Requirements",
+  "category": "minor",
+  "program": "Construction-Project-Management-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENCE320",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENCE312",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENCE325",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ENCE423",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENCE424",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENCE426",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ARCH472",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENCE420",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENCE421",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENCE422",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARCH430",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARCH462",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARCH467",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Summer Internship (1 course)",
+     "label": "Summer Internship"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

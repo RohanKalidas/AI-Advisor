@@ -1,0 +1,76 @@
+[
+ {
+  "requirement_id": "project-management-minor-required-courses",
+  "name": "Project Management minor: Required Courses",
+  "category": "minor",
+  "program": "Project-Management-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENCE312"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENCE325"
+        }
+       ],
+       "label": "Fundamentals"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENCE426"
+        },
+        {
+         "kind": "course",
+         "course_id": "ARCH472"
+        }
+       ],
+       "label": "Integrated Teams"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENCE424",
+       "label": "Communications"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENCE423",
+       "label": "Scheduling"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ENCE420",
+        "ENCE421",
+        "ARCH430",
+        "ARCH462",
+        "ARCH467"
+       ],
+       "credits": 3.0,
+       "label": "Elective Courses"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

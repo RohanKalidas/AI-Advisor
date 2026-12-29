@@ -1,0 +1,68 @@
+[
+ {
+  "requirement_id": "demography-minor-demography-requirements",
+  "name": "Demography minor: Demography Requirements",
+  "category": "minor",
+  "program": "Demography-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "SOCY410",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "SOCY411",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "text",
+     "text": "A statistics course. STAT400 counts; ask the minor's advisor about others."
+    }
+   ],
+   "label": "Required"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "demography-minor-social-demography-electives",
+  "name": "Demography minor: Social Demography Electives",
+  "category": "minor",
+  "program": "Demography-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "SOCY335",
+      "SOCY386",
+      "SOCY412",
+      "SOCY413",
+      "SOCY418",
+      "SOCY428",
+      "SOCY441",
+      "SOCY443",
+      "SOCY445"
+     ],
+     "n": 3,
+     "min_grade": "C-",
+     "label": "Sociology electives"
+    },
+    {
+     "kind": "text",
+     "text": "Up to 2 of the 3 can be approved courses outside Sociology."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

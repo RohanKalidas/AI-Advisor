@@ -1,0 +1,58 @@
+[
+ {
+  "requirement_id": "soil-science-minor-requirements",
+  "name": "Soil Science minor: Requirements",
+  "category": "minor",
+  "program": "Soil-Science-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENST200",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENST411",
+      "ENST414",
+      "ENST417",
+      "ENST421",
+      "ENST422"
+     ],
+     "n": 2,
+     "min_grade": "C-",
+     "label": "Underlying principles of soil science"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENST411",
+      "ENST414",
+      "ENST417",
+      "ENST421",
+      "ENST422",
+      "ENST301",
+      "ENST302",
+      "ENST303",
+      "ENST309",
+      "ENST423",
+      "ENST430"
+     ],
+     "credits": 6,
+     "min_grade": "C-",
+     "label": "More soil science courses"
+    },
+    {
+     "kind": "text",
+     "text": "13 credits in all besides ENST200, with at least two of the principles courses. The minor also needs MATH113 or higher and a 4-credit CHEM course as preparation."
+    }
+   ]
+  },
+  "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/environmental-science-technology/soil-science-minor/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,89 @@
+[
+ {
+  "requirement_id": "kinesiology-biomechanics-and-motor-control-minor-biomechanics-and-motor-control-minor-requirements",
+  "name": "Kinesiology - Biomechanics and Motor Control minor: Biomechanics and Motor Control Minor Requirements",
+  "category": "minor",
+  "program": "Kinesiology-Biomechanics-and-Motor-Control-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "KNES1**"
+     ],
+     "include": [
+      "KNES156"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "A 100-level KNES activity course"
+    },
+    {
+     "kind": "n_of",
+     "n": 5,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "KNES226"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES265"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES300"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES306"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES350"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES370"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES385"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES402"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES462"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES474"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "KNES406"
+        },
+        {
+         "kind": "course",
+         "course_id": "KNES498V"
+        }
+       ]
+      }
+     ],
+     "label": "Choose five of the following"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "requirement_id": "entomology-minor-entomology-requirements",
+  "name": "Entomology minor: Entomology Requirements",
+  "category": "minor",
+  "program": "Entomology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "BSCI337",
+     "label": "Required Course"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BSCI467",
+      "BSCI480",
+      "BSCI481",
+      "BSCI483",
+      "BSCI487",
+      "BSCI494",
+      "BSCI497"
+     ],
+     "n": 1,
+     "label": "Choose one course from Advanced Entomology"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "entomology-minor-entomology-options-choose-a-total-of",
+  "name": "Entomology minor: Entomology Options Choose a total of 2-3 courses from two of the following areas. For BSCI majors, one course must be fr",
+  "category": "minor",
+  "program": "Entomology-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "n_of",
+     "n": 2,
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI361"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI363"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI370"
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI392"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI393"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI410"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI430"
+        }
+       ],
+       "label": "Advanced Biology"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI121"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI126"
+        }
+       ],
+       "label": "Pollination Biology"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "PLSC205",
+        "PLSC226",
+        "PLSC253",
+        "PLSC254",
+        "PLSC405",
+        "PLSC407",
+        "PLSC420",
+        "PLSC453"
+       ],
+       "n": 1,
+       "label": "Plant Sciences"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ENST233",
+        "ENST333",
+        "ENST334",
+        "ENST360",
+        "ENST403",
+        "ENST410",
+        "ENST436",
+        "ENST441",
+        "ENST445",
+        "ENST450"
+       ],
+       "n": 1,
+       "label": "Environmental Sciences"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 8 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

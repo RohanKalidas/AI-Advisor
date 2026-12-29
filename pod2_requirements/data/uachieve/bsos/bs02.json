@@ -1,0 +1,84 @@
+[
+ {
+  "requirement_id": "international-development-and-conflict-management-minor-requirements",
+  "name": "International Development and Conflict Management minor: IDCM Requirements Complete requirements with a grade of C- or higher",
+  "category": "minor",
+  "program": "International-Development-and-Conflict-Management-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GVPT354",
+       "min_grade": "C-",
+       "label": "IDCM Core Course"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GVPT355",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "GVPT356",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "IDCM Research Methods (1 course). STAT400 would count, but the audit didn't list the other choices.",
+       "label": "IDCM Research Methods"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ANTH265",
+        "AREC345",
+        "AREC365",
+        "BSST242",
+        "BSST330",
+        "BSST331",
+        "BSST334",
+        "BSST335",
+        "BSST340",
+        "BSST360",
+        "BSST370",
+        "BSST372",
+        "ENES269",
+        "ENES316",
+        "ENES464",
+        "ENES472",
+        "ENES474",
+        "GEOG330"
+       ],
+       "n": 1,
+       "min_grade": "C-",
+       "label": "IDCM Global Perspective Elective"
+      },
+      {
+       "kind": "course",
+       "course_id": "GVPT357",
+       "min_grade": "C-",
+       "label": "IDCM Practicum"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 16 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]
