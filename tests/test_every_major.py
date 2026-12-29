@@ -320,3 +320,10 @@ def test_questions_about_a_minor_find_its_rules():
 def test_minors_no_longer_offered_have_no_rules():
     for code in ("AG01", "AG02", "AG03", "EN01"):
         assert not PROGRAMS[code]["programs"] and "catalog" in PROGRAMS[code]["note"]
+
+
+def test_a_minor_gets_nine_upper_level_credits_or_a_warning():
+    for minor in ("Urban-Studies-minor", "Public-Leadership-minor", "Rhetoric-minor", "History-minor", "Mathematics-minor"):
+        assert not _issues(_plan(["Psychology-B-A-major", minor]), "Upper level"), minor
+    assert _issues(_plan(["Psychology-B-A-major", "Sustainability-Studies-minor"]), "Upper level")
+    assert not _issues(_plan(["Psychology-B-A-major"]), "Upper level")

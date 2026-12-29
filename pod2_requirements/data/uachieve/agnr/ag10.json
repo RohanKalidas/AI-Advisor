@@ -1,0 +1,61 @@
+[
+ {
+  "requirement_id": "wildlife-health-minor-wildlife-health-requirments",
+  "name": "Wildlife Health minor: Wildlife Health Requirments",
+  "category": "minor",
+  "program": "Wildlife-Health-minor",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENST252"
+        },
+        {
+         "kind": "course",
+         "course_id": "ANSC201"
+        }
+       ],
+       "label": "Core Courses"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ANSC340",
+        "ANSC436",
+        "ANSC440",
+        "ANSC455",
+        "BSCI360",
+        "BSCI477",
+        "ENST334",
+        "ENST403",
+        "ENST460",
+        "ENST462"
+       ],
+       "credits": 9.0,
+       "label": "Electives"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 16 credits in total for this requirement."
+    },
+    {
+     "kind": "text",
+     "text": "At least 9 credits of the minor must be at the 300 level or above."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

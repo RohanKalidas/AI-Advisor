@@ -117,6 +117,8 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Sustainability Studies Requirements / Complete 1 course from Policy and Institutions: no course list: "Complete 1 course from Policy and Institutions"
   - Sustainability Studies Requirements / Complete 1 course from Social and Human Dimensions: no course list: "Complete 1 course from Social and Human Dimensions"
   - Sustainability Studies Requirements / Complete 1 additional course from Science & Technology, Policy & Insti: no course list: "Complete 1 additional course from Science & Technology, Policy & Institutions, OR Social & Human Dimensions"
+- [ ] **Wildlife Health** (`AG10`, Spring 2027 catalog, 1 requirements)
+  - Wildlife Health Requirments: check this total: At least 16 credits in total for this requirement. At least 9 credits of the minor must be at the 300 level or above.
 - [ ] **Nutritional Science** (`1306H`, Spring 2027 catalog, 3 requirements)
   - Base Curriculum / Base curriculum for all Nutritional Science majors: has course sets inside a credit total
 - [ ] **Plant Biology** (`0107D`, Spring 2027 catalog, 3 requirements)
@@ -143,6 +145,8 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 - [ ] **Creative Placemaking** (`AC04`, Spring 2027 catalog, 1 requirements)
   - Creative Placemaking - Requirements / Electives May take no more than 3 elective credits from the same witho: check this condition: "Electives May take no more than 3 elective credits from the same without special approval by CRPM director"
 - [ ] **Real Estate Development** (`AC02`, Spring 2027 catalog, 1 requirements)
+- [ ] **Urban Studies** (`AC06`, Spring 2027 catalog, 1 requirements)
+  - Urban Studies Requirments: check this total: At least 15 credits in total for this requirement. At least 9 credits of the minor must be at the 300 level or above.
 - [ ] **Real Estate and the Built Environment** (`05110`, Spring 2027 catalog, 4 requirements)
 ## ARHU
 
