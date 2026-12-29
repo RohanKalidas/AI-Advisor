@@ -1,5 +1,5 @@
 """
-UMD AI Advisor: v0.10 CONTRACT (draft until frozen at kickoff)
+UMD AI Advisor: v0.11 CONTRACT (draft until frozen at kickoff)
 
 This file is the one thing every pod agrees on. Rules:
   * Everyone builds against these shapes. Stubs return them; real code returns them.
@@ -29,6 +29,7 @@ v0.8.1: DeptId pattern enforced on Course.dept_id, exclude_depts, and equivalent
 v0.9: (all majors) RuleNode gains `pool` ("two 400-level STAT courses"); PrereqNode courses gain
       `concurrent_ok` ("completed or concurrently enrolled in"). Both are additive: old data still loads.
 v0.10: PlannedSemester gains `gen_eds` (GenEdSlot): a Gen Ed the student still has to choose, with examples.
+v0.11: (every major) RuleNode gains `label` (the name of a part or track) and pools gain `patterns` ("ARTT33*").
 
 Known limitations (v1): repeated courses, transfer equivalencies, residency rules and
   upper-level credit rules are not modelled. Pod 2 decides how double-counting is handled;
@@ -53,6 +54,8 @@ from pydantic import (
 
 CourseId = Annotated[str, StringConstraints(pattern=r"^[A-Z]{4}\d{3}[A-Z]{0,2}$")]
 DeptId = Annotated[str, StringConstraints(pattern=r"^[A-Z]{4}$")]
+# Several courses at once: "PSYC4**" (any 400-level), "ARTT33*", "CHIN201-206", "RUSS409+" (409 and 409A, 409B...).
+CoursePattern = Annotated[str, StringConstraints(pattern=r"^[A-Z]{4}(\d{3}-\d{3}|\d{3}\+|\d\d\*|\d\*\*|\*\*\*)$")]
 # UMD term months (ASSUMED, verify against umd.io before freezing): 01 spring, 05 summer, 08 fall, 12 winter.
 TERM_MONTHS = (1, 5, 8, 12)
 
@@ -198,6 +201,10 @@ class RuleNode(BaseModel):
       * `depts` is in order of preference: when a student has more than enough, earlier ones are used first.
       * "Any 400-level STAT course but STAT464" is
           pool(depts=["STAT"], min_level=400, max_level=499, exclude=["STAT464"], n=1).
+      * `patterns` adds courses by shape, for rules over several departments or part of a level.
+
+    label: what this part is called ("Physics", "Public Relations track"). Any kind can have one. It is
+      only for people; code never reads it to decide anything.
     """
     kind: Literal["course", "all_of", "any_of", "n_of", "credits_of", "text", "dynamic_ulc", "pool"]
     course_id: Optional[CourseId] = None
@@ -206,6 +213,7 @@ class RuleNode(BaseModel):
     credits: Optional[float] = None   # credits_of: this many credits from children; pool: this many credits
     children: list[RuleNode] = Field(default_factory=list)
     text: Optional[str] = None        # kind == "text": rules we can't encode yet
+    label: Optional[str] = None       # any kind: the name of this part
 
     # --- Fields for dynamic_ulc ---
     min_credits: Optional[int] = None
@@ -217,6 +225,7 @@ class RuleNode(BaseModel):
     depts: Optional[list[DeptId]] = None
     max_level: Optional[int] = None
     include: Optional[list[CourseId]] = None
+    patterns: Optional[list[CoursePattern]] = None
     exclude: Optional[list[CourseId]] = None
 
     @model_validator(mode="after")
@@ -230,14 +239,14 @@ class RuleNode(BaseModel):
             "credits_of": {"children", "credits"},
             "text": {"text"},
             "dynamic_ulc": {"min_credits", "min_level", "exclude_depts", "equivalent_depts", "min_grade"},
-            "pool": {"depts", "min_level", "max_level", "include", "exclude", "n", "credits", "min_grade"},
+            "pool": {"depts", "min_level", "max_level", "include", "patterns", "exclude", "n", "credits", "min_grade"},
         }[k]
 
         present = {
             f for f in (
                 "course_id", "min_grade", "n", "credits", "text",
                 "min_credits", "min_level", "exclude_depts", "equivalent_depts",
-                "depts", "max_level", "include", "exclude"
+                "depts", "max_level", "include", "patterns", "exclude"
             ) if getattr(self, f) is not None
         }
 
@@ -259,8 +268,8 @@ class RuleNode(BaseModel):
             raise ValueError("kind='text' needs the original wording")
 
         if k == "pool":
-            if not self.depts and not self.include:
-                raise ValueError("kind='pool' needs depts or include")
+            if not self.depts and not self.include and not self.patterns:
+                raise ValueError("kind='pool' needs depts, include or patterns")
             if (self.n is None) == (self.credits is None):
                 raise ValueError("kind='pool' needs exactly one of n and credits")
             if (self.n is not None and self.n < 1) or (self.credits is not None and self.credits <= 0):
@@ -312,11 +321,23 @@ class Requirement(BaseModel):
         return self
 
 
+def pattern_matches(pattern: str, course_id: str) -> bool:
+    """"PSYC4**" matches PSYC489D; "CHIN201-206" matches CHIN203."""
+    if course_id[:4] != pattern[:4]:
+        return False
+    if "-" in pattern:
+        low, high = pattern[4:].split("-")
+        return int(low) <= int(course_id[4:7]) <= int(high)
+    return all(p in ("*", c) for p, c in zip(pattern[4:7], course_id[4:7]))
+
+
 def pool_matches(rule: RuleNode, course_id: str) -> bool:
     """True if a course fits a pool rule (its department and number; grades are checked elsewhere)."""
     if any(course_id == x or (len(x) == 7 and course_id[:7] == x) for x in rule.exclude or []):
         return False
     if any(course_id == x or course_id == x + "H" for x in rule.include or []):
+        return True
+    if any(pattern_matches(p, course_id) for p in rule.patterns or []):
         return True
     return (course_id[:4] in (rule.depts or [])
             and (rule.min_level or 0) <= int(course_id[4:7]) <= (rule.max_level or 899))

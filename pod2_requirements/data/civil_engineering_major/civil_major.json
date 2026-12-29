@@ -1,0 +1,250 @@
+[
+ {
+  "requirement_id": "civil-writing",
+  "name": "Civil Engineering: Professional writing",
+  "category": "major",
+  "program": "Civil-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ENGL39*"
+   ],
+   "n": 1
+  },
+  "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/civil-environmental-engineering/civil-environmental-engineering-major/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "civil-science",
+  "name": "Civil Engineering: Math and basic sciences",
+  "category": "major",
+  "program": "Civil-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MATH140"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH141"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH241"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH243"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM135"
+    },
+    {
+     "kind": "course",
+     "course_id": "PHYS161"
+    },
+    {
+     "kind": "course",
+     "course_id": "PHYS260"
+    },
+    {
+     "kind": "course",
+     "course_id": "PHYS261"
+    }
+   ]
+  },
+  "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/civil-environmental-engineering/civil-environmental-engineering-major/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "civil-science-elective",
+  "name": "Civil Engineering: Science elective",
+  "category": "major",
+  "program": "Civil-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENCE205"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOL120"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOL123"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENSP101"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI160"
+    },
+    {
+     "kind": "course",
+     "course_id": "ECON200"
+    }
+   ]
+  },
+  "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/civil-environmental-engineering/civil-environmental-engineering-major/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "civil-engineering-core",
+  "name": "Civil Engineering: Engineering sciences",
+  "category": "major",
+  "program": "Civil-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENES100"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES102"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES200"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES220"
+    }
+   ]
+  },
+  "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/civil-environmental-engineering/civil-environmental-engineering-major/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "civil-major",
+  "name": "Civil Engineering: Major requirements",
+  "category": "major",
+  "program": "Civil-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENCE202"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE203"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE303"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE305"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE312"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE336"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE340"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE342"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE365"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE367"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE383"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE436"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE442"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE464"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE467"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENCE483"
+    }
+   ]
+  },
+  "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/civil-environmental-engineering/civil-environmental-engineering-major/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "civil-technical-electives",
+  "name": "Civil Engineering: Technical electives",
+  "category": "major",
+  "program": "Civil-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "label": "In-major technical electives",
+     "patterns": [
+      "ENCE4**"
+     ],
+     "credits": 6
+    },
+    {
+     "kind": "text",
+     "text": "Only 2 of ENCE325, ENCE420, ENCE421, ENCE423, ENCE424 and ENCE426 can count."
+    },
+    {
+     "kind": "text",
+     "text": "3 credits of a STEM-based elective, in or out of the major."
+    },
+    {
+     "kind": "text",
+     "text": "3 credits of an open elective at the 300 level or above, approved in advance by the Civil and Environmental Engineering department."
+    }
+   ]
+  },
+  "source_url": "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/civil-environmental-engineering/civil-environmental-engineering-major/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

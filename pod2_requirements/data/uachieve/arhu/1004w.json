@@ -1,0 +1,235 @@
+[
+ {
+  "requirement_id": "music-professional-winds-and-percussion-freshman-orientation-requirement",
+  "name": "Music (Professional) - Winds and Percussion: ARHU Freshman Orientation Requirement",
+  "category": "major",
+  "program": "Music-Professional-Winds-and-Percussion-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-winds-and-percussion-major-performance-area-lessons",
+  "name": "Music (Professional) - Winds and Percussion: Major Performance Area - Lessons",
+  "category": "major",
+  "program": "Music-Professional-Winds-and-Percussion-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "patterns": [
+          "MUSP119-119"
+         ],
+         "n": 1
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "MUSP120-120"
+         ],
+         "n": 1
+        }
+       ],
+       "label": "18 Credits of lessons"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "patterns": [
+          "MUSP217-217"
+         ],
+         "n": 1
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "MUSP218-218"
+         ],
+         "n": 1
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "patterns": [
+          "MUSP315-315"
+         ],
+         "n": 1
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "MUSP316-316"
+         ],
+         "n": 1
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "patterns": [
+          "MUSP419-419"
+         ],
+         "n": 1
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "MUSP420-420"
+         ],
+         "n": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 18 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-winds-and-percussion-major-performance-area-ensembles",
+  "name": "Music (Professional) - Winds and Percussion: Major Performance Area - Ensembles",
+  "category": "major",
+  "program": "Music-Professional-Winds-and-Percussion-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MUSC229A"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC229D"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC229E"
+      }
+     ],
+     "label": "8 Ensemble credits from the following"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MUSC129B"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC129C"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC129P"
+      }
+     ],
+     "label": "6 Ensemble credits from the following"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-winds-and-percussion-major-academic-area",
+  "name": "Music (Professional) - Winds and Percussion: Major Academic Area",
+  "category": "major",
+  "program": "Music-Professional-Winds-and-Percussion-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "MUSC4**"
+   ],
+   "include": [
+    "MUSC102",
+    "MUSC103",
+    "MUSC150",
+    "MUSC151",
+    "MUSC250",
+    "MUSC251",
+    "MUSC260",
+    "MUSC360",
+    "MUSC361",
+    "MUSC450",
+    "MUSC490",
+    "MUSC448W",
+    "MUSC444"
+   ],
+   "credits": 37.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-winds-and-percussion-music-electives",
+  "name": "Music (Professional) - Winds and Percussion: Music Electives",
+  "category": "major",
+  "program": "Music-Professional-Winds-and-Percussion-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "MUSC***",
+    "MUSP***",
+    "MUED***"
+   ],
+   "credits": 5.0,
+   "label": "5 credits from Music Elective courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-winds-and-percussion-music-performance-attendance",
+  "name": "Music (Professional) - Winds and Percussion: Music Performance Attendance",
+  "category": "major",
+  "program": "Music-Professional-Winds-and-Percussion-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "MUSC099",
+   "label": "Music Performance Attendance"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

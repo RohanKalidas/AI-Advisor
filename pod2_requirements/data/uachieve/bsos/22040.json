@@ -1,0 +1,188 @@
+[
+ {
+  "requirement_id": "economics-b-a-foundation-requirements",
+  "name": "Economics - B.A.: ECON Foundation Requirements (BA) Must earn a C- or higher and an overall GPA of 2.00",
+  "category": "major",
+  "program": "Economics-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ECON200",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON201",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete ECON200 and ECON201"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH120",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete MATH120 or MATH140"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ECON230",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT230",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete ECON230 or BMGT230"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ECON305",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON306",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete ECON305 and ECON306"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "economics-b-a-quantitative-requirement",
+  "name": "Economics - B.A.: ECON Quantitative Requirement (BA) Must earn a C- or higher and an overall GPA of 2.00",
+  "category": "major",
+  "program": "Economics-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ECON402",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ECON414",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ECON424",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ECON426",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete ECON Quantitative Methods Course"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "economics-b-a-courses-of-choice",
+  "name": "Economics - B.A.: ECON Courses of Choice (BA) Must earn a C- or higher and an overall GPA of 2.00",
+  "category": "major",
+  "program": "Economics-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "patterns": [
+        "ECON4**"
+       ],
+       "n": 1,
+       "min_grade": "C-"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "ECON3**"
+       ],
+       "n": 1,
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 2 ECON 300 or 400 Level Approved Courses of Choice"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "ECON4**"
+     ],
+     "n": 3,
+     "min_grade": "C-",
+     "label": "Complete 3 ECON 400 Level Approved Courses of Choice"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "economics-b-a-experiential-learning-requirement",
+  "name": "Economics - B.A.: ECON Experiential Learning Requirement (BA) Must earn a C- or higher and an overall GPA of 2.00",
+  "category": "major",
+  "program": "Economics-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ECON386",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ECON300",
+     "min_grade": "C-"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

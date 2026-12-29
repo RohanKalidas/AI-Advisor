@@ -1,0 +1,479 @@
+[
+ {
+  "requirement_id": "neuroscience-behavioral-and-cognitive-track-advanced-program-lab-count",
+  "name": "Neuroscience - Behavioral and Cognitive Track: NEUR Advanced Program Lab Count",
+  "category": "major",
+  "program": "Neuroscience-Behavioral-and-Cognitive-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "NEUR405",
+     "label": "Upper-Level Lab #1"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI331"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI332"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI330"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI415"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI450"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI451"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC300"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC407"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC417"
+      }
+     ],
+     "label": "Upper-Level Lab #2"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "neuroscience-behavioral-and-cognitive-track-lep-gateway-courses-and-supporting-courses",
+  "name": "Neuroscience - Behavioral and Cognitive Track: NEUR LEP Gateway Courses and Supporting Courses",
+  "category": "major",
+  "program": "Neuroscience-Behavioral-and-Cognitive-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "PSYC100",
+     "label": "Introduction to Psychology"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI180"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI161"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI171"
+        }
+       ]
+      }
+     ],
+     "label": "Principles of Biology labs"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI160"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI170"
+      }
+     ],
+     "label": "Principles of Biology lectures"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH135"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      }
+     ],
+     "label": "Discrete Math for Life Sciences or Calculus II"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH136"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141"
+      }
+     ],
+     "label": "Calculus for Life Sciences or Calculus I"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM131"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM132"
+      }
+     ],
+     "label": "General Chemistry I with Lab"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM237"
+      }
+     ],
+     "label": "Organic Chemistry I with Lab"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM241"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM242"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM247"
+      }
+     ],
+     "label": "Organic Chemistry II with Lab"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM271"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM276"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM272"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM277"
+        }
+       ]
+      }
+     ],
+     "label": "General Chemistry Energetics with Bioanalytical Lab"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS131"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS331"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS161"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS141"
+      }
+     ],
+     "label": "Physics I"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS132"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS332"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS142"
+      }
+     ],
+     "label": "Physics II"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "neuroscience-behavioral-and-cognitive-track-advanced-program-required-courses",
+  "name": "Neuroscience - Behavioral and Cognitive Track: NEUR Advanced Program Required Courses (15 cr.)",
+  "category": "major",
+  "program": "Neuroscience-Behavioral-and-Cognitive-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "NEUR200"
+      },
+      {
+       "kind": "course",
+       "course_id": "NEUR305"
+      },
+      {
+       "kind": "course",
+       "course_id": "NEUR306"
+      },
+      {
+       "kind": "course",
+       "course_id": "NEUR405"
+      }
+     ],
+     "label": "Neuroscience courses"
+    },
+    {
+     "kind": "text",
+     "text": "Statistics course (1 course). STAT400 would count, but the audit didn't list the other choices.",
+     "label": "Statistics course"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "neuroscience-behavioral-and-cognitive-track-behavioral-and-cognitive-track",
+  "name": "Neuroscience - Behavioral and Cognitive Track: Behavioral and Cognitive Track (15 cr.)",
+  "category": "major",
+  "program": "Neuroscience-Behavioral-and-Cognitive-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "BSCI338N",
+      "PSYC489G",
+      "BSCI355",
+      "BSCI360",
+      "BSCI401",
+      "BSCI407",
+      "EDHD310",
+      "DATA110",
+      "DATA120",
+      "KNES385",
+      "KNES445",
+      "MATH206",
+      "MATH243",
+      "PHIL202",
+      "PHIL366",
+      "PSYC300",
+      "PSYC302",
+      "PSYC307",
+      "PSYC310",
+      "PSYC330",
+      "PSYC341",
+      "PSYC353",
+      "PSYC355",
+      "PSYC403",
+      "PSYC404",
+      "PSYC406",
+      "PSYC407",
+      "PSYC411",
+      "PSYC414",
+      "PSYC417",
+      "PSYC431",
+      "PSYC442",
+      "PSYC489A",
+      "PSYC489J"
+     ],
+     "credits": 9.0,
+     "label": "Behavioral & Cognitive Track Needs 9 credits"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BCHM461",
+      "BCHM463",
+      "BSCI222",
+      "BSCI331",
+      "BSCI332",
+      "BSCI330",
+      "BSCI338N",
+      "BSCI339F",
+      "BSCI343",
+      "BSCI356",
+      "BSCI339P",
+      "BSCI357",
+      "BSCI381",
+      "BSCI403",
+      "BSCI410",
+      "BSCI415",
+      "BSCI430",
+      "BSCI431",
+      "BSCI439F",
+      "BSCI446",
+      "BSCI450",
+      "BSCI451",
+      "BSCI452",
+      "BSCI453",
+      "BSCI456",
+      "HLSC322",
+      "KNES370",
+      "KNES462",
+      "NEUR379",
+      "NEUR379H",
+      "NEUR479",
+      "NEUR479H",
+      "PSYC489G",
+      "BSCI355",
+      "BSCI360",
+      "BSCI401",
+      "BSCI407",
+      "EDHD310",
+      "DATA110",
+      "DATA120",
+      "KNES385",
+      "KNES445",
+      "MATH206",
+      "MATH243",
+      "PHIL202",
+      "PHIL366",
+      "PSYC300",
+      "PSYC302",
+      "PSYC307",
+      "PSYC310",
+      "PSYC330",
+      "PSYC341",
+      "PSYC353",
+      "PSYC355",
+      "PSYC403",
+      "PSYC404",
+      "PSYC406",
+      "PSYC407",
+      "PSYC411",
+      "PSYC414",
+      "PSYC417",
+      "PSYC431",
+      "PSYC442",
+      "PSYC489A",
+      "PSYC489J"
+     ],
+     "n": 4,
+     "label": "The rest of the requirement"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

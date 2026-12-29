@@ -1,0 +1,220 @@
+[
+ {
+  "requirement_id": "food-science-base-curriculum",
+  "name": "Food Science: Base Curriculum",
+  "category": "major",
+  "program": "Food-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "CHEM131"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM132"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC100"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC112"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI180"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI171"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI170"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI223"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM231"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM232"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM241"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM242"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM271"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM272"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH220"
+      }
+     ]
+    }
+   ],
+   "label": "Base curriculum for all Food Science majors"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "food-science-food-science-major-courses",
+  "name": "Food Science: Food Science Major Courses",
+  "category": "major",
+  "program": "Food-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "NFSC398"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC412"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC414"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC421"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC422"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC423"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC430"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC431"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC434"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC450"
+    },
+    {
+     "kind": "course",
+     "course_id": "BCHM463"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOM301"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH121"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH221"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "PHYS121"
+    }
+   ],
+   "label": "Required courses for Food Science majors"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "food-science-food-science-restricted-elective",
+  "name": "Food Science: Food Science Restricted Elective",
+  "category": "major",
+  "program": "Food-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "NFSC425",
+    "NFSC498L",
+    "BMGT220",
+    "BSCI222",
+    "BSCI422",
+    "KNES360",
+    "BMGT360",
+    "BMGT364",
+    "AREC350",
+    "ENST333",
+    "AREC250"
+   ],
+   "credits": 3.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

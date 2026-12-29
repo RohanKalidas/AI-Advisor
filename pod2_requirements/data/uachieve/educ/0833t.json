@@ -1,0 +1,472 @@
+[
+ {
+  "requirement_id": "mathematics-education-terrapin-teachers-pre-professional-content-requirements",
+  "name": "Mathematics Education - Terrapin Teachers: Pre-Professional Content Requirements",
+  "category": "major",
+  "program": "Mathematics-Education-Terrapin-Teachers-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH141"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH240"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH241"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT400"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH274"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH310"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH410"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH430"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH470"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH402"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH403"
+        }
+       ]
+      }
+     ],
+     "label": "Math Major Requirements"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH406"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH445"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH446"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH456"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH475"
+      }
+     ],
+     "label": "Theory/Logic"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "MATH246",
+      "MATH341",
+      "MATH401",
+      "MATH420",
+      "MATH452",
+      "MATH462",
+      "AMSC460",
+      "AMSC466"
+     ],
+     "n": 1,
+     "label": "Select one"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mathematics-education-terrapin-teachers-programming-requirement",
+  "name": "Mathematics Education - Terrapin Teachers: Programming Requirement",
+  "category": "major",
+  "program": "Mathematics-Education-Terrapin-Teachers-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "CMSC131"
+    },
+    {
+     "kind": "text",
+     "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+    }
+   ],
+   "label": "Programming Requirement"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mathematics-education-terrapin-teachers-science-sequence",
+  "name": "Mathematics Education - Terrapin Teachers: Science Sequence",
+  "category": "major",
+  "program": "Mathematics-Education-Terrapin-Teachers-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM131"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM132"
+          }
+         ]
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      }
+     ],
+     "label": "Chemistry"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261"
+        }
+       ]
+      }
+     ],
+     "label": "Physics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL100"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL110"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL322"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL340"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL341"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL375"
+        }
+       ]
+      }
+     ],
+     "label": "Geology"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI160"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI170"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI180"
+      }
+     ],
+     "label": "Biology"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ASTR120"
+      },
+      {
+       "kind": "course",
+       "course_id": "ASTR121"
+      }
+     ],
+     "label": "Astronomy"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AOSC200"
+        },
+        {
+         "kind": "course",
+         "course_id": "AOSC201"
+        }
+       ]
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "AOSC4**"
+       ],
+       "n": 1
+      }
+     ],
+     "label": "Astmospheric & Oceanic Science"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mathematics-education-terrapin-teachers-pre-professional-education-requirements",
+  "name": "Mathematics Education - Terrapin Teachers: Pre-Professional Education Requirements",
+  "category": "major",
+  "program": "Mathematics-Education-Terrapin-Teachers-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "TLPL101"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL102"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDCI488M"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDHD426"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH274"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH470"
+    }
+   ],
+   "label": "Pre-Professional Education Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mathematics-education-terrapin-teachers-professional-program",
+  "name": "Mathematics Education - Terrapin Teachers: Professional Program",
+  "category": "major",
+  "program": "Mathematics-Education-Terrapin-Teachers-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "EDCI488P"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "EDCI455"
+        },
+        {
+         "kind": "course",
+         "course_id": "TLPL403"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCI355"
+      }
+     ],
+     "label": "Professional Courses (Fall Only)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "EDCI450"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "EDCI451"
+        },
+        {
+         "kind": "course",
+         "course_id": "TLPL411"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "EDCI474"
+      }
+     ],
+     "label": "Student Teaching Semester (Spring Only)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

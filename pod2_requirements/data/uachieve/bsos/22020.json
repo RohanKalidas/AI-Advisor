@@ -1,0 +1,181 @@
+[
+ {
+  "requirement_id": "anthropology-b-a-foundation-courses",
+  "name": "Anthropology - B.A.: ANTH Foundation Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "Anthropology-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ANTH210",
+    "ANTH222",
+    "ANTH240",
+    "ANTH260"
+   ],
+   "n": 3,
+   "min_grade": "C-",
+   "label": "Complete 3 of the following: ANTH210, ANTH222, ANTH240, ANTH260"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "anthropology-b-a-methods-and-theory-courses-choose-2",
+  "name": "Anthropology - B.A.: ANTH Methods & Theory Courses (Must earn C- or higher) Choose 2 of the following options, 1 of which must be in your are",
+  "category": "major",
+  "program": "Anthropology-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "n_of",
+     "n": 2,
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ANTH310",
+       "min_grade": "C-",
+       "label": "Medical: ANTH310"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH322",
+       "min_grade": "C-",
+       "label": "Ecological: ANTH322"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH340",
+       "min_grade": "C-",
+       "label": "Archaeology: ANTH340"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANTH360",
+       "min_grade": "C-",
+       "label": "Socio-cultural: ANTH360"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 6 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "anthropology-b-a-applied-field-methods",
+  "name": "Anthropology - B.A.: ANTH Applied Field Methods (Must earn C- or higher)",
+  "category": "major",
+  "program": "Anthropology-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ANTH271",
+    "ANTH298W",
+    "ANTH341",
+    "ANTH386",
+    "ANTH447",
+    "ANTH451",
+    "ANTH464",
+    "ANTH467",
+    "ANTH468M",
+    "ANTH468O",
+    "ANTH468P",
+    "ANTH472",
+    "ANTH491",
+    "ANTH492",
+    "ANTH493",
+    "ANTH495",
+    "ANTH496",
+    "ANTH498C"
+   ],
+   "credits": 3.0,
+   "min_grade": "C-",
+   "label": "Complete 1 Applied Field Methods course"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "anthropology-b-a-courses-of-choice",
+  "name": "Anthropology - B.A.: ANTH Courses of Choice (Must earn C- or higher)",
+  "category": "major",
+  "program": "Anthropology-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "ANTH1**",
+      "ANTH2**",
+      "ANTH3**",
+      "ANTH4**"
+     ],
+     "credits": 6.0,
+     "min_grade": "C-",
+     "label": "Complete 6 credits of ANTH Courses of Choice at any level"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "ANTH3**",
+      "ANTH4**"
+     ],
+     "include": [
+      "ANTH386",
+      "ANTH358",
+      "ANTH398"
+     ],
+     "credits": 6.0,
+     "min_grade": "C-",
+     "label": "Complete 6 credits of ANTH Courses of Choice 300-400 level"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "anthropology-b-a-quantitative-skills-courses",
+  "name": "Anthropology - B.A.: ANTH Quantitative Skills Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "Anthropology-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Complete 1 Quantitative Skills course (1 course). MATH141 would count, but the audit didn't list the other choices.",
+   "label": "Complete 1 Quantitative Skills course"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "anthropology-b-a-supporting-courses",
+  "name": "Anthropology - B.A.: ANTH Supporting Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "Anthropology-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Complete 18 credits of Supporting Sequence courses (approved by Faculty Advisor) (18 credits)",
+   "label": "Complete 18 credits of Supporting Sequence courses (approved by Faculty Advisor)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

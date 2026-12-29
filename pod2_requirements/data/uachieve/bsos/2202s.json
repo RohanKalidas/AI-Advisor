@@ -1,0 +1,207 @@
+[
+ {
+  "requirement_id": "anthropology-b-s-foundation-courses",
+  "name": "Anthropology - B.S.: ANTH Foundation Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "Anthropology-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ANTH210",
+    "ANTH222",
+    "ANTH240",
+    "ANTH260"
+   ],
+   "n": 3,
+   "min_grade": "C-",
+   "label": "Complete 3 of the following: ANTH210, ANTH222, ANTH240, ANTH260"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "anthropology-b-s-methods-and-theory-courses-choose-2",
+  "name": "Anthropology - B.S.: ANTH Methods & Theory Courses (Must earn C- or higher) Choose 2 of the following options, 1 of which must be in your are",
+  "category": "major",
+  "program": "Anthropology-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "n_of",
+   "n": 2,
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ANTH310",
+     "min_grade": "C-",
+     "label": "Medical: ANTH310"
+    },
+    {
+     "kind": "course",
+     "course_id": "ANTH322",
+     "min_grade": "C-",
+     "label": "Ecological: ANTH322"
+    },
+    {
+     "kind": "course",
+     "course_id": "ANTH340",
+     "min_grade": "C-",
+     "label": "Archaeology: ANTH340"
+    },
+    {
+     "kind": "course",
+     "course_id": "ANTH360",
+     "min_grade": "C-",
+     "label": "Sociocultural: ANTH360"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "anthropology-b-s-applied-field-methods",
+  "name": "Anthropology - B.S.: ANTH Applied Field Methods (Must earn C- or higher)",
+  "category": "major",
+  "program": "Anthropology-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ANTH271",
+    "ANTH341",
+    "ANTH386",
+    "ANTH447",
+    "ANTH451",
+    "ANTH464",
+    "ANTH467",
+    "ANTH468O",
+    "ANTH468P",
+    "ANTH472",
+    "ANTH491",
+    "ANTH492",
+    "ANTH496",
+    "ANTH498C"
+   ],
+   "credits": 3.0,
+   "min_grade": "C-",
+   "label": "Complete 1 Applied Field Methods course"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "anthropology-b-s-courses-of-choice",
+  "name": "Anthropology - B.S.: ANTH Courses of Choice (Must earn C- or higher)",
+  "category": "major",
+  "program": "Anthropology-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "ANTH1**",
+      "ANTH2**",
+      "ANTH3**",
+      "ANTH4**"
+     ],
+     "credits": 6.0,
+     "min_grade": "C-",
+     "label": "Complete 6 credits of ANTH Courses of Choice at any level"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "ANTH3**",
+      "ANTH4**"
+     ],
+     "include": [
+      "ANTH386",
+      "ANTH358",
+      "ANTH398"
+     ],
+     "credits": 6.0,
+     "min_grade": "C-",
+     "label": "Complete 6 credits of ANTH Courses of Choice 300-400 level"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "anthropology-b-s-quantitative-requirement",
+  "name": "Anthropology - B.S.: ANTH Quantitative Requirement (Must earn C- or higher)",
+  "category": "major",
+  "program": "Anthropology-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MATH107",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "STAT100",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH120",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH121",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "anthropology-b-s-specialization-science-courses-of-choice",
+  "name": "Anthropology - B.S.: ANTH Specialization Science Courses of Choice (Must earn C- or higher)",
+  "category": "major",
+  "program": "Anthropology-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Complete 9 credits of Science Courses of Choice (9 credits)",
+   "label": "Complete 9 credits of Science Courses of Choice"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

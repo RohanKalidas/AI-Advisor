@@ -1,0 +1,332 @@
+[
+ {
+  "requirement_id": "urban-forestry-common-requirements",
+  "name": "Urban Forestry: Common Requirements",
+  "category": "major",
+  "program": "Urban-Forestry-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PLSC110"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC111"
+          }
+         ]
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PLSC112"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC113"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC398"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC460"
+        }
+       ]
+      }
+     ],
+     "label": "Plant Sciences"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH113"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH115"
+      }
+     ],
+     "label": "Math"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENGL101"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENGL393"
+      }
+     ],
+     "label": "English"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Chemistry"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENST200",
+     "label": "Environmental Science & Technology"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "urban-forestry-urban-forestry-requirements",
+  "name": "Urban Forestry: Urban Forestry Requirements",
+  "category": "major",
+  "program": "Urban-Forestry-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "AREC240",
+     "label": "Agricultural & Resource Economics"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT220",
+     "label": "Business"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI337"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI497"
+      }
+     ],
+     "label": "Biological Sciences"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM105"
+      },
+      {
+       "kind": "course",
+       "course_id": "AGST275"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC275"
+      }
+     ],
+     "label": "Chemistry"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENST411",
+     "label": "Environmental Science & Technology"
+    },
+    {
+     "kind": "course",
+     "course_id": "LARC160",
+     "label": "Landscape Architecture"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC171"
+        },
+        {
+         "kind": "course",
+         "course_id": "LARC151"
+        },
+        {
+         "kind": "course",
+         "course_id": "LARC152"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC201"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC206"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC452"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC253"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC254"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC226"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC272"
+        },
+        {
+         "kind": "course",
+         "course_id": "INAG272"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC361"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC251"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC389"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC400"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC420"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC471"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC472"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC460"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC475"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST406"
+        }
+       ]
+      }
+     ],
+     "label": "Plant Sciences"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

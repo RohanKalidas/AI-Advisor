@@ -1,0 +1,245 @@
+[
+ {
+  "requirement_id": "landscape-architecture-benchmark-requirements",
+  "name": "Landscape Architecture: Benchmark Requirements (Minimum grade of C-)",
+  "category": "major",
+  "program": "Landscape-Architecture-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "LARC131",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "LARC160",
+     "min_grade": "C-"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "landscape-architecture-major-courses",
+  "name": "Landscape Architecture: Major Courses (Minimum grade of C-)",
+  "category": "major",
+  "program": "Landscape-Architecture-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Math (Math 113 or (or higher level math course)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PLSC110",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC111",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC253",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC254",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Plant Science Courses"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "LARC160",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "LARC263",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "LARC265",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Foundational Landscape Architecture Courses"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "LARC131",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "LARC121",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "LARC230",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "LARC231",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "LARC330",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "LARC331",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "LARC430",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "LARC471",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Studios"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "LARC411",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "LARC412",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "LARC413",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Eco-Land Technical Courses"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "LARC220",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "LARC221",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "LARC421",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Visualization Courses"
+    },
+    {
+     "kind": "course",
+     "course_id": "LARC420",
+     "min_grade": "C-",
+     "label": "Career Preparation"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "LARC451",
+        "LARC452",
+        "LARC453",
+        "LARC454",
+        "LARC461",
+        "LARC470"
+       ],
+       "n": 2,
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "LARC Upper Level Restricted Electives"
+      }
+     ],
+     "label": "LARC Upper Level Restricted Electives"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

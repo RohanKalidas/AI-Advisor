@@ -1,0 +1,1700 @@
+[
+ {
+  "requirement_id": "italian-studies-39-upper-level-credit-requirement",
+  "name": "Italian Studies: ARHU 39 Upper-level Credit Requirement",
+  "category": "major",
+  "program": "Italian-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "At least 39 credits of 300-level or higher courses in the whole degree."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "italian-studies-global-engagement-requirement",
+  "name": "Italian Studies: ARHU Global Engagement Requirement",
+  "category": "major",
+  "program": "Italian-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ARAB102"
+        },
+        {
+         "kind": "course",
+         "course_id": "ARAB105"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHIN102"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHIN103"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "CHIN105"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHIN122"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "FOLA149"
+        },
+        {
+         "kind": "course",
+         "course_id": "FOLA159"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN203"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS203"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GREK201"
+        },
+        {
+         "kind": "course",
+         "course_id": "GREK212"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HEBR112"
+        },
+        {
+         "kind": "course",
+         "course_id": "HEBR107"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ITAL203"
+        },
+        {
+         "kind": "course",
+         "course_id": "ITAL122"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "JAPN102"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "KORA212"
+        },
+        {
+         "kind": "course",
+         "course_id": "KORA202"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "LATN201"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PERS102"
+        },
+        {
+         "kind": "course",
+         "course_id": "PERS104"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT203"
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT204"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS102"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN203"
+      },
+      {
+       "kind": "course",
+       "course_id": "JWST219Y"
+      },
+      {
+       "kind": "course",
+       "course_id": "JWST282"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARAB201"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARAB202"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARAB204"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARAB205"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARAB206"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARAB207"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARAB301"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARAB302"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "CHIN201-206"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN221"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN301"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN302"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN305"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN306"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN321"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN322"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "CHIN401-405"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN408"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "CHIN411-413"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN415"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN418"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "CHIN421-424"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN428"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN431"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN432"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHIN442"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHSE476"
+      },
+      {
+       "kind": "course",
+       "course_id": "FOLA119"
+      },
+      {
+       "kind": "course",
+       "course_id": "FOLA228"
+      },
+      {
+       "kind": "course",
+       "course_id": "FOLA328"
+      },
+      {
+       "kind": "course",
+       "course_id": "FOLA329"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "FREN201-205"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN211"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN250"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "FREN301-303"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN306"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN311"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN312"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN316"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN351"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN352"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN399"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN401"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN402"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "FREN404-407"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN429"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN439"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN449"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN459"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN469"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "FREN471-474"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN481"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN482"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN489"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN498"
+      },
+      {
+       "kind": "course",
+       "course_id": "FREN499"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS145"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS201"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS202"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS204"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS220"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS248"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS249"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS301"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS302"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS311"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS312"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS321"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS322"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS330"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS401"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS403"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS405"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS410"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS411"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS412"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "GERS421-424"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "GERS431-435"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS439"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS449"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS482"
+      },
+      {
+       "kind": "course",
+       "course_id": "GERS499"
+      },
+      {
+       "kind": "course",
+       "course_id": "GREK301"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "GREK351-354"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "GREK401-406"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "GREK415"
+      },
+      {
+       "kind": "course",
+       "course_id": "GREK472"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HEBR211"
+        },
+        {
+         "kind": "course",
+         "course_id": "HEBR206"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "HEBR212"
+        },
+        {
+         "kind": "course",
+         "course_id": "HEBR207"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "HEBR215"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "HEBR311-314"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "HEBR301"
+      },
+      {
+       "kind": "course",
+       "course_id": "HEBR382"
+      },
+      {
+       "kind": "course",
+       "course_id": "HEBR381"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL204"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL211"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL241"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL251"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL261"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL301"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL302"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL306"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL311"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL350"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL406"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL412"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL432"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL472"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL474"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL476"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAX211"
+      },
+      {
+       "kind": "course",
+       "course_id": "JAPN107"
+      },
+      {
+       "kind": "course",
+       "course_id": "JAPN201"
+      },
+      {
+       "kind": "course",
+       "course_id": "JAPN202"
+      },
+      {
+       "kind": "course",
+       "course_id": "JAPN301"
+      },
+      {
+       "kind": "course",
+       "course_id": "JAPN302"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "JAPN401-406"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "JAPN411"
+      },
+      {
+       "kind": "course",
+       "course_id": "JAPN412"
+      },
+      {
+       "kind": "course",
+       "course_id": "JAPN422"
+      },
+      {
+       "kind": "course",
+       "course_id": "KORA311"
+      },
+      {
+       "kind": "course",
+       "course_id": "KORA312"
+      },
+      {
+       "kind": "course",
+       "course_id": "LATN220"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "LATN301-305"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "LATN351"
+      },
+      {
+       "kind": "course",
+       "course_id": "LATN352"
+      },
+      {
+       "kind": "course",
+       "course_id": "LATN361"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "LATN401-405"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "LATN410"
+      },
+      {
+       "kind": "course",
+       "course_id": "LATN415"
+      },
+      {
+       "kind": "course",
+       "course_id": "LATN420"
+      },
+      {
+       "kind": "course",
+       "course_id": "LATN424"
+      },
+      {
+       "kind": "course",
+       "course_id": "LATN472"
+      },
+      {
+       "kind": "course",
+       "course_id": "LATX250"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS201"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS202"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS211"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS212"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS301"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS302"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS311"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS312"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS401"
+      },
+      {
+       "kind": "course",
+       "course_id": "PERS411"
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT205"
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT231"
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT311"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "PORT320-322"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT350"
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT405"
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT421"
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT422"
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT470"
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT476"
+      },
+      {
+       "kind": "course",
+       "course_id": "PORT480"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS201"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS202"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS204"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS210"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS211"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "RUSS301-303"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS307"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS311"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS312"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS321"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS322"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS381"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS382"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "RUSS401-407"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "RUSS409-412"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS421"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS422"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "RUSS431-434"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS439"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS441"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS451"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS452"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS461"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS462"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "RUSS465-467"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS470"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS471"
+      },
+      {
+       "kind": "course",
+       "course_id": "RUSS473"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN201"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN202"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "SPAN204-207"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN211"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN221"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN301"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN302"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN303"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN306"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN307"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "SPAN310-313"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "SPAN315-318"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "SPAN321-326"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN330"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN346"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN347"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN356"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN357"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN378"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "SPAN401-403"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "SPAN406-417"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN420"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN421"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN422"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN424"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN425"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN426"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "SPAN430-437"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN440"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN441"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN446"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN447"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN450"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN451"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN452"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN454"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN456"
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "SPAN459-464"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "SPAN466-474"
+       ],
+       "n": 1
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN480"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN481"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN491"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN493"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN495"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAN498"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAX200"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAX201"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAX202"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAX203"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAX204"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAX205"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAX206"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAX207"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAX210"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAX212"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAX300"
+      },
+      {
+       "kind": "course",
+       "course_id": "SPAX301"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "n_of",
+       "n": 2,
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ARAB101"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHSE376"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHIN101"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHIN121"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHIN122"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "FREN101"
+          },
+          {
+           "kind": "course",
+           "course_id": "FREN102"
+          },
+          {
+           "kind": "course",
+           "course_id": "FREN103"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "FREX101"
+          },
+          {
+           "kind": "course",
+           "course_id": "FREX201"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "GERS101"
+          },
+          {
+           "kind": "course",
+           "course_id": "GERS102"
+          },
+          {
+           "kind": "course",
+           "course_id": "GERS103"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "GREK101"
+          },
+          {
+           "kind": "course",
+           "course_id": "GREK102"
+          },
+          {
+           "kind": "course",
+           "course_id": "GREK111"
+          },
+          {
+           "kind": "course",
+           "course_id": "GREK112"
+          },
+          {
+           "kind": "course",
+           "course_id": "GREK211"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "HEBR106"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ITAL101"
+          },
+          {
+           "kind": "course",
+           "course_id": "ITAL102"
+          },
+          {
+           "kind": "course",
+           "course_id": "ITAL103"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ITAX100"
+          },
+          {
+           "kind": "course",
+           "course_id": "ITAX102"
+          },
+          {
+           "kind": "course",
+           "course_id": "ITAX103"
+          },
+          {
+           "kind": "course",
+           "course_id": "ITAX106"
+          },
+          {
+           "kind": "course",
+           "course_id": "ITAX110"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "JAPN101"
+        },
+        {
+         "kind": "course",
+         "course_id": "JWST281"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "KORA101"
+          },
+          {
+           "kind": "course",
+           "course_id": "KORA102"
+          },
+          {
+           "kind": "course",
+           "course_id": "KORA201"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "LATN101"
+          },
+          {
+           "kind": "course",
+           "course_id": "LATN102"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PERS101"
+          },
+          {
+           "kind": "course",
+           "course_id": "PERS103"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "PORT103"
+        },
+        {
+         "kind": "course",
+         "course_id": "RUSS101"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "SLLX101"
+          },
+          {
+           "kind": "course",
+           "course_id": "SLLX102"
+          },
+          {
+           "kind": "course",
+           "course_id": "SLLX103"
+          },
+          {
+           "kind": "course",
+           "course_id": "SLLX104"
+          },
+          {
+           "kind": "course",
+           "course_id": "SLLX105"
+          },
+          {
+           "kind": "course",
+           "course_id": "SLLX106"
+          },
+          {
+           "kind": "course",
+           "course_id": "SLLX201"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "SPAN101"
+          },
+          {
+           "kind": "course",
+           "course_id": "SPAN102"
+          },
+          {
+           "kind": "course",
+           "course_id": "SPAN103"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "SPAX100"
+          },
+          {
+           "kind": "course",
+           "course_id": "SPAX101"
+          },
+          {
+           "kind": "course",
+           "course_id": "SPAX102"
+          },
+          {
+           "kind": "course",
+           "course_id": "SPAX103"
+          },
+          {
+           "kind": "course",
+           "course_id": "SPAX104"
+          },
+          {
+           "kind": "course",
+           "course_id": "SPAX105"
+          },
+          {
+           "kind": "course",
+           "course_id": "SPAX110"
+          },
+          {
+           "kind": "course",
+           "course_id": "SPAX111"
+          },
+          {
+           "kind": "course",
+           "course_id": "SPAX112"
+          },
+          {
+           "kind": "course",
+           "course_id": "SPAX113"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Option 1B: One level of two different languages."
+      }
+     ],
+     "label": "Option 1B: One level of two different languages."
+    },
+    {
+     "kind": "text",
+     "text": "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option (1 credits)"
+    },
+    {
+     "kind": "text",
+     "text": "Option 3: Individually-designed Engagement Experience Students may also create an individually-designed experience that achieves the learning outcomes of the Global Engagement requirement. This option must include at least a first year/elementary level language course before or during the experience (or equivalent as determined by the ARHU World Language Placement policy). (1 credits)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "italian-studies-freshman-orientation-requirement",
+  "name": "Italian Studies: ARHU Freshman Orientation Requirement",
+  "category": "major",
+  "program": "Italian-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "italian-studies-major-courses",
+  "name": "Italian Studies: Major Courses",
+  "category": "major",
+  "program": "Italian-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ITAL204"
+    },
+    {
+     "kind": "course",
+     "course_id": "ITAL207"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ITAL252"
+      },
+      {
+       "kind": "course",
+       "course_id": "ITAL261"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "ITAL301"
+    },
+    {
+     "kind": "course",
+     "course_id": "ITAL311"
+    },
+    {
+     "kind": "course",
+     "course_id": "ITAL401"
+    }
+   ],
+   "label": "Major Core Requirements"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "italian-studies-300-level-courses",
+  "name": "Italian Studies: 300 Level Courses",
+  "category": "major",
+  "program": "Italian-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ITAL361"
+    },
+    {
+     "kind": "course",
+     "course_id": "ITAL362"
+    }
+   ],
+   "label": "2 300-Level Literature or Culture courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "italian-studies-400-level-courses",
+  "name": "Italian Studies: 400 Level Courses",
+  "category": "major",
+  "program": "Italian-Studies-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "ITAL4**"
+     ],
+     "n": 3,
+     "label": "Any 3 400-Level ITAL courses"
+    },
+    {
+     "kind": "course",
+     "course_id": "ITAL478",
+     "label": "Any 3 ITAL478 courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

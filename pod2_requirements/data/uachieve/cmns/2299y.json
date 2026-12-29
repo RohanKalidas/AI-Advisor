@@ -1,0 +1,355 @@
+[
+ {
+  "requirement_id": "ensp-environmental-geosciences-and-restoration-environmental-geosciences-and-restoration-core-requirements",
+  "name": "ENSP - Environmental Geosciences & Restoration: Environmental Geosciences & Restoration Core Requirements",
+  "category": "major",
+  "program": "ENSP-Environmental-Geosciences-and-Restoration-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP101"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP102"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP400"
+      }
+     ],
+     "label": "ENSP"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Calculus"
+    },
+    {
+     "kind": "text",
+     "text": "Statistics: (1 course). STAT400 would count, but the audit didn't list the other choices.",
+     "label": "Statistics"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Chemistry"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENST200"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL120"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL100"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL110"
+      }
+     ],
+     "label": "Earth Science"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI161"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI106"
+      }
+     ],
+     "label": "Biology"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENSP305",
+      "ENSP306",
+      "ENSP330",
+      "ENSP340",
+      "ENSP342",
+      "ENSP350",
+      "ENSP370"
+     ],
+     "n": 1,
+     "label": "Choose 1 course"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AREC240"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC241"
+      }
+     ],
+     "label": "Choose 1"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-environmental-geosciences-and-restoration-environmental-geosciences-and-restoration-required-courses",
+  "name": "ENSP - Environmental Geosciences & Restoration: Environmental Geosciences and Restoration Required Courses",
+  "category": "major",
+  "program": "ENSP-Environmental-Geosciences-and-Restoration-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH141"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PHYS261"
+          },
+          {
+           "kind": "course",
+           "course_id": "PHYS174"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PHYS161"
+          },
+          {
+           "kind": "course",
+           "course_id": "PHYS141"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "label": "Basic Sciences"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI361"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL340"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL451"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL452"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL453"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP386"
+      }
+     ],
+     "label": "Upper Level Requirements"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-environmental-geosciences-and-restoration-environmental-geosciences-and-restoration-om-each",
+  "name": "ENSP - Environmental Geosciences & Restoration: Environmental Geosciences and Restoration: Area of Depth Complete 5 courses and 15 credits w/ a minimum of 6 cr from eac",
+  "category": "major",
+  "program": "ENSP-Environmental-Geosciences-and-Restoration-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOG372"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG373"
+        }
+       ],
+       "label": "Techniques and Application"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ENST414",
+        "ENST421",
+        "ENST422",
+        "ENST423",
+        "ENST430",
+        "ENST450",
+        "ENST452",
+        "PLSC471"
+       ],
+       "n": 1,
+       "label": "Environmental Restoration"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "GEOL322",
+        "GEOL342",
+        "GEOL436",
+        "GEOL437",
+        "GEOL444",
+        "GEOL451",
+        "GEOL452"
+       ],
+       "n": 1,
+       "label": "Surificial Geology"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "GEOL102",
+        "GEOL341",
+        "GEOL423",
+        "GEOL443",
+        "GEOL445",
+        "GEOL446",
+        "GEOL455",
+        "GEOL456",
+        "GEOL457"
+       ],
+       "n": 1,
+       "label": "Deep-Earth Geology"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 15 credits in total for this requirement."
+    },
+    {
+     "kind": "text",
+     "text": "Environmental Geosciences and Restoration: Area of Depth Complete 5 courses and 15 credits w/ a minimum of 6 cr from each of two areas -OR- w/ a minimum of 9 cr from one area"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

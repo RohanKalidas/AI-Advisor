@@ -1,0 +1,196 @@
+[
+ {
+  "requirement_id": "geo-sci-computational-earth-observation-science-35-credit-requirement",
+  "name": "Geo Sci - Computational Earth Observation Science: CEOS 35 Credit Requirement (Must earn C- or higher)",
+  "category": "major",
+  "program": "Geo-Sci-Computational-Earth-Observation-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "GEOG2**",
+    "GEOG3**",
+    "GEOG4**"
+   ],
+   "credits": 35.0,
+   "min_grade": "C-",
+   "label": "Complete 35 credits in GEOG courses numbered 200 and above."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "geo-sci-computational-earth-observation-science-computational-earth-observation-science-required-courses",
+  "name": "Geo Sci - Computational Earth Observation Science: Computational Earth Observation Science Required Courses",
+  "category": "major",
+  "program": "Geo-Sci-Computational-Earth-Observation-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG201"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG211"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOG202"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOG212"
+    }
+   ],
+   "label": "Required Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geo-sci-computational-earth-observation-science-upper-level-geography-electives",
+  "name": "Geo Sci - Computational Earth Observation Science: Upper-level Geography Electives",
+  "category": "major",
+  "program": "Geo-Sci-Computational-Earth-Observation-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "GEOG301",
+      "GEOG340",
+      "GEOG418",
+      "GEOG441",
+      "GEOG442"
+     ],
+     "credits": 3.0,
+     "label": "Select one upper level Physical Geography Course"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GEOG330",
+      "GEOG331",
+      "GEOG332",
+      "GEOG333",
+      "GEOG335",
+      "GEOG413",
+      "GEOG431",
+      "GEOG432"
+     ],
+     "credits": 3.0,
+     "label": "Select one upper level Human Geography Course"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GEOG301",
+      "GEOG330",
+      "GEOG331",
+      "GEOG332",
+      "GEOG333",
+      "GEOG335",
+      "GEOG340",
+      "GEOG384",
+      "GEOG413",
+      "GEOG415",
+      "GEOG418",
+      "GEOG422",
+      "GEOG431",
+      "GEOG441",
+      "GEOG442"
+     ],
+     "credits": 3.0,
+     "label": "Select one upper level Physical, Human, OR Integrated Geography Course"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geo-sci-computational-earth-observation-science-technical-requirements",
+  "name": "Geo Sci - Computational Earth Observation Science: CEOS Technical Requirements",
+  "category": "major",
+  "program": "Geo-Sci-Computational-Earth-Observation-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "GEOG272",
+     "label": "Complete GEOG272"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOG276",
+     "label": "Complete GEOG276"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOG306",
+     "label": "Complete GEOG306"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GEOG371",
+      "GEOG417",
+      "GEOG418",
+      "GEOG440",
+      "GEOG461",
+      "GEOG471",
+      "GEOG472"
+     ],
+     "credits": 9.0,
+     "label": "Complete nine credits from the following list"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geo-sci-computational-earth-observation-science-supporting-courses",
+  "name": "Geo Sci - Computational Earth Observation Science: Supporting Courses",
+  "category": "major",
+  "program": "Geo-Sci-Computational-Earth-Observation-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MATH140"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH120"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH136"
+    }
+   ],
+   "label": "Supporting Courses Complete MATH120 & 12 credits approved by GEOG advisor"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

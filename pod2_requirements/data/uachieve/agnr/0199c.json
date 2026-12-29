@@ -1,0 +1,278 @@
+[
+ {
+  "requirement_id": "enst-soil-and-watershed-science-core",
+  "name": "ENST - Soil and Watershed Science: ENST - Core",
+  "category": "major",
+  "program": "ENST-Soil-and-Watershed-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "n_of",
+     "n": 5,
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI170"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI171"
+          }
+         ]
+        }
+       ],
+       "label": "Biology"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM231"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM232"
+          }
+         ]
+        }
+       ],
+       "label": "Chemistry"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS121"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS161"
+        }
+       ],
+       "label": "Physics"
+      },
+      {
+       "kind": "text",
+       "text": "Math & Statistics (6 credits). MATH140 and STAT400 would count, but the audit didn't list the other choices.",
+       "label": "Math & Statistics"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENST200"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST233"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST360"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST389"
+        }
+       ],
+       "label": "ENST"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "ENST388",
+        "ENST470",
+        "ENST472",
+        "ENST486",
+        "ENST489"
+       ],
+       "credits": 3.0
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST111",
+       "label": "Complete ENST111"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 40 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "enst-soil-and-watershed-science-soil-and-watershed-science-concentration",
+  "name": "ENST - Soil and Watershed Science: Soil and Watershed Science - Concentration",
+  "category": "major",
+  "program": "ENST-Soil-and-Watershed-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "GEOL100"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOL110"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ENST456"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOG272"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOG373"
+          },
+          {
+           "kind": "course",
+           "course_id": "INAG237"
+          }
+         ]
+        }
+       ],
+       "label": "Concentration Core"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "include": [
+          "ENST411",
+          "ENST414",
+          "ENST417",
+          "ENST421",
+          "ENST422"
+         ],
+         "credits": 13.0
+        },
+        {
+         "kind": "text",
+         "text": "Concentartion Depth - Soil Sciences Complete at least 13 credits (4 courses)"
+        }
+       ],
+       "label": "Concentartion Depth - Soil Sciences Complete at least 13 credits (4 courses)"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "include": [
+          "ENST301",
+          "ENST302",
+          "ENST303",
+          "ENST309",
+          "ENST430",
+          "ENST441",
+          "ENST450"
+         ],
+         "credits": 3.0
+        },
+        {
+         "kind": "text",
+         "text": "Concentration Depth - Soil Sciences Complete at least 3 credits (1-3 courses)"
+        }
+       ],
+       "label": "Concentration Depth - Soil Sciences Complete at least 3 credits (1-3 courses)"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 23 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "enst-soil-and-watershed-science-soil-and-watershed-science-technical",
+  "name": "ENST - Soil and Watershed Science: Soil and Watershed Science - Technical Electives",
+  "category": "major",
+  "program": "ENST-Soil-and-Watershed-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "AREC365",
+    "PLSC303",
+    "PLSC400",
+    "BSCI223",
+    "BSCI337",
+    "BSCI467",
+    "ENST432",
+    "PLSC404",
+    "GEOL340",
+    "GEOL341",
+    "ENST334",
+    "ENST423",
+    "ENST453",
+    "GEOL451",
+    "GEOL452",
+    "GEOL453"
+   ],
+   "credits": 12.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "requirement_id": "african-american-and-africana-studies-policy-foundation-courses",
+  "name": "African American and Africana Studies - Policy: AASP Foundation Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "African-American-and-Africana-Studies-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "AAAS100",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "AAAS101",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "AAAS200",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete AAAS100, AAAS101 and AAAS200"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "african-american-and-africana-studies-policy-methods-courses",
+  "name": "African American and Africana Studies - Policy: AASP Methods Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "African-American-and-Africana-Studies-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT100",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AAAS210",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AASP210",
+       "min_grade": "C-"
+      }
+     ]
+    }
+   ],
+   "label": "Complete AASP210 and AASP395"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "african-american-and-africana-studies-policy-research-labs",
+  "name": "African American and Africana Studies - Policy: AASP Research Labs (Must earn C- or higher)",
+  "category": "major",
+  "program": "African-American-and-Africana-Studies-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "AASP399",
+   "min_grade": "C-",
+   "label": "Complete 2 credits of AASP399"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "african-american-and-africana-studies-policy-analytic-skills-development",
+  "name": "African American and Africana Studies - Policy: AASP Analytic Skills Development (Must earn C- or higher)",
+  "category": "major",
+  "program": "African-American-and-Africana-Studies-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ECON200",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "AAAS301",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLCY401",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete ECON200, AAAS301 and PLCY401 or an approved PLCY388 course"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "african-american-and-africana-studies-policy-upper-level-policy-courses",
+  "name": "African American and Africana Studies - Policy: AASP Upper-Level Policy Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "African-American-and-Africana-Studies-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "n_of",
+   "n": 3,
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "AASP398Q",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AASP441",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AAAS441",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AASP443",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AAAS443",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "AASP498W",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AASP499",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "AAAS499",
+       "min_grade": "C-"
+      }
+     ]
+    }
+   ],
+   "label": "Complete 3 AAAS300/400 level Policy Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "african-american-and-africana-studies-policy-capstone",
+  "name": "African American and Africana Studies - Policy: AASP Capstone (Must earn C- or higher)",
+  "category": "major",
+  "program": "African-American-and-Africana-Studies-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "AASP397",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "AASP400",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "AASP402",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete AASP397 or AASP400 or AASP402 or Abroad Experience"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

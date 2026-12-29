@@ -112,8 +112,8 @@ def test_major_without_rules_is_named_and_noted():
 def test_math_major_and_track():
     for title, want in [("Mathematics - Applied Mathematics Track", ["MATH-major", "MATH-applied"]),
                         ("Mathematics - Statistics", ["MATH-major", "MATH-statistics"]),
-                        ("Mathematics", ["MATH-major"])]:
-        p = parse_uachieve(audit(f"{title}\nPrepared On 01/01/2026 09:00 AM\nProgram Code 1701A\nCatalog Year Fall 2025"))
+                        ("Mathematics", ["MATH-major"])]:   # with a program code TerpAdvisr doesn't know
+        p = parse_uachieve(audit(f"{title}\nPrepared On 01/01/2026 09:00 AM\nProgram Code 1799Z\nCatalog Year Fall 2025"))
         assert p.programs == want, (title, p.programs)
     assert any("track not found" in u for u in p.unreadable)
 

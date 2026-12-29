@@ -1,0 +1,260 @@
+[
+ {
+  "requirement_id": "combined-agriculture-and-veterinary-science-animal-sciences-common-requirements",
+  "name": "Combined Agriculture & Veterinary Science: Animal Sciences Common Requirements",
+  "category": "major",
+  "program": "Combined-Agriculture-and-Veterinary-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ANSC101"
+      },
+      {
+       "kind": "course",
+       "course_id": "ANSC103"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "ANSC201"
+    },
+    {
+     "kind": "course",
+     "course_id": "ANSC314"
+    },
+    {
+     "kind": "course",
+     "course_id": "ANSC315"
+    },
+    {
+     "kind": "course",
+     "course_id": "ANSC327"
+    },
+    {
+     "kind": "course",
+     "course_id": "ANSC401"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI160"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI170"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI180"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI223"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOM301"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AREC240"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC250"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON200"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "combined-agriculture-and-veterinary-science-combined-ag-and-vet-sciences",
+  "name": "Combined Agriculture & Veterinary Science: Combined AG and Vet Sciences",
+  "category": "major",
+  "program": "Combined-Agriculture-and-Veterinary-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI331"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI332"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI330"
+        },
+        {
+         "kind": "course",
+         "course_id": "BCHM463"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI230"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM241"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM242"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM271"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM272"
+        }
+       ]
+      }
+     ],
+     "label": "Fundamental Courses Students must complete ALL courses listed"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS121"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS122"
+      }
+     ],
+     "label": "Physics Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ANSC330",
+      "ANSC340",
+      "ANSC359",
+      "ANSC410",
+      "ANSC417",
+      "ANSC420",
+      "ANSC435",
+      "ANSC436",
+      "ANSC437",
+      "ANSC440",
+      "ANSC443",
+      "ANSC444",
+      "ANSC445",
+      "ANSC446",
+      "ANSC447",
+      "ANSC450",
+      "ANSC452",
+      "ANSC453",
+      "ANSC454",
+      "ANSC455",
+      "ANSC460",
+      "ANSC497"
+     ],
+     "credits": 9.0,
+     "label": "Advanced Animal Science Electives Students must take 9 credits from the courses listed"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ANSC220",
+      "ANSC232",
+      "ANSC237",
+      "ANSC242",
+      "ANSC245",
+      "ANSC246",
+      "ANSC250",
+      "ANSC255",
+      "ANSC260",
+      "ANSC262",
+      "ANSC282"
+     ],
+     "credits": 3.0,
+     "label": "Management Courses Students must take 3 credits from the courses listed"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,408 @@
+[
+ {
+  "requirement_id": "geology-secondary-education-eandes-geology-courses",
+  "name": "Geology - Secondary Education: GEOL: E&ES Geology Courses",
+  "category": "major",
+  "program": "Geology-Secondary-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL100"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL120"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL102"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL110"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL322"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL340"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL341"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL342"
+      }
+     ],
+     "label": "Required"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL123"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL124"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL200"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL204"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL212"
+      }
+     ],
+     "label": "Select one of the following"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geology-secondary-education-experiential-learning-in-earth-sciences",
+  "name": "Geology - Secondary Education: Experiential Learning in Earth Sciences",
+  "category": "major",
+  "program": "Geology-Secondary-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "GEOL386"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOL490"
+    },
+    {
+     "kind": "course",
+     "course_id": "GEOL499"
+    }
+   ],
+   "label": "Choose one course from the following"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geology-secondary-education-earth-sciences-core-disciplines",
+  "name": "Geology - Secondary Education: Earth Sciences Core Disciplines",
+  "category": "major",
+  "program": "Geology-Secondary-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL351"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL413"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL447"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG373"
+      }
+     ],
+     "label": "Analytic Methods in Earth Science Choose one"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL375"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL423"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL437"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL451"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL452"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL453"
+      }
+     ],
+     "label": "Environmental Geosciences Choose one"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL446"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL455"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL456"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL457"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL460"
+      }
+     ],
+     "label": "Geophysics Choose one"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL443"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL444"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL445"
+      }
+     ],
+     "label": "Earth Materials Choose one"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL331"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL391"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL431"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL435"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL436"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL437"
+      }
+     ],
+     "label": "Geobiology Choose one"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GEOL331",
+      "GEOL351",
+      "GEOL373",
+      "GEOL375",
+      "GEOL391",
+      "GEOL413",
+      "GEOL423",
+      "GEOL431",
+      "GEOL435",
+      "GEOL437",
+      "GEOL443",
+      "GEOL444",
+      "GEOL445",
+      "GEOL446",
+      "GEOL447",
+      "GEOL451",
+      "GEOL452",
+      "GEOL453",
+      "GEOL455",
+      "GEOL456",
+      "GEOL457",
+      "GEOL460",
+      "GEOL490"
+     ],
+     "n": 2
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "geology-secondary-education-earth-sciences-supporting-courses",
+  "name": "Geology - Secondary Education: Earth Sciences Supporting Courses",
+  "category": "major",
+  "program": "Geology-Secondary-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM131"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM132"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH141"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "TLPL101"
+        },
+        {
+         "kind": "course",
+         "course_id": "TLPL102"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "AOSC123"
+      },
+      {
+       "kind": "course",
+       "course_id": "AOSC200"
+      },
+      {
+       "kind": "course",
+       "course_id": "ASTR120"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS171"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS261"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS174"
+      }
+     ]
+    }
+   ],
+   "label": "Complete the following"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

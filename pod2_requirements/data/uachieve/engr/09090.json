@@ -1,0 +1,315 @@
+[
+ {
+  "requirement_id": "electrical-engineering-professional-writing-for-engineering-majors",
+  "name": "Electrical Engineering: Professional Writing for Engineering Majors",
+  "category": "major",
+  "program": "Electrical-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ENGL39*"
+   ],
+   "n": 1,
+   "label": "Complete a Fundamental Studies Professional Writing course. (FSPW)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "electrical-engineering-basic-sciences",
+  "name": "Electrical Engineering: Basic Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Electrical-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM135",
+       "min_grade": "C-",
+       "label": "Chemistry"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM134",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Chemistry (Completed CHEM131 & CHEM134)"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM271",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Chemistry (Completed with CHEM271 & CHEM131)"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS270",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS271",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Physics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH241",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE290",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Math"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "electrical-engineering-engineering-sciences",
+  "name": "Electrical Engineering: Engineering Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Electrical-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "ENES100",
+   "min_grade": "C-",
+   "label": "Engineering"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "electrical-engineering-major-courses",
+  "name": "Electrical Engineering: Major Courses (Minimum grade of C-)",
+  "category": "major",
+  "program": "Electrical-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CMSC216",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "ENEE200",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENEE205",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENEE222",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENEE244",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENEE245",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENEE101",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENEE304",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENEE305",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENEE323",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENEE324",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENEE350",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENEE382",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Foundation Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "electrical-engineering-required-electrical-engineering-technical-electives-a",
+  "name": "Electrical Engineering: Required Electrical Engineering Technical Electives (Minimum grade of C-) A total of 22 credits of EE Technical Elective",
+  "category": "major",
+  "program": "Electrical-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "text",
+       "text": "Category A: Advanced Theory and Applications (3 credits)",
+       "label": "Category A: Advanced Theory and Applications"
+      },
+      {
+       "kind": "text",
+       "text": "Category B: Advanced Laboratory (2 credits)",
+       "label": "Category B: Advanced Laboratory"
+      },
+      {
+       "kind": "text",
+       "text": "Category C: Capstone Design (3 credits)",
+       "label": "Category C: Capstone Design"
+      },
+      {
+       "kind": "text",
+       "text": "Two additional ENEE4xx courses (6 credits)",
+       "label": "Two additional ENEE4xx courses"
+      },
+      {
+       "kind": "text",
+       "text": "7 - 9 credits of either ENEE4xx or approved non-ENEE courses (7 credits)",
+       "label": "7 - 9 credits of either ENEE4xx or approved non-ENEE courses"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 22 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "electrical-engineering-general-technical-electives-for-a-complete",
+  "name": "Electrical Engineering: General Technical Electives (Minimum grade of C-) For a complete list of approved electives, please see: LINK: Approved ",
+  "category": "major",
+  "program": "Electrical-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "3 credits of General Technical Electives (1 course)",
+   "label": "3 credits of General Technical Electives"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

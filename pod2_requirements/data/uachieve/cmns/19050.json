@@ -1,0 +1,268 @@
+[
+ {
+  "requirement_id": "chemistry-b-s-bchm-lower-level-requirements",
+  "name": "Chemistry - B.S.: CHEM/BCHM: Lower Level Requirements",
+  "category": "major",
+  "program": "Chemistry-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM177"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM237"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      }
+     ],
+     "label": "Organic Chemistry I with Lab"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM247"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM241"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM242"
+        }
+       ]
+      }
+     ],
+     "label": "Organic Chemistry II with Lab"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM276"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM271"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM277"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "chemistry-b-s-supporting-courses",
+  "name": "Chemistry - B.S.: CHEM: Supporting Courses",
+  "category": "major",
+  "program": "Chemistry-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI180"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI171"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI170"
+      }
+     ],
+     "label": "Molecular and Cellular Biology with Lab"
+    },
+    {
+     "kind": "text",
+     "text": "Calculus (3 courses). MATH140 and MATH141 and MATH241 would count, but the audit didn't list the other choices.",
+     "label": "Calculus"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS141"
+      }
+     ],
+     "label": "Physics I"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS142"
+      }
+     ],
+     "label": "Physics II"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "chemistry-b-s-chemistry-upper-level-required-courses",
+  "name": "Chemistry - B.S.: Chemistry: Upper Level Required Courses",
+  "category": "major",
+  "program": "Chemistry-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "CHEM395",
+     "label": "Professional Issues in CHEM/BCHM"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM401",
+     "label": "Inorganic Chemistry"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM425",
+     "label": "Instrumental Methods"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM481",
+     "label": "Physical Chemistry I"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM483",
+     "label": "Physical Chemistry Lab I"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM482",
+     "label": "Physical Chemistry II"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM484",
+     "label": "Physical Chemistry Lab II"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "chemistry-b-s-chemistry-upper-level-electives",
+  "name": "Chemistry - B.S.: Chemistry: Upper Level Electives (6 cr.)",
+  "category": "major",
+  "program": "Chemistry-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "CHEM403",
+    "CHEM433",
+    "CHEM434",
+    "CHEM441",
+    "CHEM447",
+    "CHEM460",
+    "CHEM474",
+    "CHEM498",
+    "BCHM461",
+    "BCHM463",
+    "BCHM462",
+    "BCHM465",
+    "CHEM399A",
+    "CHEM399B",
+    "CHEM399C"
+   ],
+   "credits": 6.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

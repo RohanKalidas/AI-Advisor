@@ -1,0 +1,336 @@
+[
+ {
+  "requirement_id": "chemistry-b-a-chemistry-ba-lower-level-requirements",
+  "name": "Chemistry - B.A.: Chemistry BA - Lower Level Requirements",
+  "category": "major",
+  "program": "Chemistry-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM131"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "General Chemistry I and Intro to Lab Practices"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM237"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM232"
+      }
+     ],
+     "label": "Level II"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM247"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM241"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM242"
+      }
+     ],
+     "label": "Level III"
+    },
+    {
+     "kind": "text",
+     "text": "Level IV (1 course)",
+     "label": "Level IV"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM132"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM177"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM277"
+        }
+       ],
+       "label": "Level V"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM177"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM272"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "chemistry-b-a-chemistry-ba-supporting-courses",
+  "name": "Chemistry - B.A.: Chemistry BA - Supporting Courses",
+  "category": "major",
+  "program": "Chemistry-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "text",
+     "text": "Take at least 3 credits from the following Lower Level STEM courses: (1 course). MATH240 would count, but the audit didn't list the other choices.",
+     "label": "Take at least 3 credits from the following Lower Level STEM courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH141"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Choose a Mathematics sequence"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS131"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS132"
+        }
+       ],
+       "label": "Choose a Physics sequence"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS161"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS260"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS161"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS132"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "chemistry-b-a-chemistry-ba-required-upper-level-chem",
+  "name": "Chemistry - B.A.: Chemistry BA - Required Upper-Level CHEM Courses",
+  "category": "major",
+  "program": "Chemistry-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM395"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM401"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BCHM461"
+      },
+      {
+       "kind": "course",
+       "course_id": "BCHM463"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM480"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM481"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM482"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BCHM462",
+      "BCHM465",
+      "CHEM399",
+      "CHEM403",
+      "CHEM433",
+      "CHEM434",
+      "CHEM441",
+      "CHEM460",
+      "CHEM461",
+      "CHEM498"
+     ],
+     "credits": 3.0,
+     "label": "3 credits may be any approved upper level CHEM/BCHM courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "chemistry-b-a-chemistry-ba-required-upper-level",
+  "name": "Chemistry - B.A.: Chemistry BA - Required Upper Level Lab Course",
+  "category": "major",
+  "program": "Chemistry-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "BCHM477"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM425"
+    },
+    {
+     "kind": "course",
+     "course_id": "BCHM464"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM483"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM484"
+      }
+     ]
+    }
+   ],
+   "label": "(Select one from the following)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

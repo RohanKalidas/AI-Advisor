@@ -73,7 +73,7 @@ REQUIREMENT_ALIASES: dict[str, tuple[str, ...]] = {
 # unless the question also names a specific requirement of that program.
 PROGRAM_ALIASES: dict[str, tuple[str, ...]] = {
     "CS-major": ("cs major", "computer science major", "cmsc major", "cs degree",
-                 "computer science degree", "major requirement", "cs requirement",
+                 "computer science degree", "cs requirement",
                  "computer science requirement"),
     "CS-general": ("general track", "general cs track", "standard track", "general cs"),
     "CS-machine-learning": ("machine learning track", "ml track", "machine learning specialization",
@@ -99,6 +99,30 @@ PROGRAM_ALIASES: dict[str, tuple[str, ...]] = {
     "GEMS": ("gemstone", "gems program"),
     "HGLO": ("honors global", "hglo"),
 }
+
+
+
+def _major_phrases(name: str) -> set[str]:
+    """Ways to ask for a major: "Economics - B.S." -> "economics major", "economics b s", "economics b s major"."""
+    base, _, rest = (p.strip() for p in name.partition(" - "))
+    base = re.sub(r"\(.*?\)", "", base).strip()
+    # Never the bare name: "what do I need for physics" isn't about the Physics major.
+    out = {f"{name} major", f"{name} degree", f"{base} major", f"{base} degree"}
+    if rest:
+        out |= {f"{base} {rest}", f"{base} {rest} major"} if not re.fullmatch(r"B\.?[AS]\.?", rest) \
+            else {f"{rest.replace('.', '')} in {base}", f"{base} {rest.replace('.', '')}"}
+    short = {"Computer Engineering": "compe", "Electrical Engineering": "ee", "Mechanical Engineering": "mech e",
+             "Aerospace Engineering": "aero", "Information Science": "infosci", "Biological Sciences": "bio",
+             "Psychology": "psych", "Economics": "econ", "Kinesiology": "kines", "Communication": "comm",
+             "Government and Politics": "govt"}.get(base)
+    return out | ({f"{short} major", f"{short} degree"} if short else set())
+
+
+# Every major from the uAchieve audits. One phrase can name several ("economics major" is the B.A. and the B.S.).
+for _entry in json.loads((ROOT / "pod2_requirements" / "programs.json").read_text(encoding="utf-8")).values():
+    if len(_entry["programs"]) == 1:
+        _key = _entry["programs"][0]
+        PROGRAM_ALIASES[_key] = tuple(sorted({*PROGRAM_ALIASES.get(_key, ()), *_major_phrases(_entry["name"])}))
 
 # Programs that are part of a larger one: a hit on a CS track's requirement answers a
 # "CS major" phrase, so the whole CS-major program isn't expanded on top of it.

@@ -1,0 +1,592 @@
+[
+ {
+  "requirement_id": "kinesiology-kinesiology-supporting-major-courses",
+  "name": "Kinesiology: Kinesiology - Supporting Major Courses",
+  "category": "major",
+  "program": "Kinesiology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI170",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI180",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI171",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI201",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI202",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete BSCI170 & 171 or 180, 201 and 202 with grades of C- or higher."
+    },
+    {
+     "kind": "text",
+     "text": "Complete an approved statistics course with a grade of C- or higher. (1 course)",
+     "label": "Complete an approved statistics course with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH113",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH115",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH120",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH130",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete an approved math course with a grade of C- or higher."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "kinesiology-kinesiology-foundation-courses",
+  "name": "Kinesiology: Kinesiology - Foundation Courses",
+  "category": "major",
+  "program": "Kinesiology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "SPHL100",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES200",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete SPHL100 and KNES200 with a grade of C- or higher"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "kinesiology-kinesiology-core-courses",
+  "name": "Kinesiology: Kinesiology - Core Courses",
+  "category": "major",
+  "program": "Kinesiology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "KNES285",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES287",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES300",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES350",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES360",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES370",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES385",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete 7 KNES major core courses with grades of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "kinesiology-kinesiology-physical-activity",
+  "name": "Kinesiology: Kinesiology - Physical Activity",
+  "category": "major",
+  "program": "Kinesiology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Complete 4 KNES Physical Activity courses with grades of C- or higher. A wide variety of activity courses are offered every semester. Visit the schedule of classes to see what is offered currently. (4 courses)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "kinesiology-kinesiology-option-courses",
+  "name": "Kinesiology: Kinesiology - Option Courses",
+  "category": "major",
+  "program": "Kinesiology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "n_of",
+   "n": 5,
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "KNES305",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES306",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES322",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES332",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES333",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES334",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES335",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES340",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES342",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES345",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "KNES346",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES389D",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "KNES347",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES389I",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES352",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES354",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES355",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES386",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES389C",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES389M",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES389P",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES400",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES401",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES402",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES405",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES411",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES440",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES442",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES445",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "KNES450",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES498G",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES451",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES455",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES457",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES460",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES461",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES462",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES463",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES464",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES465",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES466",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES467",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES471",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "KNES474",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES498Q",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES476",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES477",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES483",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES484",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES485",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES487",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES497",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "KNES441",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES498A",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES498B",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES498C",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES498D",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES498E",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES498I",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES498J",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES498K",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "KNES486",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES498M",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES498N",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "KNES467",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES498O",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES498T",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "KNES406",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "KNES498V",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES498W",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "KNES498X",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete 5 approved KNES Option courses with grades of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "requirement_id": "physics-applied-physics-courses-required-for-all-specializations",
+  "name": "Physics - Applied Physics: Courses Required for All Specializations",
+  "category": "major",
+  "program": "Physics-Applied-Physics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS170"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS171"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS265"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS272"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS273"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS275"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS276"
+      }
+     ],
+     "label": "Complete the following PHYS courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH141"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Math Requirements"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH241"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH340"
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH243"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH341"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH240"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH246"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "physics-applied-physics-physics-applied-major-courses",
+  "name": "Physics - Applied Physics: Physics: Applied Major Courses",
+  "category": "major",
+  "program": "Physics-Applied-Physics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENME272"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS313"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS371"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS375"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS401"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS404"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS413"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS474"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS456"
+      }
+     ],
+     "label": "Complete the following courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS485"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS487"
+      }
+     ],
+     "label": "One of the following"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "PHYS4**"
+     ],
+     "n": 1,
+     "label": "Advanced Physics Elective"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

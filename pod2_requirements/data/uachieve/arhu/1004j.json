@@ -1,0 +1,218 @@
+[
+ {
+  "requirement_id": "music-professional-jazz-freshman-orientation-requirement",
+  "name": "Music (Professional) - Jazz: ARHU Freshman Orientation Requirement",
+  "category": "major",
+  "program": "Music-Professional-Jazz-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-jazz-major-performance-area-lessons",
+  "name": "Music (Professional) - Jazz: Major Performance Area - Lessons",
+  "category": "major",
+  "program": "Music-Professional-Jazz-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSP119"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP120"
+        }
+       ],
+       "label": "Lessons MUSP119 and MUSP120"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSP217"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP218"
+        }
+       ],
+       "label": "MUSP217 and MUSP218"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSP315"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP316"
+        }
+       ],
+       "label": "MUSP315 and MUSP316"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSP419"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP420"
+        }
+       ],
+       "label": "MUSP419 and MUSP420"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 18 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-jazz-major-performance-area-ensembles",
+  "name": "Music (Professional) - Jazz: Major Performance Area - Ensembles",
+  "category": "major",
+  "program": "Music-Professional-Jazz-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MUSC229J",
+     "label": "8 Ensemble Credits from"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC229Z",
+     "label": "8 Ensemble credits from"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-jazz-major-academic-area",
+  "name": "Music (Professional) - Jazz: Major Academic Area",
+  "category": "major",
+  "program": "Music-Professional-Jazz-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MUSC102"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC103"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC150"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC151"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC250"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC251"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC360"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC361"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "MUSC4**"
+     ],
+     "n": 1
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC436"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC453"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC455"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC456"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC490"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC260"
+    }
+   ],
+   "label": "Major Academic courses including a 3-credit 400-Level Music History Elective (MUSC4**)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-professional-jazz-music-performance-attendance",
+  "name": "Music (Professional) - Jazz: Music Performance Attendance",
+  "category": "major",
+  "program": "Music-Professional-Jazz-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "MUSC099+"
+   ],
+   "n": 6,
+   "label": "Music Performance Attendance"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

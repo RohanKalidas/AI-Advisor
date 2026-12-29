@@ -1,0 +1,418 @@
+[
+ {
+  "requirement_id": "ensp-environment-and-agriculture-environment-and-agriculture-core",
+  "name": "ENSP - Environment and Agriculture: ENSP: Environment and Agriculture Core",
+  "category": "major",
+  "program": "ENSP-Environment-and-Agriculture-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP101"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP102"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP400"
+      }
+     ],
+     "label": "ENSP Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENSP305",
+      "ENSP306",
+      "ENSP330",
+      "ENSP340",
+      "ENSP342",
+      "ENSP350",
+      "ENSP370"
+     ],
+     "n": 1,
+     "label": "Applied Science and Policy"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Calculus"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BIOM301"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG306"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC200"
+      }
+     ],
+     "label": "Statistics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM131"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM132"
+          }
+         ]
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI161"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST200"
+      }
+     ],
+     "label": "Complete all 3 courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AREC240"
+        },
+        {
+         "kind": "course",
+         "course_id": "AREC241"
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON200"
+        }
+       ],
+       "label": "Economics"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOG130"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG140"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG170"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG202"
+        }
+       ],
+       "label": "Geography"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-environment-and-agriculture-environment-and-agriculture-requirements",
+  "name": "ENSP - Environment and Agriculture: Environment and Agriculture Requirements",
+  "category": "major",
+  "program": "ENSP-Environment-and-Agriculture-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ANSC101"
+        },
+        {
+         "kind": "course",
+         "course_id": "ANSC103"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI171"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI170"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI222"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC203"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC112"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC113"
+        }
+       ]
+      }
+     ],
+     "label": "Fundamentals and Background"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GEOG475",
+      "GEOG372",
+      "GEOG472",
+      "GEOG373",
+      "GEOG473",
+      "ENST415"
+     ],
+     "n": 2,
+     "label": "Cartography, Remote Sensing, and GIS Choose 2 courses from the following"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENSP386",
+     "label": "Internship"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-environment-and-agriculture-environment-and-agriculture-restricted-electives",
+  "name": "ENSP - Environment and Agriculture: Environment and Agriculture Restricted Electives",
+  "category": "major",
+  "program": "ENSP-Environment-and-Agriculture-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "n_of",
+       "n": 5,
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI361"
+          },
+          {
+           "kind": "course",
+           "course_id": "GEOG342"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PLSC442"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC400"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC420"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST411"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ENST413"
+          },
+          {
+           "kind": "course",
+           "course_id": "ENST423"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "ENST441"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC403"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC406"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC407"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC453"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Choose 5 courses in one area, which together with ENSP386 provides integration and skill development. Area 1. Crop production and plant protection"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "include": [
+        "AREC306",
+        "AREC365",
+        "AREC445",
+        "AREC455",
+        "ECON315",
+        "GEOG312",
+        "GEOG431",
+        "GVPT306",
+        "ENST440",
+        "ENST441",
+        "PLSC303",
+        "SOCY305"
+       ],
+       "n": 5
+      },
+      {
+       "kind": "text",
+       "text": "Also accepted: 3 xx (Regional Geog)"
+      }
+     ],
+     "label": "Area 2. Human dimensions"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

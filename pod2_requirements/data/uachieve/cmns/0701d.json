@@ -1,0 +1,203 @@
+[
+ {
+  "requirement_id": "computer-science-education-computer-science-courses",
+  "name": "Computer Science - Education: Computer Science Courses",
+  "category": "major",
+  "program": "Computer-Science-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CMSC131"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CMSC132"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CMSC250"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CMSC216"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CMSC330"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CMSC351"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CMSC411"
+      },
+      {
+       "kind": "course",
+       "course_id": "CMSC420"
+      },
+      {
+       "kind": "course",
+       "course_id": "CMSC471"
+      },
+      {
+       "kind": "course",
+       "course_id": "CMSC472"
+      }
+     ],
+     "label": "10 courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "CMSC424",
+      "CMSC433",
+      "CMSC434"
+     ],
+     "n": 2,
+     "label": "At least 2 of the following courses"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "CMSC3**",
+      "CMSC4**"
+     ],
+     "credits": 6.0,
+     "label": "6 Credits at the CMSC300/400 Level Not eligible: CMSC330, 351"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "computer-science-education-supporting-math-courses",
+  "name": "Computer Science - Education: Supporting Math courses",
+  "category": "major",
+  "program": "Computer-Science-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH240"
+      }
+     ]
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "MATH141",
+      "STAT400"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "computer-science-education-education-courses",
+  "name": "Computer Science - Education: Education Courses",
+  "category": "major",
+  "program": "Computer-Science-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "EDHD413",
+    "EDHD426",
+    "TLPL250",
+    "TLPL360",
+    "EDCI356",
+    "EDCI453",
+    "EDCI454",
+    "TLPL462",
+    "EDCI474",
+    "EDCI476",
+    "EDCI477"
+   ],
+   "n": 10
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

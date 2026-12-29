@@ -1,0 +1,338 @@
+[
+ {
+  "requirement_id": "bioengineering-professional-writing-for-engineering-majors",
+  "name": "Bioengineering: Professional Writing for Engineering Majors",
+  "category": "major",
+  "program": "Bioengineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ENGL39*"
+   ],
+   "n": 1,
+   "label": "Complete a Fundamental Studies Professional Writing course. (FSPW)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "bioengineering-basic-sciences",
+  "name": "Bioengineering: Basic Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Bioengineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM135",
+       "min_grade": "C-",
+       "label": "Chemistry"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM134",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Chemistry (Compeleted with CHEM131 & CHEM134)"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM271",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Chemistry (Completed with CHEM271 & CHEM131)"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM132",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Additional Chemistry"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Physics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH241",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH243",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Math"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "bioengineering-engineering-sciences",
+  "name": "Bioengineering: Engineering Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Bioengineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENES100",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES102",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Engineering Sciences"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "bioengineering-major-courses",
+  "name": "Bioengineering: Major Courses (Minimum grade of C- or higher)",
+  "category": "major",
+  "program": "Bioengineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "BIOE120",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOE121",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOE221",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOE232",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOE241",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOE246",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI331",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI332",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI330",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOE331",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOE340",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOE372",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOE457",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOE485",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "BIOE486",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENES200",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE200",
+       "min_grade": "C-"
+      }
+     ]
+    }
+   ],
+   "label": "13 Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "bioengineering-major-technical-electives",
+  "name": "Bioengineering: Major Technical Electives (Minimum grade of C-)",
+  "category": "major",
+  "program": "Bioengineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "text",
+     "text": "Choose 2 BIOE Foundational Courses To direct courses towards a specific content area, see BIOE Tracks and course lists here (2 courses)"
+    },
+    {
+     "kind": "text",
+     "text": "BIOE Electives; chosen in consultation with Advisor To direct courses towards a specific content area, see BIOE Tracks and course lists here (4 courses)"
+    },
+    {
+     "kind": "text",
+     "text": "Bioscience Electives: See Approved list To direct courses towards a specific content area, see BIOE Tracks and course lists here (2 courses)"
+    },
+    {
+     "kind": "text",
+     "text": "Breadth Elective: See Approved list To direct courses towards a specific content area, see BIOE Tracks and course lists here (3 credits)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

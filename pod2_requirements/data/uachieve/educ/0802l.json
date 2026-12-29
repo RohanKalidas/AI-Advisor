@@ -1,0 +1,273 @@
+[
+ {
+  "requirement_id": "elementary-education-gateway-courses",
+  "name": "Elementary Education: Gateway Courses",
+  "category": "major",
+  "program": "Elementary-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH212"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH213"
+      }
+     ],
+     "label": "Mathematics"
+    },
+    {
+     "kind": "text",
+     "text": "A physical science course with its lab (it can also be the Gen Ed natural science lab).",
+     "label": "Physical Science and Lab"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "ANTH***",
+      "BSCI***",
+      "ENST***",
+      "PLSC***"
+     ],
+     "credits": 4.0,
+     "label": "Biological Science and Lab"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "elementary-education-pre-professional-requirements",
+  "name": "Elementary Education: Pre-Professional Requirements",
+  "category": "major",
+  "program": "Elementary-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "EDCI280",
+       "min_grade": "B-"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL251",
+       "min_grade": "B-"
+      }
+     ],
+     "label": "Field Experience (Must earn B- or higher)"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH214",
+     "label": "Probability & Statistics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "TLPL250"
+        },
+        {
+         "kind": "course",
+         "course_id": "TLPL360"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL340"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDHD411"
+      }
+     ],
+     "label": "Education Courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "SOCY230"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC221"
+      }
+     ],
+     "label": "Social Psychology"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "ANTH***",
+      "ECON***",
+      "GEOG***",
+      "GVPT***",
+      "SOCY***"
+     ],
+     "include": [
+      "PSYC100"
+     ],
+     "n": 1
+    },
+    {
+     "kind": "course",
+     "course_id": "HIST200",
+     "label": "History"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "elementary-education-area-of-emphasis",
+  "name": "Elementary Education: Area of Emphasis",
+  "category": "major",
+  "program": "Elementary-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Chosen in consulation with your Education Advisor (15 credits)",
+   "label": "Chosen in consulation with your Education Advisor"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "elementary-education-professional-program",
+  "name": "Elementary Education: Professional Program",
+  "category": "major",
+  "program": "Elementary-Education-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL341"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL479G"
+      },
+      {
+       "kind": "course",
+       "course_id": "EDSP401"
+      }
+     ],
+     "label": "Semester I (Fall only)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL361"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL342"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL332"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL362"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL479V"
+      }
+     ],
+     "label": "Semester II (Spring only)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL312"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL321"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL343"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL446"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL489G"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL478G"
+      }
+     ],
+     "label": "Semester III (Fall only)"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "TLPL344"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL300"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL478I"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL489G"
+      },
+      {
+       "kind": "course",
+       "course_id": "TLPL478G"
+      }
+     ],
+     "label": "Semester IV (Spring only)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

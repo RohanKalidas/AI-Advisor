@@ -1,0 +1,312 @@
+[
+ {
+  "requirement_id": "global-health-global-health-supporting-courses",
+  "name": "Global Health: Global Health Supporting Courses",
+  "category": "major",
+  "program": "Global-Health-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI171"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI170"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI213"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI223"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GVPT200"
+        },
+        {
+         "kind": "course",
+         "course_id": "GVPT282"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "NFSC100"
+      }
+     ]
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ARAB101",
+      "CHIN101",
+      "CHIN105",
+      "FREN103",
+      "GERS103",
+      "HEBR106",
+      "ITAL103",
+      "JAPN101",
+      "KORA101",
+      "KORA103",
+      "PERS101",
+      "PERS105",
+      "PORT103",
+      "RUSS101",
+      "SPAN103",
+      "SPAN206",
+      "ARAB102",
+      "ARAB104",
+      "ARAB105",
+      "ARAB201",
+      "ARAB202",
+      "ARAB204",
+      "ARAB205",
+      "ARAB206",
+      "ARAB207",
+      "ARAB222",
+      "ARAB301",
+      "ARAB302",
+      "ARAB304",
+      "ARAB305",
+      "ARAB315",
+      "ARAB316",
+      "ARAB322",
+      "CHIN102",
+      "CHIN103",
+      "CHIN121",
+      "CHIN122",
+      "CHIN201",
+      "CHIN202",
+      "CHIN203",
+      "CHIN204",
+      "CHIN205",
+      "CHIN301",
+      "CHIN302",
+      "FREN203",
+      "FREN204",
+      "FREN250",
+      "FREN301",
+      "FREN387",
+      "GERS203",
+      "GERS204",
+      "GERS301",
+      "GERS302",
+      "GERS303",
+      "HEBR107",
+      "HEBR206",
+      "HEBR207",
+      "HEBR313",
+      "HEBR314",
+      "ITAL203",
+      "ITAL204",
+      "ITAL207",
+      "ITAL301",
+      "ITAL311",
+      "JAPN102",
+      "JAPN201",
+      "JAPN202",
+      "JAPN301",
+      "JAPN302",
+      "KORA102",
+      "KORA104",
+      "KORA201",
+      "KORA202",
+      "KORA203",
+      "KORA204",
+      "PERS102",
+      "PERS103",
+      "PERS106",
+      "PERS201",
+      "PERS202",
+      "PERS205",
+      "PERS206",
+      "PERS301",
+      "PERS302",
+      "PERS305",
+      "PERS306",
+      "PERS311",
+      "PORT203",
+      "PORT205",
+      "PORT207",
+      "PORT405",
+      "RUSS102",
+      "RUSS201",
+      "RUSS202",
+      "RUSS211",
+      "RUSS301",
+      "RUSS302",
+      "RUSS303",
+      "SPAN203",
+      "SPAN204",
+      "SPAN207",
+      "SPAN301",
+      "SPAN303",
+      "SPAN306",
+      "SPAN307",
+      "SPAN311"
+     ],
+     "n": 2
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "global-health-global-health-core-courses",
+  "name": "Global Health: Global Health Core Courses",
+  "category": "major",
+  "program": "Global-Health-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ANTH210"
+    },
+    {
+     "kind": "course",
+     "course_id": "ANTH310"
+    },
+    {
+     "kind": "course",
+     "course_id": "EPIB301"
+    },
+    {
+     "kind": "course",
+     "course_id": "EPIB315"
+    },
+    {
+     "kind": "course",
+     "course_id": "FMSC110"
+    },
+    {
+     "kind": "course",
+     "course_id": "GBHL200"
+    },
+    {
+     "kind": "course",
+     "course_id": "GBHL210"
+    },
+    {
+     "kind": "course",
+     "course_id": "GBHL310"
+    },
+    {
+     "kind": "course",
+     "course_id": "GBHL497"
+    },
+    {
+     "kind": "course",
+     "course_id": "HLSA320"
+    },
+    {
+     "kind": "course",
+     "course_id": "HLTH230"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST420"
+    },
+    {
+     "kind": "course",
+     "course_id": "MIEH321"
+    },
+    {
+     "kind": "course",
+     "course_id": "SPHL100"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "global-health-global-health-experiential-learning",
+  "name": "Global Health: Global Health Experiential Learning",
+  "category": "major",
+  "program": "Global-Health-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "FGSM398",
+      "GBHL359",
+      "GBHL386",
+      "GBHL389",
+      "GBHL399",
+      "GBHL499"
+     ],
+     "n": 2
+    },
+    {
+     "kind": "text",
+     "text": "1)Global Health experiential learning (subject to advisor approval)* 2)GBHL386 Global Health Experiential Learning (Global Health Experiential Learning)* *Students complete two different experiential learning courses (at least 3 credits each) with prior approval of the Global Health program. These may include an intenship, research, independent study, global classroom. field experience or study abroad. Additional guidance and examples of Global Health Experiential Learning courses may be found HERE"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "global-health-global-health-option-courses",
+  "name": "Global Health: Global Health Option Courses",
+  "category": "major",
+  "program": "Global-Health-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "text",
+     "text": "- Complete 12 credits (usually 4 courses). At least 6 credits must be at the 300-Level or 400-Level. - To see the list of courses by term that can be used to satisfy this requirement, visit: https://sph.umd.edu/gbhl-bs (4 courses)"
+    },
+    {
+     "kind": "text",
+     "text": "Upper Level Check (6 credits)",
+     "label": "Upper Level Check"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

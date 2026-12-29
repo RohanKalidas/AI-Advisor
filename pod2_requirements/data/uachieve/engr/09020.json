@@ -1,0 +1,379 @@
+[
+ {
+  "requirement_id": "aerospace-engineering-professional-writing-for-engineering-majors",
+  "name": "Aerospace Engineering: Professional Writing for Engineering Majors",
+  "category": "major",
+  "program": "Aerospace-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ENGL39*"
+   ],
+   "n": 1,
+   "label": "Complete a Fundamental Studies Professional Writing course. (FSPW)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "aerospace-engineering-basic-sciences",
+  "name": "Aerospace Engineering: Basic Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Aerospace-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM135",
+       "min_grade": "C-",
+       "label": "Chemistry"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM134",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Chemistry (Completed with CHEM131 & CHEM134)"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM132",
+           "min_grade": "C-"
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM271",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Chemistry (Completed with CHEM271 & CHEM131)"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS270",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS271",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Physics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH241",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH243",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Math"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "aerospace-engineering-engineering-sciences",
+  "name": "Aerospace Engineering: Engineering Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Aerospace-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENES100",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES232",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Engineering"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "aerospace-engineering-major-courses",
+  "name": "Aerospace Engineering: Major Courses (Minimum grade of C-)",
+  "category": "major",
+  "program": "Aerospace-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENAE100",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE202",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE203",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE222",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE283",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE284",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE301",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE310",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE325",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE362",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE364",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE380",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE410",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE423",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE432",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENAE480",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENES200",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENEE200",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Complete all of the following courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENAE403",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENAE455",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENAE491",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENAE492",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Complete one of the following tracks: Aeronautical Track"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENAE404",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENAE457",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENAE493",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENAE494",
+         "min_grade": "C-"
+        }
+       ],
+       "label": "Astronautics Track"
+      }
+     ]
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "ENAE4**"
+     ],
+     "include": [
+      "ENAE398H"
+     ],
+     "credits": 6.0,
+     "min_grade": "C-",
+     "label": "Aerospace Electives"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "aerospace-engineering-technical-requirements",
+  "name": "Aerospace Engineering: Technical Requirements (Minimum grade of C-)",
+  "category": "major",
+  "program": "Aerospace-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "1 course, chosen with an advisor. STAT400 would count, but the audit didn't list the other choices."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

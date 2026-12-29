@@ -1,0 +1,216 @@
+[
+ {
+  "requirement_id": "social-data-science-sociology-benchmark-i-courses",
+  "name": "Social Data Science - Sociology: SDSC Benchmark I Courses",
+  "category": "major",
+  "program": "Social-Data-Science-Sociology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT100"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "SDSB123"
+      },
+      {
+       "kind": "course",
+       "course_id": "SDSB233"
+      }
+     ],
+     "label": "Benchmark I Core Courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH115"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "social-data-science-sociology-benchmark-ii-courses-sociology",
+  "name": "Social Data Science - Sociology: SDSC Benchmark II Courses - Sociology",
+  "category": "major",
+  "program": "Social-Data-Science-Sociology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "SOCY100",
+   "label": "Benchmark II Track Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "social-data-science-sociology-core-courses",
+  "name": "Social Data Science - Sociology: SDSC Core Courses",
+  "category": "major",
+  "program": "Social-Data-Science-Sociology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "SDSB326"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST327"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST366"
+    },
+    {
+     "kind": "course",
+     "course_id": "SDSI414"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST462"
+    },
+    {
+     "kind": "course",
+     "course_id": "SDSB340"
+    }
+   ],
+   "label": "Complete the 6 courses listed below."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "social-data-science-sociology-core-electives-and-capstone",
+  "name": "Social Data Science - Sociology: SDSC Core Electives and Capstone",
+  "category": "major",
+  "program": "Social-Data-Science-Sociology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "INST346"
+        },
+        {
+         "kind": "course",
+         "course_id": "INST377"
+        },
+        {
+         "kind": "course",
+         "course_id": "INST398R"
+        },
+        {
+         "kind": "course",
+         "course_id": "INST452"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG373"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG377"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective requirement and the Track II requirement."
+      }
+     ]
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "SDSI492"
+      },
+      {
+       "kind": "course",
+       "course_id": "SDSI496"
+      }
+     ],
+     "label": "Must complete the Capstone course Choose one"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "social-data-science-sociology-sociology-tracks",
+  "name": "Social Data Science - Sociology: Sociology Tracks",
+  "category": "major",
+  "program": "Social-Data-Science-Sociology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "SOCY201"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY202"
+      }
+     ],
+     "label": "Track I Requirement"
+    },
+    {
+     "kind": "text",
+     "text": "Track II Requirement: Nine credits of SOCY coursework at the 300 or 400-level Speak with a SOCY Advisor for assistance. (9 credits)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

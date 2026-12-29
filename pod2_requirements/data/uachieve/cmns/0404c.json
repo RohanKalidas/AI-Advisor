@@ -1,0 +1,1311 @@
+[
+ {
+  "requirement_id": "biological-sciences-general-biology-advanced-program-lab-count",
+  "name": "Biological Sciences - General Biology: GENB Advanced Program: Lab Count",
+  "category": "major",
+  "program": "Biological-Sciences-General-Biology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI331"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI332"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI330"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BCHM464"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI333"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI334"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI335"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI337"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI338K"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI339J"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI353"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI454"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI363"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI338Q"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI374"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI390"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI391"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI392"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI393"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI405"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI411"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI412"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI414"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI415"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI420"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI348C"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI420"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI425"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI421"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI422"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI423"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI424"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI430"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI338L"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI434"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI435"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI450"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI451"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI442"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI455"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI460"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI461"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI462"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI463"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI467"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI474"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI480"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI481"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI483"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI484"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI487"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI497"
+      }
+     ],
+     "label": "Upper-Level Lab #1"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BCHM464"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI331"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI332"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI330"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI333"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI334"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI335"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI337"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI338K"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI339J"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI353"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI454"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI363"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI338Q"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI374"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI379L"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI389L"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI390"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI391"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI392"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI393"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI399L"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI405"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI411"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI412"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI414"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI415"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI420"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI425"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI421"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI422"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI423"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI424"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI430"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI338L"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI434"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI435"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI440"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI441"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI450"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI451"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI442"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI455"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI460"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI461"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI462"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI463"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI467"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI474"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI480"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI481"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI483"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI484"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI487"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI497"
+      }
+     ],
+     "label": "Upper-Level Lab #2"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "biological-sciences-general-biology-basic-program",
+  "name": "Biological Sciences - General Biology: BSCI Basic Program",
+  "category": "major",
+  "program": "Biological-Sciences-General-Biology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI180"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI161"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI171"
+        }
+       ]
+      }
+     ],
+     "label": "Principles of Biology labs"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI160"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI170"
+      }
+     ],
+     "label": "Principles of Biology lectures"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI207",
+     "label": "Principles of Biology III"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI222",
+     "label": "Genetics"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "biological-sciences-general-biology-supporting-courses",
+  "name": "Biological Sciences - General Biology: BSCI Supporting Courses",
+  "category": "major",
+  "program": "Biological-Sciences-General-Biology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH135"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141"
+      }
+     ],
+     "label": "Discrete Math for Life Sciences or Calculus II"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH136"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      }
+     ],
+     "label": "Calculus for Life Sciences or Calculus I"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CHEM131"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM132"
+      }
+     ],
+     "label": "General Chemistry I with Lab"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM237"
+      }
+     ],
+     "label": "Organic Chemistry I with Lab"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM241"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM242"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM247"
+      }
+     ],
+     "label": "Organic Chemistry II with Lab"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM271"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM276"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM272"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM277"
+        }
+       ]
+      }
+     ],
+     "label": "General Chemistry Energetics with Bioanalytical Lab"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS131"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS161"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS141"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS331"
+      }
+     ],
+     "label": "Physics I"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS132"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS142"
+      }
+     ],
+     "label": "Physics II"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "biological-sciences-general-biology-advanced-program",
+  "name": "Biological Sciences - General Biology: GENB Advanced Program (27 cr.)",
+  "category": "major",
+  "program": "Biological-Sciences-General-Biology-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BCHM461"
+      },
+      {
+       "kind": "course",
+       "course_id": "BCHM463"
+      }
+     ],
+     "label": "Biochemistry OR Biochemistry of Physiology"
+    },
+    {
+     "kind": "text",
+     "text": "2) Quantitative Course (1 course). MATH240 would count, but the audit didn't list the other choices.",
+     "label": "Quantitative Course"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BCHM465",
+      "BSCI338O",
+      "BSCI339W",
+      "BSCI348D",
+      "BSCI348E",
+      "BSCI370",
+      "BSCI381",
+      "BSCI382",
+      "BSCI402",
+      "BSCI405",
+      "BSCI407",
+      "BSCI410",
+      "BSCI411",
+      "BSCI412",
+      "BSCI414",
+      "BSCI415",
+      "BSCI416",
+      "BSCI470",
+      "BSCI471",
+      "BSCI476",
+      "BSCI339J",
+      "BSCI338K",
+      "BSCI338R",
+      "BSCI339B"
+     ],
+     "n": 1,
+     "label": "Genetics & Evolution"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BCHM462"
+      },
+      {
+       "kind": "course",
+       "course_id": "BCHM464"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI331"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI332"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI342"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI343"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI353"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI355"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI357"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI404"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI406"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI413"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI417"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI420"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI421"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI422"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI424"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI430"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI431"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI432"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI433"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI434"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI436"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI437"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI439B"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI439D"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI439E"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI439G"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI439I"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI439J"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI439K"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI442"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI443"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI446"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI447"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI450"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI452"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI453"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI455"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI456"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI338A"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI338E"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI338G"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI338N"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI338O"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI338P"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI339D"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI339E"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI339F"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI339I"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI339Q"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI348J"
+      }
+     ],
+     "label": "Cell Biology, Development, Physiology"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BSCI333",
+      "BSCI334",
+      "BSCI337",
+      "BSCI338B",
+      "BSCI348M",
+      "BSCI360",
+      "BSCI361",
+      "BSCI362",
+      "BSCI363",
+      "BSCI364",
+      "BSCI366",
+      "BSCI373",
+      "BSCI390",
+      "BSCI392",
+      "BSCI394",
+      "BSCI400",
+      "BSCI401",
+      "BSCI403",
+      "BSCI426",
+      "BSCI439A",
+      "BSCI460",
+      "BSCI462",
+      "BSCI464",
+      "BSCI465",
+      "BSCI467",
+      "BSCI473",
+      "BSCI475",
+      "BSCI476",
+      "BSCI477",
+      "BSCI480",
+      "BSCI481",
+      "BSCI483",
+      "BSCI484",
+      "BSCI485",
+      "BSCI487",
+      "BSCI493",
+      "BSCI494",
+      "BSCI497",
+      "BSCI338W",
+      "BSCI338X",
+      "BSCI338Y",
+      "BSCI339A",
+      "BSCI339K",
+      "BSCI339L",
+      "BSCI339M",
+      "BSCI339N"
+     ],
+     "n": 1,
+     "label": "Ecology, Behavior, & Organismal"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "BSCI339V",
+      "BSCI332",
+      "BSCI339G",
+      "BSCI339P",
+      "BSCI339T",
+      "BSCI339X",
+      "BSCI348C",
+      "BSCI423",
+      "BSCI425",
+      "BSCI439C",
+      "BSCI451",
+      "BSCI454",
+      "BSCI338L",
+      "BSCI338Q",
+      "BSCI335",
+      "BSCI338V",
+      "BSCI339O",
+      "BSCI391",
+      "BSCI393",
+      "BSCI461",
+      "BSCI463",
+      "BSCI223",
+      "BSCI283",
+      "BSCI378H",
+      "BSCI398H",
+      "BSCI379G",
+      "BSCI379H",
+      "BSCI379M",
+      "BSCI379L",
+      "BSCI379P",
+      "BSCI389",
+      "BSCI389H",
+      "BSCI399",
+      "BSCI399H",
+      "BSCI389L",
+      "BSCI348A",
+      "BSCI348P",
+      "BSCI348R",
+      "BSCI349",
+      "BSCI399L",
+      "BCHM465",
+      "BSCI338O",
+      "BSCI339W",
+      "BSCI348D",
+      "BSCI348E",
+      "BSCI370",
+      "BSCI381",
+      "BSCI382",
+      "BSCI402",
+      "BSCI405",
+      "BSCI407",
+      "BSCI410",
+      "BSCI411",
+      "BSCI412",
+      "BSCI414",
+      "BSCI415",
+      "BSCI416",
+      "BSCI470",
+      "BSCI471",
+      "BSCI476",
+      "BSCI339J",
+      "BSCI338K",
+      "BSCI338R",
+      "BSCI339B",
+      "BSCI333",
+      "BSCI334",
+      "BSCI337",
+      "BSCI338B",
+      "BSCI348M",
+      "BSCI360",
+      "BSCI361",
+      "BSCI362",
+      "BSCI363",
+      "BSCI364",
+      "BSCI366",
+      "BSCI373",
+      "BSCI390",
+      "BSCI392",
+      "BSCI394",
+      "BSCI400",
+      "BSCI401",
+      "BSCI403",
+      "BSCI426",
+      "BSCI439A",
+      "BSCI460",
+      "BSCI462",
+      "BSCI464",
+      "BSCI465",
+      "BSCI467",
+      "BSCI473",
+      "BSCI475",
+      "BSCI477",
+      "BSCI480",
+      "BSCI481",
+      "BSCI483",
+      "BSCI484",
+      "BSCI485",
+      "BSCI487",
+      "BSCI493",
+      "BSCI494",
+      "BSCI497",
+      "BSCI338W",
+      "BSCI338X",
+      "BSCI338Y",
+      "BSCI339A",
+      "BSCI339K",
+      "BSCI339L",
+      "BSCI339M",
+      "BSCI339N"
+     ],
+     "credits": 12.0,
+     "label": "The rest of the requirement"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,224 @@
+[
+ {
+  "requirement_id": "turf-and-golf-course-management-common-requirements",
+  "name": "Turf and Golf Course Management: Common Requirements",
+  "category": "major",
+  "program": "Turf-and-Golf-Course-Management-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PLSC110"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC111"
+          }
+         ]
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "PLSC112"
+          },
+          {
+           "kind": "course",
+           "course_id": "PLSC113"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PLSC398"
+        },
+        {
+         "kind": "course",
+         "course_id": "PLSC460"
+        }
+       ]
+      }
+     ],
+     "label": "Plant Sciences"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH113"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH115"
+      }
+     ],
+     "label": "Math"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENGL101"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENGL393"
+      }
+     ],
+     "label": "English"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM132"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Chemistry"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENST200",
+     "label": "Environmental Science & Technology"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "turf-and-golf-course-management-turf-and-golf-course-mgt-requirements",
+  "name": "Turf and Golf Course Management: Turf and Golf Course Mgt Requirements",
+  "category": "major",
+  "program": "Turf-and-Golf-Course-Management-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "AGST275"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI160"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI170"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI180"
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI337"
+    },
+    {
+     "kind": "course",
+     "course_id": "COMM107"
+    },
+    {
+     "kind": "course",
+     "course_id": "PHYS121"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "INAG215"
+      },
+      {
+       "kind": "course",
+       "course_id": "INAG204"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "INAG235"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PLSC201"
+      },
+      {
+       "kind": "course",
+       "course_id": "PLSC206"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "PLSC205"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLSC389"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLSC401"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLSC402"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLSC420"
+    },
+    {
+     "kind": "course",
+     "course_id": "PLSC453"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

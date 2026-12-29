@@ -1,0 +1,177 @@
+[
+ {
+  "requirement_id": "criminology-and-criminal-justice-limited-enrollment-gateway-requirements",
+  "name": "Criminology and Criminal Justice (limited enrollment): CCJS Gateway Requirements (Must earn C- or higher)",
+  "category": "major",
+  "program": "Criminology-and-Criminal-Justice-limited-enrollment-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CCJS100",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "CCJS105",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete CCJS100 & 105"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH107",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH111",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT100",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH120",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH220",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH130",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete MATH107, MATH111 or STAT100 (MATH120, 220, 130, 140 may be substituted)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "criminology-and-criminal-justice-limited-enrollment-major-courses",
+  "name": "Criminology and Criminal Justice (limited enrollment): CCJS Major Courses (Must earn a C- or higher)",
+  "category": "major",
+  "program": "Criminology-and-Criminal-Justice-limited-enrollment-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "CCJS230",
+     "min_grade": "C-",
+     "label": "Complete CCJS230"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "CCJS200",
+      "BIOM301",
+      "BMGT230",
+      "ECON230",
+      "ECON321",
+      "EPIB315",
+      "QMMS251",
+      "QMMS451",
+      "GEOG306",
+      "GEOL351",
+      "GVPT422",
+      "INST314",
+      "JOUR405",
+      "PSYC200",
+      "SOCY201"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete Advanced Statistics"
+    },
+    {
+     "kind": "course",
+     "course_id": "CCJS300",
+     "min_grade": "C-",
+     "label": "Complete CCJS300"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "CCJS340",
+      "CCJS345",
+      "CCJS342"
+     ],
+     "n": 2,
+     "min_grade": "C-",
+     "label": "Complete 2 of the following: CCJS340, 342, 345"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "CCJS450",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "CCJS451",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "CCJS454",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete CCJS450 or 451 or 454"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "CCJS100-299",
+      "CCJS300-331",
+      "CCJS333-385",
+      "CCJS387-499"
+     ],
+     "n": 2,
+     "min_grade": "C-",
+     "label": "Complete 2 CCJS Courses of Choice at any level"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "CCJS4**"
+     ],
+     "n": 2,
+     "min_grade": "C-",
+     "label": "Complete 2 CCJS 400 level Courses of Choice"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,230 @@
+"""Every major from the uAchieve audits: the data loads, plans work, and the converter reads audits correctly.
+
+The audit below is made up. Real audits are never committed."""
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+import contract as c
+from pod2_requirements.from_uachieve import Audit, choose, named_in, parse_list
+from pod3_retrieval.courses import load_catalog_courses
+from pod3_retrieval.evidence import render_rule
+from pod3_retrieval.ids import RequirementMatcher
+from pod4_audit_plan.planner import Planner
+from pod4_audit_plan.uachieve_parser import PROGRAMS, parse_uachieve
+
+COURSES = load_catalog_courses()
+DATA = ROOT / "pod2_requirements" / "data"
+REQS = [c.Requirement.model_validate(r) for f in sorted(DATA.rglob("*.json")) for r in json.loads(f.read_text(encoding="utf-8"))]
+PLANNER = Planner(COURSES, REQS)
+MAJORS = sorted({tuple(e["programs"]) for e in PROGRAMS.values() if e["programs"]})
+
+
+def _plan(programs, planner=PLANNER):
+    return planner.generate(c.PlanRequest(profile=c.StudentProfile(programs=list(programs)),
+                                          start_term=202708, graduation_term=203105))
+
+
+def _ids(plan):
+    return [pc.course_id for s in plan.semesters for pc in s.courses]
+
+
+# ---- the data ----------------------------------------------------------------
+
+def test_every_program_code_has_rules():
+    have = {r.program for r in REQS}
+    assert len(PROGRAMS) >= 216 and len(MAJORS) >= 190
+    for code, e in PROGRAMS.items():
+        assert set(e["programs"]) <= have, (code, e)
+        assert e["programs"] or e["note"], code
+
+
+def test_no_student_details_in_the_rules():
+    for f in (DATA / "uachieve").rglob("*.json"):
+        text = f.read_text(encoding="utf-8")
+        assert not re.search(r"(?<!\d)\d{9}(?!\d)|HNUH\d|GPA:|JobQueue|@", text), f.name
+
+
+def test_generated_rules_start_unverified():
+    generated = [r for f in (DATA / "uachieve").rglob("*.json") for r in json.loads(f.read_text(encoding="utf-8"))]
+    assert len(generated) > 700 and not any(r["verified"] for r in generated)
+
+
+def test_every_major_plans_from_a_new_freshman():
+    for programs in MAJORS:
+        plan = _plan(programs)
+        assert len(_ids(plan)) >= 5, (programs, _ids(plan))
+        assert max(sum(p.credits for p in s.courses) + sum(g.credits for g in s.gen_eds) for s in plan.semesters) <= 18
+        codes = {i.code for i in plan.issues if i.severity == "error"}
+        assert codes <= {"REQUIREMENT_UNMET"}, (programs, [i.message for i in plan.issues if i.severity == "error"])
+
+
+def test_plans_meet_the_rules_code_can_read():
+    """Take the generated rules as verified: the plan the app makes has to satisfy them. The exceptions are
+    majors that need courses the catalog data doesn't have yet."""
+    def readable(rule):
+        return rule.kind not in ("text", "dynamic_ulc") and all(readable(ch) for ch in rule.children)
+    checked, unmet = 0, []
+    for programs in MAJORS:
+        mine = [r for r in REQS if r.program in programs]
+        reqs = [r.model_copy(update={"verified": True, "verified_on": "2026-12-28"}) for r in mine if readable(r.rule)]
+        planner = Planner(COURSES, reqs)
+        plan = _plan(programs, planner)
+        if any(i.course_id and ("isn't in the catalog data" in i.message or "couldn't be scheduled" in i.message)
+               for i in plan.issues):
+            continue
+        short = {i.requirement_id for i in plan.issues if "enough matching courses" in i.message}   # says so itself
+        checked += len(reqs)
+        unmet += [(programs[0], rid) for rid, st in plan.requirement_status.items() if st == "unsatisfied" and rid not in short]
+    assert checked > 300 and not unmet, unmet
+
+
+# ---- asking about a major ----------------------------------------------------
+
+def test_naming_a_major_finds_its_requirements():
+    m = RequirementMatcher.from_dir()
+    programs = {r.requirement_id: r.program for r in REQS}
+    for question, want in [("what are the requirements for the economics major", {"Economics-B-A-major", "Economics-B-S-major"}),
+                           ("mechanical engineering major requirements", {"Mechanical-Engineering-major"}),
+                           ("finance major", {"Finance-major"})]:
+        assert {programs[r] for r in m.match(question)} == want, question
+        assert len(m.match(question)) >= 4
+    assert not m.match("what do I need for physics")      # not the Physics major
+
+
+def test_audit_code_picks_the_major():
+    page = "Student, Fake\n{}\nPrepared On 01/01/2026 09:00 AM\nProgram Code {}\nCatalog Year Fall 2026\nuachieve\nFa25 ECON200 3.00 A X"
+    for code, want in [("2204S", ["Economics-B-S-major"]), ("0910F", ["Mechanical-Engineering-major"]),
+                       ("1701S", ["MATH-major", "MATH-statistics"]), ("0701F", ["CS-major", "CS-machine-learning"])]:
+        assert parse_uachieve(page.format("Any title", code)).programs == want
+    undesigned = parse_uachieve(page.format("Individualized", "49020"))
+    assert any("no set requirements" in n for n in undesigned.unreadable)
+
+
+# ---- the planner on the new rule shapes ----------------------------------------
+
+def _course(cid, prereq=None, credits=3):
+    return c.Course(course_id=cid, name=cid, dept_id=cid[:4], credits_min=credits, credits_max=credits,
+                    semesters_offered=[202708, 202801], prereq_tree=prereq or c.PrereqNode.no_prerequisites())
+
+
+def _req(rule, **k):
+    return c.Requirement(requirement_id=k.pop("id", "r"), name="R", category="major", program="X-major", rule=rule,
+                         source_url="https://example.edu", **k)
+
+
+def test_patterns():
+    pool = c.RuleNode(kind="pool", n=1, patterns=["PSYC4**", "ARTT33*", "CHIN201-206", "RUSS409+"])
+    yes = ["PSYC400", "PSYC489D", "ARTT330", "CHIN206", "RUSS409A"]
+    no = ["PSYC300", "ARTT340", "CHIN207", "RUSS410", "STAT400"]
+    assert all(c.pool_matches(pool, x) for x in yes) and not any(c.pool_matches(pool, x) for x in no)
+    assert "any 400-level PSYC" in render_rule(pool)[0]
+
+
+def test_courses_that_need_each_other_are_planned_together():
+    together = lambda other: c.PrereqNode(kind="course", course_id=other, concurrent_ok=True)
+    courses = [_course("CHEM276", together("CHEM277")), _course("CHEM277", together("CHEM276"), 2)]
+    rule = c.RuleNode(kind="all_of", children=[c.RuleNode(kind="course", course_id=x) for x in ("CHEM276", "CHEM277")])
+    plan = _plan(["X-major"], Planner(courses, [_req(rule)]))
+    assert [[p.course_id for p in s.courses] for s in plan.semesters] == [["CHEM276", "CHEM277"]]
+    assert not [i for i in plan.issues if i.severity == "error"]
+
+
+def test_a_plan_says_which_track_it_used():
+    track = lambda name, n: c.RuleNode(kind="all_of", label=name, children=[c.RuleNode(kind="pool", patterns=["COMM4**"], n=n)])
+    rule = c.RuleNode(kind="any_of", children=[track("Long track", 4), track("Short track", 2)])
+    plan = _plan(["X-major"], Planner([_course(f"COMM40{i}") for i in range(5)], [_req(rule)]))
+    assert len(_ids(plan)) == 2
+    assert any("Short track" in i.message for i in plan.issues)
+
+
+def test_first_year_looks_like_a_first_year():
+    for programs in (["Mechanical-Engineering-major"], ["Economics-B-S-major"], ["Psychology-B-A-major"], ["Finance-major"]):
+        plan = _plan(programs)
+        for s in plan.semesters[:2]:
+            assert not [p.course_id for p in s.courses if p.course_id[4] == "4"], (programs, s.label)
+        assert any("FSAW" in g.codes for s in plan.semesters[:2] for g in s.gen_eds), programs
+        ids = _ids(plan)
+        assert not ({"MATH113", "MATH115"} & set(ids) and "MATH140" in ids), ids
+
+
+def test_two_labs_means_two_labs():
+    labs = [c.RuleNode(kind="any_of", children=[c.RuleNode(kind="course", course_id=x) for x in ("BSCI330", "BSCI333", "BSCI337")])
+            for _ in range(2)]
+    plan = _plan(["X-major"], Planner([_course(x) for x in ("BSCI330", "BSCI333", "BSCI337")],
+                                      [_req(c.RuleNode(kind="all_of", children=labs))]))
+    assert len(_ids(plan)) == 2
+
+
+# ---- reading an audit ----------------------------------------------------------
+
+def C(cid, required=False):
+    return ("course", cid, required)
+
+
+def _op(x):
+    return ("op", x)
+
+
+def test_lists():
+    atoms = lambda *t: parse_list(list(t), None)[0]
+    course = lambda x: {"kind": "course", "course_id": x}
+    # "180 OR 161 (AND) 160": either lab, and the lecture
+    assert atoms(C("BSCI180"), _op("OR"), C("BSCI161"), _op("(AND)"), C("BSCI160")) == [
+        {"kind": "all_of", "children": [{"kind": "any_of", "children": [course("BSCI180"), course("BSCI161")]}, course("BSCI160")]}]
+    # "331 & 332 (OR) 330, 410": two things to choose from
+    first, second = atoms(C("BSCI331"), _op("&"), C("BSCI332"), _op("(OR)"), C("BSCI330"), _op(","), C("BSCI410"))
+    assert first["kind"] == "any_of" and first["children"][0]["kind"] == "all_of" and second == course("BSCI410")
+    assert len(atoms(C("ECON200"), C("AREC240"))) == 2                       # a space separates
+    assert atoms(C("CHIN201"), _op("TO"), C("CHIN206"))[0]["patterns"] == ["CHIN201-206"]
+    assert atoms(C("COMM304"), _op("OR"), ("gone", "398M(Fa20)")) == [course("COMM304")]
+
+
+def test_choosing():
+    atoms, required, _, _ = parse_list([("label", "REQUIRED"), C("COMM302", True), ("label", "CHOOSE ONE"), C("COMM201"),
+                                        _op(","), C("COMM301")], "C-")
+    rule, problem = choose(atoms, required, 2, 6, "C-", [], lambda a: 3)
+    assert problem is None and rule["kind"] == "all_of" and rule["children"][0]["course_id"] == "COMM302"
+    assert rule["children"][1]["kind"] == "any_of"
+    rule, _ = choose(parse_list([C("GLBC200"), _op(","), C("GLBC360")], None)[0], [], 0, 6, None, [], lambda a: 3)
+    assert rule["kind"] == "all_of"                                          # 6 credits from two 3-credit courses
+
+
+def test_titles():
+    assert named_in("MATH120, 136 or 140 with a grade of C- or higher") == ["MATH120", "MATH136", "MATH140"]
+    assert named_in("Complete 3 ECON 400 Level Approved Courses") == []
+
+
+AUDIT = """<!-- {"college": "TEST", "program": "Testing - 9999Z", "value": "9999Z"} -->
+<div id="audit" dprog="9999Z" catlyt="202701">
+ <div class="requirement category_Major" rname="T-BASE" rqdsubreq="3" rqdhours="0">
+  <div class="reqTitle">Basics (Minimum grade of C-)</div>
+  <div class="subrequirement" pseudo="A-1" rqdsubreq="1" rqdhours="0"><span class="status Status_OK"></span>
+   <span class="subreqNumber">1)</span><span class="subreqTitle">Calculus</span>
+   <table class="completed"><tr class="takenCourse"><td class="course">MATH 140</td></tr></table></div>
+  <div class="subrequirement" pseudo="A-2" rqdsubreq="1" rqdhours="0"><span class="status Status_NONE"></span>
+   <span class="subreqNumber">2)</span><span class="subreqTitle">Economics</span>
+   <div class="selectcourses"><span class="fromcourselist"><span class="course" department="ECON" number="200">ECON 200</span></span></div></div>
+  <div class="subrequirement" pseudo="A-3" rqdsubreq="1" rqdhours="0"><span class="status Status_NO"></span>
+   <span class="subreqNumber">OR)</span><span class="subreqTitle"></span>
+   <div class="selectcourses"><span class="fromcourselist"><span class="course" department="AREC" number="250">AREC 250</span></span></div></div>
+  <div class="subrequirement" pseudo="A-4" rqdsubreq="2" rqdhours="0"><span class="status Status_NO"></span>
+   <span class="subreqNumber">3)</span><span class="subreqTitle">Electives</span>
+   <div class="selectcourses"><span class="fromcourselist"><span class="course" department="ECON" number="4**">ECON 4 xx</span></span></div></div>
+ </div>
+ <div class="requirement category_Gen_Education" rname="GENED"><div class="reqTitle">Gen Ed</div></div>
+</div>"""
+
+
+def test_a_whole_audit():
+    a = Audit(AUDIT, {})
+    (rec,) = a.requirements()                                                # Gen Eds are handled elsewhere
+    rule = c.RuleNode.model_validate(rec["rule"])
+    calc, econ, electives = rule.children
+    assert calc.children[0].course_id == "MATH140" and calc.children[1].kind == "text"   # known to count, not the only choice
+    assert any("MATH140" in gap for _, gap in a.gaps)
+    assert {ch.course_id for ch in econ.children} == {"ECON200", "AREC250"}  # OR) belongs to the part before it
+    assert electives.patterns == ["ECON4**"] and electives.n == 2 and electives.min_grade == "C-"

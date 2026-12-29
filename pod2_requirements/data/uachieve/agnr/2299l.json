@@ -1,0 +1,300 @@
+[
+ {
+  "requirement_id": "ensp-soil-water-and-land-resources-soil-water-and-land-resources-core",
+  "name": "ENSP - Soil, Water, and Land Resources: Soil, Water and Land Resources Core Requirements",
+  "category": "major",
+  "program": "ENSP-Soil-Water-and-Land-Resources-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENSP101"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP102"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENSP400"
+      }
+     ],
+     "label": "ENSP"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENSP305",
+      "ENSP306",
+      "ENSP330",
+      "ENSP340",
+      "ENSP342",
+      "ENSP350",
+      "ENSP370"
+     ],
+     "n": 1,
+     "label": "Applied Science and Policy"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH136"
+      }
+     ],
+     "label": "Calculus"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BIOM301"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG306"
+      }
+     ],
+     "label": "Statistics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ENST200"
+      },
+      {
+       "kind": "n_of",
+       "n": 3,
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM131"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM132"
+          }
+         ]
+        },
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "any_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "BSCI180"
+            },
+            {
+             "kind": "course",
+             "course_id": "BSCI161"
+            }
+           ]
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI160"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI106"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "all_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "GEOG201"
+            },
+            {
+             "kind": "course",
+             "course_id": "GEOG211"
+            }
+           ]
+          },
+          {
+           "kind": "all_of",
+           "children": [
+            {
+             "kind": "course",
+             "course_id": "GEOL100"
+            },
+            {
+             "kind": "course",
+             "course_id": "GEOL110"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "label": "All 4 courses below"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "AREC240"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC241"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG130"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG140"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG202"
+      }
+     ],
+     "label": "Choose 1 course from 2 categories below"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-soil-water-and-land-resources-soil-water-and-land-resources-requirements",
+  "name": "ENSP - Soil, Water, and Land Resources: Soil, Water, and Land Resources Requirements",
+  "category": "major",
+  "program": "ENSP-Soil-Water-and-Land-Resources-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOG372"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL340"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOG340"
+        }
+       ]
+      }
+     ],
+     "label": "Complete 2 courses from the following"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GEOL451"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOL452"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENST417"
+      }
+     ],
+     "label": "Select 1 from"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENST308",
+      "ENST415",
+      "ENST423",
+      "ENST413"
+     ],
+     "n": 2,
+     "label": "Skill Development"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "ENST411",
+      "ENST414",
+      "ENST417",
+      "ENST421",
+      "ENST422"
+     ],
+     "n": 2,
+     "label": "Depth"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "ensp-soil-water-and-land-resources-soil-water-and-land-resources-restricted",
+  "name": "ENSP - Soil, Water, and Land Resources: Soil, Water, and Land Resources Restricted Electives",
+  "category": "major",
+  "program": "ENSP-Soil-Water-and-Land-Resources-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ENST430",
+    "ENST440",
+    "ENST450",
+    "ENST451",
+    "GEOG345",
+    "GEOG373",
+    "GEOG475",
+    "GEOG472",
+    "GEOG473",
+    "ENSP386",
+    "ENCE315"
+   ],
+   "n": 3,
+   "label": "Choose from the following"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

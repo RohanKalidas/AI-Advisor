@@ -1,0 +1,183 @@
+[
+ {
+  "requirement_id": "economics-b-s-foundation-requirements",
+  "name": "Economics - B.S.: ECON Foundation Requirements (BS) Must earn a C- or higher and an overall GPA of 2.00",
+  "category": "major",
+  "program": "Economics-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ECON200",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON201",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete ECON200 and ECON201"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH140",
+     "min_grade": "C-",
+     "label": "Complete MATH140"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ECON300",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH241",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "any statistics course"
+        }
+       ]
+      }
+     ],
+     "label": "Complete ECON300 (or MATH241 plus any statistics course)"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ECON321",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT401",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete ECON321 or STAT401"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ECON325",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON326",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete ECON325 and ECON326"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "economics-b-s-econometrics-requirement",
+  "name": "Economics - B.S.: ECON Econometrics Requirement Must earn a C- or higher and an overall GPA of 2.00",
+  "category": "major",
+  "program": "Economics-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "ECON422",
+   "min_grade": "C-",
+   "label": "Complete ECON422"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "economics-b-s-courses-of-choice",
+  "name": "Economics - B.S.: ECON Courses of Choice (BS) Must earn a C- or higher and an overall GPA of 2.00",
+  "category": "major",
+  "program": "Economics-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "ECON401",
+    "ECON406",
+    "ECON407",
+    "ECON410",
+    "ECON412",
+    "ECON414",
+    "ECON415",
+    "ECON416",
+    "ECON417",
+    "ECON423",
+    "ECON427",
+    "ECON432",
+    "ECON433",
+    "ECON434",
+    "ECON435",
+    "ECON442",
+    "ECON454",
+    "ECON460",
+    "ECON465",
+    "ECON470",
+    "ECON498"
+   ],
+   "n": 3,
+   "min_grade": "C-",
+   "label": "Complete 3 ECON BS 400 Level Approved Courses of Choice"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "economics-b-s-bs-or-ba-courses-of-choice",
+  "name": "Economics - B.S.: ECON BS or BA Courses of Choice",
+  "category": "major",
+  "program": "Economics-B-S-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "ECON4**"
+     ],
+     "n": 1,
+     "label": "Complete 1 ECON BS or BA 400 Level Approved Course of Choice"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "ECON4**",
+      "ECON3**"
+     ],
+     "n": 1,
+     "label": "Complete 1 BS or BA ECON 300 or 400 Level Approved Course of Choice"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

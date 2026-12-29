@@ -1,0 +1,389 @@
+[
+ {
+  "requirement_id": "finance-smith-school-of-business-requirements",
+  "name": "Finance: Smith School of Business Requirements",
+  "category": "major",
+  "program": "Finance-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "finance-lower-level-core",
+  "name": "Finance: BMGT- Lower Level Core",
+  "category": "major",
+  "program": "Finance-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH130"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH136"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      }
+     ],
+     "label": "Math Requirement"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT110",
+     "label": "Business Value Chain"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BMGT220"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT221"
+      }
+     ],
+     "label": "Principles of Accounting I & II"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BMGT230"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT231"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON230"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON321"
+      },
+      {
+       "kind": "course",
+       "course_id": "BIOM301"
+      },
+      {
+       "kind": "course",
+       "course_id": "CCJS200"
+      },
+      {
+       "kind": "course",
+       "course_id": "GEOG306"
+      },
+      {
+       "kind": "course",
+       "course_id": "INST314"
+      },
+      {
+       "kind": "course",
+       "course_id": "PSYC200"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT400"
+      },
+      {
+       "kind": "course",
+       "course_id": "STAT420"
+      },
+      {
+       "kind": "course",
+       "course_id": "BIOE372"
+      },
+      {
+       "kind": "course",
+       "course_id": "DATA400"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE324"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENME392"
+      }
+     ],
+     "label": "Business Statistics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ECON200"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON201"
+      }
+     ],
+     "label": "Priciples of Micro-Economics Priciples of Macro-Economics"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "COMM107",
+      "ARCH403",
+      "BSST340",
+      "COMM107A",
+      "COMM107B",
+      "COMM107C",
+      "COMM200",
+      "CPBE225",
+      "HLTH420",
+      "INAG110",
+      "INAG110S",
+      "JOUR130",
+      "LARC330",
+      "THET285"
+     ],
+     "n": 1,
+     "label": "Public Speaking OR any GenEd Oral Communication"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "finance-upper-level-core",
+  "name": "Finance: BMGT- Upper Level Core",
+  "category": "major",
+  "program": "Finance-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "BMGT301"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT340"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT350"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT364"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT367"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT380"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT495"
+    }
+   ],
+   "label": "Complete the following Upper Level Courses"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "finance-finance-economics-requirements",
+  "name": "Finance: BMGT- Finance Economics Requirements",
+  "category": "major",
+  "program": "Finance-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ECON330"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT341"
+    }
+   ],
+   "label": "ECON330 Money and Banking or BMGT341"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "finance-finance-major-courses",
+  "name": "Finance: Finance Major Courses",
+  "category": "major",
+  "program": "Finance-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "BMGT343",
+     "label": "Investments"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT440",
+     "label": "Advanced Financial Management"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BMGT310"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT313"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT332"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT394H"
+      },
+      {
+       "kind": "course",
+       "course_id": "BMGT430"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON423"
+      }
+     ],
+     "label": "Choose from the following"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "n_of",
+       "n": 4,
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BMGT342"
+        },
+        {
+         "kind": "course",
+         "course_id": "BMGT347"
+        },
+        {
+         "kind": "course",
+         "course_id": "BMGT441"
+        },
+        {
+         "kind": "course",
+         "course_id": "BMGT442"
+        },
+        {
+         "kind": "course",
+         "course_id": "BMGT443"
+        },
+        {
+         "kind": "course",
+         "course_id": "BMGT444"
+        },
+        {
+         "kind": "course",
+         "course_id": "BMGT445"
+        },
+        {
+         "kind": "course",
+         "course_id": "BMGT446"
+        },
+        {
+         "kind": "course",
+         "course_id": "BMGT447"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BMGT349"
+          },
+          {
+           "kind": "course",
+           "course_id": "BMGT448"
+          },
+          {
+           "kind": "course",
+           "course_id": "BMGT449"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "ECON305"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON325"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON306"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON326"
+          },
+          {
+           "kind": "course",
+           "course_id": "AREC326"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Complete a total of 4 courses from the list below: NOTE: If taking BMGT349, 448, or 449 only 1 can apply."
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

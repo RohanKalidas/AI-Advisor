@@ -1,0 +1,340 @@
+[
+ {
+  "requirement_id": "psychology-b-a-credit-requirement",
+  "name": "Psychology - B.A.: PSYC Credit Requirement",
+  "category": "major",
+  "program": "Psychology-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "PSYC***"
+   ],
+   "exclude": [
+    "PSYC123",
+    "PSYC303",
+    "PSYC309G",
+    "PSYC309P",
+    "PSYC309R",
+    "PSYC389",
+    "PSYC409",
+    "PSYC468H",
+    "PSYC469H",
+    "PSYC478",
+    "PSYC479",
+    "PSYC498H",
+    "PSYC499H"
+   ],
+   "credits": 35.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "psychology-b-a-gateway-courses",
+  "name": "Psychology - B.A.: PSYC Gateway Courses",
+  "category": "major",
+  "program": "Psychology-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PSYC100",
+       "min_grade": "B-",
+       "label": "PSYC100 with a grade of B- or higher (If AP/IB PSYC 100, then PSYC221 with B- or higher)"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PSYC100"
+        },
+        {
+         "kind": "course",
+         "course_id": "PSYC221"
+        }
+       ],
+       "label": "AP Option"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI170",
+     "min_grade": "C-",
+     "label": "Complete BSCI170 with a grade of C- or higher."
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH120",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH136",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "MATH120, 136 or 140 with a grade of C- or higher"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "psychology-b-a-methods-requirement",
+  "name": "Psychology - B.A.: PSYC Methods Requirement (Must earn C- or higher)",
+  "category": "major",
+  "program": "Psychology-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "PSYC300",
+     "min_grade": "C-"
+    },
+    {
+     "kind": "course",
+     "course_id": "PSYC200",
+     "min_grade": "C-"
+    }
+   ],
+   "label": "Complete PSYC200 & PSYC300"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "psychology-b-a-thematic-courses",
+  "name": "Psychology - B.A.: PSYC Thematic Courses (Must earn C- or higher)",
+  "category": "major",
+  "program": "Psychology-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "include": [
+      "NEUR200",
+      "PSYC202",
+      "PSYC206",
+      "PSYC207",
+      "PSYC301",
+      "PSYC302",
+      "PSYC304",
+      "PSYC307",
+      "PSYC310",
+      "PSYC341",
+      "PSYC355",
+      "PSYC401",
+      "PSYC402",
+      "PSYC403",
+      "PSYC404",
+      "PSYC406",
+      "PSYC407",
+      "PSYC410",
+      "PSYC411",
+      "PSYC413",
+      "PSYC414",
+      "PSYC417",
+      "PSYC431",
+      "PSYC440",
+      "PSYC442",
+      "PSYC443",
+      "PSYC455",
+      "PSYC489D",
+      "PSYC489G",
+      "PSYC489R",
+      "PSYC489V",
+      "PSYC489X"
+     ],
+     "n": 2,
+     "min_grade": "C-",
+     "label": "PSYC Theme I: Mind, Brain & Behavior courses Complete 2"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "PSYC210",
+      "PSYC234",
+      "PSYC235",
+      "PSYC262",
+      "PSYC289D",
+      "PSYC309Z",
+      "PSYC318D",
+      "PSYC330",
+      "PSYC332",
+      "PSYC336",
+      "PSYC337",
+      "PSYC344",
+      "PSYC346",
+      "PSYC353",
+      "PSYC381",
+      "PSYC391",
+      "PSYC425",
+      "PSYC432",
+      "PSYC433",
+      "PSYC434",
+      "PSYC435",
+      "PSYC436",
+      "PSYC437",
+      "PSYC438F",
+      "PSYC444",
+      "PSYC445",
+      "PSYC457",
+      "PSYC459A",
+      "PSYC489A",
+      "PSYC489E",
+      "PSYC489W",
+      "PSYC489Q",
+      "PSYC489U",
+      "PSYC498W",
+      "PSYC489Z"
+     ],
+     "n": 2,
+     "min_grade": "C-",
+     "label": "PSYC Theme II: Mental Health and Interventions courses Complete 2"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "PSYC221",
+      "PSYC232",
+      "PSYC237",
+      "PSYC289E",
+      "PSYC309D",
+      "PSYC309J",
+      "PSYC334",
+      "PSYC354",
+      "PSYC356",
+      "PSYC357",
+      "PSYC361",
+      "PSYC362",
+      "PSYC416",
+      "PSYC420",
+      "PSYC424",
+      "PSYC426",
+      "PSYC447",
+      "PSYC450",
+      "PSYC451",
+      "PSYC452",
+      "PSYC456",
+      "PSYC460",
+      "PSYC463",
+      "PSYC464",
+      "PSYC465",
+      "PSYC489B",
+      "PSYC489C",
+      "PSYC489F",
+      "PSYC489I",
+      "PSYC489J",
+      "PSYC489K",
+      "PSYC489P",
+      "PSYC489T",
+      "PSYC489Y"
+     ],
+     "n": 2,
+     "min_grade": "C-",
+     "label": "PSYC Theme III: Social, Developmental and Organizational Processes courses Complete 2"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "PSYC232",
+      "PSYC262",
+      "PSYC319",
+      "PSYC336",
+      "PSYC354",
+      "PSYC391",
+      "PSYC447",
+      "PSYC489E",
+      "PSYC489F",
+      "PSYC489Q",
+      "PSYC489Z"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Multicultural Course"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "psychology-b-a-400-level-requirements",
+  "name": "Psychology - B.A.: PSYC 400 Level Requirements (Must earn C- or higher)",
+  "category": "major",
+  "program": "Psychology-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "pool",
+       "patterns": [
+        "PSYC4**"
+       ],
+       "exclude": [
+        "PSCY478",
+        "PSCY479"
+       ],
+       "n": 2,
+       "min_grade": "C-"
+      },
+      {
+       "kind": "text",
+       "text": "Complete 2 400-level non-lab PSYC courses (may overlap with Thematic courses) Restricted: PSCY478, 479"
+      }
+     ]
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "PSYC401",
+      "PSYC407",
+      "PSYC410",
+      "PSYC417",
+      "PSYC420",
+      "PSYC433",
+      "PSYC440",
+      "PSYC450",
+      "PSYC456",
+      "PSYC459A"
+     ],
+     "n": 1,
+     "min_grade": "C-",
+     "label": "Complete 1 PSYC 400-level lab course"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

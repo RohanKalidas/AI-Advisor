@@ -1,0 +1,258 @@
+[
+ {
+  "requirement_id": "global-and-foreign-policy-global-and-foreign-policy-upper-level",
+  "name": "Global and Foreign Policy: Global and Foreign Policy Upper Level Credit Check",
+  "category": "major",
+  "program": "Global-and-Foreign-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "At least 15 credits must be taken at the 300-level or higher (15 credits)",
+   "label": "At least 15 credits must be taken at the 300-level or higher"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "global-and-foreign-policy-global-and-foreign-policy-benchmark",
+  "name": "Global and Foreign Policy: Global and Foreign Policy Benchmark",
+  "category": "major",
+  "program": "Global-and-Foreign-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "GFPL100",
+     "label": "Foundations"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GFPL200",
+      "PLCY200"
+     ],
+     "credits": 3.0,
+     "label": "Policy Research Methods"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "global-and-foreign-policy-global-and-foreign-policy-core-requirements",
+  "name": "Global and Foreign Policy: Global and Foreign Policy Core Requirements",
+  "category": "major",
+  "program": "Global-and-Foreign-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GFPL102"
+      },
+      {
+       "kind": "course",
+       "course_id": "GFPL203"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC345"
+      }
+     ],
+     "label": "Required Courses"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "GFPL302",
+      "SLLC200"
+     ],
+     "credits": 3.0,
+     "label": "Global Identities & Movements"
+    },
+    {
+     "kind": "text",
+     "text": "Global Historical Foundations Choose from list of approved options, speak to advisor. (3 credits)",
+     "label": "Global Historical Foundations Choose from list of approved options, speak to advisor."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "global-and-foreign-policy-major-statistical-analysis-requirements",
+  "name": "Global and Foreign Policy: GFPL Major Statistical Analysis Requirements",
+  "category": "major",
+  "program": "Global-and-Foreign-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT100"
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Introductory Statistics"
+    },
+    {
+     "kind": "pool",
+     "include": [
+      "PLCY304"
+     ],
+     "credits": 3.0,
+     "label": "Applied Statistics in Policy"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "global-and-foreign-policy-major-policy-experiential-learning-requirement",
+  "name": "Global and Foreign Policy: GFPL Major Policy Experiential Learning Requirement",
+  "category": "major",
+  "program": "Global-and-Foreign-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "GFPL309",
+    "GFPL400",
+    "PLCY309",
+    "PLCY400"
+   ],
+   "credits": 3.0
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "global-and-foreign-policy-major-world-language-requirement",
+  "name": "Global and Foreign Policy: GFPL Major World Language Requirement",
+  "category": "major",
+  "program": "Global-and-Foreign-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "World Language Intermediate Low proficiency required Transfer credit not allowed A minimum of 6 credits in one language are required (6 credits)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "global-and-foreign-policy-choose-one-track",
+  "name": "Global and Foreign Policy: Choose one track",
+  "category": "major",
+  "program": "Global-and-Foreign-Policy-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "label": "GFPL Major Track 1: Security, Conflict, and Diplomacy",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GFPL371",
+         "label": "Anchor Course"
+        },
+        {
+         "kind": "text",
+         "text": "Security, Conflict, and Diplomacy Elective Courses click here (recommend at least 1 track elective at the 300 level or higher) (6 credits)"
+        },
+        {
+         "kind": "text",
+         "text": "Additional required GFPL Major Electives (from SCD track or any other GFPL Major track) (6 credits)",
+         "label": "Additional required GFPL Major Electives (from SCD track or any other GFPL Major track)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "GFPL Major Track 2: Human Security and Migration",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GFPL372",
+         "label": "Anchor Course"
+        },
+        {
+         "kind": "text",
+         "text": "Human Security and Migration Track Electives click here (recommend at least 1 track elective at the 300 level or higher) (6 credits)"
+        },
+        {
+         "kind": "text",
+         "text": "Additional required GFPL Major Electives (from HSM track or any other GFPL Major track) (6 credits)",
+         "label": "Additional required GFPL Major Electives (from HSM track or any other GFPL Major track)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "GFPL Major Track 3: Development & Sustainability",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "pool",
+         "include": [
+          "AGNR301",
+          "PLCY301"
+         ],
+         "credits": 3.0,
+         "label": "Anchor Course"
+        },
+        {
+         "kind": "text",
+         "text": "Development & Sustainability Track Electives click here (recommend at least 1 track elective at the 300 level or higher) (6 credits)"
+        },
+        {
+         "kind": "text",
+         "text": "Additional required GFPL Major Electives (from D&S track or any other GFPL Major track) (6 credits)",
+         "label": "Additional required GFPL Major Electives (from D&S track or any other GFPL Major track)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

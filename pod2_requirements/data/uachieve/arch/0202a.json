@@ -1,0 +1,123 @@
+[
+ {
+  "requirement_id": "architecture-b-a-major-courses",
+  "name": "Architecture - B.A.: ARCH Major Courses",
+  "category": "major",
+  "program": "Architecture-B-A-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS121"
+      }
+     ],
+     "label": "Math & Physics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ARCH170"
+        },
+        {
+         "kind": "course",
+         "course_id": "ARCH171"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ARCH200"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARCH300"
+      }
+     ],
+     "label": "Design Thinking and Making"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ARCH225"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARCH226"
+      }
+     ],
+     "label": "History"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ARCH400"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARCH408"
+      }
+     ],
+     "label": "Studio"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ARCH462"
+      },
+      {
+       "kind": "course",
+       "course_id": "ARCH463"
+      }
+     ],
+     "label": "Structure"
+    },
+    {
+     "kind": "course",
+     "course_id": "ARCH201",
+     "label": "ARCH201"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "ARCH3**",
+      "ARCH4**"
+     ],
+     "credits": 30.0,
+     "label": "30 credits of of either 300 or 400-level courses."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

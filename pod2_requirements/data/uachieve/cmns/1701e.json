@@ -1,0 +1,570 @@
+[
+ {
+  "requirement_id": "mathematics-secondary-education-track-mathematics-seven-400-level-courses",
+  "name": "Mathematics - Secondary Education Track: Mathematics - Seven 400 level courses",
+  "category": "major",
+  "program": "Mathematics-Secondary-Education-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "pool",
+     "patterns": [
+      "MATH4**",
+      "AMSC4**",
+      "STAT4**"
+     ],
+     "exclude": [
+      "AMSC462",
+      "MATH400",
+      "MATH461",
+      "MATH478",
+      "MATH480",
+      "MATH481",
+      "MATH482",
+      "MATH483",
+      "MATH484",
+      "STAT464"
+     ],
+     "n": 7
+    },
+    {
+     "kind": "text",
+     "text": "Students must complete a minimum of seven 400 Level courses. MATH/AMSC/STAT courses at 400 level or higher (but cannot include MATH400, 461, 478, 480-484, STAT464 or AMSC462)"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "mathematics-secondary-education-track-lower-level-math-block-1-or",
+  "name": "Mathematics - Secondary Education Track: Lower level math: Block 1 or Block 2",
+  "category": "major",
+  "program": "Mathematics-Secondary-Education-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "label": "MATH: Secondary Education - Lower Level Block 1",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH140"
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH141"
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH240"
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH241"
+          },
+          {
+           "kind": "text",
+           "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH310"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH246"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH341"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH401"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH420"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH452"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH462"
+          },
+          {
+           "kind": "course",
+           "course_id": "AMSC460"
+          }
+         ]
+        }
+       ],
+       "label": "BLOCK I"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "label": "MATH: Secondary Education - Lower Level Block 2",
+     "children": [
+      {
+       "kind": "n_of",
+       "n": 5,
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH141"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH310"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH340"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH341"
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH246"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH341"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH401"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH420"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH452"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH462"
+          },
+          {
+           "kind": "course",
+           "course_id": "AMSC460"
+          },
+          {
+           "kind": "course",
+           "course_id": "CNSC460"
+          },
+          {
+           "kind": "course",
+           "course_id": "AMSC466"
+          },
+          {
+           "kind": "course",
+           "course_id": "CMSC466"
+          }
+         ]
+        }
+       ],
+       "label": "BLOCK II"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mathematics-secondary-education-track-secondary-education-upper-level-requirements",
+  "name": "Mathematics - Secondary Education Track: MATH: Secondary Education - Upper Level Requirements",
+  "category": "major",
+  "program": "Mathematics-Secondary-Education-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH402"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH403"
+      }
+     ],
+     "label": "Complete Upper Level MATH courses"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH410",
+     "label": "MATH410"
+    },
+    {
+     "kind": "course",
+     "course_id": "MATH430",
+     "label": "MATH430"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH406"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH445"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH446"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH456"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH475"
+      }
+     ],
+     "label": "Select 1 MATH course from the list below"
+    },
+    {
+     "kind": "text",
+     "text": "Complete Upper Level STAT course (1 course). STAT400 would count, but the audit didn't list the other choices.",
+     "label": "Complete Upper Level STAT course"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "AMSC4**",
+      "MATH4**",
+      "STAT4**"
+     ],
+     "include": [
+      "DATA400"
+     ],
+     "n": 2,
+     "label": "Select 2 400-level courses in AMSC, MATH, or STAT"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mathematics-secondary-education-track-mathematics-computer-science-req",
+  "name": "Mathematics - Secondary Education Track: Mathematics - Computer Science Req",
+  "category": "major",
+  "program": "Mathematics-Secondary-Education-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "CMSC131",
+    "AOSC247",
+    "BIOE241",
+    "CMSC106",
+    "CMSC132",
+    "ENAE202",
+    "ENEE150",
+    "ENMA165",
+    "ENME202",
+    "ENME351",
+    "ENME489I",
+    "PHYS265"
+   ],
+   "n": 1,
+   "min_grade": "C-",
+   "label": "Complete 1 course from the following list with grade of C- or higher."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mathematics-secondary-education-track-secondary-educ-supporting-sequence-requirement",
+  "name": "Mathematics - Secondary Education Track: MATH: Secondary Educ Supporting Sequence Requirement",
+  "category": "major",
+  "program": "Mathematics-Secondary-Education-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "any_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "AOSC200",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "AOSC201",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "pool",
+       "patterns": [
+        "AOSC4**"
+       ],
+       "n": 1,
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Complete 1 of the 2 course Supporting Sequences with grades of C- or higher. AOSC"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "ASTR130"
+      },
+      {
+       "kind": "course",
+       "course_id": "ASTR131"
+      }
+     ],
+     "label": "ASTR"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BSCI160"
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI170"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI180"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI161"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI171"
+        }
+       ]
+      }
+     ],
+     "label": "BSCI"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM131"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM132"
+          }
+         ]
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM231"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM232"
+        }
+       ]
+      }
+     ],
+     "label": "CHEM"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL100"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL110"
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "GEOL322"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL340"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL341"
+        },
+        {
+         "kind": "course",
+         "course_id": "GEOL375"
+        }
+       ]
+      }
+     ],
+     "label": "GEOL"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261"
+        }
+       ]
+      }
+     ],
+     "label": "PHYS"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "mathematics-secondary-education-track-secondary-education-educ-courses",
+  "name": "Mathematics - Secondary Education Track: MATH: Secondary Education-EDUC Courses",
+  "category": "major",
+  "program": "Mathematics-Secondary-Education-Track-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "TLPL478D"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL489D"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL477"
+    }
+   ],
+   "label": "Complete TLPL478D, TLPL489D & TLPL488B"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "requirement_id": "technology-and-information-design-benchmark-requirement-i-and-ii",
+  "name": "Technology and Information Design: Benchmark Requirement I and II",
+  "category": "major",
+  "program": "Technology-and-Information-Design-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "INST104",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "INST126",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "IDEA201",
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT100"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "INST201"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY105"
+      }
+     ]
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "technology-and-information-design-major-core-courses",
+  "name": "Technology and Information Design: Major Core Courses",
+  "category": "major",
+  "program": "Technology-and-Information-Design-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "INST204"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST367"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST380"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST406"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST454"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST466"
+    },
+    {
+     "kind": "course",
+     "course_id": "INST491"
+    }
+   ],
+   "label": "Must complete the 7 courses below"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "technology-and-information-design-major-electives",
+  "name": "Technology and Information Design: Major Electives",
+  "category": "major",
+  "program": "Technology-and-Information-Design-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "Complte 18 credits of Electives (18 credits)",
+   "label": "Complte 18 credits of Electives"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

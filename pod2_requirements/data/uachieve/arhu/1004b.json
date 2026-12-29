@@ -1,0 +1,274 @@
+[
+ {
+  "requirement_id": "music-composition-freshman-orientation-requirement",
+  "name": "Music Composition: ARHU Freshman Orientation Requirement",
+  "category": "major",
+  "program": "Music-Composition-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-composition-music-composition-major-performance-area",
+  "name": "Music Composition: Music Composition Major Performance Area",
+  "category": "major",
+  "program": "Music-Composition-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSP109",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP110",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP207",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP208",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSP119T",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP120T",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP217T",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP218T",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP315T",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP316T",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSP419T",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSP420T",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "pool",
+       "include": [
+        "MUSC229A",
+        "MUSC229D",
+        "MUSC229E",
+        "MUSC229J",
+        "MUSC229R",
+        "MUSC229U",
+        "MUSC229V",
+        "MUSC229Z",
+        "MUSC329A",
+        "MUSC329B",
+        "MUSC329E",
+        "MUSC329M",
+        "MUSC329O",
+        "MUSC329W"
+       ],
+       "n": 8,
+       "min_grade": "C-"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 34 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-composition-music-composition-major-academic-area",
+  "name": "Music Composition: Music Composition Major Academic Area",
+  "category": "major",
+  "program": "Music-Composition-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSC102",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSC103",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSC150",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSC151",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSC250",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSC251",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MUSC360",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MUSC361",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "pool",
+         "patterns": [
+          "MUSC4**"
+         ],
+         "n": 1,
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC450",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC460",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC463",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC470",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC486",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC490",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MUSC260",
+       "min_grade": "C-",
+       "label": "Complete Music as Global Culture with a grade of C- or higher."
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 47 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "music-composition-music-composition-performance-attendance",
+  "name": "Music Composition: Music Composition Performance Attendance",
+  "category": "major",
+  "program": "Music-Composition-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "MUSC099",
+   "label": "Must take MUSC099 6 times to satisfy the satisfy the Performance Attendance Requirement."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

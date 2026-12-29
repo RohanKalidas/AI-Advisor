@@ -1,0 +1,206 @@
+[
+ {
+  "requirement_id": "family-science-major-courses",
+  "name": "Family Science: FMSC Major Courses",
+  "category": "major",
+  "program": "Family-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "SPHL100"
+      },
+      {
+       "kind": "course",
+       "course_id": "FMSC110"
+      },
+      {
+       "kind": "course",
+       "course_id": "FMSC260"
+      },
+      {
+       "kind": "course",
+       "course_id": "FMSC302"
+      },
+      {
+       "kind": "course",
+       "course_id": "FMSC310"
+      },
+      {
+       "kind": "course",
+       "course_id": "FMSC230"
+      },
+      {
+       "kind": "course",
+       "course_id": "FMSC332"
+      },
+      {
+       "kind": "course",
+       "course_id": "FMSC340"
+      },
+      {
+       "kind": "course",
+       "course_id": "FMSC374"
+      },
+      {
+       "kind": "course",
+       "course_id": "FMSC381"
+      },
+      {
+       "kind": "course",
+       "course_id": "FMSC383"
+      },
+      {
+       "kind": "course",
+       "course_id": "FMSC432"
+      },
+      {
+       "kind": "course",
+       "course_id": "FMSC477"
+      },
+      {
+       "kind": "course",
+       "course_id": "FMSC487"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "FMSC431"
+        },
+        {
+         "kind": "course",
+         "course_id": "FMSC460"
+        }
+       ]
+      }
+     ],
+     "label": "Required Courses: Major Subject Area"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "FMSC1**",
+      "FMSC2**"
+     ],
+     "credits": 6.0,
+     "label": "Required Courses: Department Electives Two 100-200 level FMSC courses"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "FMSC3**",
+      "FMSC4**"
+     ],
+     "credits": 6.0,
+     "label": "Required Courses: Department Electives Two 300-400 level FMSC courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "family-science-additional-courses-required-of-all-majors",
+  "name": "Family Science: FMSC Additional Courses Required of All Majors",
+  "category": "major",
+  "program": "Family-Science-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PSYC100"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY100"
+      },
+      {
+       "kind": "course",
+       "course_id": "SOCY105"
+      }
+     ],
+     "label": "Select one of the following social sciences general courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "STAT100"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "QMMS251"
+        },
+        {
+         "kind": "course",
+         "course_id": "QMMS451"
+        }
+       ]
+      }
+     ],
+     "label": "Select one of the following statistics general courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "INAG110"
+      },
+      {
+       "kind": "course",
+       "course_id": "COMM100"
+      },
+      {
+       "kind": "course",
+       "course_id": "COMM107"
+      },
+      {
+       "kind": "course",
+       "course_id": "COMM200"
+      }
+     ],
+     "label": "Select one of the following communication general courses"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "FMSC290"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON200"
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON201"
+      }
+     ],
+     "label": "Select one of the following economics general courses"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

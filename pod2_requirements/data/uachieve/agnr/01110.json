@@ -1,0 +1,145 @@
+[
+ {
+  "requirement_id": "agriculture-and-resource-economics-foundational-courses",
+  "name": "Agriculture and Resource Economics: AREC Foundational Courses",
+  "category": "major",
+  "program": "Agriculture-and-Resource-Economics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ECON200"
+        },
+        {
+         "kind": "course",
+         "course_id": "AREC240"
+        },
+        {
+         "kind": "course",
+         "course_id": "AREC250"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ECON201"
+      },
+      {
+       "kind": "course",
+       "course_id": "AREC326"
+      }
+     ],
+     "label": "Economics"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      }
+     ],
+     "label": "Calculus"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT100"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BMGT230"
+        },
+        {
+         "kind": "course",
+         "course_id": "ECON230"
+        }
+       ]
+      }
+     ],
+     "label": "Statistics Requirement"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "agriculture-and-resource-economics-major-courses",
+  "name": "Agriculture and Resource Economics: Major Courses",
+  "category": "major",
+  "program": "Agriculture-and-Resource-Economics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "AREC306",
+    "AREC380",
+    "AREC405",
+    "AREC422",
+    "AREC426",
+    "AREC427",
+    "AREC430",
+    "AREC431",
+    "AREC433",
+    "AREC435",
+    "AREC445",
+    "AREC446",
+    "AREC447",
+    "AREC453",
+    "AREC454",
+    "AREC455",
+    "AREC456",
+    "AREC466",
+    "AREC481",
+    "AREC489"
+   ],
+   "n": 5,
+   "label": "Complete 5 courses from the list below."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "agriculture-and-resource-economics-fields",
+  "name": "Agriculture and Resource Economics: FIELDS",
+  "category": "major",
+  "program": "Agriculture-and-Resource-Economics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "text",
+   "text": "FIELDS: three courses from one field of study outside AREC. The audit didn't list the fields."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

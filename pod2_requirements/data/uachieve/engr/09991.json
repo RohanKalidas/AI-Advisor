@@ -1,0 +1,362 @@
+[
+ {
+  "requirement_id": "computer-engineering-professional-writing-for-engineering-majors",
+  "name": "Computer Engineering: Professional Writing for Engineering Majors",
+  "category": "major",
+  "program": "Computer-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "patterns": [
+    "ENGL39*"
+   ],
+   "n": 1,
+   "label": "Complete a Fundamental Studies Professional Writing course. (FSPW)"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": true
+ },
+ {
+  "requirement_id": "computer-engineering-basic-sciences",
+  "name": "Computer Engineering: Basic Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Computer-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CHEM131",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "CHEM132",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "text",
+       "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+      }
+     ],
+     "label": "Chemistry"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "PHYS161",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS260",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS261",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
+     "label": "Physics"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE290",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Math"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "computer-engineering-engineering-sciences",
+  "name": "Computer Engineering: Engineering Sciences (Minimum grade of C-)",
+  "category": "major",
+  "program": "Computer-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "course",
+   "course_id": "ENES100",
+   "min_grade": "C-",
+   "label": "Engineering"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "computer-engineering-major-courses",
+  "name": "Computer Engineering: Major Courses (Minimum grade of C-)",
+  "category": "major",
+  "program": "Computer-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CMSC132",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CMSC250",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CMSC216",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CMSC330",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CMSC351",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "CMSC412",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENEE447",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "STAT400",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "text",
+         "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE200",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE205",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE222",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE244",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE245",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE101",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ENEE304",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENEE322",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENEE323",
+         "min_grade": "C-"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE350",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "ENEE446",
+       "min_grade": "C-"
+      }
+     ],
+     "label": "Electrical Engineering"
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "computer-engineering-technical-electives-a-total-of-26",
+  "name": "Computer Engineering: Technical Electives (Minimum grade of C-) A total of 26 credits of CP Technical Electives needed. CLICK HERE for a compl",
+  "category": "major",
+  "program": "Computer-Engineering-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "text",
+       "text": "Category A: Mathematics and Basic Sciences (6 credits)",
+       "label": "Category A: Mathematics and Basic Sciences"
+      },
+      {
+       "kind": "text",
+       "text": "Category B: Computer Science Theory and Applications (3 credits)",
+       "label": "Category B: Computer Science Theory and Applications"
+      },
+      {
+       "kind": "text",
+       "text": "Category C: Electrical Engineering Theory and Applications (6 credits)",
+       "label": "Category C: Electrical Engineering Theory and Applications"
+      },
+      {
+       "kind": "text",
+       "text": "Category D: Advanced Laboratory (2 credits)",
+       "label": "Category D: Advanced Laboratory"
+      },
+      {
+       "kind": "text",
+       "text": "Category E: Capstone Design (3 credits)",
+       "label": "Category E: Capstone Design"
+      },
+      {
+       "kind": "text",
+       "text": "Category F: General Technical Elective (3 credits)",
+       "label": "Category F: General Technical Elective"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "At least 26 credits in total for this requirement."
+    }
+   ]
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]

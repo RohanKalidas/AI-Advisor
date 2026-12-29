@@ -1,0 +1,239 @@
+[
+ {
+  "requirement_id": "dietetics-base-curriculum-requirements",
+  "name": "Dietetics: Base Curriculum Requirements",
+  "category": "major",
+  "program": "Dietetics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "CHEM131"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM132"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC100"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC112"
+    },
+    {
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI180"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI171"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI170"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI223"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM231"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM232"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM241"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM242"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM271"
+    },
+    {
+     "kind": "course",
+     "course_id": "CHEM272"
+    }
+   ],
+   "label": "Base curriculum for all NFSC options"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "dietetics-additional-dietetics-option-requirements",
+  "name": "Dietetics: Additional Dietetics Option Requirements",
+  "category": "major",
+  "program": "Dietetics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "NFSC315"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC350"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC380"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC440"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC455"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC456"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC470"
+    },
+    {
+     "kind": "course",
+     "course_id": "NFSC491"
+    },
+    {
+     "kind": "course",
+     "course_id": "BCHM461"
+    },
+    {
+     "kind": "course",
+     "course_id": "BCHM462"
+    },
+    {
+     "kind": "course",
+     "course_id": "BMGT364"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "BSCI331"
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI332"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BSCI330"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "BSCI450"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH113"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH115"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "PSYC100"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "BIOM301"
+      },
+      {
+       "kind": "course",
+       "course_id": "QMMS251"
+      },
+      {
+       "kind": "course",
+       "course_id": "QMMS451"
+      }
+     ]
+    },
+    {
+     "kind": "course",
+     "course_id": "SOCY100"
+    }
+   ],
+   "label": "Required courses for Dietetics option"
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ },
+ {
+  "requirement_id": "dietetics-dietetics-restricted-elective",
+  "name": "Dietetics: Dietetics Restricted Elective",
+  "category": "major",
+  "program": "Dietetics-major",
+  "catalog_year": 2026,
+  "rule": {
+   "kind": "pool",
+   "include": [
+    "NFSC410",
+    "NFSC421",
+    "NFSC430",
+    "NFSC450",
+    "NFSC425",
+    "EDCP210",
+    "BSCI220",
+    "BSCI422",
+    "COMM220",
+    "KNES360",
+    "BMGT360",
+    "BMGT220",
+    "AREC250",
+    "AREC365"
+   ],
+   "credits": 12.0,
+   "label": "NOTE: Other courses may apply with approval of the advisor."
+  },
+  "source_url": "https://uachieve.umd.edu/",
+  "verified": false,
+  "allow_overlap": false
+ }
+]
