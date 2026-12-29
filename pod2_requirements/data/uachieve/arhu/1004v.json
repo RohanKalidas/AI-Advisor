@@ -89,27 +89,73 @@
   "program": "Music-Professional-Voice-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "pool",
-   "patterns": [
-    "MUSC4**"
-   ],
-   "include": [
-    "MUSC102",
-    "MUSC103",
-    "MUSC202",
-    "MUSC150",
-    "MUSC151",
-    "MUSC250",
-    "MUSC251",
-    "MUSC260",
-    "MUSC360",
-    "MUSC361",
-    "MUSC450",
-    "MUSC490",
-    "MUSC443",
-    "MUSC400V"
-   ],
-   "credits": 43.0
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MUSC102"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC103"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC150"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC151"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC202"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC250"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC251"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC260"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC360"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC361"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC443"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC450"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC490"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC400V"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "MUSC4**"
+     ],
+     "n": 1,
+     "label": "400-level music history elective"
+    }
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,

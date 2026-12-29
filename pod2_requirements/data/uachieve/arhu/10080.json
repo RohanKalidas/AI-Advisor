@@ -1864,21 +1864,31 @@
        "children": [
         {
          "kind": "pool",
-         "include": [
-          "DANC371",
-          "DANC405",
-          "DANC466",
-          "TDPS479"
-         ],
-         "credits": 12.0,
-         "min_grade": "C-",
          "patterns": [
           "DANC338+"
-         ]
+         ],
+         "n": 1,
+         "min_grade": "C-"
         },
         {
-         "kind": "text",
-         "text": "Complete at least 12 credits from DANC338, DANC371, DANC405, DANC466 and TDPS479 with a grade of C- or higher to satisfy the Dance Education Emphasis Requirement."
+         "kind": "course",
+         "course_id": "DANC371",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "DANC405",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "DANC466",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "TDPS479",
+         "min_grade": "C-"
         }
        ]
       }

@@ -27,7 +27,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Industry/Extension (2) / AGST Elective or Elective: check this: "6 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
 - [ ] **Environmental Resource Economics** (`0111D`, Spring 2027 catalog, 3 requirements)
   - Environmental Resource Economics - Upper Level / 5 (15 credits) courses from the list below Other upper-level AREC cour: check this condition: "5 (15 credits) courses from the list below Other upper-level AREC courses with permission of advisor"
-  - FIELDS: FIELDS: three courses from one field of study outside AREC. The audit didn't list the fields.
+  - FIELDS: the fields are from the catalog, which gives titles; a few courses had no match in the course data
 - [ ] **Agricultural Science and Technology** (`01010`, Spring 2027 catalog, 2 requirements)
   - Major Courses / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Major Courses / Math: only MATH140 is known to count; the other choices are hidden
@@ -36,7 +36,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - FIELDS / Student Designed Field This field requires a written proposal listing : no course list: "Student Designed Field This field requires a written proposal listing at least 3 courses totaling at least 9 credits. The proposal must be s"
   - FIELDS: needs 1 of 3 parts: check that they really are alternatives
 - [ ] **Agriculture and Resource Economics** (`01110`, Spring 2027 catalog, 3 requirements)
-  - FIELDS: FIELDS: three courses from one field of study outside AREC. The audit didn't list the fields.
+  - FIELDS: the fields are from the catalog, which gives titles; a few courses had no match in the course data
 - [ ] **Animal Biotechnology** (`0104F`, Spring 2027 catalog, 3 requirements)
   - Animal Sciences Common Requirements: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Animal Biotechnology Electives / Electives: PHYS121, PHYS122 if PreVet/Grad School BIOM301 and ANSC447 : no course list: "Electives: PHYS121, PHYS122 if PreVet/Grad School BIOM301 and ANSC447 are Recommended"
@@ -60,34 +60,27 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Environmental Economics Restricted Electives Outside Economics 12 credits in 1 Supporting Area below / Area 2- Earth Science: has course sets inside a credit total
   - Environmental Economics Restricted Electives Outside Economics 12 credits in 1 Supporting Area below: needs 1 of 4 parts: check that they really are alternatives
 - [ ] **ENSP - Soil, Water, and Land Resources** (`2299L`, Spring 2027 catalog, 3 requirements)
-  - Soil, Water and Land Resources Core Requirements / All 4 courses below: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
 - [ ] **ENSP - Wildlife Ecology and Management** (`2299W`, Spring 2027 catalog, 3 requirements)
   - Wildlife Ecology and Management Core Requirements / All 3 courses below: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Wildlife Ecology and Management Restricted Electives 18 credits, including at least 3 courses & 9 credits each from Area 1 and Area 2.: check this total: At least 18 credits in total for this requirement. Wildlife Ecology and Management Restricted Electives 18 credits, including at least 3 courses & 9 credits each from Area 1 and Area 2.
 - [ ] **ENST - Ecological Technology Design** (`0199A`, Spring 2027 catalog, 3 requirements)
-  - ENST - Core: needs 5 of 7 parts: check that they really are alternatives
-  - ENST - Core: check this total: At least 40 credits in total for this requirement.
+  - ENST - Core: the audit also lists ENST111, which the catalog does not require
   - Ecological Technology Design - Concentration / Concentartion Depth - Design Complete at least 9 credits (3 courses): check this condition: "Concentartion Depth - Design Complete at least 9 credits (3 courses)"
   - Ecological Technology Design - Technical Electives: check for limits on each list: Urban Ecosystems and Human Dimensions; Sustainable Technology; Wetlands; Ecology and Ecosystem Management
 - [ ] **ENST - Ecosystem Health** (`0199B`, Spring 2027 catalog, 3 requirements)
-  - ENST - Core: needs 5 of 7 parts: check that they really are alternatives
-  - ENST - Core: check this total: At least 40 credits in total for this requirement.
+  - ENST - Core: the audit also lists ENST111, which the catalog does not require
   - Ecosystem Health - Technical Electives: check for limits on each list: Environmental Health; Environmental Science and Management; Ecological Processes; Human Health; Chemistry Depth; Cultural or Social Dimensions
 - [ ] **ENST - Natural Resource Management** (`0199D`, Spring 2027 catalog, 3 requirements)
-  - ENST - Core: needs 5 of 7 parts: check that they really are alternatives
-  - ENST - Core: check this total: At least 40 credits in total for this requirement.
+  - ENST - Core: the audit also lists ENST111, which the catalog does not require
   - Applied Ecology and Natural Resources - Technical Elective: check for limits on each list: Wildlife and Habitats; Wetlands and Waterways; Urban Sustainability
 - [ ] **ENST - Soil and Watershed Science** (`0199C`, Spring 2027 catalog, 3 requirements)
-  - ENST - Core: needs 5 of 7 parts: check that they really are alternatives
-  - ENST - Core: check this total: At least 40 credits in total for this requirement.
+  - ENST - Core: the audit also lists ENST111, which the catalog does not require
   - Soil and Watershed Science - Concentration / Concentartion Depth - Soil Sciences Complete at least 13 credits (4 co: check this condition: "Concentartion Depth - Soil Sciences Complete at least 13 credits (4 courses)"
   - Soil and Watershed Science - Concentration / Concentration Depth - Soil Sciences Complete at least 3 credits (1-3 c: check this condition: "Concentration Depth - Soil Sciences Complete at least 3 credits (1-3 courses)"
   - Soil and Watershed Science - Concentration: check this total: At least 23 credits in total for this requirement.
   - Soil and Watershed Science - Technical Electives: check for limits on each list: Agriculture and Sustainable Land Use; Soil Ecology; Geosciences
 - [ ] **Equine Studies** (`0104C`, Spring 2027 catalog, 2 requirements)
   - Animal Sciences Common Requirements: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
-  - Equine Studies / Fundamental Courses Students must complete ALL courses listed: has course sets inside a credit total
-  - Equine Studies: needs 2 of 3 parts: check that they really are alternatives
 - [ ] **Fermentation Science** (`01131`, Spring 2027 catalog, 3 requirements)
   - Fermentation Science Major Courses / Required courses for Fermentation Science majors: check this: "54 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
 - [ ] **Food Science** (`01130`, Spring 2027 catalog, 3 requirements)
@@ -95,7 +88,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Common Requirements / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
 - [ ] **Laboratory Animal Management** (`0104D`, Spring 2027 catalog, 2 requirements)
   - Animal Sciences Common Requirements: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
-  - Laboratory Animal Management / Fundamental Courses Student must complete ALL courses listed: has course sets inside a credit total
 - [ ] **Landscape Architecture** (`02040`, Spring 2027 catalog, 2 requirements)
   - Benchmark Requirements (Minimum grade of C-): courses that can replace MATH140 aren't shown
   - Major Courses (Minimum grade of C-) / Career Preparation: asks for 2 but lists 1
@@ -119,7 +111,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Wildlife Health Requirments / Core Courses: the audit says ENST252, which isn't in the catalog; ANSC252 (Diseases of Wildlife) is, so it's probably a typo
   - Wildlife Health Requirments: check this total: At least 16 credits in total for this requirement. At least 9 credits of the minor must be at the 300 level or above.
 - [ ] **Nutritional Science** (`1306H`, Spring 2027 catalog, 3 requirements)
-  - Base Curriculum / Base curriculum for all Nutritional Science majors: has course sets inside a credit total
 - [ ] **Plant Biology** (`0107D`, Spring 2027 catalog, 3 requirements)
   - Common Requirements / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Electives: needs 1 of 2 parts: check that they really are alternatives
@@ -227,8 +218,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
   - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
-  - Option B: Latin and Greek (Latin primary) / Select 18 credits in LATN courses: no course list: "Select 18 credits in LATN courses"
-  - Option B: Latin and Greek (Greek primary) / Select 18 credits in GREK courses: no course list: "Select 18 credits in GREK courses"
 - [ ] **Communication** (`1506A`, Spring 2027 catalog, 7 requirements)
   - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
   - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
@@ -249,7 +238,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - DANC Area of Emphasis: Option I Performance and Choreography: check this total: At least 12 credits in total for this requirement.
   - DANC Area of Emphasis: Option II Production / Complete 3 credits TDPS479: check this: "3 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
   - DANC Area of Emphasis: Option II Production: check this total: At least 12 credits in total for this requirement.
-  - DANC Area of Emphasis: Option III Education / Complete at least 12 credits from DANC338, DANC371, DANC405, DANC466 a: check this condition: "Complete at least 12 credits from DANC338, DANC371, DANC405, DANC466 and TDPS479 with a grade of C- or higher to satisfy the Dance Education Emphasis Requiremen"
 - [ ] **English Language and Literature** (`15010`, Spring 2027 catalog, 11 requirements)
   - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
   - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
@@ -479,7 +467,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Music Performance Area / Instrumental: check this: "7 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
   - Major Professional Area / Additional Courses - Instrumental Music Education including a 2-credit: asks for 10 but lists 9
   - Major Professional Area / Additional Courses - Choral/Gen Music Education including a 2-credit M: asks for 6 but lists 5
-  - Major Professional Area: needs 2 of 3 parts: check that they really are alternatives
 - [ ] **Music Theory** (`1004A`, Spring 2027 catalog, 5 requirements)
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
   - Music Theory: Performance Area: check this total: At least 15 credits in total for this requirement.
@@ -804,7 +791,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Chemistry: Upper Level Electives (6 cr.): check for limits on each list: Take at least one course; [OPTIONAL] Chemistry Research (3 credits maximum)
 - [ ] **Computer Science - Education** (`0701D`, Spring 2027 catalog, 3 requirements)
 - [ ] **ENSP - Biodiversity and Conservation Biology** (`2299B`, Spring 2027 catalog, 4 requirements)
-  - Biodiversity and Conservation Biology Prerequisites / Required prior to applying to the Biodiversity Concentration.: courses that can replace CHEM131, CHEM132, MATH140 aren't shown
   - Biodiversity and Conservation Biology Core Requirements / Lab Sciences: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Biodiversity and Conservation Biology Restricted Electives / Restricted Electives: has course sets inside a credit total
   - Biodiversity and Conservation Biology Restricted Electives / Restricted Elective Lab: check this condition: "Restricted Elective Lab"
@@ -867,7 +853,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Physics: Upper Level Major Courses / Advanced Physics Electives: Chosen in consultation with your major adv: the advisor has to approve the two advanced electives
 - [ ] **Physics - Applied Physics** (`1902A`, Spring 2027 catalog, 2 requirements)
 - [ ] **Physics - Biophysics** (`1902B`, Spring 2027 catalog, 2 requirements)
-  - Physics: Biophysics Major Courses / Complete the following courses: has course sets inside a credit total
 - [ ] **Physics - Education** (`1902E`, Spring 2027 catalog, 3 requirements)
 ## EDUC
 
@@ -919,7 +904,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Secondary Education: Social Studies Requirements Government and Politics: written from the catalog, because the audit only says to ask an advisor; the catalog says this option is under review
   - Secondary Education: Social Studies Requirements History: written from the catalog, because the audit only says to ask an advisor
   - Pre-Professional Education Requirements / Pre-Professional Social Studies Content Requirements - In addition to : check this: "24 credits in all. Some of these are taken more than once, or others are chosen with an advisor."
-  - Pre-Professional Education Requirements: needs 2 of 3 parts: check that they really are alternatives
 - [ ] **Science Education** (`0834L`, Spring 2027 catalog, 3 requirements)
   - Secondary Education: Agricultural Science & Technology: no rule on the audit, only text
   - Secondary Education: Biological Sciences Requirements: no rule on the audit, only text

@@ -54,36 +54,58 @@
      "label": "Calculus"
     },
     {
-     "kind": "all_of",
+     "kind": "any_of",
      "children": [
       {
-       "kind": "any_of",
+       "kind": "all_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "STAT100"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "STAT100"
+          },
+          {
+           "kind": "course",
+           "course_id": "DATA100"
+          },
+          {
+           "kind": "course",
+           "course_id": "MATH107"
+          }
+         ]
         },
         {
-         "kind": "course",
-         "course_id": "DATA100"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BMGT230"
+          },
+          {
+           "kind": "course",
+           "course_id": "ECON230"
+          }
+         ]
         }
-       ]
+       ],
+       "label": "Statistics Requirement"
       },
       {
        "kind": "any_of",
        "children": [
         {
          "kind": "course",
-         "course_id": "BMGT230"
+         "course_id": "STAT400"
         },
         {
          "kind": "course",
-         "course_id": "ECON230"
+         "course_id": "DATA400"
         }
        ]
       }
-     ],
-     "label": "Statistics Requirement"
+     ]
     }
    ]
   },

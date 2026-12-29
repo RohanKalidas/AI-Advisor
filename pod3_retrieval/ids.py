@@ -74,7 +74,9 @@ REQUIREMENT_ALIASES: dict[str, tuple[str, ...]] = {
 PROGRAM_ALIASES: dict[str, tuple[str, ...]] = {
     "CS-major": ("cs major", "computer science major", "cmsc major", "cs degree",
                  "computer science degree", "cs requirement",
-                 "computer science requirement"),
+                 "computer science requirement", "major in cs", "major in computer science", "majoring in cs",
+                 "majoring in computer science", "degree in cs", "degree in computer science",
+                 "cs program", "computer science program"),
     "CS-general": ("general track", "general cs track", "standard track", "general cs"),
     "CS-machine-learning": ("machine learning track", "ml track", "machine learning specialization",
                             "ml specialization"),
@@ -83,7 +85,8 @@ PROGRAM_ALIASES: dict[str, tuple[str, ...]] = {
     "CS-data-science": ("data science track", "ds track", "data science specialization"),
     "CS-quantum-information": ("quantum information track", "quantum track", "qi track",
                                "quantum specialization"),
-    "MATH-major": ("math major", "mathematics major", "math degree", "mathematics degree"),
+    "MATH-major": ("math major", "mathematics major", "math degree", "mathematics degree", "major in math",
+                   "major in mathematics", "majoring in math", "degree in math", "degree in mathematics"),
     "MATH-traditional": ("traditional math track", "traditional track", "math traditional track"),
     "MATH-applied": ("applied math track", "applied mathematics track", "applied track"),
     "MATH-statistics": ("math statistics track", "statistics track", "stat track", "stats track"),
@@ -102,20 +105,50 @@ PROGRAM_ALIASES: dict[str, tuple[str, ...]] = {
 
 
 
+# What students call a major, when it isn't the name on the audit.
+_NICKNAMES = {
+    "Computer Science": ("cs", "comp sci", "cmsc"), "Computer Engineering": ("compe", "cmpe", "comp e"),
+    "Electrical Engineering": ("ee", "enee"), "Mechanical Engineering": ("mech e", "meche", "enme"),
+    "Aerospace Engineering": ("aero", "enae"), "Chemical Engineering": ("cheme", "chem e", "chbe"),
+    "Civil Engineering": ("civil", "ence"), "Bioengineering": ("bioe",), "Materials Science and Engineering": ("materials science", "enma"),
+    "Fire Protection Engineering": ("fire protection", "enfp"), "Information Science": ("infosci", "info sci", "inst"),
+    "Biological Sciences": ("bio", "biology", "bsci"), "Biochemistry": ("biochem", "bchm"), "Chemistry": ("chem",),
+    "Neuroscience": ("neuro", "neur"), "Psychology": ("psych", "psyc"), "Economics": ("econ",), "Kinesiology": ("kines", "knes"),
+    "Communication": ("comm", "communications"), "Government and Politics": ("govt", "gvpt", "government", "poli sci", "political science"),
+    "International Relations": ("ir",), "Criminology and Criminal Justice": ("criminology", "criminal justice", "ccjs"),
+    "Sociology": ("socy",), "Anthropology": ("anth", "anthro"), "Hearing and Speech Sciences": ("hearing and speech", "hesp"),
+    "Geographical Sciences": ("geography", "geog"), "English Language and Literature": ("english", "engl"), "Philosophy": ("phil",),
+    "Philosophy, Politics and Economics": ("ppe",), "Spanish Language, Literatures, and Cultures": ("spanish",),
+    "Russian Language & Literature": ("russian",), "German Studies": ("german",), "Italian Studies": ("italian",),
+    "Arabic Studies": ("arabic",), "Persian Studies": ("persian",), "Women, Gender and Sexuality Studies": ("wgss", "women's studies", "gender studies"),
+    "African American and Africana Studies": ("african american studies", "aaas", "aasp"), "American Studies": ("amst",),
+    "Cinema and Media Studies": ("film", "cinema"), "Art Studio": ("studio art", "art"), "Art History": ("arth",),
+    "Theatre": ("theater",), "Immersive Media Design": ("imd",), "Human Centered Artificial Intelligence": ("ai",),
+    "Journalism": ("jour",), "Public Policy": ("plcy",), "Public Health Science": ("public health", "phsc"),
+    "Family Science": ("fmsc",), "Atmospheric and Oceanic Science": ("aosc", "meteorology"), "Astronomy": ("astr",),
+    "Physics": ("phys",), "Geology": ("geol",), "ENSP": ("environmental science and policy", "environmental policy"),
+    "ENST": ("environmental science and technology", "environmental science"), "AGST": ("agricultural science",),
+    "Agriculture and Resource Economics": ("agricultural and resource economics", "arec"), "Landscape Architecture": ("larc",),
+    "Sciences/Pre-Professional": ("animal science", "animal sciences", "pre vet"), "Animal Care and Management": ("animal science", "animal sciences"),
+    "Dietetics": ("nutrition",), "Nutritional Science": ("nutrition",), "Supply Chain Management": ("supply chain",),
+    "Operations Management": ("operations management and business analytics", "business analytics"),
+    "Early Childhood Education": ("early childhood",), "Elementary Education": ("elementary ed",), "Special Education": ("special ed", "sped"),
+    "Technology and Information Design": ("tid",), "Global and Foreign Policy": ("foreign policy",),
+}
+
+
 def _major_phrases(name: str) -> set[str]:
-    """Ways to ask for a major: "Economics - B.S." -> "economics major", "economics b s", "economics b s major"."""
+    """Ways to ask for a major: "Economics - B.S." -> "economics major", "major in economics", "b s in economics", "econ degree"."""
     base, _, rest = (p.strip() for p in name.partition(" - "))
     base = re.sub(r"\(.*?\)", "", base).strip()
     # Never the bare name: "what do I need for physics" isn't about the Physics major.
-    out = {f"{name} major", f"{name} degree", f"{base} major", f"{base} degree"}
+    out = {f"{name} major", f"{name} degree", f"{name} program"}
     if rest:
-        out |= {f"{base} {rest}", f"{base} {rest} major"} if not re.fullmatch(r"B\.?[AS]\.?", rest) \
+        out |= {f"{base} {rest}", f"{base} {rest} major", f"major in {base} {rest}"} if not re.fullmatch(r"B\.?[AS]\.?", rest) \
             else {f"{rest.replace('.', '')} in {base}", f"{base} {rest.replace('.', '')}"}
-    short = {"Computer Engineering": "compe", "Electrical Engineering": "ee", "Mechanical Engineering": "mech e",
-             "Aerospace Engineering": "aero", "Information Science": "infosci", "Biological Sciences": "bio",
-             "Psychology": "psych", "Economics": "econ", "Kinesiology": "kines", "Communication": "comm",
-             "Government and Politics": "govt"}.get(base)
-    return out | ({f"{short} major", f"{short} degree"} if short else set())
+    for n in {base, *_NICKNAMES.get(base, ())}:
+        out |= {f"{n} major", f"{n} degree", f"{n} program", f"major in {n}", f"majoring in {n}", f"degree in {n}"}
+    return out
 
 
 def _minor_phrases(name: str) -> set[str]:
@@ -129,15 +162,20 @@ def _minor_phrases(name: str) -> set[str]:
                      "Science, Technology, Ethics & Policy": ("step",),
                      "Geographic Information Science": ("gis",), "Neuroscience": ("neuro",),
                      "American Sign Language": ("asl",)}.get(name, ())}
-    return {f"{n} minor" for n in names} | {f"minor in {n}" for n in names}
+    return {f"{n} minor" for n in names} | {f"minor in {n}" for n in names} | {f"minoring in {n}" for n in names}
 
 
 # Every major and minor from the uAchieve audits. One phrase can name several ("economics major" is the B.A. and the B.S.).
 for _entry in json.loads((ROOT / "pod2_requirements" / "programs.json").read_text(encoding="utf-8")).values():
     if len(_entry["programs"]) == 1:
         _key = _entry["programs"][0]
-        PROGRAM_ALIASES[_key] = tuple(sorted({*PROGRAM_ALIASES.get(_key, ()), *(
-            _minor_phrases if _key.endswith("-minor") else _major_phrases)(_entry["name"])}))
+        _phrases = set(_minor_phrases(_entry["name"]) if _key.endswith("-minor") else _major_phrases(_entry["name"]))
+        if _entry["name"].startswith("Computer Science - "):        # plain "computer science major" is CS-major
+            _phrases = {p for p in _phrases if _entry["name"].partition(" - ")[2] in p}
+        if _key.endswith("-major"):                                 # "business major" is any of the Smith School's
+            for _word in {"BMGT": ("business",), "EDUC": ("education", "teaching"), "ENGR": ("engineering",)}.get(_entry["college"], ()):
+                _phrases |= {f"{_word} major", f"major in {_word}", f"majoring in {_word}", f"{_word} degree", f"degree in {_word}"}
+        PROGRAM_ALIASES[_key] = tuple(sorted({*PROGRAM_ALIASES.get(_key, ()), *_phrases}))
 
 # Programs that are part of a larger one: a hit on a CS track's requirement answers a
 # "CS major" phrase, so the whole CS-major program isn't expanded on top of it.
@@ -207,6 +245,13 @@ _SUBJECT_WORDS = {
     "BMGT": ("business",),
     "INST": ("info sci", "infosci", "information science"),
     "KNES": ("kinesiology",),
+    "MATH": ("math", "maths", "mathematics"), "ANTH": ("anthropology", "anthro"), "ASTR": ("astronomy",), "GEOG": ("geography",),
+    "GEOL": ("geology",), "CCJS": ("criminology", "criminal justice"), "JOUR": ("journalism",), "BCHM": ("biochem", "biochemistry"),
+    "NEUR": ("neuroscience", "neuro"), "SPAN": ("spanish",), "FREN": ("french",), "GERS": ("german",), "CHIN": ("chinese",),
+    "JAPN": ("japanese",), "KORA": ("korean",), "ARAB": ("arabic",), "LING": ("linguistics",), "THET": ("theatre", "theater"),
+    "DANC": ("dance",), "MUSC": ("music",), "ARTH": ("art history",), "ARTT": ("studio art",), "ENEE": ("electrical engineering",),
+    "ENME": ("mechanical engineering",), "ENAE": ("aerospace engineering", "aero"), "BIOE": ("bioengineering",),
+    "ANSC": ("animal science",), "NFSC": ("nutrition", "food science"), "HESP": ("hearing and speech",), "PLCY": ("public policy",),
 }
 
 
@@ -325,13 +370,14 @@ class RequirementMatcher:
                     programs[rid] = group
         return cls(names, programs=programs)
 
-    def match(self, text: str) -> list[str]:
+    def match(self, text: str, mine: Iterable[str] = ()) -> list[str]:
         """Requirement IDs mentioned in `text`, in order of appearance, deduped.
 
         A phrase inside a longer matched phrase is dropped ("humanities" inside
         "honors humanities"). A program phrase ("ml track") expands to all of that
-        program's requirements, unless the text also names one of them specifically."""
-        t = _norm(text)
+        program's requirements, unless the text also names one of them specifically.
+        `mine` is the student's programs: "economics major" is the B.A. and the B.S., and they mean their own."""
+        t, mine = _norm(text), set(mine)
         hits = []   # (start, end, ids, is_program)
         for phrase, ids, is_program in self._phrases:
             needle = f" {phrase} "
@@ -348,9 +394,8 @@ class RequirementMatcher:
         named = {self._program_of.get(ids[0]) for _, _, ids, is_program in hits if is_program}
         narrowed = []
         for s, e, ids, is_program in hits:
-            if not is_program:
-                keep = [r for r in ids if self._program_of.get(r) in named]
-                ids = keep or ids
+            keep = [r for r in ids if self._program_of.get(r) in (mine if is_program else named)]
+            ids = keep or ids
             narrowed.append((s, e, ids, is_program))
         hits = narrowed
 
@@ -365,6 +410,9 @@ class RequirementMatcher:
                 seen.setdefault(rid, None)
         return list(seen)
 
+    def program_of(self, requirement_id: str) -> Optional[str]:
+        return self._program_of.get(requirement_id)
+
     def program_requirements(self, programs: Iterable[str]) -> list[str]:
         """Every requirement ID for the given profile.programs ("CS-major", "UH"...),
         in program order. Unknown programs are skipped."""
@@ -375,6 +423,11 @@ class RequirementMatcher:
             for rid in self._by_program.get(lookup.get(key, ""), ()):
                 seen.setdefault(rid, None)
         return list(seen)
+
+
+def programs_named(requirement_ids: Iterable[str], matcher: RequirementMatcher) -> list[str]:
+    """The different programs these requirements belong to, in order."""
+    return list(dict.fromkeys(p for r in requirement_ids if (p := matcher.program_of(r))))
 
 
 def extract_ids(
@@ -388,8 +441,8 @@ def extract_ids(
     requirement question ("what do I still need for my track?"), the requirements of
     the student's programs are returned instead."""
     course_ids = extract_course_ids(query)
-    requirement_ids = matcher.match(query)
     programs = list(programs)
+    requirement_ids = matcher.match(query, programs)
     if not requirement_ids and programs and is_requirement_question(query, bool(course_ids)):
         t = _norm(query)
         if " track " in t and not _has_any(t, ("major", "degree", "graduate", "graduation")):

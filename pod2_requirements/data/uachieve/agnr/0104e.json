@@ -207,12 +207,30 @@
      "kind": "all_of",
      "children": [
       {
-       "kind": "course",
-       "course_id": "PHYS121"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS121"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS131"
+        }
+       ]
       },
       {
-       "kind": "course",
-       "course_id": "PHYS122"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "PHYS122"
+        },
+        {
+         "kind": "course",
+         "course_id": "PHYS132"
+        }
+       ]
       }
      ],
      "label": "Physics Courses"

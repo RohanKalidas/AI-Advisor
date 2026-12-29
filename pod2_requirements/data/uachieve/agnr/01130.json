@@ -93,8 +93,17 @@
      "kind": "any_of",
      "children": [
       {
-       "kind": "course",
-       "course_id": "MATH120"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH120"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH140"
+        }
+       ]
       },
       {
        "kind": "course",
@@ -170,8 +179,17 @@
      "kind": "any_of",
      "children": [
       {
-       "kind": "course",
-       "course_id": "MATH121"
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH121"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH141"
+        }
+       ]
       },
       {
        "kind": "course",

@@ -68,24 +68,61 @@
   "program": "Music-Professional-Piano-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "pool",
-   "patterns": [
-    "MUSC4**"
-   ],
-   "include": [
-    "MUSC150",
-    "MUSC151",
-    "MUSC250",
-    "MUSC251",
-    "MUSC360",
-    "MUSC361",
-    "MUSC450",
-    "MUSC467",
-    "MUSC490",
-    "MUSC492",
-    "MUSC260"
-   ],
-   "credits": 37.0
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "MUSC150"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC151"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC250"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC251"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC260"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC360"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC361"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC450"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC467"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC490"
+    },
+    {
+     "kind": "course",
+     "course_id": "MUSC492"
+    },
+    {
+     "kind": "pool",
+     "patterns": [
+      "MUSC4**"
+     ],
+     "n": 1,
+     "label": "400-level music history elective"
+    }
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,

@@ -1698,16 +1698,31 @@
        "kind": "all_of",
        "children": [
         {
-         "kind": "text",
-         "text": "Select 18 credits in LATN courses (18 credits)",
+         "kind": "pool",
+         "patterns": [
+          "LATN***"
+         ],
+         "credits": 18.0,
          "label": "Select 18 credits in LATN courses"
         },
         {
          "kind": "pool",
          "patterns": [
-          "LATN***"
+          "GREK1**",
+          "GREK2**",
+          "GREK3**",
+          "GREK4**"
          ],
-         "credits": 12,
+         "exclude": [
+          "GREK111",
+          "GREK112",
+          "GREK211",
+          "GREK212",
+          "GREK398",
+          "GREK399",
+          "GREK411"
+         ],
+         "credits": 12.0,
          "label": "Select 12 credits in GREK courses"
         },
         {
@@ -1751,8 +1766,11 @@
        "kind": "all_of",
        "children": [
         {
-         "kind": "text",
-         "text": "Select 18 credits in GREK courses (18 credits)",
+         "kind": "pool",
+         "patterns": [
+          "GREK***"
+         ],
+         "credits": 18.0,
          "label": "Select 18 credits in GREK courses"
         },
         {
@@ -1760,7 +1778,7 @@
          "patterns": [
           "LATN***"
          ],
-         "credits": 12,
+         "credits": 12.0,
          "label": "Select 12 credits in LATN courses"
         },
         {

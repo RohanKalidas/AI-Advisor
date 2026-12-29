@@ -90,8 +90,17 @@
      "course_id": "ENGL393"
     },
     {
-     "kind": "course",
-     "course_id": "MATH120"
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH120"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH140"
+      }
+     ]
     }
    ],
    "label": "Base curriculum for all FERM majors"

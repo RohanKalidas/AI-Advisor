@@ -146,6 +146,46 @@ def _gen_ed_line(g) -> str:
     return f"• Gen Ed: {g.label} ({g.credits:g} credits){examples}"
 
 
+# "What do I still need for my major?" with an audit loaded. The LLM only gets the rules, not what the student has
+# finished, so code compares the two.
+PROGRESS_RE = re.compile(
+    r"\b(?:what|which)\b.{0,40}\b(?:still\s+(?:need|have|missing)|have\s+left|left\s+to\s+take|am\s+i\s+missing|remaining|"
+    r"do\s+i\s+have\s+to\s+finish)\b|\bam\s+i\s+on\s+track\b|\bhow\s+(?:close|far)\s+am\s+i\b|"
+    r"\bwhat(?:'s|\s+is)\s+left\b", re.I)
+
+
+def is_progress_question(question: str) -> bool:
+    return bool(PROGRESS_RE.search(question)) and not COURSE_ID_RE.search(question) and not re.search(rf"\b{_GEN_ED}\b", question, re.I)
+
+
+def progress_answer(profile: StudentProfile, question: str = "") -> Answer:
+    """Which requirements look finished, and which courses the plan would use for the rest. Written by code."""
+    planner = app.state.planner
+    rows = planner.progress(profile, planner.generate(default_plan_request(profile)))
+    if re.search(r"\bminor\b", question, re.I) and any(r.category == "minor" for r, *_ in rows):
+        rows = [x for x in rows if x[0].category == "minor"]
+    done = [x for x in rows if x[1] == "satisfied"]
+    short = lambda r: r.name.split(": ", 1)[-1]
+    lines = ["Here's where you stand, counting classes in progress as passed."]
+    if done:
+        lines += ["", "Looks finished:"] + [f"• {short(r)}" for r, *_ in done]
+    still = [x for x in rows if x[1] != "satisfied" and x[3]]
+    ask_about = [short(r) for r, state, _, left in rows if state != "satisfied" and not left]
+    if still:
+        lines += ["", "Still open:"]
+        lines += [f"• {short(r)}: for example {', '.join(left)}" + (" (an advisor has to check part of it)" if state == "unverified" else "")
+                  for r, state, _, left in still]
+    if ask_about:
+        lines += ["", "I can't check these from an audit, so ask your advisor: " + "; ".join(ask_about) + "."]
+    if not still and not ask_about:
+        lines += ["", "Every requirement looks finished."]
+    lines += ["", "Other courses can often count too. Your official audit and your advisor have the final say."]
+    citations = [Citation(source_type="requirement", source_id=r.requirement_id, detail=r.name, source_url=r.source_url or None)
+                 for r, *_ in rows]
+    text = "\n".join(lines)
+    return Answer(status="answered", text=text[:3500], citations=citations)
+
+
 def plan_answer(profile: Optional[StudentProfile]) -> Answer:
     """A next-semester suggestion built by the planner. The text is written by code, not the LLM."""
     if profile is None or not profile.courses:
@@ -214,6 +254,8 @@ def ask(req: AskRequest) -> Answer:
         return plan_answer(req.profile)
     if is_gen_ed_question(req.question) and req.profile is not None and req.profile.courses:
         return gen_ed_answer(req.profile)
+    if is_progress_question(req.question) and req.profile is not None and req.profile.courses and app.state.planner.knows(req.profile):
+        return progress_answer(req.profile, req.question)
     return app.state.advisor.answer(req.question, req.profile, req.history)
 
 

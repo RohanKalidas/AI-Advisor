@@ -204,9 +204,19 @@
        "kind": "any_of",
        "children": [
         {
-         "kind": "course",
-         "course_id": "MATH141",
-         "min_grade": "C-"
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "MATH141",
+           "min_grade": "C-"
+          },
+          {
+           "min_grade": "C-",
+           "kind": "course",
+           "course_id": "MATH121"
+          }
+         ]
         },
         {
          "kind": "text",

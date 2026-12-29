@@ -76,49 +76,83 @@
      "kind": "all_of",
      "children": [
       {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM131"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM135"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM146"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM132"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM136"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM177"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI161"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI160"
+        }
+       ]
+      },
+      {
        "kind": "course",
        "course_id": "ENST200"
       },
       {
-       "kind": "n_of",
-       "n": 3,
+       "kind": "any_of",
        "children": [
         {
          "kind": "all_of",
          "children": [
           {
-           "kind": "any_of",
-           "children": [
-            {
-             "kind": "course",
-             "course_id": "CHEM131"
-            },
-            {
-             "kind": "course",
-             "course_id": "CHEM135"
-            },
-            {
-             "kind": "course",
-             "course_id": "CHEM146"
-            }
-           ]
+           "kind": "course",
+           "course_id": "GEOG201"
           },
           {
-           "kind": "any_of",
-           "children": [
-            {
-             "kind": "course",
-             "course_id": "CHEM132"
-            },
-            {
-             "kind": "course",
-             "course_id": "CHEM136"
-            },
-            {
-             "kind": "course",
-             "course_id": "CHEM177"
-            }
-           ]
+           "kind": "course",
+           "course_id": "GEOG211"
           }
          ]
         },
@@ -126,65 +160,12 @@
          "kind": "all_of",
          "children": [
           {
-           "kind": "any_of",
-           "children": [
-            {
-             "kind": "course",
-             "course_id": "BSCI180"
-            },
-            {
-             "kind": "course",
-             "course_id": "BSCI161"
-            }
-           ]
+           "kind": "course",
+           "course_id": "GEOL100"
           },
           {
            "kind": "course",
-           "course_id": "BSCI160"
-          }
-         ]
-        },
-        {
-         "kind": "any_of",
-         "children": [
-          {
-           "kind": "course",
-           "course_id": "BSCI160"
-          },
-          {
-           "kind": "course",
-           "course_id": "BSCI106"
-          }
-         ]
-        },
-        {
-         "kind": "any_of",
-         "children": [
-          {
-           "kind": "all_of",
-           "children": [
-            {
-             "kind": "course",
-             "course_id": "GEOG201"
-            },
-            {
-             "kind": "course",
-             "course_id": "GEOG211"
-            }
-           ]
-          },
-          {
-           "kind": "all_of",
-           "children": [
-            {
-             "kind": "course",
-             "course_id": "GEOL100"
-            },
-            {
-             "kind": "course",
-             "course_id": "GEOL110"
-            }
-           ]
+           "course_id": "GEOL110"
           }
          ]
         }

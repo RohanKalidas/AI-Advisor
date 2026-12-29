@@ -116,29 +116,136 @@
    "kind": "all_of",
    "children": [
     {
-     "kind": "pool",
-     "include": [
-      "BCHM461",
-      "BSCI170",
-      "BSCI171",
-      "BSCI180",
-      "BSCI330",
-      "BSCI331",
-      "BSCI332",
-      "CHEM131",
-      "CHEM132",
-      "CHEM231",
-      "CHEM232",
-      "CHEM241",
-      "CHEM242",
-      "CHEM271",
-      "CHEM272",
-      "PHYS313",
-      "PHYS371",
-      "PHYS404",
-      "PHYS483"
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI171"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI180"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI170"
+        }
+       ]
+      },
+      {
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM131"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM135"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM146"
+          }
+         ]
+        },
+        {
+         "kind": "any_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "CHEM132"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM136"
+          },
+          {
+           "kind": "course",
+           "course_id": "CHEM177"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM231"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM232"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM241"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM242"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM271"
+      },
+      {
+       "kind": "course",
+       "course_id": "CHEM272"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "all_of",
+         "children": [
+          {
+           "kind": "course",
+           "course_id": "BSCI331"
+          },
+          {
+           "kind": "course",
+           "course_id": "BSCI332"
+          }
+         ]
+        },
+        {
+         "kind": "course",
+         "course_id": "BSCI330"
+        }
+       ]
+      },
+      {
+       "kind": "course",
+       "course_id": "BCHM461"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS313"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS371"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS404"
+      },
+      {
+       "kind": "course",
+       "course_id": "PHYS483"
+      }
      ],
-     "credits": 39.0,
      "label": "Complete the following courses"
     },
     {

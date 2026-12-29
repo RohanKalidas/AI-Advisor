@@ -221,3 +221,11 @@ def test_minors_endpoint_lists_minors_with_rules():
     assert len(minors) >= 125 and {x["program"] for x in minors} <= have
     names = [x["name"] for x in minors]
     assert len(set(names)) == len(names) and "Statistics" in names and not [n for n in names if n.startswith("Minor")]
+
+
+def test_what_do_i_still_need_is_a_progress_question():
+    from app.main import is_progress_question
+    for q in ("what do i still need for my major?", "What classes do I have left?", "am I on track to graduate?", "how close am i to finishing"):
+        assert is_progress_question(q), q
+    for q in ("what do i need to major in biology", "what gen eds do i still need", "do i still need CMSC351?", "what should i take next semester"):
+        assert not is_progress_question(q), q
