@@ -177,6 +177,14 @@ for _entry in json.loads((ROOT / "pod2_requirements" / "programs.json").read_tex
                 _phrases |= {f"{_word} major", f"major in {_word}", f"majoring in {_word}", f"{_word} degree", f"degree in {_word}"}
         PROGRAM_ALIASES[_key] = tuple(sorted({*PROGRAM_ALIASES.get(_key, ()), *_phrases}))
 
+# Bare names, for "degree requirements for psychology": (words, program), longest first.
+MAJOR_NAMES: list[tuple[str, str]] = [("computer science", "CS-major"), ("cs", "CS-major"), ("mathematics", "MATH-major"), ("math", "MATH-major")]
+for _entry in json.loads((ROOT / "pod2_requirements" / "programs.json").read_text(encoding="utf-8")).values():
+    if len(_entry["programs"]) == 1 and _entry["programs"][0].endswith("-major") and not _entry["name"].startswith("Computer Science"):
+        _base = re.sub(r"\s*\(.*?\)", "", _entry["name"].partition(" - ")[0]).strip()
+        MAJOR_NAMES += [(n, _entry["programs"][0]) for n in {_entry["name"], _base, *_NICKNAMES.get(_base, ())}]
+MAJOR_NAMES.sort(key=lambda x: -len(x[0]))
+
 # Programs that are part of a larger one: a hit on a CS track's requirement answers a
 # "CS major" phrase, so the whole CS-major program isn't expanded on top of it.
 PROGRAM_PARENTS: dict[str, str] = {
@@ -430,6 +438,23 @@ def programs_named(requirement_ids: Iterable[str], matcher: RequirementMatcher) 
     return list(dict.fromkeys(p for r in requirement_ids if (p := matcher.program_of(r))))
 
 
+def _majors_in(query: str) -> list[str]:
+    """Majors named without the word next to them: "degree requirements for psychology", "declare psychology as a major".
+    Not "what math do I need for my major", which is about the student's own."""
+    t = _norm(query)
+    if " my " in t or not _has_any(t, (*_STRONG_REQ_TERMS, "bachelor", "declare")):
+        return []
+    best, out = 0, []
+    for words, program in MAJOR_NAMES:
+        w = _norm(words).strip()
+        if len(w) < best:
+            break
+        if re.search(rf" (?:for|in|of|declare|declaring|study|studying) (?:a |an |the )?{re.escape(w)} ", t):
+            best = len(w)
+            out.append(program)
+    return list(dict.fromkeys(out))
+
+
 def extract_ids(
     query: str,
     matcher: RequirementMatcher,
@@ -443,6 +468,8 @@ def extract_ids(
     course_ids = extract_course_ids(query)
     programs = list(programs)
     requirement_ids = matcher.match(query, programs)
+    if not requirement_ids and (majors := _majors_in(query)):
+        requirement_ids = matcher.program_requirements([m for m in majors if m in programs] or majors)
     if not requirement_ids and programs and is_requirement_question(query, bool(course_ids)):
         t = _norm(query)
         if " track " in t and not _has_any(t, ("major", "degree", "graduate", "graduation")):

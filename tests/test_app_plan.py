@@ -229,3 +229,13 @@ def test_what_do_i_still_need_is_a_progress_question():
         assert is_progress_question(q), q
     for q in ("what do i need to major in biology", "what gen eds do i still need", "do i still need CMSC351?", "what should i take next semester"):
         assert not is_progress_question(q), q
+
+
+def test_progress_groups_the_parts_an_advisor_checks():
+    import app.main as m
+    courses = [{"course_id": x, "status": "completed", "grade": "A", "credits": 4} for x in ("CMSC131", "CMSC132", "MATH140", "MATH141", "STAT400")]
+    with TestClient(m.app) as client:
+        text = client.post("/ask", json={"question": "what do i still need for my major?",
+                                         "profile": {"programs": ["CS-major", "CS-machine-learning"], "courses": courses}}).json()["text"]
+    assert "Still open:" in text and text.count("Upper Level Concentration") == 1
+    assert "CS upper level statistics: STAT400" in text

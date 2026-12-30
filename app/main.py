@@ -170,18 +170,24 @@ def progress_answer(profile: StudentProfile, question: str = "") -> Answer:
     if done:
         lines += ["", "Looks finished:"] + [f"• {short(r)}" for r, *_ in done]
     still = [x for x in rows if x[1] != "satisfied" and x[3]]
-    ask_about = [short(r) for r, state, _, left in rows if state != "satisfied" and not left]
+    unsure = [x for x in rows if x[1] != "satisfied" and not x[3]]
+    likely = [x for x in unsure if x[2]]                  # has courses that count, but part of the rule is only words
+    # "CS Upper Level Concentration policies", "... 12 credits in one discipline": one thing to a student.
+    ask_about = list(dict.fromkeys(re.sub(r"^(.*\bUpper Level Concentration)\b.*", r"\1", short(r)) for r, _, have, _ in unsure if not have))
     if still:
         lines += ["", "Still open:"]
         lines += [f"• {short(r)}: for example {', '.join(left)}" + (" (an advisor has to check part of it)" if state == "unverified" else "")
                   for r, state, _, left in still]
+    if likely:
+        lines += ["", "Probably covered, but have an advisor confirm:"]
+        lines += [f"• {short(r)}: {', '.join(have[:6])}" for r, _, have, _ in likely]
     if ask_about:
         lines += ["", "I can't check these from an audit, so ask your advisor: " + "; ".join(ask_about) + "."]
-    if not still and not ask_about:
+    if not still and not unsure:
         lines += ["", "Every requirement looks finished."]
     lines += ["", "Other courses can often count too. Your official audit and your advisor have the final say."]
     citations = [Citation(source_type="requirement", source_id=r.requirement_id, detail=r.name, source_url=r.source_url or None)
-                 for r, *_ in rows]
+                 for r, *_ in [*done, *still, *likely]] or [Citation(source_type="requirement", source_id=rows[0][0].requirement_id)]
     text = "\n".join(lines)
     return Answer(status="answered", text=text[:3500], citations=citations)
 

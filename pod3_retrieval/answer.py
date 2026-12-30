@@ -136,6 +136,10 @@ def strip_tags(raw: str) -> str:
     text = _TAG_GROUP.sub("", raw)
     text = _WARNINGS_TAG.sub("", text)
     text = _URL.sub("", text)   # links come from Citations, never from model text
+    # The page shows plain text, so Markdown the model adds anyway would show up as ** and #.
+    text = re.sub(r"\*\*(.+?)\*\*|__(.+?)__", lambda m: m[1] or m[2], text)
+    text = re.sub(r"^(\s*)[*•]\s+", r"\1- ", text, flags=re.M)
+    text = re.sub(r"^\s*#{1,6}\s+", "", text, flags=re.M)
     text = re.sub(r"[ \t]+([.,;:!?)])", r"\1", text)   # "3 credits ." -> "3 credits."
     text = re.sub(r"[ \t]{2,}", " ", text)
     return "\n".join(line.rstrip() for line in text.splitlines()).strip()
