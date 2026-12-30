@@ -32,9 +32,10 @@ from contract import Answer, Message, PrereqEvaluator, Retriever, StudentProfile
 from pod3_retrieval.answer import generate_answer
 from pod3_retrieval.evidence import Evidence, merge_evidence
 from pod3_retrieval.fetchers import RecordStore, fetch_check, fetch_lookup, fetch_search
-from pod3_retrieval.ids import RequirementMatcher, extract_ids, guessed_numbers, normalize_course_ids, programs_named
+from pod3_retrieval.ids import RequirementMatcher, extract_course_ids, extract_ids, guessed_numbers, normalize_course_ids, programs_named
 from pod3_retrieval.llm import LLMClient, LLMUnavailable
 from pod3_retrieval.router import RouteResult, rewrite_and_route
+from pod4_audit_plan.uachieve_parser import PROGRAMS
 
 logger = logging.getLogger(__name__)
 
@@ -70,7 +71,8 @@ MAX_PROGRAMS = 3      # "economics major" is two (B.A. and B.S.); "engineering m
 
 def which_program(programs: list[str]) -> Answer:
     """Ask which major is meant when the words fit more than a few."""
-    names = [p.removesuffix("-major").replace("-", " ") for p in programs]
+    known = {e["programs"][-1]: e["name"] for e in PROGRAMS.values() if e["programs"]}
+    names = [known.get(p, p.removesuffix("-major").replace("-", " ")) for p in programs]
     listed = "\n".join(f"- {n}" for n in names[:15])
     more = f"\n...and {len(names) - 15} more" if len(names) > 15 else ""
     return Answer(status="insufficient_evidence",
@@ -178,10 +180,18 @@ class PodThreeAdvisor:
             raise LLMUnavailable(routed["fallback_reason"])
 
         routes = list(dict.fromkeys(routed.get("routes") or []))   # dedupe, keep order
+        query = normalize_course_ids(routed["rewritten_query"])
+        # The router's wording changes from one time to the next. If the student named a major or requirement, look it
+        # up, whatever route came back and even if the rewrite lost the name.
+        if not extract_course_ids(normalized) and (asked := extract_ids(normalized, self.matcher)[1]):
+            mine = profile.programs if profile else ()
+            if not set(asked) & set(extract_ids(query, self.matcher, mine)[1]):
+                query = normalized
+            if "lookup" not in routes:
+                routes = [*[r for r in routes if r == "search"], "lookup"]
         if not routes or "off_topic" in routes:
             return Answer(text=OFF_TOPIC_TEXT, status="off_topic")
 
-        query = normalize_course_ids(routed["rewritten_query"])
         if routes != ["search"]:       # a topic search doesn't depend on one course
             guessed = guessed_numbers(normalized, query, [m.text for m in history or []])
             if guessed:

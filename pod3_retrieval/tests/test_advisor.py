@@ -210,3 +210,42 @@ def test_a_name_that_fits_many_programs_asks_which_one():
     answer = which_program([f"Example-{i}-major" for i in range(20)])
     assert answer.status == "insufficient_evidence" and "Which one do you mean?" in answer.text
     assert "20 different programs" in answer.text and "and 5 more" in answer.text and MAX_PROGRAMS >= 2
+
+
+# ---- from a real chat: the same question failed once, then worked ------------
+
+def _ask_with(route, rewritten, question="what do i need to major in psychology?", programs=()):
+    """The real matcher and data, with the router's reply chosen by the test."""
+    from contract import StudentProfile
+    from pod3_retrieval.ids import RequirementMatcher
+    from pod3_retrieval.store import CatalogStore
+    seen = {}
+
+    class OneFact:
+        def generate(self, system, prompt):
+            seen["prompt"] = prompt
+            return "**Gateway:** PSYC100 [S1]\n* PSYC200 [S1]"
+    advisor = PodThreeAdvisor(CatalogStore.default(), None, None, OneFact(), RequirementMatcher.from_dir(),
+                              router=lambda q, h: {"rewritten_query": rewritten, "routes": [route], "fallback_reason": None})
+    profile = StudentProfile(programs=list(programs)) if programs else None
+    return advisor.answer(question, profile), seen.get("prompt", "")
+
+
+def test_a_named_major_is_found_however_the_router_rewords_it():
+    for route, rewritten in (("lookup", "What are the degree requirements for Psychology?"),
+                             ("lookup", "What are the requirements for that field?"),
+                             ("off_topic", "Tell me about psychology.")):
+        for programs in ((), ("CS-major", "CS-machine-learning")):
+            answer, prompt = _ask_with(route, rewritten, programs=programs)
+            assert answer.status == "answered", (route, rewritten)
+            assert "Psychology - B.A." in prompt and "CMSC" not in prompt.split("<question>")[0]
+
+
+def test_markdown_never_reaches_the_page():
+    answer, _ = _ask_with("lookup", "What are the requirements for the psychology major?")
+    assert "*" not in answer.text and "Gateway: PSYC100" in answer.text and "- PSYC200" in answer.text
+
+
+def test_which_program_uses_the_names_students_see():
+    answer, _ = _ask_with("lookup", "business major requirements", question="what do i need for a business major?")
+    assert "- Accounting - Public Accounting" in answer.text

@@ -596,7 +596,9 @@ function addMsg(role, text, opts = {}) {
     }
     if (opts.answer) {
       const a = opts.answer;
-      if (a.status === "insufficient_evidence" || a.status === "off_topic") {
+      // "Which one do you mean?" is a question back to the student, not missing evidence.
+      const asking = /^(Which department|That could mean \d+ different programs)/.test(a.text);
+      if (!asking && (a.status === "insufficient_evidence" || a.status === "off_topic")) {
         const f = el("div", "flag"); f.innerHTML = ICONS.info;
         f.appendChild(document.createTextNode(a.status === "off_topic" ? "Outside what this advisor covers" : "Not enough evidence in the catalog"));
         body.appendChild(f);
