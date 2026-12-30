@@ -22,7 +22,7 @@ from pod3_retrieval.ids import (
     COURSE_ID_PATTERN,
     normalize_course_ids,
 )
-from pod3_retrieval.llm import GeminiClient, LLMClient
+from pod3_retrieval.llm import GeminiClient, LLMClient, LLMUnavailable
 
 load_env()   # before reading GEMINI_MODEL below
 
@@ -588,7 +588,8 @@ def rewrite_and_route(
             )
 
     except Exception as exc:
-        logger.exception("Router LLM call or parsing failed.")
+        # Gemini being busy is expected now and then: one line, not a page of traceback.
+        logger.error("Router LLM call or parsing failed: %s", exc, exc_info=not isinstance(exc, LLMUnavailable))
 
         return _fallback(
             question,
