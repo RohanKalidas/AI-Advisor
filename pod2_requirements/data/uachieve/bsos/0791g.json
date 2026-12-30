@@ -204,8 +204,12 @@
      "label": "Track I Requirement"
     },
     {
-     "kind": "text",
-     "text": "Track II Requirement: Nine credits of SOCY coursework at the 300 or 400-level Speak with a SOCY Advisor for assistance. (9 credits)"
+     "kind": "pool",
+     "patterns": [
+      "SOCY3**",
+      "SOCY4**"
+     ],
+     "credits": 9
     }
    ]
   },

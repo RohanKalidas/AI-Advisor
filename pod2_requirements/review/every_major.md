@@ -113,7 +113,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
 - [ ] **Nutritional Science** (`1306H`, Spring 2027 catalog, 3 requirements)
 - [ ] **Plant Biology** (`0107D`, Spring 2027 catalog, 3 requirements)
   - Common Requirements / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
-  - Electives: needs 1 of 2 parts: check that they really are alternatives
 - [ ] **Sciences/Pre-Professional** (`0104E`, Spring 2027 catalog, 2 requirements)
   - Animal Sciences Common Requirements: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
 - [ ] **Turf and Golf Course Management** (`0107E`, Spring 2027 catalog, 2 requirements)
@@ -200,7 +199,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - ARHU Global Engagement Requirement: needs 1 of 4 parts: check that they really are alternatives
   - ARHU 39 Upper-level Credit Requirement: At least 39 credits of 300-level or higher courses in the whole degree.
   - ARHU Freshman Orientation Requirement: ARHU Freshman Orientation: a first-semester orientation course, such as a UNIV100 section.
-  - Electives: no course list
+  - Electives: an advisor has to approve the electives; other approved courses count too
 - [ ] **Cinema and Media Studies** (`10100`, Spring 2027 catalog, 7 requirements)
   - ARHU Global Engagement Requirement / Option 1B: One level of two different languages.: check this condition: "Option 1B: One level of two different languages."
   - ARHU Global Engagement Requirement / Option 2: Cultural Immersion through Study Abroad *Please consult your: no course list: "Option 2: Cultural Immersion through Study Abroad *Please consult your ARHU advisor to select this option"
@@ -619,7 +618,7 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Smith School of Business Requirements: Smith School totals: at least 58 credits of 300-level or higher courses, at least 45 credits of BMGT courses, and half of the BMGT credits taken at UMD.
 ## BSOS
 
-- [ ] **African American and Africana Studies** (`22110`, Spring 2027 catalog, 6 requirements)
+- [ ] **African American and Africana Studies** (`22110`, Spring 2027 catalog, 5 requirements)
   - AASP Methods (Must earn C- or higher) / Complete AASA210 and AAAS297 or AAAS395: STAT100 counted on the audit in place of AAAS297
   - AASP Civic Engagement & Social Justice Courses of Choice (Must earn C- or higher) / Cultural & Historical Analysis: part of the list isn't a course number
 - [ ] **African American and Africana Studies - Policy** (`2211P`, Spring 2027 catalog, 6 requirements)
@@ -742,10 +741,9 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Government and Politics Track / Choose 6 credits of approved 300 - 400 level courses. Speak withh a SD: no course list: "Choose 6 credits of approved 300 - 400 level courses. Speak withh a SDSC Advisor for assistance."
 - [ ] **Social Data Science - Psychology** (`0791F`, Spring 2027 catalog, 5 requirements)
   - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
-  - Psychology Tracks / Track II Requirement: Choose 9 credits of approved coursework at the 3: no course list: "Track II Requirement: Choose 9 credits of approved coursework at the 300 or or 400-level. Speak with a SDSC Advisor for assistance."
+  - Psychology Tracks / Track II Requirement: Choose 9 credits of approved coursework at the 3: an SDSC advisor has to approve the courses
 - [ ] **Social Data Science - Sociology** (`0791G`, Spring 2027 catalog, 5 requirements)
   - SDSC Core Electives and Capstone / Core Electives Select one from the approved list of electives: *Studen: check this condition: "Core Electives Select one from the approved list of electives: *Students in the GEOG track may not use the same course to satisfy both the Core Elective require"
-  - Sociology Tracks / Track II Requirement: Nine credits of SOCY coursework at the 300 or 40: no course list: "Track II Requirement: Nine credits of SOCY coursework at the 300 or 400-level Speak with a SOCY Advisor for assistance."
 - [ ] **Sociology** (`22080`, Spring 2027 catalog, 5 requirements)
   - SOCY Substantive Courses: 300-400 level SOCY course (Must earn C- or higher) / Complete 1 300-400 level SOCY substantive course SOCY370 & SOCY441 may: check this condition: "Complete 1 300-400 level SOCY substantive course SOCY370 & SOCY441 may not be used to fulfill this requirement"
   - SOCY Substantive Courses: 400 level SOCY course (Must earn C- or higher) / Complete 1 400 level SOCY substantive course SOCY441 may not be used t: check this condition: "Complete 1 400 level SOCY substantive course SOCY441 may not be used to fulfill this requirement"
@@ -868,15 +866,10 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Human Development - Required Courses / Pro-Seminar and Internship/Field Experience: asks for 3 but lists 2
 - [ ] **Mathematics Education** (`0833L`, Spring 2027 catalog, 5 requirements)
   - Pre-Professional Content Requirements / 400 Level Math Elective May not Include MATH400, 461, 478, 480-484, AM: check this condition: "400 Level Math Elective May not Include MATH400, 461, 478, 480-484, AMSC462 or STAT464."
-  - Programming Requirement / Programming Requirement: only CMSC131 is known to count; the other choices are hidden
-  - Science Sequence / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
-  - Science Sequence: needs 1 of 6 parts: check that they really are alternatives
-- [ ] **Mathematics Education - Terrapin Teachers** (`0833T`, Spring 2027 catalog, 5 requirements)
-  - Programming Requirement / Programming Requirement: only CMSC131 is known to count; the other choices are hidden
+  - Programming Requirement / Programming Requirement: the list is from the Mathematics secondary education track
   - Science Sequence / Chemistry: assumes UMD's same-credit courses count too: CHEM131 (CHEM135, CHEM146); CHEM132 (CHEM136, CHEM177)
   - Science Sequence: needs 1 of 6 parts: check that they really are alternatives
 - [ ] **Middle School Education** (`0804L`, Spring 2027 catalog, 2 requirements)
-  - Pre-Professional Content Requirements / Mathematics Courses need to be completed with a grade of C- or higher.: courses that can replace MATH140 aren't shown
 - [ ] **American Sign Language** (`ED08`, Spring 2027 catalog, 1 requirements)
 - [ ] **Disability Studies** (`ED06`, Spring 2027 catalog, 1 requirements)
 - [ ] **Education Policy, Equity, and Justice** (`ED07`, Spring 2027 catalog, 1 requirements)
@@ -898,7 +891,8 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Terrapin Teacher: Biological Sciences Requirements / Biological Science Major: courses that can replace CHEM131, CHEM132, MATH140, MATH141 aren't shown
   - Terrapin Teacher: Biological Sciences Requirements / Advanced Program Specialization Courses: no course list: "Advanced Program Specialization Courses"
   - Terrapin Teacher: Biological Sciences Requirements / Pre-Professional Education Course: Reaearch Methods: no course list: "Pre-Professional Education Course: Reaearch Methods"
-  - Pre-Professional Education Courses / Pre-Professional Education Courses: asks for 5 but lists 4
+  - Pre-Professional Education Courses: the audit uses retired EDCI numbers; these are the current ones on the Science Education page
+  - Professional Program: the audit uses retired EDCI numbers; these are the current ones on the Science Education page
 - [ ] **Social Studies Education** (`0842L`, Spring 2027 catalog, 3 requirements)
   - Secondary Education: Social Studies Requirements Geography: written from the catalog, because the audit only says to ask an advisor
   - Secondary Education: Social Studies Requirements Government and Politics: written from the catalog, because the audit only says to ask an advisor; the catalog says this option is under review
@@ -949,7 +943,6 @@ and `verified_on` to the date. The lines under it are the places the audit was u
   - Technical Electives (Minimum grade of C-) A total of 26 credits of CP Technical Electives needed. CLICK HERE for a complete list of approved electives.: check this total: At least 26 credits in total for this requirement.
 - [ ] **Cyber-Physical Systems Engineering** (`07990`, Spring 2027 catalog, 6 requirements)
   - Basic Sciences (Minimum grade of C-) / Chemistry: assumes UMD's same-credit courses count too: CHEM132 (CHEM136, CHEM177)
-  - Basic Sciences (Minimum grade of C-) / Math (Completed MATH140, MATH141 and MATH240 OR MATH241 OR MATH246 OR : no course list: "Math (Completed MATH140, MATH141 and MATH240 OR MATH241 OR MATH246 OR ENEE290)"
   - Additional ENEB Gateway Courses / Programming Requirement: only CMSC131 is known to count; the other choices are hidden
 - [ ] **Electrical Engineering** (`09090`, Spring 2027 catalog, 6 requirements)
   - Basic Sciences (Minimum grade of C-) / Chemistry (Completed with CHEM271 & CHEM131): assumes UMD's same-credit courses count too: CHEM132 (CHEM136, CHEM177)

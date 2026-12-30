@@ -1750,8 +1750,12 @@
   "program": "Chinese-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "text",
-   "text": "Electives (6 credits)"
+   "kind": "pool",
+   "patterns": [
+    "CHIN3**",
+    "CHIN4**"
+   ],
+   "credits": 6
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,

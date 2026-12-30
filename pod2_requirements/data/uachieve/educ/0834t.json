@@ -703,32 +703,26 @@
    "kind": "all_of",
    "children": [
     {
-     "kind": "all_of",
-     "children": [
-      {
-       "kind": "course",
-       "course_id": "TLPL101"
-      },
-      {
-       "kind": "course",
-       "course_id": "TLPL102"
-      },
-      {
-       "kind": "course",
-       "course_id": "EDHD426"
-      },
-      {
-       "kind": "course",
-       "course_id": "EDCI488M"
-      }
-     ]
+     "kind": "course",
+     "course_id": "TLPL101"
     },
     {
-     "kind": "text",
-     "text": "Also accepted: TLPL Perspectives in Science"
+     "kind": "course",
+     "course_id": "TLPL102"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL414"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL415"
+    },
+    {
+     "kind": "course",
+     "course_id": "EDHD426"
     }
-   ],
-   "label": "Pre-Professional Education Courses"
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
@@ -744,58 +738,28 @@
    "kind": "all_of",
    "children": [
     {
-     "kind": "all_of",
-     "children": [
-      {
-       "kind": "course",
-       "course_id": "EDCI488P"
-      },
-      {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "EDCI470"
-        },
-        {
-         "kind": "course",
-         "course_id": "TLPL425"
-        }
-       ]
-      },
-      {
-       "kind": "course",
-       "course_id": "EDCI375"
-      }
-     ],
-     "label": "Professional Courses (Fall Only)"
+     "kind": "course",
+     "course_id": "TLPL401"
     },
     {
-     "kind": "all_of",
-     "children": [
-      {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "EDCI480"
-        },
-        {
-         "kind": "course",
-         "course_id": "TLPL421"
-        }
-       ]
-      },
-      {
-       "kind": "course",
-       "course_id": "EDCI471"
-      },
-      {
-       "kind": "course",
-       "course_id": "EDCI474"
-      }
-     ],
-     "label": "Student Teaching Semester (Spring Only)"
+     "kind": "course",
+     "course_id": "TLPL425"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL479F"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL489F"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL421"
+    },
+    {
+     "kind": "course",
+     "course_id": "TLPL477"
     }
    ]
   },

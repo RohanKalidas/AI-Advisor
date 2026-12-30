@@ -269,7 +269,7 @@
   "program": "Plant-Biology-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "any_of",
+   "kind": "all_of",
    "children": [
     {
      "kind": "pool",
@@ -283,42 +283,20 @@
       "PLSC474"
      ],
      "n": 1,
-     "label": "Advanced Plant Science Electives; 1 course"
+     "label": "Advanced plant science elective"
     },
     {
-     "kind": "any_of",
-     "children": [
-      {
-       "kind": "any_of",
-       "children": [
-        {
-         "kind": "course",
-         "course_id": "BCHM261"
-        },
-        {
-         "kind": "course",
-         "course_id": "BSCI461"
-        }
-       ]
-      },
-      {
-       "kind": "course",
-       "course_id": "ENST411"
-      },
-      {
-       "kind": "course",
-       "course_id": "ENST417"
-      },
-      {
-       "kind": "course",
-       "course_id": "ENST421"
-      },
-      {
-       "kind": "course",
-       "course_id": "PHYS122"
-      }
+     "kind": "pool",
+     "include": [
+      "BCHM261",
+      "BSCI461",
+      "ENST411",
+      "ENST417",
+      "ENST421",
+      "PHYS122"
      ],
-     "label": "Advanced Science Electives: 1 course"
+     "n": 1,
+     "label": "Advanced science elective"
     }
    ]
   },

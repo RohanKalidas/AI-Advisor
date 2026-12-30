@@ -170,16 +170,25 @@
   "program": "Mechatronics-Engineering-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "pool",
-   "include": [
-    "ENES100",
-    "ENES102",
-    "ENES220",
-    "ENES232"
-   ],
-   "n": 2,
-   "min_grade": "C-",
-   "label": "Engineering"
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "ENES100"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES102"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES220"
+    },
+    {
+     "kind": "course",
+     "course_id": "ENES232"
+    }
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,
