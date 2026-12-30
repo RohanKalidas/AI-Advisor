@@ -122,6 +122,8 @@ A student whose major has no rules yet can still upload an audit and ask about c
 
 - To score course search, run `python -m tests.search_check`. It asks Pinecone about 75 questions from many departments
   (`tests/search_questions.py`) and writes `search_check_report.md`. Run it before and after any change to search.
+  On December 29, 2026, with 5 results and a cutoff of 0.25: found 45/59 (76%), on topic 231/234 (99%), filters 30/60
+  (50%), nothing 5/6 (83%). An obvious course was in the first 30 results for all 59 topic questions.
 
 Tests that call Gemini or Pinecone are named `*expensive*` and are not part of the normal run.
 

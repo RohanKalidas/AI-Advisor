@@ -12,7 +12,8 @@ from pod3_retrieval.config import INDEX_NAME, NAMESPACE, load_env
 
 # Configuration
 TOP_K = 5
-SIMILARITY_THRESHOLD: Optional[float] = 0.30
+# Results scoring lower are dropped. Chosen with tests/search_check.py: 0.30 was tuned on CMSC courses and hid good ones elsewhere.
+SIMILARITY_THRESHOLD: Optional[float] = 0.25
 
 # Metadata fields to retrieve from Pinecone
 COURSE_FIELDS = [
