@@ -20,8 +20,8 @@ is nothing to cite, it says there isn't enough evidence instead of guessing.
   credit limits, and at most two CS courses a term unless more are needed to graduate on time.
 
 **Coverage:** every course in all 221 departments offered from Spring 2025 to Spring 2027 (9,640 courses), and
-150 requirement rules covering the CS major and its tracks, the Math major and three of its tracks, gen eds,
-Honors, College Park Scholars and FIRE.
+requirement rules for 344 major, track, minor and certificate codes, plus gen eds, Honors, College Park Scholars and FIRE.
+Most rules come from degree audits and still need a second person to check them.
 
 ## How it works
 
@@ -113,6 +113,12 @@ A student whose major has no rules yet can still upload an audit and ask about c
     python -m pytest -q          # the full suite
     python tests/run_all.py      # the core checks
 
+- `tests/test_conversations.py` runs whole chats on the real data with Gemini faked, including short replies like
+  "microbiology" after "Which one do you mean?" (`pod3_retrieval/followup.py`).
+- `tests/test_page.py` opens the page in Chrome at desktop and phone sizes. It's skipped unless Playwright is installed.
+- To check the real Gemini, run `python -m tests.live_check --quick` (12 questions) or without `--quick` (54). It uses
+  your keys and writes `live_check_report.md`.
+
 Tests that call Gemini or Pinecone are named `*expensive*` and are not part of the normal run.
 
 ## Where things live
@@ -157,7 +163,7 @@ Rules:
 ## Known limitations
 
 - Only courses offered in the last four semesters are included, so rarely taught courses (e.g. CMSC476) are missing.
-- Many CS requirement rules are not yet verified against official sources; the app flags them.
+- Many requirement rules are not yet verified against official sources; the app flags them.
 - Plans can't be edited in the interface yet, and the chat can't change a plan.
 - Questions about sections, times, professors or seats are out of scope.
 

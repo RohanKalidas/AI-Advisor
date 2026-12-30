@@ -95,20 +95,38 @@
   "program": "International-Relations-B-S-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "pool",
-   "include": [
-    "GVPT200",
-    "GVPT280",
-    "GVPT282",
-    "GVPT203",
-    "GVPT204",
-    "GVPT206",
-    "GVPT210",
-    "GVPT211",
-    "GVPT273"
-   ],
-   "credits": 9.0,
-   "min_grade": "C-"
+   "kind": "all_of",
+   "children": [
+    {
+     "kind": "course",
+     "course_id": "GVPT200"
+    },
+    {
+     "kind": "any_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "GVPT280"
+      },
+      {
+       "kind": "course",
+       "course_id": "GVPT282"
+      }
+     ]
+    },
+    {
+     "kind": "pool",
+     "n": 1,
+     "include": [
+      "GVPT203",
+      "GVPT204",
+      "GVPT206",
+      "GVPT210",
+      "GVPT211",
+      "GVPT273"
+     ]
+    }
+   ]
   },
   "source_url": "https://uachieve.umd.edu/",
   "verified": false,

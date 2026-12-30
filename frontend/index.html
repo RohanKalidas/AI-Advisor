@@ -246,8 +246,33 @@
   }
   .bot-body { font-size: 15px; line-height: 1.65; color: var(--text); white-space: pre-wrap; word-wrap: break-word; }
   .turn.bot.err .bot-body { color: var(--error); }
+  /* Answers arrive as plain text; the page turns their lines into real headings, paragraphs and lists. */
+  .rich { white-space: normal; max-width: 68ch; }
+  .rich > * + * { margin-top: 10px; }
+  .rich h4 { font-family: "Source Serif 4", Georgia, serif; font-size: 18px; font-weight: 500; line-height: 1.3; letter-spacing: -0.005em; }
+  .rich > * + h4 { margin-top: 20px; }
+  .rich h4 + * { margin-top: 6px; }
+  .rich ul, .rich ol { padding-left: 20px; }
+  .rich li { padding-left: 4px; }
+  .rich li + li { margin-top: 5px; }
+  .rich li::marker { color: var(--accent-light); }
+  .rich .cid { font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
-  .sources { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .choices { display: grid; gap: 6px; margin-top: 12px; }
+  .choice {
+    text-align: left; min-height: 44px; padding: 10px 16px; border-radius: 14px; font-size: 14.5px; line-height: 1.4; color: var(--text);
+    background: var(--glass-2); border: 1px solid var(--line); transition: background .12s, border-color .12s;
+  }
+  .choice:hover:not(:disabled) { background: rgba(255, 255, 255, 0.18); border-color: rgba(255, 255, 255, 0.28); }
+  .choice:disabled { cursor: default; opacity: .5; }
+  .choice.picked { opacity: 1; background: var(--accent-soft); border-color: var(--accent); }
+  @media (min-width: 620px) { .choices.many { grid-template-columns: 1fr 1fr; } }
+  :is(.choice, .source, .suggest button, .btn, .new-chat, .panel-btn, .tool, .send):focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
+
+  .sources { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+  .sources .lead { font-size: 12.5px; color: var(--muted); margin-right: 4px; }
+  button.source { cursor: pointer; }
+  button.source:hover { background: var(--glass-2); }
   .source {
     display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 12px; border-radius: 999px;
     font-size: 12px; color: var(--text-2); background: var(--glass); border: 1px solid var(--line); text-decoration: none; transition: background .12s;
@@ -354,6 +379,7 @@
     .hero h1 { font-size: 28px; gap: 10px; }
     .hero .mark { width: 26px; height: 26px; }
     .thread { padding: 8px 14px 28px; }
+    .turn.bot > div { max-width: 100%; }
     .composer { padding: 0 14px 14px; }
   }
 </style>
@@ -566,6 +592,12 @@ document.querySelector(".sb-scroll").addEventListener("scroll", () => closeGradP
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 function termName(t) { if (!t) return ""; const m = { 1: "Spring", 5: "Summer", 8: "Fall", 12: "Winter" }[t % 100]; return m ? m + " " + Math.floor(t / 100) : String(t); }
 function scrollLog() { const s = $("logScroll"); s.scrollTop = s.scrollHeight; }
+// A long answer is read from its first line, so stop there instead of at the bottom.
+function scrollToAnswer(turn) {
+  const s = $("logScroll"), from = turn.previousElementSibling || turn;
+  if (s.scrollHeight - (from.offsetTop - $("log").offsetTop) <= s.clientHeight) return scrollLog();
+  s.scrollTop += from.getBoundingClientRect().top - s.getBoundingClientRect().top - 24;
+}
 function setEmpty(empty) {
   $("chatCard").classList.toggle("empty", empty);
   $("q").placeholder = empty ? "How can I help you today?" : "Reply to TerpAdvisr…";
@@ -577,6 +609,115 @@ const UPPER = new Set(["cs", "ulc", "aces", "dcc", "hglo", "ibh", "ils", "uh", "
 function ruleName(id) {
   const words = w => w.split("-").map(x => UPPER.has(x) ? x.toUpperCase() : x.charAt(0).toUpperCase() + x.slice(1)).join(" ");
   return id.startsWith("gen-ed-") ? "Gen Ed: " + words(id.slice(7)) : words(id);
+}
+
+// "That could mean 6 different programs..." and "Which department is 250 in?" are questions back to the student.
+const ASKS_PROGRAM = /^That could mean \d+ different programs/, ASKS_DEPT = /^Which department/;
+const BULLET = /^\s*[•\-–]\s+/, NUMBERED = /^\s*\d{1,2}[.)]\s+/;
+
+// Course codes stand out so an answer can be skimmed. Only text nodes are made, never HTML from the answer.
+function addInline(parent, text) {
+  for (const part of text.split(/(\b[A-Z]{4}\d{3}[A-Z]{0,2}\b)/)) {
+    if (/^[A-Z]{4}\d{3}[A-Z]{0,2}$/.test(part)) parent.appendChild(el("span", "cid", part));
+    else if (part) parent.appendChild(document.createTextNode(part));
+  }
+  return parent;
+}
+
+function richText(text) {
+  const box = el("div", "bot-body rich"), lines = text.split("\n");
+  let list = null, para = null;
+  lines.forEach((line, i) => {
+    const kind = BULLET.test(line) ? "ul" : NUMBERED.test(line) ? "ol" : "";
+    if (!line.trim()) {                        // a blank line between two bullets doesn't end the list
+      const next = lines.slice(i + 1).find(l => l.trim()) || "";
+      if (list && !(list.tagName === "UL" ? BULLET : NUMBERED).test(next)) list = null;
+      para = null; return;
+    }
+    if (kind) {
+      if (!list || list.tagName.toLowerCase() !== kind) {
+        list = el(kind); para = null; box.appendChild(list);
+        if (kind === "ol") list.start = parseInt(line, 10);
+      }
+      list.appendChild(addInline(el("li"), line.replace(kind === "ul" ? BULLET : NUMBERED, "")));
+      return;
+    }
+    list = null;
+    const next = lines.slice(i + 1).find(l => l.trim()) || "";
+    if (/:\s*$/.test(line) && line.length <= 48 && (BULLET.test(next) || NUMBERED.test(next))) {
+      para = null; box.appendChild(el("h4", "", line.trim().replace(/:$/, ""))); return;
+    }
+    if (para) para.appendChild(el("br"));
+    else { para = el("p"); box.appendChild(para); }
+    addInline(para, line.trim());
+  });
+  return box;
+}
+
+function choiceButtons(text) {
+  const names = text.split("\n").filter(l => BULLET.test(l)).map(l => l.replace(BULLET, "").trim());
+  const box = el("div", "choices" + (names.length > 4 ? " many" : ""));
+  // "Biological Sciences - " on every button is noise, so it's dropped from the label but still sent.
+  const start = names[0].split(" - ")[0] + " - ", same = names.length > 1 && names.every(n => n.startsWith(start));
+  for (const name of names) {
+    const b = el("button", "choice", same ? name.slice(start.length) : name); b.type = "button"; b.title = name;
+    b.addEventListener("click", () => { if (state.busy) return; b.classList.add("picked"); ask(name); });
+    box.appendChild(b);
+  }
+  return box;
+}
+// A choice only makes sense as the reply to the message right above the input.
+function closeChoices() { for (const b of document.querySelectorAll(".choice")) b.disabled = true; }
+
+const SOURCES_SHOWN = 4;
+const ruleNames = {};                          // requirement id -> its real name, filled from the server
+function shortRule(id) {
+  if (!ruleNames[id]) return ruleName(id);
+  const [program, ...rest] = ruleNames[id].split(": ");
+  let rule = rest.join(": ").replace(/\s*[\[(](?:Must|Grade|Minimum).*?[\])]/gi, "").trim();
+  if (rule.startsWith(program)) rule = rule.slice(program.length).replace(/^[\s:\-–]+/, "") || rule;
+  return rule ? program + ": " + rule : program;
+}
+async function nameRules(chips, lead) {
+  const ids = chips.map(c => c.dataset.rule).filter(id => id && !ruleNames[id]);
+  if (ids.length) {
+    try {
+      const r = await fetch("/requirement-names?" + ids.map(i => "ids=" + encodeURIComponent(i)).join("&"));
+      if (r.ok) Object.assign(ruleNames, await r.json());
+    } catch (_) {}
+  }
+  const rules = chips.filter(c => c.dataset.rule), names = rules.map(c => shortRule(c.dataset.rule));
+  const program = (ruleNames[(rules[0] || { dataset: {} }).dataset.rule] || "").split(": ")[0] + ": ";
+  // When every rule is from one major, name it once at the start of the row.
+  const same = rules.length > 1 && rules.length === chips.length && names.every(n => n.startsWith(program));
+  if (same) lead.textContent = "Sources from " + program.slice(0, -2);
+  rules.forEach((c, i) => { c.querySelector("b").textContent = same ? names[i].slice(program.length) : names[i]; });
+}
+
+function sourceRow(citations) {
+  const s = el("div", "sources"), chips = [];
+  const lead = el("span", "lead", "Sources"); s.appendChild(lead);
+  for (const c of citations) {
+    const chip = el(c.source_url ? "a" : "span", "source");
+    if (c.source_url) { chip.href = c.source_url; chip.target = "_blank"; chip.rel = "noopener"; }
+    const isRule = c.source_type === "requirement";
+    if (isRule) chip.dataset.rule = c.source_id;
+    chip.appendChild(el("b", isRule ? "txt" : "", isRule ? shortRule(c.source_id) : c.source_id));
+    // Requirement rules are whole paragraphs, so the chip shows the name and the tooltip has the rule.
+    chip.title = [c.detail, c.as_of && "Checked " + c.as_of].filter(Boolean).join("\n");
+    if (!isRule && c.detail) chip.appendChild(el("span", "d txt", c.detail));
+    if (c.source_url) { const i = el("span", "d"); i.innerHTML = ICONS.link; chip.appendChild(i); }
+    chips.push(chip); s.appendChild(chip);
+  }
+  const extra = chips.slice(SOURCES_SHOWN);
+  if (extra.length > 1) {                      // hiding one chip behind a button saves nothing
+    for (const c of extra) c.hidden = true;
+    const more = el("button", "source", "Show " + extra.length + " more"); more.type = "button";
+    more.addEventListener("click", () => { for (const c of extra) c.hidden = false; more.remove(); });
+    s.appendChild(more);
+  }
+  nameRules(chips, lead);
+  return s;
 }
 
 function addMsg(role, text, opts = {}) {
@@ -592,37 +733,24 @@ function addMsg(role, text, opts = {}) {
       const t = el("div", "thinking"); t.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M5.6 5.6l3.5 3.5M14.9 14.9l3.5 3.5M5.6 18.4l3.5-3.5M14.9 9.1l3.5-3.5"/></svg>';
       body.appendChild(t);
     } else {
-      body.appendChild(el("div", "bot-body", text));
+      const pick = opts.answer && ASKS_PROGRAM.test(text) && BULLET.test(text.split("\n")[1] || "");
+      body.appendChild(richText(pick ? text.split("\n").filter(l => !BULLET.test(l)).join("\n") : text));
+      if (pick) body.appendChild(choiceButtons(text));
     }
     if (opts.answer) {
       const a = opts.answer;
-      // "Which one do you mean?" is a question back to the student, not missing evidence.
-      const asking = /^(Which department|That could mean \d+ different programs)/.test(a.text);
+      const asking = ASKS_PROGRAM.test(a.text) || ASKS_DEPT.test(a.text);      // not missing evidence
       if (!asking && (a.status === "insufficient_evidence" || a.status === "off_topic")) {
         const f = el("div", "flag"); f.innerHTML = ICONS.info;
         f.appendChild(document.createTextNode(a.status === "off_topic" ? "Outside what this advisor covers" : "Not enough evidence in the catalog"));
         body.appendChild(f);
       }
-      if ((a.citations || []).length) {
-        const s = el("div", "sources");
-        for (const c of a.citations) {
-          const chip = el(c.source_url ? "a" : "span", "source");
-          if (c.source_url) { chip.href = c.source_url; chip.target = "_blank"; chip.rel = "noopener"; }
-          const isRule = c.source_type === "requirement";
-          chip.appendChild(el("b", "", isRule ? ruleName(c.source_id) : c.source_id));
-          // Requirement rules are whole paragraphs, so the chip shows the name and the tooltip has the rule.
-          chip.title = [c.detail, c.as_of && "Checked " + c.as_of].filter(Boolean).join("\n");
-          if (!isRule && c.detail) chip.appendChild(el("span", "d txt", c.detail));
-          if (c.source_url) { const i = el("span", "d"); i.innerHTML = ICONS.link; chip.appendChild(i); }
-          s.appendChild(chip);
-        }
-        body.appendChild(s);
-      }
+      if ((a.citations || []).length) body.appendChild(sourceRow(a.citations));
     }
     turn.appendChild(body);
   }
   $("log").appendChild(turn);
-  scrollLog();
+  if (role === "user" || opts.thinking) scrollLog(); else scrollToAnswer(turn);
   return turn;
 }
 
@@ -640,6 +768,7 @@ async function ask(question) {
   if (state.busy || !question.trim()) return;
   state.busy = true; $("send").disabled = true;
   if (!state.history.length) $("chatTitle").textContent = question.length > 60 ? question.slice(0, 57) + "…" : question;
+  closeChoices();
   addMsg("user", question);
   const thinking = addMsg("bot", "", { thinking: true });
   const history = state.history.slice(-MAX_HISTORY).map(m => ({ role: m.role, text: m.text.slice(0, MAX_MSG) }));
@@ -677,9 +806,10 @@ $("resetChat").addEventListener("click", newChat);
 function showSuggestions() {
   const s = $("suggest"); s.hidden = false; s.replaceChildren();
   const items = [
-    [ICONS.book, "Prerequisites", "What are the prerequisites for CMSC216?"],
-    [ICONS.check, "Eligibility", "Can I take CMSC351?"],
-    [ICONS.spark, "Explore", "Which CMSC courses cover machine learning?"],
+    [ICONS.book, "Prerequisites", "What are the prerequisites for BSCI330?"],
+    [ICONS.check, "Eligibility", "Can I take ECON306?"],
+    [ICONS.spark, "Explore", "Which courses cover machine learning?"],
+    [ICONS.book, "Majors", "What are the requirements for the psychology major?"],
     [ICONS.cal, "Plan", "What should I take next semester?"]
   ];
   for (const [icon, label, q] of items) {
@@ -875,7 +1005,7 @@ function renderPlan(plan, names) {
 
   turn.appendChild(body);
   $("log").appendChild(turn);
-  scrollLog();
+  scrollToAnswer(turn);
 }
 
 async function generatePlan() {

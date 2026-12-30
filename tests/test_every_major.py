@@ -523,3 +523,35 @@ def test_your_own_degree_wins_when_a_name_fits_two():
     who = lambda programs: {owner[r] for r in extract_ids("requirements to major in econ", m, programs)[1]}
     assert who([]) == {"Economics-B-A-major", "Economics-B-S-major"}
     assert who(["Economics-B-S-major"]) == {"Economics-B-S-major"}
+
+
+# ---- compared with the catalog, December 2026 ---------------------------------
+
+def test_a_japanese_major_does_not_take_arabic():
+    ids = _ids(_plan(["Japanese-major"]))
+    assert "JAPN102" in ids and not [x for x in ids if x.startswith("ARAB")]
+
+
+def test_dropping_an_extra_course_never_breaks_a_total_that_counted_it():
+    """MATH401 looks spare once MATH405 is planned, but the major also needs eight 400-level courses."""
+    plan = _plan(next(e["programs"] for e in PROGRAMS.values() if e["name"] == "Mathematics - Mathematics"))
+    assert len([x for x in _ids(plan) if x[:4] in ("MATH", "STAT", "AMSC") and x[4] == "4"]) >= 8
+
+
+def test_africana_studies_takes_five_courses_of_choice_not_ten():
+    rule = _rule("African-American-and-Africana-Studies-major", "Choose one area")
+    assert rule.kind == "any_of" and len(rule.children) == 2
+
+
+def test_lists_that_need_every_course():
+    for program, words, courses in (("Mechatronics-Engineering-major", "Engineering Sciences", 4),
+                                    ("International-Relations-B-S-major", "Foundational", 3)):
+        rule = _rule(program, words)
+        assert rule.kind == "all_of" and len(rule.children) == courses, program
+    assert _rule("Plant-Biology-major", "Electives").kind == "all_of"
+
+
+def test_a_track_with_courses_we_cannot_plan_is_not_the_shortest():
+    """Two courses missing from the catalog data once made a track look finished."""
+    _, profile = _halfway(["African-American-and-Africana-Studies-major"])
+    assert _ids(PLANNER.generate(c.PlanRequest(profile=profile, start_term=202708, graduation_term=203001)))

@@ -63,7 +63,20 @@
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/music/music-major/",
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/elementary-education-major/",
   "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/human-development-quantitative-methodology/early-childhood-special-education-major/",
-  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/counseling-higher-special-education/elementary-middle-special-education-major/"
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/counseling-higher-special-education/elementary-middle-special-education-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/arabic-studies/arabic-studies-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/chinese/chinese-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/japanese/japanese-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/languages-literatures-cultures/spanish-language-literatures-culture/spanish-language-literatures-culture-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/plant-sciences-landscape-architecture/plant-sciences-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/science-education-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/middle-school-education-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/human-development-quantitative-methodology/human-development-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/arts-humanities/art-history-archaeology/art-history-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/education/teaching-learning-policy-leadership/mathematics-education-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/agriculture-natural-resources/plant-sciences-landscape-architecture/landscape-architecture-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/behavioral-social-sciences/african-american-africana-studies/african-american-africana-studies-major/",
+  "https://academiccatalog.umd.edu/undergraduate/colleges-schools/engineering/aerospace-engineering/mechatronics-engineering-major/"
  ],
  "lists": {
   "A-BMGT-LLCR-1": {
@@ -5369,6 +5382,222 @@
      }
     ]
    }
+  },
+  "A-EDMI-PREP-1": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH212"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH213"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH214"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH312"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH314"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH315"
+     }
+    ]
+   }
+  },
+  "A-EDMI-PREP-2": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "CHEM131"
+     },
+     {
+      "kind": "course",
+      "course_id": "CHEM132"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "PHYS115"
+       },
+       {
+        "kind": "course",
+        "course_id": "PHYS121"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOL100"
+     },
+     {
+      "kind": "course",
+      "course_id": "GEOL110"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "all_of",
+        "children": [
+         {
+          "kind": "any_of",
+          "children": [
+           {
+            "kind": "course",
+            "course_id": "BSCI160"
+           },
+           {
+            "kind": "course",
+            "course_id": "BSCI170"
+           }
+          ]
+         },
+         {
+          "kind": "course",
+          "course_id": "BSCI180"
+         }
+        ]
+       },
+       {
+        "kind": "course",
+        "course_id": "BSCI103"
+       }
+      ]
+     },
+     {
+      "kind": "course",
+      "course_id": "AOSC200"
+     },
+     {
+      "kind": "course",
+      "course_id": "AOSC201"
+     }
+    ]
+   }
+  },
+  "R-PSYC-TRACKII": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "PSYC3**",
+     "PSYC4**"
+    ],
+    "credits": 9
+   },
+   "gap": "an SDSC advisor has to approve the courses"
+  },
+  "A-SOCY-TRACKII": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "SOCY3**",
+     "SOCY4**"
+    ],
+    "credits": 9
+   }
+  },
+  "A-EDMA-PROG": {
+   "rule": {
+    "kind": "pool",
+    "include": [
+     "CMSC131",
+     "AOSC247",
+     "BIOE241",
+     "CMSC106",
+     "CMSC132",
+     "ENAE202",
+     "ENEE150",
+     "ENMA165",
+     "ENME202",
+     "ENME351",
+     "PHYS265"
+    ],
+    "n": 1
+   },
+   "gap": "the list is from the Mathematics secondary education track"
+  },
+  "A-EDMA-SCSQ-5": {
+   "rule": {
+    "kind": "any_of",
+    "children": [
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "ASTR130"
+       },
+       {
+        "kind": "course",
+        "course_id": "ASTR131"
+       }
+      ]
+     },
+     {
+      "kind": "all_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "ASTR120"
+       },
+       {
+        "kind": "course",
+        "course_id": "ASTR121"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A-ESIOT-MATH": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "MATH140"
+     },
+     {
+      "kind": "course",
+      "course_id": "MATH141"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "MATH240"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH241"
+       },
+       {
+        "kind": "course",
+        "course_id": "MATH246"
+       },
+       {
+        "kind": "course",
+        "course_id": "ENEE290"
+       }
+      ]
+     }
+    ]
+   }
   }
  },
  "text_only": {
@@ -5436,7 +5665,6 @@
   "CM19-TEXT"
  ],
  "also": [
-  "AASP-COC2",
   "FMSC-ADDC"
  ],
  "overlap": [
@@ -5918,6 +6146,18 @@
     ],
     [
      "MODERN"
+    ]
+   ]
+  },
+  {
+   "id": "AASP-TRACK",
+   "title": "Choose one area to focus on",
+   "options": [
+    [
+     "AASP-COC1"
+    ],
+    [
+     "AASP-COC2"
     ]
    ]
   }
@@ -7876,6 +8116,170 @@
     ]
    },
    "gap": "the fields are from the catalog, which gives titles; a few courses had no match in the course data"
+  },
+  "PLNT-MAJ2": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "pool",
+      "include": [
+       "PLSC403",
+       "PLSC430",
+       "PLSC432",
+       "PLSC433",
+       "PLSC452",
+       "PLSC456",
+       "PLSC474"
+      ],
+      "n": 1,
+      "label": "Advanced plant science elective"
+     },
+     {
+      "kind": "pool",
+      "include": [
+       "BCHM261",
+       "BSCI461",
+       "ENST411",
+       "ENST417",
+       "ENST421",
+       "PHYS122"
+      ],
+      "n": 1,
+      "label": "Advanced science elective"
+     }
+    ]
+   }
+  },
+  "CHIN-MAJ3": {
+   "rule": {
+    "kind": "pool",
+    "patterns": [
+     "CHIN3**",
+     "CHIN4**"
+    ],
+    "credits": 6
+   },
+   "gap": "an advisor has to approve the electives; other approved courses count too"
+  },
+  "TTSC-PREP": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "TLPL101"
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL102"
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL414"
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL415"
+     },
+     {
+      "kind": "course",
+      "course_id": "EDHD426"
+     }
+    ]
+   },
+   "gap": "the audit uses retired EDCI numbers; these are the current ones on the Science Education page"
+  },
+  "TTSC-PROF": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "TLPL401"
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL425"
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL479F"
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL489F"
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL421"
+     },
+     {
+      "kind": "course",
+      "course_id": "TLPL477"
+     }
+    ]
+   },
+   "gap": "the audit uses retired EDCI numbers; these are the current ones on the Science Education page"
+  },
+  "IR-FC": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "GVPT200"
+     },
+     {
+      "kind": "any_of",
+      "children": [
+       {
+        "kind": "course",
+        "course_id": "GVPT280"
+       },
+       {
+        "kind": "course",
+        "course_id": "GVPT282"
+       }
+      ]
+     },
+     {
+      "kind": "pool",
+      "n": 1,
+      "include": [
+       "GVPT203",
+       "GVPT204",
+       "GVPT206",
+       "GVPT210",
+       "GVPT211",
+       "GVPT273"
+      ]
+     }
+    ]
+   }
+  },
+  "ENMT-ENGR": {
+   "rule": {
+    "kind": "all_of",
+    "children": [
+     {
+      "kind": "course",
+      "course_id": "ENES100"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENES102"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENES220"
+     },
+     {
+      "kind": "course",
+      "course_id": "ENES232"
+     }
+    ]
+   }
   }
  },
  "typos": {
@@ -7907,7 +8311,8 @@
  },
  "same_as": {
   "_about": "Audit codes for the same minor in two colleges, when one audit is older or differs only in wording.",
-  "AR25": "BS05"
+  "AR25": "BS05",
+  "0833T": "0833L"
  },
  "from_catalog": {
   "_about": "Minors with no audit, written by hand from the catalog in data/catalog_minors/.",

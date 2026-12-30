@@ -16,7 +16,7 @@ from datetime import date
 from pathlib import Path
 from typing import Optional
 
-from fastapi import FastAPI, File, HTTPException, UploadFile
+from fastapi import FastAPI, File, HTTPException, UploadFile, Query
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
@@ -165,7 +165,7 @@ def progress_answer(profile: StudentProfile, question: str = "") -> Answer:
     if re.search(r"\bminor\b", question, re.I) and any(r.category == "minor" for r, *_ in rows):
         rows = [x for x in rows if x[0].category == "minor"]
     done = [x for x in rows if x[1] == "satisfied"]
-    short = lambda r: r.name.split(": ", 1)[-1]
+    short = lambda r: re.sub(r"\s*[\[(](?:must earn|minimum grade|grade of)[^\])]*[\])]", "", r.name.split(": ", 1)[-1], flags=re.I)
     lines = ["Here's where you stand, counting classes in progress as passed."]
     if done:
         lines += ["", "Looks finished:"] + [f"• {short(r)}" for r, *_ in done]
@@ -307,6 +307,13 @@ def validate_plan(req: ValidatePlanRequest) -> Plan:
 @app.post("/plan/generate", response_model=Plan)
 def generate_plan(req: PlanRequest) -> Plan:
     return app.state.planner.generate(req)
+
+
+@app.get("/requirement-names")
+def requirement_names(ids: list[str] = Query(default=[], max_length=200)) -> dict[str, str]:
+    """The full names of these requirements, so the page can label its sources. Unknown IDs are left out."""
+    known = {r.requirement_id: r.name for r in app.state.planner.requirements}
+    return {i: known[i] for i in ids if i in known}
 
 
 @app.get("/minors")

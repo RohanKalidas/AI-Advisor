@@ -122,8 +122,44 @@
      "label": "Physics"
     },
     {
-     "kind": "text",
-     "text": "Math (Completed MATH140, MATH141 and MATH240 OR MATH241 OR MATH246 OR ENEE290) (3 courses)",
+     "kind": "all_of",
+     "children": [
+      {
+       "kind": "course",
+       "course_id": "MATH140",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "course",
+       "course_id": "MATH141",
+       "min_grade": "C-"
+      },
+      {
+       "kind": "any_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "MATH240",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH241",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "MATH246",
+         "min_grade": "C-"
+        },
+        {
+         "kind": "course",
+         "course_id": "ENEE290",
+         "min_grade": "C-"
+        }
+       ]
+      }
+     ],
      "label": "Math (Completed MATH140, MATH141 and MATH240 OR MATH241 OR MATH246 OR ENEE290)"
     }
    ]

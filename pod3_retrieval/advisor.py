@@ -32,10 +32,10 @@ from contract import Answer, Message, PrereqEvaluator, Retriever, StudentProfile
 from pod3_retrieval.answer import generate_answer
 from pod3_retrieval.evidence import Evidence, merge_evidence
 from pod3_retrieval.fetchers import RecordStore, fetch_check, fetch_lookup, fetch_search
-from pod3_retrieval.ids import RequirementMatcher, extract_course_ids, extract_ids, guessed_numbers, normalize_course_ids, programs_named
+from pod3_retrieval.followup import follow_up, program_names
+from pod3_retrieval.ids import RequirementMatcher, extract_course_ids, extract_ids, guessed_numbers, missing_minor, normalize_course_ids, programs_named
 from pod3_retrieval.llm import LLMClient, LLMUnavailable
 from pod3_retrieval.router import RouteResult, rewrite_and_route
-from pod4_audit_plan.uachieve_parser import PROGRAMS
 
 logger = logging.getLogger(__name__)
 
@@ -71,12 +71,18 @@ MAX_PROGRAMS = 3      # "economics major" is two (B.A. and B.S.); "engineering m
 
 def which_program(programs: list[str]) -> Answer:
     """Ask which major is meant when the words fit more than a few."""
-    known = {e["programs"][-1]: e["name"] for e in PROGRAMS.values() if e["programs"]}
+    known = program_names()
     names = [known.get(p, p.removesuffix("-major").replace("-", " ")) for p in programs]
     listed = "\n".join(f"- {n}" for n in names[:15])
     more = f"\n...and {len(names) - 15} more" if len(names) > 15 else ""
     return Answer(status="insufficient_evidence",
                   text=f"That could mean {len(names)} different programs. Which one do you mean?\n{listed}{more}")
+
+
+def no_such_minor(subject: str) -> Answer:
+    return Answer(status="insufficient_evidence",
+                  text=f"I don't have a {subject} minor. My list comes from the minors in uAchieve, so there may not be one. "
+                       f"I can tell you about the {subject} major, or you can ask that department about a minor.")
 
 
 Router = Callable[[str, Optional[list[dict]]], RouteResult]
@@ -172,12 +178,20 @@ class PodThreeAdvisor:
             # Not an outage: nothing to route, so ask for a question (no LLM calls).
             return Answer(text=EMPTY_QUESTION_TEXT, status="off_topic")
 
+        replied = follow_up(question, history, self.matcher)      # "microbiology" after "Which one do you mean?"
+        if replied and replied.programs:
+            return self._about_programs(replied.question, list(replied.programs))
+        if replied:
+            question = replied.question
         normalized = normalize_course_ids(question)
         routed = self.router(normalized, [m.model_dump() for m in history or []])
 
         if routed["fallback_reason"]:
             # The router only sets a reason when its LLM call failed; its "off_topic" is a guess.
             raise LLMUnavailable(routed["fallback_reason"])
+
+        if not extract_course_ids(normalized) and not self.matcher.match(normalized) and (subject := missing_minor(normalized)):
+            return no_such_minor(subject)
 
         routes = list(dict.fromkeys(routed.get("routes") or []))   # dedupe, keep order
         query = normalize_course_ids(routed["rewritten_query"])
@@ -211,6 +225,18 @@ class PodThreeAdvisor:
             return unavailable()
 
         return generate_answer(query, evidence, self.llm)
+
+    def _about_programs(self, question: str, programs: list[str]) -> Answer:
+        """The student picked from the list we gave, so there's nothing left for the router to work out."""
+        if len(programs) > MAX_PROGRAMS:
+            return which_program(programs)                         # "engineering", out of more than that: ask again
+        try:
+            evidence = merge_evidence([fetch_lookup(
+                self.store, [], self.matcher.program_requirements(programs), today=self.today)])
+        except Exception:
+            logger.exception("Evidence fetch failed for %s", programs)
+            return unavailable()
+        return generate_answer(question, evidence, self.llm)
 
     def _fetch_all(
         self,

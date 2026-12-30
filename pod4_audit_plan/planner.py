@@ -726,7 +726,9 @@ class Planner:
 
         def cost(p):
             late = sum(i.severity == "error" for i in p.issues)
-            return late, sum(len(s.courses) for s in p.semesters), sum(len(s.gen_eds) for s in p.semesters)
+            # A needed course that couldn't be planned still has to be taken, so it doesn't make a plan shorter.
+            missing = sum("isn't in the catalog data" in i.message for i in p.issues)
+            return late, missing + sum(len(s.courses) for s in p.semesters), sum(len(s.gen_eds) for s in p.semesters)
 
         for r, used in choices[:2]:                          # a double major has two at most
             others = [ch.label for ch in r.rule.children if ch.label and ch.label != used]
@@ -826,18 +828,39 @@ class Planner:
             for cid in _pick_courses(r.rule, so_far, fresh, extra, dept or ""):
                 if cid not in wanted:
                     wanted.append(cid)
+        optional = []                         # what those shared requirements added, in case the lists filled later cover them
         for i, r in enumerate(applies):
             if waits(r):
-                picked = []
+                picked, before, whole = [], list(wanted), r
                 so_far = {**have, **dict.fromkeys(wanted, "A+")}
                 so_far.update(dict.fromkeys(self._added(wanted, so_far, plannable), "A+"))
                 applies[i] = r = r.model_copy(update={"rule": _settle(r.rule, so_far, picked, want)})
-                choices += [(r, p) for p in picked]
+                made = [(r, p) for p in picked]
+                choices += made
                 picks = _pick_courses(r.rule, so_far, fresh, extra, dept or "")
                 # If a prerequisite is what meets it, keep that one: another could be chosen for it later.
                 _, used = _rule_state(r.rule, set(so_far), {c: self.courses[c].credits_min for c in so_far if c in self.courses}, so_far)
                 wanted += [cid for cid in [*sorted(used), *picks] if cid not in wanted and cid not in have]
+                optional.append((i, whole, made, [cid for cid in wanted if cid not in before]))
         short = self._fill_pools(applies, have, wanted, plannable, extra)
+        def met_by(courses):
+            """The courses this plan would have with these, and which requirements they meet."""
+            all_of_it = {**have, **dict.fromkeys(courses, "A+")}
+            all_of_it.update(dict.fromkeys(self._added(courses, all_of_it, plannable), "A+"))
+            credits = {c: self.courses[c].credits_min for c in all_of_it if c in self.courses}
+            return {k: _rule_state(r.rule, set(all_of_it), credits, all_of_it) for k, r in enumerate(applies)}, all_of_it, credits
+
+        for i, r, made, added in optional:    # a Japanese major takes JAPN102 on the way to the listed JAPN201
+            if not added:
+                continue
+            others = [cid for cid in wanted if cid not in added]
+            after, all_of_it, credits = met_by(others)
+            state, used = _rule_state(r.rule, set(all_of_it), credits, all_of_it)
+            before = met_by(wanted)[0]
+            if state == "satisfied" and not any(k != i and before[k][0] == "satisfied" != after[k][0] for k in before):
+                wanted[:] = others + [cid for cid in sorted(used) if cid not in others and cid not in have]
+                applies[i] = r                # and forget the option it had chosen for this one
+                choices = [ch for ch in choices if not any(ch is m for m in made)]
         queue = list(wanted)                  # also add prerequisites that no requirement lists
         while queue:
             course = self.courses.get(queue.pop(0))

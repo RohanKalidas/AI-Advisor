@@ -200,8 +200,12 @@
      "label": "Track I Requirement"
     },
     {
-     "kind": "text",
-     "text": "Track II Requirement: Choose 9 credits of approved coursework at the 300 or or 400-level. Speak with a SDSC Advisor for assistance. (9 credits)"
+     "kind": "pool",
+     "patterns": [
+      "PSYC3**",
+      "PSYC4**"
+     ],
+     "credits": 9
     }
    ]
   },

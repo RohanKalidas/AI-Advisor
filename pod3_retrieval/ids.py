@@ -442,7 +442,7 @@ def _majors_in(query: str) -> list[str]:
     """Majors named without the word next to them: "degree requirements for psychology", "declare psychology as a major".
     Not "what math do I need for my major", which is about the student's own."""
     t = _norm(query)
-    if " my " in t or not _has_any(t, (*_STRONG_REQ_TERMS, "bachelor", "declare")):
+    if " my " in t or " minor " in t or " minoring " in t or not _has_any(t, (*_STRONG_REQ_TERMS, "bachelor", "declare")):
         return []
     best, out = 0, []
     for words, program in MAJOR_NAMES:
@@ -453,6 +453,17 @@ def _majors_in(query: str) -> list[str]:
             best = len(w)
             out.append(program)
     return list(dict.fromkeys(out))
+
+
+def missing_minor(query: str) -> Optional[str]:
+    """The subject of a minor nobody offers ("chemistry minor"), so the answer isn't the Chemistry major's rules.
+    Call it once nothing else in the question matched: real minors match by name."""
+    t = _norm(query)
+    for words, _ in MAJOR_NAMES:
+        w = re.escape(_norm(words).strip())
+        if re.search(rf" {w} (?:minor|minoring) | (?:minor|minoring) (?:in|for) (?:a |the )?{w} ", t):
+            return words
+    return None
 
 
 def extract_ids(

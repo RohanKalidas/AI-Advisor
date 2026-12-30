@@ -180,17 +180,21 @@
   "program": "Mathematics-Education-major",
   "catalog_year": 2026,
   "rule": {
-   "kind": "any_of",
-   "children": [
-    {
-     "kind": "course",
-     "course_id": "CMSC131"
-    },
-    {
-     "kind": "text",
-     "text": "Other courses may count here too, but the audit this came from didn't list them. Check your own audit."
-    }
+   "kind": "pool",
+   "include": [
+    "CMSC131",
+    "AOSC247",
+    "BIOE241",
+    "CMSC106",
+    "CMSC132",
+    "ENAE202",
+    "ENEE150",
+    "ENMA165",
+    "ENME202",
+    "ENME351",
+    "PHYS265"
    ],
+   "n": 1,
    "label": "Programming Requirement"
   },
   "source_url": "https://uachieve.umd.edu/",
@@ -346,15 +350,33 @@
      "label": "Biology"
     },
     {
-     "kind": "all_of",
+     "kind": "any_of",
      "children": [
       {
-       "kind": "course",
-       "course_id": "ASTR120"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ASTR130"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR131"
+        }
+       ]
       },
       {
-       "kind": "course",
-       "course_id": "ASTR121"
+       "kind": "all_of",
+       "children": [
+        {
+         "kind": "course",
+         "course_id": "ASTR120"
+        },
+        {
+         "kind": "course",
+         "course_id": "ASTR121"
+        }
+       ]
       }
      ],
      "label": "Astronomy"
