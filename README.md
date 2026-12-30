@@ -47,6 +47,7 @@ Requires Python 3.11+, a [Gemini API key](https://aistudio.google.com/apikey) an
     LLM_API_KEY=your_gemini_key
     PINECONE_API_KEY=your_pinecone_key
     GEMINI_MODEL=gemini-3.5-flash-lite
+    GEMINI_BACKUP_MODEL=gemini-3.6-flash     # optional: used when the main model is overloaded
 
 The first time, load the course catalog into Pinecone (creates the `umd-courses` index):
 
@@ -118,6 +119,9 @@ A student whose major has no rules yet can still upload an audit and ask about c
 - `tests/test_page.py` opens the page in Chrome at desktop and phone sizes. It's skipped unless Playwright is installed.
 - To check the real Gemini, run `python -m tests.live_check --quick` (12 questions) or without `--quick` (54). It uses
   your keys and writes `live_check_report.md`.
+
+- To score course search, run `python -m tests.search_check`. It asks Pinecone about 75 questions from many departments
+  (`tests/search_questions.py`) and writes `search_check_report.md`. Run it before and after any change to search.
 
 Tests that call Gemini or Pinecone are named `*expensive*` and are not part of the normal run.
 

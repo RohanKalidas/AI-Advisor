@@ -33,7 +33,7 @@ class FakeSDK:
 
 
 def make(result=None, exc=None):
-    c = GeminiClient(api_key="test-key", model="test-model")
+    c = GeminiClient(api_key="test-key", model="test-model", backup_model="")
     models = FakeModels(result, exc)
     c._client = FakeSDK(models)
     return c, models
@@ -133,3 +133,68 @@ def test_missing_key_fails_loudly(monkeypatch):
     monkeypatch.delenv("LLM_API_KEY", raising=False)
     with pytest.raises(RuntimeError, match="LLM_API_KEY"):
         GeminiClient()
+
+
+class Models(FakeModels):
+    """Each model name maps to the error it raises or the response it gives."""
+    def __init__(self, **by_model):
+        super().__init__()
+        self.by_model = {k.replace("_", "-"): v for k, v in by_model.items()}
+
+    def generate_content(self, model, contents, config):
+        self.calls.append((model, contents, config))
+        r = self.by_model[model]
+        if isinstance(r, Exception):
+            raise r
+        return r
+
+
+BUSY = errors.ServerError(503, {"error": {"message": "high demand"}})
+
+
+def with_backup(backup="gemini-3.6-flash", **by_model):
+    c = GeminiClient(api_key="k", model="main", backup_model=backup, response_mime_type="application/json")
+    c._client = FakeSDK(Models(**by_model))
+    return c, c._client.models
+
+
+@pytest.mark.parametrize("problem", [BUSY, errors.ClientError(429, {"error": {"message": "quota"}}), httpx.ConnectError("down")])
+def test_a_busy_model_is_replaced_by_the_backup(problem):
+    c, models = with_backup(main=problem, **{"gemini-3.6-flash": FakeResp("ok")})
+    assert c.generate("S", "P") == "ok"
+    assert [m for m, *_ in models.calls] == ["main", "main", "gemini-3.6-flash"]
+    config = models.calls[-1][2]
+    assert config.system_instruction == "S" and config.response_mime_type == "application/json"
+    assert config.thinking_config.thinking_level == "LOW"          # the backup's own setting, not the main model's
+
+
+def test_a_timeout_goes_straight_to_the_backup():
+    c, models = with_backup(main=httpx.ReadTimeout("slow"), **{"gemini-3.6-flash": FakeResp("ok")})
+    assert c.generate("S", "P") == "ok" and len(models.calls) == 2
+
+
+@pytest.mark.parametrize("problem", [BUSY, errors.ClientError(404, {"error": {"message": "retired"}})])
+def test_both_models_failing_is_still_unavailable(problem):
+    c, _ = with_backup(main=BUSY, **{"gemini-3.6-flash": problem})
+    with pytest.raises(LLMUnavailable):
+        c.generate("S", "P")
+
+
+def test_a_working_model_never_calls_the_backup():
+    c, models = with_backup(main=FakeResp("ok"))
+    assert c.generate("S", "P") == "ok" and len(models.calls) == 1
+
+
+def test_a_bad_key_does_not_reach_the_backup():
+    c, models = with_backup(main=errors.ClientError(400, {"error": {"message": "bad key"}}))
+    with pytest.raises(errors.ClientError):
+        c.generate("S", "P")
+    assert len(models.calls) == 1
+
+
+def test_backup_settings(monkeypatch):
+    name = lambda model="main": GeminiClient(api_key="k", model=model).backup_model
+    monkeypatch.delenv("GEMINI_BACKUP_MODEL", raising=False)
+    assert name() == "gemini-3.6-flash" and name("gemini-3.6-flash") == ""       # never its own backup
+    monkeypatch.setenv("GEMINI_BACKUP_MODEL", "")
+    assert name() == ""
